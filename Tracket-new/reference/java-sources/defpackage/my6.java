@@ -1,0 +1,12 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes.dex */
+public final class my6 extends bi6 implements nl4 {
+    public mb4 P;
+
+    @Override // defpackage.nl4
+    public final void L(fu6 fu6Var) {
+        this.P.invoke(fu6Var);
+    }
+}

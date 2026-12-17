@@ -1,0 +1,35 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class q83 implements mb4 {
+    public final /* synthetic */ byte A;
+    public final /* synthetic */ ip B;
+
+    public /* synthetic */ q83(ip ipVar, byte b) {
+        this.A = b;
+        this.B = ipVar;
+    }
+
+    @Override // defpackage.mb4
+    public final Object invoke(Object obj) {
+        byte b = this.A;
+        y2c y2cVar = y2c.a;
+        ip ipVar = this.B;
+        ur8 ur8Var = (ur8) obj;
+        ur8Var.getClass();
+        switch (b) {
+            case 0:
+                ur8Var.h(((Number) ipVar.d()).floatValue());
+                ur8Var.i(((Number) ipVar.d()).floatValue());
+                break;
+            case 1:
+                ur8Var.b(((Number) ipVar.d()).floatValue());
+                break;
+            default:
+                ur8Var.b(((Number) ipVar.d()).floatValue());
+                break;
+        }
+        return y2cVar;
+    }
+}

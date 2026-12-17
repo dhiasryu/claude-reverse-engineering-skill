@@ -1,0 +1,204 @@
+.class public final Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;
+.super Ljava/lang/Object;
+.source "r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d"
+
+# interfaces
+.implements Ljava/util/Iterator;
+.implements Lvi5;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Iterator<",
+        "Lorg/jetbrains/skia/shaper/BidiRun;",
+        ">;",
+        "Lvi5;"
+    }
+.end annotation
+
+
+# instance fields
+.field private _atEnd:Z
+
+.field private final _length:I
+
+.field private final _level:I
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    iput p1, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_length:I
+
+    .line 12
+    .line 13
+    iput p2, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_level:I
+
+    .line 14
+    .line 15
+    if-nez p1, :cond_0
+
+    .line 16
+    .line 17
+    const/4 p1, 0x1
+
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 20
+    :goto_0
+    iput-boolean p1, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_atEnd:Z
+
+    .line 21
+    .line 22
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get_atEnd$org_jetbrains_skiko_skiko()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_atEnd:Z
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final get_length()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_length:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final get_level()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_level:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public hasNext()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_atEnd:Z
+
+    .line 2
+    .line 3
+    xor-int/lit8 p0, p0, 0x1
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public bridge synthetic next()Ljava/lang/Object;
+    .locals 0
+
+    .line 14
+    invoke-virtual {p0}, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->next()Lorg/jetbrains/skia/shaper/BidiRun;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public next()Lorg/jetbrains/skia/shaper/BidiRun;
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-boolean v0, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_atEnd:Z
+
+    .line 3
+    .line 4
+    new-instance v0, Lorg/jetbrains/skia/shaper/BidiRun;
+
+    .line 5
+    .line 6
+    iget v1, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_length:I
+
+    .line 7
+    .line 8
+    iget p0, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_level:I
+
+    .line 9
+    .line 10
+    invoke-direct {v0, v1, p0}, Lorg/jetbrains/skia/shaper/BidiRun;-><init>(II)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object v0
+.end method
+
+.method public remove()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Lxu6;
+
+    .line 2
+    .line 3
+    const-string v0, "An operation is not implemented: Not yet implemented"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/Error;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final set_atEnd$org_jetbrains_skiko_skiko(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lorg/jetbrains/skia/shaper/TrivialBidiRunIterator;->_atEnd:Z
+
+    .line 2
+    .line 3
+    return-void
+.end method

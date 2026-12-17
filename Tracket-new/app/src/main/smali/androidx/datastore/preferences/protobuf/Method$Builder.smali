@@ -1,0 +1,1147 @@
+.class public final Landroidx/datastore/preferences/protobuf/Method$Builder;
+.super Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;
+.source "r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d"
+
+# interfaces
+.implements Landroidx/datastore/preferences/protobuf/MethodOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/datastore/preferences/protobuf/Method;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder<",
+        "Landroidx/datastore/preferences/protobuf/Method;",
+        "Landroidx/datastore/preferences/protobuf/Method$Builder;",
+        ">;",
+        "Landroidx/datastore/preferences/protobuf/MethodOrBuilder;"
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroidx/datastore/preferences/protobuf/Method;->access$000()Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-direct {p0, v0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;-><init>(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Landroidx/datastore/preferences/protobuf/Method$1;)V
+    .locals 0
+
+    .line 9
+    invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/Method$Builder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public addAllOptions(Ljava/lang/Iterable;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Iterable<",
+            "+",
+            "Landroidx/datastore/preferences/protobuf/Option;",
+            ">;)",
+            "Landroidx/datastore/preferences/protobuf/Method$Builder;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$1700(Landroidx/datastore/preferences/protobuf/Method;Ljava/lang/Iterable;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public addOptions(ILandroidx/datastore/preferences/protobuf/Option$Builder;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 22
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 23
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 24
+    invoke-virtual {p2}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->build()Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    move-result-object p2
+
+    check-cast p2, Landroidx/datastore/preferences/protobuf/Option;
+
+    .line 25
+    invoke-static {v0, p1, p2}, Landroidx/datastore/preferences/protobuf/Method;->access$1600(Landroidx/datastore/preferences/protobuf/Method;ILandroidx/datastore/preferences/protobuf/Option;)V
+
+    return-object p0
+.end method
+
+.method public addOptions(ILandroidx/datastore/preferences/protobuf/Option;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 18
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 19
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    invoke-static {v0, p1, p2}, Landroidx/datastore/preferences/protobuf/Method;->access$1600(Landroidx/datastore/preferences/protobuf/Method;ILandroidx/datastore/preferences/protobuf/Option;)V
+
+    return-object p0
+.end method
+
+.method public addOptions(Landroidx/datastore/preferences/protobuf/Option$Builder;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->build()Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    check-cast p1, Landroidx/datastore/preferences/protobuf/Option;
+
+    .line 13
+    .line 14
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$1500(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/Option;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object p0
+.end method
+
+.method public addOptions(Landroidx/datastore/preferences/protobuf/Option;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 20
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 21
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$1500(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/Option;)V
+
+    return-object p0
+.end method
+
+.method public clearEdition()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$2400(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearName()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$200(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearOptions()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$1800(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearRequestStreaming()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$800(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearRequestTypeUrl()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$500(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearResponseStreaming()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$1300(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearResponseTypeUrl()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$1000(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearSyntax()Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Method;->access$2200(Landroidx/datastore/preferences/protobuf/Method;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public getEdition()Ljava/lang/String;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getEdition()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getEditionBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getEditionBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getName()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getNameBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getNameBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getOptions(I)Landroidx/datastore/preferences/protobuf/Option;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/Method;->getOptions(I)Landroidx/datastore/preferences/protobuf/Option;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getOptionsCount()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getOptionsCount()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public getOptionsList()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Landroidx/datastore/preferences/protobuf/Option;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getOptionsList()Ljava/util/List;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    invoke-static {p0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+.end method
+
+.method public getRequestStreaming()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getRequestStreaming()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public getRequestTypeUrl()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getRequestTypeUrl()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getRequestTypeUrlBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getRequestTypeUrlBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getResponseStreaming()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getResponseStreaming()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public getResponseTypeUrl()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getResponseTypeUrl()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getResponseTypeUrlBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getResponseTypeUrlBytes()Landroidx/datastore/preferences/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getSyntax()Landroidx/datastore/preferences/protobuf/Syntax;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getSyntax()Landroidx/datastore/preferences/protobuf/Syntax;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getSyntaxValue()I
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/Method;->getSyntaxValue()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public removeOptions(I)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$1900(Landroidx/datastore/preferences/protobuf/Method;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setEdition(Ljava/lang/String;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$2300(Landroidx/datastore/preferences/protobuf/Method;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setEditionBytes(Landroidx/datastore/preferences/protobuf/ByteString;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$2500(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setName(Ljava/lang/String;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$100(Landroidx/datastore/preferences/protobuf/Method;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setNameBytes(Landroidx/datastore/preferences/protobuf/ByteString;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$300(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setOptions(ILandroidx/datastore/preferences/protobuf/Option$Builder;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-virtual {p2}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->build()Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p2
+
+    .line 12
+    check-cast p2, Landroidx/datastore/preferences/protobuf/Option;
+
+    .line 13
+    .line 14
+    invoke-static {v0, p1, p2}, Landroidx/datastore/preferences/protobuf/Method;->access$1400(Landroidx/datastore/preferences/protobuf/Method;ILandroidx/datastore/preferences/protobuf/Option;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object p0
+.end method
+
+.method public setOptions(ILandroidx/datastore/preferences/protobuf/Option;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 18
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 19
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    invoke-static {v0, p1, p2}, Landroidx/datastore/preferences/protobuf/Method;->access$1400(Landroidx/datastore/preferences/protobuf/Method;ILandroidx/datastore/preferences/protobuf/Option;)V
+
+    return-object p0
+.end method
+
+.method public setRequestStreaming(Z)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$700(Landroidx/datastore/preferences/protobuf/Method;Z)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setRequestTypeUrl(Ljava/lang/String;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$400(Landroidx/datastore/preferences/protobuf/Method;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setRequestTypeUrlBytes(Landroidx/datastore/preferences/protobuf/ByteString;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$600(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setResponseStreaming(Z)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$1200(Landroidx/datastore/preferences/protobuf/Method;Z)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setResponseTypeUrl(Ljava/lang/String;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$900(Landroidx/datastore/preferences/protobuf/Method;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setResponseTypeUrlBytes(Landroidx/datastore/preferences/protobuf/ByteString;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$1100(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setSyntax(Landroidx/datastore/preferences/protobuf/Syntax;)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$2100(Landroidx/datastore/preferences/protobuf/Method;Landroidx/datastore/preferences/protobuf/Syntax;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setSyntaxValue(I)Landroidx/datastore/preferences/protobuf/Method$Builder;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$Builder;->instance:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Landroidx/datastore/preferences/protobuf/Method;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Landroidx/datastore/preferences/protobuf/Method;->access$2000(Landroidx/datastore/preferences/protobuf/Method;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method

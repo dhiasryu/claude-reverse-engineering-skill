@@ -1,0 +1,10 @@
+<!-- A card under a turning arrow: turns a layer square to the camera, in the Material Symbols Rounded grid. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <path android:strokeColor="#E8EAED" android:strokeWidth="72" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M390,450H570Q610,450 610,490V760Q610,800 570,800H390Q350,800 350,760V490Q350,450 390,450Z" />
+    <path android:strokeColor="#E8EAED" android:strokeWidth="72" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M220,340Q480,100 740,340" />
+    <path android:strokeColor="#E8EAED" android:strokeWidth="72" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M736,206L740,340L606,350" />
+</vector>

@@ -1,0 +1,40 @@
+package defpackage;
+
+import com.google.android.gms.internal.ads.zzihb;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes.dex */
+public final class xng extends hlg {
+    private static final xng zze;
+    private int zza;
+    private int zzb;
+    private nkg zzc;
+    private nkg zzd;
+
+    static {
+        xng xngVar = new xng();
+        zze = xngVar;
+        hlg.s(xng.class, xngVar);
+    }
+
+    public xng() {
+        lkg lkgVar = nkg.B;
+        this.zzc = lkgVar;
+        this.zzd = lkgVar;
+    }
+
+    @Override // defpackage.hlg
+    public final Object u(zzihb zzihbVar, hlg hlgVar) {
+        int iOrdinal = zzihbVar.ordinal();
+        if (iOrdinal == 2) {
+            return new emg(zze, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001င\u0000\u0002ည\u0001\u0003ည\u0002", new Object[]{"zza", "zzb", "zzc", "zzd"});
+        }
+        if (iOrdinal == 3) {
+            return new xng();
+        }
+        if (iOrdinal != 4) {
+            return null;
+        }
+        return new weg(zze);
+    }
+}

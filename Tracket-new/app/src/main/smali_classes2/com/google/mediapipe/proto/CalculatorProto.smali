@@ -1,0 +1,45 @@
+.class public final Lcom/google/mediapipe/proto/CalculatorProto;
+.super Ljava/lang/Object;
+.source "r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/mediapipe/proto/CalculatorProto$CalculatorGraphConfig;,
+        Lcom/google/mediapipe/proto/CalculatorProto$CalculatorGraphConfigOrBuilder;,
+        Lcom/google/mediapipe/proto/CalculatorProto$GraphRuntimeInfoConfig;,
+        Lcom/google/mediapipe/proto/CalculatorProto$GraphRuntimeInfoConfigOrBuilder;,
+        Lcom/google/mediapipe/proto/CalculatorProto$ProfilerConfig;,
+        Lcom/google/mediapipe/proto/CalculatorProto$ProfilerConfigOrBuilder;,
+        Lcom/google/mediapipe/proto/CalculatorProto$InputStreamInfo;,
+        Lcom/google/mediapipe/proto/CalculatorProto$InputStreamInfoOrBuilder;,
+        Lcom/google/mediapipe/proto/CalculatorProto$InputCollectionSet;,
+        Lcom/google/mediapipe/proto/CalculatorProto$InputCollectionSetOrBuilder;,
+        Lcom/google/mediapipe/proto/CalculatorProto$InputCollection;,
+        Lcom/google/mediapipe/proto/CalculatorProto$InputCollectionOrBuilder;,
+        Lcom/google/mediapipe/proto/CalculatorProto$ExecutorConfig;,
+        Lcom/google/mediapipe/proto/CalculatorProto$ExecutorConfigOrBuilder;
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static registerAllExtensions(Lcom/google/protobuf/ExtensionRegistryLite;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

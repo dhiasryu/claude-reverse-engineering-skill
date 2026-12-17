@@ -1,0 +1,21 @@
+<!-- The tracking tools' frame with a cube drawn as lines of the weight of Motion Tracking's anchor, every corner rounded alike. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <path
+      android:fillColor="#E8EAED"
+      android:pathData="M4,15C3.45,15 3,15.45 3,16V19C3,20.1 3.9,21 5,21H8C8.55,21 9,20.55 9,20C9,19.45 8.55,19 8,19H6C5.45,19 5,18.55 5,18V16C5,15.45 4.55,15 4,15ZM5,6C5,5.45 5.45,5 6,5H8C8.55,5 9,4.55 9,4C9,3.45 8.55,3 8,3H5C3.9,3 3,3.9 3,5V8C3,8.55 3.45,9 4,9C4.55,9 5,8.55 5,8V6ZM19,3H16C15.45,3 15,3.45 15,4C15,4.55 15.45,5 16,5H18C18.55,5 19,5.45 19,6V8C19,8.55 19.45,9 20,9C20.55,9 21,8.55 21,8V5C21,3.9 20.1,3 19,3ZM20,15C20.55,15 21,15.45 21,16V19C21,20.1 20.1,21 19,21H16C15.45,21 15,20.55 15,20C15,19.45 15.45,19 16,19H18C18.55,19 19,18.55 19,18V16C19,15.45 19.45,15 20,15Z"/>
+  <group android:translateX="4.08"
+      android:translateY="4.08"
+      android:scaleX="0.66"
+      android:scaleY="0.66">
+    <path
+        android:strokeColor="#1CE01C"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M13.04,5.80L17.06,8.10Q18.10,8.70 18.10,9.90L18.10,14.10Q18.10,15.30 17.06,15.90L13.04,18.20Q12.00,18.80 10.96,18.20L6.94,15.90Q5.90,15.30 5.90,14.10L5.90,9.90Q5.90,8.70 6.94,8.10L10.96,5.80Q12.00,5.20 13.04,5.80Z M6.16,8.85L12.00,12.20L17.84,8.85 M12.00,12.20L12.00,18.50"/>
+  </group>
+</vector>

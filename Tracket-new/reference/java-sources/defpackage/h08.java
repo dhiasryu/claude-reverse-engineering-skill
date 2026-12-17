@@ -1,0 +1,33 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class h08 implements mb4 {
+    public final /* synthetic */ byte A;
+    public final /* synthetic */ boolean B;
+
+    public /* synthetic */ h08(byte b, boolean z) {
+        this.A = b;
+        this.B = z;
+    }
+
+    @Override // defpackage.mb4
+    public final Object invoke(Object obj) {
+        byte b = this.A;
+        y2c y2cVar = y2c.a;
+        boolean z = this.B;
+        switch (b) {
+            case 0:
+                yf9 yf9Var = (yf9) obj;
+                yf9Var.getClass();
+                vf9.h(yf9Var, z);
+                break;
+            default:
+                yf9 yf9Var2 = (yf9) obj;
+                yf9Var2.getClass();
+                vf9.h(yf9Var2, z);
+                break;
+        }
+        return y2cVar;
+    }
+}

@@ -1,0 +1,47 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class n0g extends jzg {
+    private static final n0g zzb;
+    private int zzd;
+    private l0h zzf;
+    private l0h zzg;
+    private dtf zzh;
+    private byte zzi = 2;
+    private String zze = "";
+
+    static {
+        n0g n0gVar = new n0g();
+        zzb = n0gVar;
+        jzg.e(n0g.class, n0gVar);
+    }
+
+    public n0g() {
+        i6h i6hVar = i6h.E;
+        this.zzf = i6hVar;
+        this.zzg = i6hVar;
+    }
+
+    @Override // defpackage.jzg
+    public final Object i(int i, jzg jzgVar) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return Byte.valueOf(this.zzi);
+        }
+        if (i2 == 2) {
+            return new m6h(zzb, "\u0001\u0004\u0000\u0001\u0001Ϫ\u0004\u0000\u0002\u0001\u0001ဈ\u0000\u0002\u001a\u0003ᐉ\u0001Ϫ\u001a", new Object[]{"zzd", "zze", "zzf", "zzh", "zzg"});
+        }
+        if (i2 == 3) {
+            return new n0g();
+        }
+        if (i2 == 4) {
+            return new hnf(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        this.zzi = jzgVar == null ? (byte) 0 : (byte) 1;
+        return null;
+    }
+}

@@ -1,0 +1,191 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes.dex */
+public final class unh extends b3 {
+    public static final Parcelable.Creator<unh> CREATOR = new g2h((byte) 21);
+    public final String A;
+    public final String B;
+    public final String D;
+    public final String E;
+    public final long F;
+    public final long G;
+    public final String H;
+    public final boolean I;
+    public final boolean J;
+    public final long K;
+    public final String L;
+    public final long M;
+    public final int N;
+    public final boolean O;
+    public final boolean P;
+    public final Boolean Q;
+    public final long R;
+    public final List S;
+    public final String T;
+    public final String U;
+    public final String V;
+    public final boolean W;
+    public final long X;
+    public final int Y;
+    public final String Z;
+    public final int a0;
+    public final long b0;
+    public final String c0;
+    public final String d0;
+    public final long e0;
+    public final int f0;
+    public final long g0;
+    public final long h0;
+    public final boolean i0;
+    public final long j0;
+
+    public unh(String str, String str2, String str3, long j, String str4, long j2, long j3, String str5, boolean z, boolean z2, String str6, long j4, int i, boolean z3, boolean z4, Boolean bool, long j5, List list, String str7, String str8, String str9, boolean z5, long j6, int i2, String str10, int i3, long j7, String str11, String str12, long j8, int i4, long j9, long j10, boolean z6, long j11) {
+        ygh.g(str);
+        this.A = str;
+        this.B = true == TextUtils.isEmpty(str2) ? null : str2;
+        this.D = str3;
+        this.K = j;
+        this.E = str4;
+        this.F = j2;
+        this.G = j3;
+        this.H = str5;
+        this.I = z;
+        this.J = z2;
+        this.L = str6;
+        this.M = j4;
+        this.N = i;
+        this.O = z3;
+        this.P = z4;
+        this.Q = bool;
+        this.R = j5;
+        this.S = list;
+        this.T = str7;
+        this.U = str8;
+        this.V = str9;
+        this.W = z5;
+        this.X = j6;
+        this.Y = i2;
+        this.Z = str10;
+        this.a0 = i3;
+        this.b0 = j7;
+        this.c0 = str11;
+        this.d0 = str12;
+        this.e0 = j8;
+        this.f0 = i4;
+        this.g0 = j9;
+        this.h0 = j10;
+        this.i0 = z6;
+        this.j0 = j11;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int iZ = ifd.z(parcel, 20293);
+        ifd.s(parcel, 2, this.A);
+        ifd.s(parcel, 3, this.B);
+        ifd.s(parcel, 4, this.D);
+        ifd.s(parcel, 5, this.E);
+        ifd.y(parcel, 6, 8);
+        parcel.writeLong(this.F);
+        ifd.y(parcel, 7, 8);
+        parcel.writeLong(this.G);
+        ifd.s(parcel, 8, this.H);
+        ifd.y(parcel, 9, 4);
+        parcel.writeInt(this.I ? 1 : 0);
+        ifd.y(parcel, 10, 4);
+        parcel.writeInt(this.J ? 1 : 0);
+        ifd.y(parcel, 11, 8);
+        parcel.writeLong(this.K);
+        ifd.s(parcel, 12, this.L);
+        ifd.y(parcel, 14, 8);
+        parcel.writeLong(this.M);
+        ifd.y(parcel, 15, 4);
+        parcel.writeInt(this.N);
+        ifd.y(parcel, 16, 4);
+        parcel.writeInt(this.O ? 1 : 0);
+        ifd.y(parcel, 18, 4);
+        parcel.writeInt(this.P ? 1 : 0);
+        Boolean bool = this.Q;
+        if (bool != null) {
+            ifd.y(parcel, 21, 4);
+            parcel.writeInt(bool.booleanValue() ? 1 : 0);
+        }
+        ifd.y(parcel, 22, 8);
+        parcel.writeLong(this.R);
+        ifd.u(parcel, 23, this.S);
+        ifd.s(parcel, 25, this.T);
+        ifd.s(parcel, 26, this.U);
+        ifd.s(parcel, 27, this.V);
+        ifd.y(parcel, 28, 4);
+        parcel.writeInt(this.W ? 1 : 0);
+        ifd.y(parcel, 29, 8);
+        parcel.writeLong(this.X);
+        ifd.y(parcel, 30, 4);
+        parcel.writeInt(this.Y);
+        ifd.s(parcel, 31, this.Z);
+        ifd.y(parcel, 32, 4);
+        parcel.writeInt(this.a0);
+        ifd.y(parcel, 34, 8);
+        parcel.writeLong(this.b0);
+        ifd.s(parcel, 35, this.c0);
+        ifd.s(parcel, 36, this.d0);
+        ifd.y(parcel, 37, 8);
+        parcel.writeLong(this.e0);
+        ifd.y(parcel, 38, 4);
+        parcel.writeInt(this.f0);
+        ifd.y(parcel, 39, 8);
+        parcel.writeLong(this.g0);
+        ifd.y(parcel, 40, 8);
+        parcel.writeLong(this.h0);
+        ifd.y(parcel, 41, 4);
+        parcel.writeInt(this.i0 ? 1 : 0);
+        ifd.y(parcel, 42, 8);
+        parcel.writeLong(this.j0);
+        ifd.A(parcel, iZ);
+    }
+
+    public unh(String str, String str2, String str3, String str4, long j, long j2, String str5, boolean z, boolean z2, long j3, String str6, long j4, int i, boolean z3, boolean z4, Boolean bool, long j5, ArrayList arrayList, String str7, String str8, String str9, boolean z5, long j6, int i2, String str10, int i3, long j7, String str11, String str12, long j8, int i4, long j9, long j10, boolean z6, long j11) {
+        this.A = str;
+        this.B = str2;
+        this.D = str3;
+        this.K = j3;
+        this.E = str4;
+        this.F = j;
+        this.G = j2;
+        this.H = str5;
+        this.I = z;
+        this.J = z2;
+        this.L = str6;
+        this.M = j4;
+        this.N = i;
+        this.O = z3;
+        this.P = z4;
+        this.Q = bool;
+        this.R = j5;
+        this.S = arrayList;
+        this.T = str7;
+        this.U = str8;
+        this.V = str9;
+        this.W = z5;
+        this.X = j6;
+        this.Y = i2;
+        this.Z = str10;
+        this.a0 = i3;
+        this.b0 = j7;
+        this.c0 = str11;
+        this.d0 = str12;
+        this.e0 = j8;
+        this.f0 = i4;
+        this.g0 = j9;
+        this.h0 = j10;
+        this.i0 = z6;
+        this.j0 = j11;
+    }
+}

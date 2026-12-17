@@ -1,0 +1,27 @@
+package com.google.firebase.sessions;
+
+import defpackage.ov6;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes2.dex */
+public enum LogEnvironment implements ov6 {
+    /* JADX INFO: Fake field, exist only in values array */
+    LOG_ENVIRONMENT_UNKNOWN(0),
+    /* JADX INFO: Fake field, exist only in values array */
+    LOG_ENVIRONMENT_AUTOPUSH(1),
+    /* JADX INFO: Fake field, exist only in values array */
+    LOG_ENVIRONMENT_STAGING(2),
+    LOG_ENVIRONMENT_PROD(3);
+
+    public final byte A;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    LogEnvironment(int i) {
+        this.A = i;
+    }
+
+    @Override // defpackage.ov6
+    public final int getNumber() {
+        return this.A;
+    }
+}

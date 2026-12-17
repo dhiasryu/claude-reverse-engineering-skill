@@ -1,0 +1,16 @@
+<!-- A solid cube, its three faces apart, their corners rounded: the timeline's 3D Tracking mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M13.04,3.20L18.96,6.60Q20.00,7.20 18.96,7.80L13.04,11.20Q12.00,11.80 10.96,11.20L5.04,7.80Q4.00,7.20 5.04,6.60L10.96,3.20Q12.00,2.60 13.04,3.20Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4.44,8.90L10.26,12.25Q11.30,12.85 11.30,14.05L11.30,20.40Q11.30,21.60 10.26,21.00L4.44,17.65Q3.40,17.05 3.40,15.85L3.40,9.50Q3.40,8.30 4.44,8.90Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M13.74,12.25L19.56,8.90Q20.60,8.30 20.60,9.50L20.60,15.85Q20.60,17.05 19.56,17.65L13.74,21.00Q12.70,21.60 12.70,20.40L12.70,14.05Q12.70,12.85 13.74,12.25Z"/>
+</vector>

@@ -1,0 +1,493 @@
+.class public final Lpcb;
+.super Ljava/lang/Object;
+.source "r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d"
+
+
+# instance fields
+.field public final a:J
+
+.field public final b:J
+
+.field public final c:J
+
+.field public final d:D
+
+.field public final e:Lcom/tracket/editor/dto/TimeInterpolation;
+
+.field public final f:Ljava/util/List;
+
+.field public final g:Lcom/tracket/editor/dto/TimeBlurMethod;
+
+.field public final h:Lcom/tracket/editor/dto/TimeBlurStyle;
+
+
+# direct methods
+.method public constructor <init>(JJJDLcom/tracket/editor/dto/TimeInterpolation;Ljava/util/List;Lcom/tracket/editor/dto/TimeBlurMethod;Lcom/tracket/editor/dto/TimeBlurStyle;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p11}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-wide p1, p0, Lpcb;->a:J
+
+    .line 14
+    .line 15
+    iput-wide p3, p0, Lpcb;->b:J
+
+    .line 16
+    .line 17
+    iput-wide p5, p0, Lpcb;->c:J
+
+    .line 18
+    .line 19
+    iput-wide p7, p0, Lpcb;->d:D
+
+    .line 20
+    .line 21
+    iput-object p9, p0, Lpcb;->e:Lcom/tracket/editor/dto/TimeInterpolation;
+
+    .line 22
+    .line 23
+    iput-object p10, p0, Lpcb;->f:Ljava/util/List;
+
+    .line 24
+    .line 25
+    iput-object p11, p0, Lpcb;->g:Lcom/tracket/editor/dto/TimeBlurMethod;
+
+    .line 26
+    .line 27
+    iput-object p12, p0, Lpcb;->h:Lcom/tracket/editor/dto/TimeBlurStyle;
+
+    .line 28
+    .line 29
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Z
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Lpcb;->f:Ljava/util/List;
+
+    .line 2
+    .line 3
+    check-cast p0, Ljava/lang/Iterable;
+
+    .line 4
+    .line 5
+    instance-of v0, p0, Ljava/util/Collection;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    move-object v0, p0
+
+    .line 10
+    check-cast v0, Ljava/util/Collection;
+
+    .line 11
+    .line 12
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-nez v0, :cond_4
+
+    .line 17
+    .line 18
+    :cond_0
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-eqz v0, :cond_4
+
+    .line 27
+    .line 28
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    check-cast v0, Leeb;
+
+    .line 33
+    .line 34
+    iget-object v0, v0, Leeb;->b:Ljava/util/List;
+
+    .line 35
+    .line 36
+    check-cast v0, Ljava/lang/Iterable;
+
+    .line 37
+    .line 38
+    instance-of v1, v0, Ljava/util/Collection;
+
+    .line 39
+    .line 40
+    if-eqz v1, :cond_2
+
+    .line 41
+    .line 42
+    move-object v1, v0
+
+    .line 43
+    check-cast v1, Ljava/util/Collection;
+
+    .line 44
+    .line 45
+    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    if-nez v1, :cond_1
+
+    .line 50
+    .line 51
+    :cond_2
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    :cond_3
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v1
+
+    .line 59
+    if-eqz v1, :cond_1
+
+    .line 60
+    .line 61
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v1
+
+    .line 65
+    check-cast v1, Licb;
+
+    .line 66
+    .line 67
+    iget-object v1, v1, Licb;->f:Ljava/util/List;
+
+    .line 68
+    .line 69
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v1
+
+    .line 73
+    const/4 v2, 0x1
+
+    .line 74
+    if-le v1, v2, :cond_3
+
+    .line 75
+    .line 76
+    return v2
+
+    .line 77
+    :cond_4
+    const/4 p0, 0x0
+
+    .line 78
+    return p0
+.end method
+
+.method public final b()Ljava/util/ArrayList;
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lpcb;->f:Ljava/util/List;
+
+    .line 2
+    .line 3
+    check-cast p0, Ljava/lang/Iterable;
+
+    .line 4
+    .line 5
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 6
+    .line 7
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    if-eqz v1, :cond_0
+
+    .line 19
+    .line 20
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
+
+    .line 24
+    check-cast v1, Leeb;
+
+    .line 25
+    .line 26
+    iget-object v1, v1, Leeb;->b:Ljava/util/List;
+
+    .line 27
+    .line 28
+    check-cast v1, Ljava/lang/Iterable;
+
+    .line 29
+    .line 30
+    invoke-static {v1, v0}, Ltc1;->z(Ljava/lang/Iterable;Ljava/util/Collection;)V
+
+    .line 31
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_0
+    return-object v0
+.end method
+
+.method public final c()Z
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lpcb;->f:Ljava/util/List;
+
+    .line 2
+    .line 3
+    check-cast p0, Ljava/lang/Iterable;
+
+    .line 4
+    .line 5
+    instance-of v0, p0, Ljava/util/Collection;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    move-object v0, p0
+
+    .line 10
+    check-cast v0, Ljava/util/Collection;
+
+    .line 11
+    .line 12
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-nez v0, :cond_2
+
+    .line 17
+    .line 18
+    :cond_0
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-eqz v0, :cond_2
+
+    .line 27
+    .line 28
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    check-cast v0, Leeb;
+
+    .line 33
+    .line 34
+    iget-object v0, v0, Leeb;->a:Lcom/tracket/processing/timeremap/TimeRemapDirection;
+
+    .line 35
+    .line 36
+    sget-object v1, Lcom/tracket/processing/timeremap/TimeRemapDirection;->B:Lcom/tracket/processing/timeremap/TimeRemapDirection;
+
+    .line 37
+    .line 38
+    if-ne v0, v1, :cond_1
+
+    .line 39
+    .line 40
+    const/4 p0, 0x1
+
+    .line 41
+    return p0
+
+    .line 42
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 43
+    return p0
+.end method
+
+.method public final d()J
+    .locals 4
+
+    .line 1
+    iget-object p0, p0, Lpcb;->f:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Loc1;->a0(Ljava/util/List;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Leeb;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Leeb;->b:Ljava/util/List;
+
+    .line 12
+    .line 13
+    invoke-static {p0}, Loc1;->a0(Ljava/util/List;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    check-cast p0, Licb;
+
+    .line 18
+    .line 19
+    if-eqz p0, :cond_0
+
+    .line 20
+    .line 21
+    iget-wide v0, p0, Licb;->b:J
+
+    .line 22
+    .line 23
+    iget-wide v2, p0, Licb;->c:J
+
+    .line 24
+    .line 25
+    add-long/2addr v0, v2
+
+    .line 26
+    return-wide v0
+
+    .line 27
+    :cond_0
+    const-wide/16 v0, 0x0
+
+    .line 28
+    .line 29
+    return-wide v0
+.end method

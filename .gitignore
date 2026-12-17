@@ -11,3 +11,7 @@ __pycache__/
 # OS cruft
 .DS_Store
 Thumbs.db
+# Tracket-new build outputs
+Tracket-new/.gradle/
+Tracket-new/build/
+Tracket-new/app/build/

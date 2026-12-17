@@ -1,0 +1,30 @@
+package com.tracket.editor.sheets;
+
+import defpackage.e1c;
+import defpackage.g40;
+import defpackage.mna;
+import defpackage.zoa;
+import defpackage.zq0;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class BottomSheet$Blend extends zq0 {
+    public static final BottomSheet$Blend t;
+
+    static {
+        zoa zoaVar = (zoa) mna.m0.getValue();
+        t = new BottomSheet$Blend(e1c.W, null, new g40((byte) 24), false, null, null, zoaVar, null, 981238);
+    }
+
+    public final boolean equals(Object obj) {
+        return this == obj || (obj instanceof BottomSheet$Blend);
+    }
+
+    public final int hashCode() {
+        return -2065547683;
+    }
+
+    public final String toString() {
+        return "Blend";
+    }
+}

@@ -1,0 +1,10 @@
+<!-- A layer in space turned to the viewer: a card with the sign of an arrow pointing out of the screen, in the Material Symbols Rounded grid. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <path android:strokeColor="#E8EAED" android:strokeWidth="80" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M240,160H720Q800,160 800,240V720Q800,800 720,800H240Q160,800 160,720V240Q160,160 240,160Z" />
+    <path android:strokeColor="#E8EAED" android:strokeWidth="80" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M480,330A150,150 0 1,1 479.9,330Z" />
+    <path android:fillColor="#E8EAED" android:pathData="M480,430A50,50 0 1,1 479.9,430Z" />
+</vector>

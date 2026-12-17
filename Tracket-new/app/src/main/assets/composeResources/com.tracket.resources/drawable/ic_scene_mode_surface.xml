@@ -1,0 +1,10 @@
+<!-- 3D Tracking placement Surface: a layer lying on a plane. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <path
+        android:fillColor="#E8EAED"
+        android:pathData="M290 280H830Q867.1 280 883.7 305.3Q900 330.3 886 364.3Q885.8 364.7 885.6 365.1L752.8 666.8Q742.2 692.1 721.6 705.9Q700.7 720 673 720H130Q92.9 720 76.3 694.7Q60 669.7 74 635.7Q74.3 635 74.7 634.3L213.2 333.4Q222.9 308.7 242 294.9Q262.5 280 290 280ZM290 360Q289.3 360 288.9 360Q288.1 361.2 287.4 363.2Q286.9 364.5 286.3 365.7L160.1 640H673Q676.3 640 676.9 639.6Q677.6 639.1 679 635.7Q679.2 635.3 679.4 634.9L800.4 360ZM350 500C350 466.9 408.2 440 480 440C551.8 440 610 466.9 610 500C610 533.1 551.8 560 480 560C408.2 560 350 533.1 350 500Z"/>
+</vector>

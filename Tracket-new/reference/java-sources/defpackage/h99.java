@@ -1,0 +1,30 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes3.dex */
+public final class h99 implements yf8 {
+    public final String A;
+
+    public h99(String str) {
+        str.getClass();
+        this.A = str;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || h99.class != obj.getClass()) {
+            return false;
+        }
+        return ge5.i(this.A, ((h99) obj).A);
+    }
+
+    public final int hashCode() {
+        return this.A.hashCode();
+    }
+
+    public final String toString() {
+        return mz1.g("ScriptQualifier(script='", this.A, "')");
+    }
+}

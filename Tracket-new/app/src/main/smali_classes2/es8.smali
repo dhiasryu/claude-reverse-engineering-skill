@@ -1,0 +1,104 @@
+.class public final Les8;
+.super Ljava/lang/Object;
+.source "r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d"
+
+
+# static fields
+.field public static final synthetic g:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+.field public static final synthetic h:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljs8;
+
+.field public final c:Lpt8;
+
+.field public volatile synthetic d:I
+
+.field public volatile synthetic e:I
+
+.field public f:Lpfa;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-string v0, "d"
+
+    .line 2
+    .line 3
+    const-class v1, Les8;
+
+    .line 4
+    .line 5
+    invoke-static {v1, v0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    sput-object v0, Les8;->g:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 10
+    .line 11
+    const-string v0, "e"
+
+    .line 12
+    .line 13
+    invoke-static {v1, v0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    sput-object v0, Les8;->h:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljs8;Lpt8;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Les8;->a:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Les8;->b:Ljs8;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, Les8;->c:Lpt8;
+
+    .line 12
+    .line 13
+    const/4 p1, 0x1
+
+    .line 14
+    iput p1, p0, Les8;->d:I
+
+    .line 15
+    .line 16
+    return-void
+.end method

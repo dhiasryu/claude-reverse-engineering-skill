@@ -1,0 +1,9 @@
+<!-- A rounded frame around a checkerboard: what shows behind transparency, on the Material Symbols grid. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="960" android:viewportHeight="960">
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M210,840q-37,0 -63.5,-26.5T120,750v-540q0,-37 26.5,-63.5T210,120h540q37,0 63.5,26.5T840,210v540q0,37 -26.5,63.5T750,840H210ZM210,780h540q12,0 21,-9t9,-21v-540q0,-12 -9,-21t-21,-9H210q-12,0 -21,9t-9,21v540q0,12 9,21t21,9Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M250,250h115v115h-115ZM480,250h115v115h-115ZM365,365h115v115h-115ZM595,365h115v115h-115ZM250,480h115v115h-115ZM480,480h115v115h-115ZM365,595h115v115h-115ZM595,595h115v115h-115Z" />
+</vector>

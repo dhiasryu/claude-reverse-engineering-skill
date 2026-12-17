@@ -1,0 +1,101 @@
+package defpackage;
+
+import android.os.Build;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes.dex */
+public final class coh {
+    public static final coh B = new coh();
+    public final a6d A;
+    public final b16 a;
+    public final jdd b;
+    public final plh c;
+    public final y3d d;
+    public final pae e;
+    public final brh f;
+    public final bsh g;
+    public final mae h;
+    public final axc i;
+    public final tid j;
+    public final fo3 k;
+    public final t4d l;
+    public final wud m;
+    public final ejd n;
+    public final o35 o;
+    public final t4d p;
+    public final x1e q;
+    public final k47 r;
+    public final y6 s;
+    public final q1d t;
+    public final y1d u;
+    public final ord v;
+    public final y1d w;
+    public final t9e x;
+    public final lk3 y;
+    public final hce z;
+
+    public coh() {
+        b16 b16Var = new b16((byte) 29);
+        jdd jddVar = new jdd((byte) 27);
+        plh plhVar = new plh();
+        y3d y3dVar = new y3d((byte) 6);
+        pae paeVar = new pae();
+        brh ashVar = Build.VERSION.SDK_INT >= 30 ? new ash() : new brh();
+        bsh bshVar = new bsh((byte) 10);
+        mae maeVar = new mae();
+        axc axcVar = new axc();
+        axcVar.a = false;
+        axcVar.b = 1.0f;
+        tid tidVar = new tid((byte) 6);
+        fo3 fo3Var = new fo3((byte) 12);
+        fo3Var.B = 0L;
+        t4d t4dVar = new t4d((byte) 2);
+        wud wudVar = new wud();
+        ejd ejdVar = new ejd();
+        o35 o35Var = new o35((byte) 28);
+        t4d t4dVar2 = new t4d((byte) 5);
+        x1e x1eVar = new x1e((byte) 0);
+        k47 k47Var = new k47();
+        k47Var.E = null;
+        k47Var.A = false;
+        k47Var.B = null;
+        k47Var.F = null;
+        k47Var.D = null;
+        y6 y6Var = new y6((byte) 5);
+        q1d q1dVar = new q1d((byte) 0);
+        y1d y1dVar = new y1d((byte) 4);
+        ord ordVar = new ord();
+        y1d y1dVar2 = new y1d((byte) 14);
+        t9e t9eVar = new t9e();
+        lk3 lk3Var = new lk3();
+        hce hceVar = new hce();
+        a6d a6dVar = new a6d((byte) 5);
+        this.a = b16Var;
+        this.b = jddVar;
+        this.c = plhVar;
+        this.d = y3dVar;
+        this.e = paeVar;
+        this.f = ashVar;
+        this.g = bshVar;
+        this.h = maeVar;
+        this.i = axcVar;
+        this.j = tidVar;
+        this.k = fo3Var;
+        this.l = t4dVar;
+        this.m = wudVar;
+        this.n = ejdVar;
+        this.o = o35Var;
+        this.p = t4dVar2;
+        this.q = x1eVar;
+        this.s = y6Var;
+        this.r = k47Var;
+        this.t = q1dVar;
+        this.u = y1dVar;
+        this.v = ordVar;
+        this.w = y1dVar2;
+        this.x = t9eVar;
+        this.y = lk3Var;
+        this.z = hceVar;
+        this.A = a6dVar;
+    }
+}

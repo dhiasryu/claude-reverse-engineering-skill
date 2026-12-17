@@ -1,0 +1,37 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-5f6aa8b3a4813a0cf61034be33e4353920fd259e9be7d7f906db6d600292887d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class ceb {
+    public final mu8 a;
+    public final hu8 b;
+    public final mu8 c;
+
+    public ceb(mu8 mu8Var, hu8 hu8Var, mu8 mu8Var2) {
+        mu8Var.getClass();
+        hu8Var.getClass();
+        mu8Var2.getClass();
+        this.a = mu8Var;
+        this.b = hu8Var;
+        this.c = mu8Var2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ceb)) {
+            return false;
+        }
+        ceb cebVar = (ceb) obj;
+        return ge5.i(this.a, cebVar.a) && ge5.i(this.b, cebVar.b) && ge5.i(this.c, cebVar.c);
+    }
+
+    public final int hashCode() {
+        return this.c.hashCode() + ((this.b.hashCode() + (this.a.hashCode() * 31)) * 31);
+    }
+
+    public final String toString() {
+        return "TimeRemapReverseCopy(media=" + this.a + ", mapping=" + this.b + ", base=" + this.c + ")";
+    }
+}
