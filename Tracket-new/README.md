@@ -4,7 +4,7 @@ Proyek Android hasil rekonstruksi **Tracket 0.9.53** (`com.tracket.app`, version
 
 Proyek ini **siap di-build menjadi APK** dengan Gradle, tanpa Android Studio dan tanpa Android SDK. Build memakai kode bytecode asli hasil decode APK (smali), resource, aset, dan manifest yang sudah dipulihkan.
 
-> Status verifikasi: `./gradlew assembleDebug` dan `./gradlew verifyDebugApk` sudah dijalankan di lingkungan build. APK bertanda ABI **arm64-v8a (armv8a)**. Aplikasi **belum diuji di perangkat/emulator**. Lihat bagian [Batasan](#batasan) untuk fitur yang membutuhkan library native.
+> Status verifikasi: `./gradlew build` sudah dijalankan di lingkungan build. APK bertanda ABI **arm64-v8a (armv8a)** dan berisi 17 library native asli dari split ABI Play. Aplikasi **belum diuji di perangkat/emulator**. Lihat bagian [Batasan](#batasan).
 
 ## Cara build
 
@@ -59,11 +59,15 @@ Alternatif: gunakan properti Gradle `-Ptracket.keystore=... -Ptracket.storePassw
 
 ## APK arm64-v8a (armv8a)
 
-APK hasil build hanya berisi folder `lib/arm64-v8a/`, sehingga Android menandai APK ini sebagai **arm64-v8a (armv8a)**. APK tidak dapat dipasang di perangkat 32-bit.
+APK sumber (`com.tracket.app.apk`) adalah base APK tanpa `lib/`. Library native diambil dari split ABI `config.arm64_v8a.apk` (hash SHA-256 `90ecdefc76b82445d088079990ca00bef946db88e6325b937771123de9798a80`) dan digabung ke `app/src/main/lib/arm64-v8a/`. Hasilnya, APK build berisi 17 library `.so` asli untuk **arm64-v8a (armv8a)** dan tidak dapat dipasang di perangkat 32-bit:
 
-APK sumber tidak memiliki library native, jadi library native asli Tracket tetap tidak ada. `lib/arm64-v8a/libtracket_abi.so` adalah penanda ABI kecil (sekitar 5 KB) yang tidak pernah dimuat aplikasi. Sumbernya ada di `tools/abi-marker/tracket_abi.c` dan dikompilasi dengan Android NDK r27c (`aarch64-linux-android29-clang`).
+- `libtracket_stabilizer.so`, `libtracket_text.so`, `libopencv_java4.so`
+- `libmediapipe_tasks_jni.so`, `libtensorflowlite_jni.so`, `libtensorflowlite_gpu_jni.so`
+- `libskiko-android-arm64.so`, `libxeno_native.so`, `libsqliteJni.so`
+- `libc++_shared.so`, `libandroidx.graphics.path.so`, `libgraphics-core.so`, `libdatastore_shared_counter.so`
+- `libcrashlytics.so`, `libcrashlytics-common.so`, `libcrashlytics-handler.so`, `libcrashlytics-trampoline.so`
 
-Untuk menambahkan library native asli, letakkan file `.so` di `app/src/main/lib/arm64-v8a/` lalu build ulang.
+Split `config.in.apk` hanya berisi resource dan tidak dipakai. Split density tidak diperlukan untuk build ini.
 
 ## Struktur proyek
 
@@ -79,14 +83,13 @@ Tracket-new/
 │       ├── smali_classes3/           classes3.dex (4.473 kelas)
 │       ├── res/                      resource asli
 │       ├── assets/                   921 file aset, termasuk 7 model ML
-│       ├── lib/arm64-v8a/            libtracket_abi.so (penanda ABI, bukan library asli)
+│       ├── lib/arm64-v8a/            17 library native asli dari config.arm64_v8a.apk
 │       ├── original/                 manifest asli + stamp certificate
 │       └── unknown/                  file root APK yang tidak dikenal apktool
 ├── reference/
 │   ├── java-sources/                 hasil decompile jadx (19.839 file Java)
 │   └── README.md                     catatan source referensi
 ├── tools/                            apktool.jar, apksig.jar, SignApk, VerifyApk
-│   └── abi-marker/tracket_abi.c      sumber penanda ABI arm64-v8a
 ├── gradlew / gradlew.bat             Gradle wrapper
 └── README.md
 ```
@@ -122,11 +125,10 @@ Tanda tangan APK hasil build adalah debug key baru, bukan sertifikat penandatang
 
 ## Batasan
 
-- **Library native tidak ada di APK sumber.** APK sumber tidak memiliki folder `lib/`, sehingga library berikut tidak tersedia untuk dirakit ulang:
-  - `tracket_stabilizer`, `tracket_text`, `opencv_java4`, `TracketOpenCVTrackingHost`
-  - library native MediaPipe Tasks, TensorFlow Lite, dan ONNX Runtime yang dipakai model ML di `assets/`
-- Fitur yang bergantung pada library native (stabilizer, motion blur, 3D camera solve, pelacakan OpenCV, teks GPU/HarfBuzz, inference model ML) **belum berfungsi penuh**. Beberapa alur menangani ketiadaan library dengan fallback; alur lain dapat menampilkan error saat fitur dipanggil.
-- Untuk melengkapi fitur native, letakkan file `.so` asli di `app/src/main/lib/arm64-v8a/` (di samping penanda `libtracket_abi.so`) lalu hapus patch try/catch bila library tersedia. Library tersebut tidak dapat dibuat ulang tanpa kode/sumber aslinya.
+- **Library native berasal dari split ABI.** APK sumber tidak punya `lib/`; semua library `.so` diambil dari `config.arm64_v8a.apk` milik pengguna. Nama `TracketOpenCVTrackingHost` tidak ada sebagai file `.so` terpisah; kemungkinan ada di dalam `libopencv_java4.so` atau `libxeno_native.so`.
+- **Tidak ada library ONNX Runtime** (`libonnxruntime*.so`) di split ABI yang tersedia. Jika ada fitur yang memanggil `System.loadLibrary` untuk ONNX Runtime, fitur itu dapat gagal.
+- Patch try/catch pada loader native tetap dipertahankan. Patch ini tidak mengganggu saat library tersedia.
+- Fitur native (stabilizer, motion blur, 3D camera solve, pelacakan OpenCV, teks GPU/HarfBuzz, inference model ML) belum diuji secara runtime di perangkat.
 - Source Java di `reference/java-sources/` tidak dipakai saat build dan tidak dapat dikompilasi apa adanya.
 - Backend (`tracket-api.tracket-app-dev.workers.dev`), Firebase, Play Integrity, billing, iklan, dan autentikasi tidak diuji secara runtime.
 - Tidak ada pengujian instalasi atau eksekusi di perangkat/emulator dalam lingkungan build ini.
