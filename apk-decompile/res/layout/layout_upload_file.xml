@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="@dimen/dp_8" android:layout_marginTop="@dimen/dp_12" android:max="100" android:progress="0" android:progressDrawable="@drawable/upload_file_progressbar" android:layout_centerHorizontal="true" style="?android:progressBarStyleHorizontal" />
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:layout_gravity="center_horizontal" android:id="@id/tv_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:text="0%" />
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:layout_gravity="center" android:id="@id/tv_zipping" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在准备草稿文件..." />
+</LinearLayout>

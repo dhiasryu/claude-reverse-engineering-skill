@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="match_parent" app:hl_cornerRadius="15.0dp" app:hl_dx="0.0dp" app:hl_dy="0.0dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/hsj_shadow_color_deep" app:hl_shadowLimit="@dimen/dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:layout_width="@dimen/main_user_info_layout_width" android:layout_height="wrap_content" app:background_normal="?item_clor" app:corner_radius="6.0dp">
+        <RelativeLayout android:orientation="horizontal" android:id="@id/bg_no_login" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_head_default" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_centerVertical="true" app:srcCompat="@mipmap/user_head_image" />
+            <LinearLayout android:orientation="vertical" android:id="@id/view_no_login" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:layout_toRightOf="@id/imageView_head_default">
+                <TextView android:textColor="?item_text_color" android:ellipsize="end" android:id="@id/tv_goto_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/go_to_login" android:maxLines="1" android:singleLine="true" style="@style/TimeStyle" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?item_text_color" android:ellipsize="end" android:id="@id/tv_goto_login_sub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_to_publish" android:maxLines="1" android:singleLine="true" style="@style/TimeStyle" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/bg_login" android:paddingLeft="@dimen/dp_16" android:paddingTop="@dimen/dp_12" android:paddingRight="@dimen/dp_16" android:paddingBottom="@dimen/dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_head" android:layout_width="@dimen/dp_38" android:layout_height="@dimen/dp_38" app:srcCompat="@mipmap/user_head_image" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_8">
+                <TextView android:textColor="?item_text_color" android:ellipsize="end" android:id="@id/tv_nick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" style="@style/TimeStyle" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/imageView_paid_user" android:layout_width="wrap_content" android:layout_height="@dimen/dp_14" android:adjustViewBounds="true" app:srcCompat="@drawable/selector_paid_user" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/imageView_real_level" android:paddingLeft="@dimen/dp_3" android:layout_width="wrap_content" android:layout_height="@dimen/dp_11" android:adjustViewBounds="true" android:layout_marginStart="@dimen/dp_3" app:srcCompat="@mipmap/ic_level_0" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="?line_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bg_contact_service" android:background="?selectableItemBackground" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="@dimen/dp_45">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_cantact_server" />
+            <TextView android:textColor="?item_text_color" android:id="@id/tv_contact_service" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/contact_service" style="@style/TimeStyle" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/colorAccent" android:gravity="right" android:id="@id/tv_has_message" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/has_msg_back" />
+        </LinearLayout>
+        <View android:background="?line_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bg_setting" android:background="?selectableItemBackground" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="@dimen/dp_45">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_paint_setting" />
+            <TextView android:textColor="?item_text_color" android:id="@id/tv_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/app_setting" style="@style/TimeStyle" />
+        </LinearLayout>
+        <View android:id="@id/line" android:background="?line_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bg_logout" android:background="?selectableItemBackground" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="@dimen/dp_45">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_logout" />
+            <TextView android:textColor="?item_text_color" android:id="@id/tv_logout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/logout" style="@style/TimeStyle" />
+        </LinearLayout>
+        <View android:id="@id/line2" android:background="?line_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bg_logoff_account" android:background="?selectableItemBackground" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="@dimen/dp_45">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_logoff" />
+            <TextView android:textColor="?item_text_color" android:id="@id/tv_logoff_account" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/logoff_account" style="@style/TimeStyle" />
+        </LinearLayout>
+    </com.ruffian.library.widget.RLinearLayout>
+</com.lihang.ShadowLayout>

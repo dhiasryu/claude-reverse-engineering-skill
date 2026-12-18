@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DevInfor>
+<QQ SortId="1" AppId="101958455" AppKey="baadbbf3999815d25b338770b4f11f65" />
+<QZone SortId="2" AppId="101958455" AppKey="baadbbf3999815d25b338770b4f11f65" />
+<Wechat SortId="4" AppId="wxeba90b404da396af" AppSecret="f13dafe2c04dfe2a707e5d71af8e44b0" UserName="gh_afb25ac019c9" Path="/page/API/pages/share/share" WithShareTicket="true" MiniprogramType="2" />
+<WechatMoments SortId="5" AppId="wxeba90b404da396af" AppSecret="f13dafe2c04dfe2a707e5d71af8e44b0" />
+</DevInfor>

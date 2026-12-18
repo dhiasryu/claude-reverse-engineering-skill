@@ -1,0 +1,6074 @@
+.class public Lcom/beizi/fusion/g4;
+.super Lcom/beizi/fusion/o3;
+.source "r8-map-id-d007a8eaf87895aaf1a06fd8d6d8b179a2300dc879fc547804d7e1b4ef0fea40"
+
+
+# instance fields
+.field private A0:Landroid/widget/FrameLayout;
+
+.field private B0:Z
+
+.field private C0:[Ljava/lang/String;
+
+.field private D0:J
+
+.field private E0:Ljava/lang/String;
+
+.field private F0:Z
+
+.field private G0:Z
+
+.field private H0:Ljava/lang/String;
+
+.field private I0:Z
+
+.field private J0:Z
+
+.field private K0:Landroid/view/ViewGroup;
+
+.field private L0:Landroid/widget/FrameLayout;
+
+.field private M0:J
+
+.field private N0:Z
+
+.field private O0:[Ljava/lang/String;
+
+.field private P0:[Ljava/lang/String;
+
+.field private Q0:I
+
+.field private R0:Z
+
+.field private S0:Z
+
+.field private T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+.field private U0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+.field private V0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+.field private W0:Z
+
+.field private X0:Z
+
+.field private Y0:Z
+
+.field private Z0:Z
+
+.field private a1:Z
+
+.field private b1:Lcom/beizi/fusion/qp;
+
+.field private c0:Lcom/beizi/fusion/mp;
+
+.field private c1:[Ljava/lang/String;
+
+.field private d0:Lcom/beizi/fusion/pi;
+
+.field private d1:Landroid/widget/FrameLayout;
+
+.field private e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+.field private e1:I
+
+.field private f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+.field private f1:Z
+
+.field private g0:Lcom/beizi/fusion/ui;
+
+.field private g1:J
+
+.field private h0:Ljava/lang/String;
+
+.field private h1:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+.field private i0:Z
+
+.field private j0:I
+
+.field private k0:I
+
+.field private l0:I
+
+.field private m0:Landroid/view/View;
+
+.field private n0:Ljava/lang/String;
+
+.field private o0:Z
+
+.field private p0:Z
+
+.field private q0:Ljava/lang/Boolean;
+
+.field private r0:Z
+
+.field private s0:J
+
+.field private t0:J
+
+.field private u0:J
+
+.field private v0:Z
+
+.field private w0:Z
+
+.field private x0:J
+
+.field private y0:I
+
+.field private z0:I
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;JJLcom/beizi/fusion/model/AdSpacesBean$BuyerBean;Lcom/beizi/fusion/model/AdSpacesBean$ForwardBean;Lcom/beizi/fusion/n3;IZZ)V
+    .locals 10
+
+    move-object v9, p0
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-wide v3, p4
+
+    move-object/from16 v5, p6
+
+    move-object/from16 v6, p7
+
+    move-object/from16 v7, p8
+
+    move/from16 v8, p9
+
+    .line 1
+    invoke-direct/range {v1 .. v8}, Lcom/beizi/fusion/o3;-><init>(Landroid/content/Context;JLcom/beizi/fusion/model/AdSpacesBean$BuyerBean;Lcom/beizi/fusion/model/AdSpacesBean$ForwardBean;Lcom/beizi/fusion/n3;I)V
+
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->h0:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    .line 3
+    iput-boolean v1, v9, Lcom/beizi/fusion/g4;->i0:Z
+
+    .line 4
+    iput v1, v9, Lcom/beizi/fusion/g4;->l0:I
+
+    .line 5
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->n0:Ljava/lang/String;
+
+    const/4 v0, 0x4
+
+    new-array v2, v0, [Ljava/lang/String;
+
+    .line 6
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->C0:[Ljava/lang/String;
+
+    const-string v2, "#00000000"
+
+    .line 7
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->H0:Ljava/lang/String;
+
+    const-string v2, "\u4e3a\u60a8\u63a8\u8350"
+
+    const-string v3, "\u7cbe\u9009\u5448\u73b0"
+
+    const-string v4, "\u7cbe\u5f69\u5185\u5bb9\u66f4\u65b0"
+
+    const-string v5, "\u4eca\u65e5\u63a8\u8350"
+
+    .line 8
+    filled-new-array {v2, v3, v4, v5}, [Ljava/lang/String;
+
+    move-result-object v2
+
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->O0:[Ljava/lang/String;
+
+    const-string v2, "\u70b9\u51fb\u53d1\u73b0\u66f4\u591a\u7cbe\u5f69"
+
+    const-string v3, "\u70b9\u51fb\u5373\u523b\u4e86\u89e3\u8be6\u60c5"
+
+    const-string v4, "\u7acb\u5373\u63a2\u7d22\u65b0\u53d1\u73b0"
+
+    const-string v5, "\u7cbe\u9009\u5185\u5bb9\u4e0d\u5bb9\u9519\u8fc7"
+
+    .line 9
+    filled-new-array {v2, v3, v4, v5}, [Ljava/lang/String;
+
+    move-result-object v2
+
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->P0:[Ljava/lang/String;
+
+    .line 10
+    new-instance v2, Ljava/util/Random;
+
+    invoke-direct {v2}, Ljava/util/Random;-><init>()V
+
+    invoke-virtual {v2, v0}, Ljava/util/Random;->nextInt(I)I
+
+    move-result v2
+
+    iput v2, v9, Lcom/beizi/fusion/g4;->Q0:I
+
+    .line 11
+    new-instance v2, Lcom/beizi/fusion/g4$q;
+
+    invoke-direct {v2, p0}, Lcom/beizi/fusion/g4$q;-><init>(Lcom/beizi/fusion/g4;)V
+
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->U0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    .line 12
+    new-instance v2, Lcom/beizi/fusion/g4$b;
+
+    invoke-direct {v2, p0}, Lcom/beizi/fusion/g4$b;-><init>(Lcom/beizi/fusion/g4;)V
+
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->V0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    new-array v0, v0, [Ljava/lang/String;
+
+    .line 13
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->c1:[Ljava/lang/String;
+
+    .line 14
+    new-instance v0, Lcom/beizi/fusion/g4$g;
+
+    invoke-direct {v0, p0}, Lcom/beizi/fusion/g4$g;-><init>(Lcom/beizi/fusion/g4;)V
+
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->h1:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    move-wide v2, p2
+
+    .line 15
+    iput-wide v2, v9, Lcom/beizi/fusion/g4;->t0:J
+
+    move/from16 v0, p10
+
+    .line 16
+    iput-boolean v0, v9, Lcom/beizi/fusion/g4;->o0:Z
+
+    move/from16 v0, p11
+
+    .line 17
+    iput-boolean v0, v9, Lcom/beizi/fusion/g4;->p0:Z
+
+    .line 18
+    iget-object v0, v9, Lcom/beizi/fusion/e2;->e:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;->getNativeOptimize()Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    .line 19
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getNativeUuid()Ljava/lang/String;
+
+    move-result-object v2
+
+    iput-object v2, v9, Lcom/beizi/fusion/g4;->E0:Ljava/lang/String;
+
+    .line 20
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getAdSlide()Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeAdSlideBean;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    .line 21
+    invoke-virtual {v2}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeAdSlideBean;->getRandomNum()I
+
+    move-result v3
+
+    .line 22
+    invoke-static {v3}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v3
+
+    iput-boolean v3, v9, Lcom/beizi/fusion/g4;->w0:Z
+
+    .line 23
+    invoke-virtual {v2}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeAdSlideBean;->getNeedTime()I
+
+    move-result v3
+
+    int-to-long v3, v3
+
+    iput-wide v3, v9, Lcom/beizi/fusion/g4;->x0:J
+
+    .line 24
+    invoke-virtual {v2}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeAdSlideBean;->getDistance()I
+
+    move-result v2
+
+    iput v2, v9, Lcom/beizi/fusion/g4;->y0:I
+
+    .line 25
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getCloseClickNum()I
+
+    move-result v2
+
+    .line 26
+    invoke-static {v2}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v2
+
+    iput-boolean v2, v9, Lcom/beizi/fusion/g4;->G0:Z
+
+    .line 27
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getTouchDownNum()I
+
+    move-result v2
+
+    .line 28
+    invoke-static {v2}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v2
+
+    iput-boolean v2, v9, Lcom/beizi/fusion/g4;->I0:Z
+
+    .line 29
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getHoldSlideNum()I
+
+    move-result v2
+
+    .line 30
+    invoke-static {v2}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v2
+
+    iput-boolean v2, v9, Lcom/beizi/fusion/g4;->J0:Z
+
+    .line 31
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getAddClickNum()I
+
+    move-result v0
+
+    .line 32
+    invoke-static {v0}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v0
+
+    iput-boolean v0, v9, Lcom/beizi/fusion/g4;->N0:Z
+
+    .line 33
+    :cond_1
+    :try_start_0
+    iget-object v0, v9, Lcom/beizi/fusion/e2;->e:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;->getCallBackStrategy()Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_3
+
+    .line 34
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    if-lez v2, :cond_3
+
+    const/4 v2, 0x1
+
+    .line 35
+    iput-boolean v2, v9, Lcom/beizi/fusion/e2;->I:Z
+
+    .line 36
+    :goto_0
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_3
+
+    .line 37
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/beizi/fusion/model/AdSpacesBean$CallBackStrategyBean;
+
+    const-string v3, "290.300"
+
+    .line 38
+    invoke-virtual {v2}, Lcom/beizi/fusion/model/AdSpacesBean$CallBackStrategyBean;->getEventCode()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    .line 39
+    invoke-virtual {v2}, Lcom/beizi/fusion/model/AdSpacesBean$CallBackStrategyBean;->getRate()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v0
+
+    iput-boolean v0, v9, Lcom/beizi/fusion/e2;->J:Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_1
+
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v0
+
+    .line 40
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 41
+    :cond_3
+    :goto_1
+    iget-object v0, v9, Lcom/beizi/fusion/e2;->e:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;->getShakeView()Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    move-result-object v0
+
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    if-eqz v0, :cond_4
+
+    .line 42
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getCoolShakeView()Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    move-result-object v0
+
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    .line 43
+    iget-object v0, v9, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getClkremove()I
+
+    move-result v0
+
+    iput v0, v9, Lcom/beizi/fusion/g4;->l0:I
+
+    .line 44
+    iget-object v0, v9, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getTitle()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->n0:Ljava/lang/String;
+
+    .line 45
+    :cond_4
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "cool_"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, v9, Lcom/beizi/fusion/e2;->i:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, v9, Lcom/beizi/fusion/g4;->h0:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static synthetic A(Lcom/beizi/fusion/g4;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->h0:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public static synthetic B(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->B0:Z
+
+    return p0
+.end method
+
+.method public static synthetic C(Lcom/beizi/fusion/g4;)[Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->C0:[Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public static synthetic D(Lcom/beizi/fusion/g4;)J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->D0:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic E(Lcom/beizi/fusion/g4;)J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->x0:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic F(Lcom/beizi/fusion/g4;)J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->u0:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic G(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/g4;->z0:I
+
+    return p0
+.end method
+
+.method public static synthetic H(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/g4;->y0:I
+
+    return p0
+.end method
+
+.method public static synthetic I(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/g5;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    return-object p0
+.end method
+
+.method public static synthetic J(Lcom/beizi/fusion/g4;)Landroid/widget/FrameLayout;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    return-object p0
+.end method
+
+.method public static synthetic K(Lcom/beizi/fusion/g4;)J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->M0:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic L(Lcom/beizi/fusion/g4;)Landroid/view/ViewGroup;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->K0:Landroid/view/ViewGroup;
+
+    return-object p0
+.end method
+
+.method public static synthetic M(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->f1:Z
+
+    return p0
+.end method
+
+.method public static synthetic N(Lcom/beizi/fusion/g4;)[Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->c1:[Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public static synthetic O(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/widget/BZVideoView;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    return-object p0
+.end method
+
+.method public static synthetic P(Lcom/beizi/fusion/g4;)J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->g1:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic Q(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/g4;->e1:I
+
+    return p0
+.end method
+
+.method public static synthetic R(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/e2;->G:I
+
+    return p0
+.end method
+
+.method public static synthetic S(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->k1()V
+
+    return-void
+.end method
+
+.method public static synthetic T(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/e2;->G:I
+
+    return p0
+.end method
+
+.method public static synthetic U(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/g5;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    return-object p0
+.end method
+
+.method public static synthetic V(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/e2;->F:I
+
+    return p0
+.end method
+
+.method private a(Ljava/lang/String;III)I
+    .locals 2
+
+    .line 80
+    :try_start_0
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return p4
+
+    :cond_0
+    const-string v0, "left"
+
+    .line 81
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    const-string v0, "center"
+
+    .line 82
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    if-le p2, p3, :cond_2
+
+    sub-int/2addr p2, p3
+
+    .line 83
+    div-int/lit8 p2, p2, 0x2
+
+    :goto_0
+    sub-int/2addr p4, p2
+
+    goto :goto_2
+
+    :cond_2
+    sub-int/2addr p3, p2
+
+    .line 84
+    div-int/lit8 p3, p3, 0x2
+
+    :goto_1
+    add-int/2addr p4, p3
+
+    goto :goto_2
+
+    :cond_3
+    const-string v0, "right"
+
+    .line 85
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz p1, :cond_5
+
+    if-le p2, p3, :cond_4
+
+    sub-int/2addr p2, p3
+
+    goto :goto_0
+
+    :cond_4
+    sub-int/2addr p3, p2
+
+    goto :goto_1
+
+    :cond_5
+    move p4, v1
+
+    :goto_2
+    if-gez p4, :cond_6
+
+    return v1
+
+    :cond_6
+    return p4
+
+    :catch_0
+    move-exception p1
+
+    .line 86
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return p4
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;J)J
+    .locals 0
+
+    .line 5
+    iput-wide p1, p0, Lcom/beizi/fusion/g4;->s0:J
+
+    return-wide p1
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Lcom/beizi/fusion/c2;)Lcom/beizi/fusion/c2;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/beizi/fusion/e2;->j:Lcom/beizi/fusion/c2;
+
+    return-object p1
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/g5;
+    .locals 0
+
+    .line 2
+    iget-object p0, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    return-object p0
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Lcom/beizi/fusion/g5;)Lcom/beizi/fusion/g5;
+    .locals 0
+
+    .line 15
+    iput-object p1, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    return-object p1
+.end method
+
+.method private a(Ljava/util/List;Ljava/lang/String;)Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$OrderDataShakeViewBean;
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_2
+
+    if-nez p2, :cond_0
+
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$OrderDataShakeViewBean;
+
+    .line 23
+    invoke-virtual {v1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$OrderDataShakeViewBean;->getOrderList()Ljava/util/List;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    .line 24
+    invoke-interface {v2, p2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    return-object v1
+
+    :cond_2
+    :goto_0
+    return-object v0
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Lcom/beizi/fusion/pi;)Lcom/beizi/fusion/pi;
+    .locals 0
+
+    .line 9
+    iput-object p1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    return-object p1
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Lcom/beizi/fusion/qp;)Lcom/beizi/fusion/qp;
+    .locals 0
+
+    .line 8
+    iput-object p1, p0, Lcom/beizi/fusion/g4;->b1:Lcom/beizi/fusion/qp;
+
+    return-object p1
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Ljava/lang/Boolean;)Ljava/lang/Boolean;
+    .locals 0
+
+    .line 3
+    iput-object p1, p0, Lcom/beizi/fusion/g4;->q0:Ljava/lang/Boolean;
+
+    return-object p1
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 4
+    iput-object p1, p0, Lcom/beizi/fusion/e2;->H:Ljava/lang/String;
+
+    return-object p1
+.end method
+
+.method private a(II)V
+    .locals 6
+
+    int-to-double v0, p2
+
+    int-to-double p1, p1
+
+    const-wide/high16 v2, 0x3fd0000000000000L    # 0.25
+
+    mul-double/2addr v2, p1
+
+    cmpl-double v2, v0, v2
+
+    const/4 v3, 0x1
+
+    if-ltz v2, :cond_0
+
+    .line 115
+    iget-boolean v2, p0, Lcom/beizi/fusion/g4;->X0:Z
+
+    if-nez v2, :cond_0
+
+    .line 116
+    iput-boolean v3, p0, Lcom/beizi/fusion/g4;->X0:Z
+
+    const/16 v2, 0x19
+
+    .line 117
+    invoke-virtual {p0, v2}, Lcom/beizi/fusion/g4;->b(I)V
+
+    :cond_0
+    const-wide/high16 v4, 0x3fe0000000000000L    # 0.5
+
+    mul-double/2addr v4, p1
+
+    cmpl-double v2, v0, v4
+
+    if-ltz v2, :cond_1
+
+    .line 118
+    iget-boolean v2, p0, Lcom/beizi/fusion/g4;->Y0:Z
+
+    if-nez v2, :cond_1
+
+    .line 119
+    iput-boolean v3, p0, Lcom/beizi/fusion/g4;->Y0:Z
+
+    const/16 v2, 0x32
+
+    .line 120
+    invoke-virtual {p0, v2}, Lcom/beizi/fusion/g4;->b(I)V
+
+    :cond_1
+    const-wide/high16 v4, 0x3fe8000000000000L    # 0.75
+
+    mul-double/2addr p1, v4
+
+    cmpl-double p1, v0, p1
+
+    if-ltz p1, :cond_2
+
+    .line 121
+    iget-boolean p1, p0, Lcom/beizi/fusion/g4;->Z0:Z
+
+    if-nez p1, :cond_2
+
+    .line 122
+    iput-boolean v3, p0, Lcom/beizi/fusion/g4;->Z0:Z
+
+    const/16 p1, 0x4b
+
+    .line 123
+    invoke-virtual {p0, p1}, Lcom/beizi/fusion/g4;->b(I)V
+
+    :cond_2
+    return-void
+.end method
+
+.method private a(III)V
+    .locals 5
+
+    .line 25
+    :try_start_0
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->P()Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    invoke-static {}, Lcom/beizi/fusion/q1;->i()Lcom/beizi/fusion/q1;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/q1;->v()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto/16 :goto_0
+
+    .line 26
+    :cond_0
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->n1()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto/16 :goto_0
+
+    .line 27
+    :cond_1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-nez v0, :cond_2
+
+    .line 28
+    new-instance v0, Lcom/beizi/fusion/ui;
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v0, v1}, Lcom/beizi/fusion/ui;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    .line 29
+    :cond_2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    if-eqz v0, :cond_8
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v1, :cond_8
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getPosition()Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$PercentPositionBean;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_8
+
+    .line 30
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getShakeViewUuid()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 31
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    .line 32
+    invoke-virtual {v1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getOrderData()Ljava/util/List;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    .line 33
+    invoke-virtual {v2}, Lcom/beizi/fusion/k3;->c()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 34
+    invoke-direct {p0, v1, v2}, Lcom/beizi/fusion/g4;->a(Ljava/util/List;Ljava/lang/String;)Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$OrderDataShakeViewBean;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_3
+
+    .line 35
+    invoke-virtual {v1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$OrderDataShakeViewBean;->getShakeView()Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_3
+
+    .line 36
+    invoke-virtual {v1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$OrderDataShakeViewBean;->getShakeView()Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_3
+
+    .line 37
+    invoke-virtual {v2}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getShakeViewUuid()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 38
+    :cond_3
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    if-eqz v1, :cond_4
+
+    .line 39
+    invoke-virtual {v1, v0}, Lcom/beizi/fusion/events/EventBean;->setShakeViewUuid(Ljava/lang/String;)V
+
+    .line 40
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    :cond_4
+    if-gtz p2, :cond_5
+
+    move p2, p3
+
+    .line 41
+    :cond_5
+    iget-object p3, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->q0:Ljava/lang/Boolean;
+
+    invoke-virtual {p3, v0}, Lcom/beizi/fusion/ui;->a(Ljava/lang/Boolean;)V
+
+    .line 42
+    iget-object p3, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    int-to-float v1, p1
+
+    .line 43
+    invoke-static {v0, v1}, Lcom/beizi/fusion/vo;->b(Landroid/content/Context;F)I
+
+    move-result v0
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    int-to-float v3, p2
+
+    .line 44
+    invoke-static {v1, v3}, Lcom/beizi/fusion/vo;->b(Landroid/content/Context;F)I
+
+    move-result v1
+
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    .line 45
+    invoke-virtual {v3}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getPosition()Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$PercentPositionBean;
+
+    move-result-object v3
+
+    iget-object v4, p0, Lcom/beizi/fusion/g4;->n0:Ljava/lang/String;
+
+    .line 46
+    invoke-virtual {p3, v0, v1, v3, v4}, Lcom/beizi/fusion/ui;->a(IILcom/beizi/fusion/model/AdSpacesBean$BuyerBean$PercentPositionBean;Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object p3
+
+    iput-object p3, p0, Lcom/beizi/fusion/g4;->m0:Landroid/view/View;
+
+    if-eqz p3, :cond_6
+
+    .line 47
+    invoke-virtual {p3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p3
+
+    .line 48
+    instance-of v0, p3, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    if-eqz v0, :cond_6
+
+    .line 49
+    check-cast p3, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    .line 50
+    new-instance v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget v1, p3, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+
+    iget v3, p3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+
+    invoke-direct {v0, v1, v3}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    .line 51
+    iget v1, p3, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    .line 52
+    iget p3, p3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    iput p3, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 53
+    iget-object p3, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    if-eqz p3, :cond_6
+
+    invoke-virtual {p3}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getIsHideAnim()I
+
+    move-result p3
+
+    if-nez p3, :cond_6
+
+    .line 54
+    iget-object p3, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->m0:Landroid/view/View;
+
+    invoke-virtual {p3, v1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 55
+    :cond_6
+    invoke-direct {p0, v2}, Lcom/beizi/fusion/g4;->b(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)V
+
+    .line 56
+    iget-object p3, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    new-instance v0, Lcom/beizi/fusion/g4$l;
+
+    invoke-direct {v0, p0, p1, p2}, Lcom/beizi/fusion/g4$l;-><init>(Lcom/beizi/fusion/g4;II)V
+
+    invoke-virtual {p3, v0}, Lcom/beizi/fusion/ui;->a(Lcom/beizi/fusion/ui$b;)V
+
+    .line 57
+    iget-object p1, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    if-eqz p1, :cond_7
+
+    .line 58
+    iget-object p2, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    iget-object p3, p0, Lcom/beizi/fusion/g4;->h0:Ljava/lang/String;
+
+    invoke-virtual {p2, p1, p3}, Lcom/beizi/fusion/ui;->a(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;Ljava/lang/String;)V
+
+    .line 59
+    :cond_7
+    iget-object p1, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    iget-object p2, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {p1, p2}, Lcom/beizi/fusion/ui;->a(Landroid/view/View;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_8
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 60
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;D)V
+    .locals 0
+
+    .line 6
+    invoke-virtual {p0, p1, p2}, Lcom/beizi/fusion/e2;->a(D)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;I)V
+    .locals 0
+
+    .line 7
+    invoke-virtual {p0, p1}, Lcom/beizi/fusion/e2;->a(I)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;II)V
+    .locals 0
+
+    .line 12
+    invoke-direct {p0, p1, p2}, Lcom/beizi/fusion/g4;->a(II)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;III)V
+    .locals 0
+
+    .line 13
+    invoke-direct {p0, p1, p2, p3}, Lcom/beizi/fusion/g4;->a(III)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Ljava/lang/String;I)V
+    .locals 0
+
+    .line 10
+    invoke-virtual {p0, p1, p2}, Lcom/beizi/fusion/e2;->a(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Ljava/util/List;)V
+    .locals 0
+
+    .line 14
+    invoke-direct {p0, p1}, Lcom/beizi/fusion/g4;->b(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;[Ljava/lang/String;)V
+    .locals 0
+
+    .line 18
+    invoke-direct {p0, p1}, Lcom/beizi/fusion/g4;->a([Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;[Ljava/lang/String;I)V
+    .locals 0
+
+    .line 16
+    invoke-direct {p0, p1, p2}, Lcom/beizi/fusion/g4;->a([Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method private a([Ljava/lang/String;)V
+    .locals 8
+
+    .line 104
+    :try_start_0
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->p1()V
+
+    .line 105
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    .line 106
+    :cond_0
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 107
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    .line 108
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    .line 109
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    if-eqz v1, :cond_2
+
+    .line 110
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->E0:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Lcom/beizi/fusion/events/EventBean;->setNativeRuleUuid(Ljava/lang/String;)V
+
+    .line 111
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    .line 112
+    :cond_2
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v1, :cond_3
+
+    iget-object v2, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v2, :cond_3
+
+    const/4 v3, 0x0
+
+    .line 113
+    aget-object v3, p1, v3
+
+    aget-object v4, p1, v0
+
+    const/4 v0, 0x2
+
+    aget-object v5, p1, v0
+
+    const/4 v0, 0x3
+
+    aget-object p1, p1, v0
+
+    const/4 v6, 0x0
+
+    new-instance v7, Lcom/beizi/fusion/g4$d;
+
+    invoke-direct {v7, p0}, Lcom/beizi/fusion/g4$d;-><init>(Lcom/beizi/fusion/g4;)V
+
+    move-object v0, v1
+
+    move-object v1, v2
+
+    move-object v2, v3
+
+    move-object v3, v4
+
+    move-object v4, v5
+
+    move-object v5, p1
+
+    invoke-interface/range {v0 .. v7}, Lcom/beizi/fusion/pi;->a(Landroid/view/View;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILcom/beizi/fusion/mi;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_3
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 114
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method private a([Ljava/lang/String;I)V
+    .locals 8
+
+    .line 69
+    :try_start_0
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->p1()V
+
+    .line 70
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    .line 71
+    :cond_0
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    if-nez v0, :cond_3
+
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 72
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    .line 73
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    .line 74
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    if-eqz v1, :cond_2
+
+    .line 75
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->E0:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Lcom/beizi/fusion/events/EventBean;->setNativeRuleUuid(Ljava/lang/String;)V
+
+    .line 76
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    .line 77
+    :cond_2
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v1, :cond_3
+
+    iget-object v2, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v2, :cond_3
+
+    const/4 v3, 0x0
+
+    .line 78
+    aget-object v3, p1, v3
+
+    aget-object v4, p1, v0
+
+    const/4 v0, 0x2
+
+    aget-object v5, p1, v0
+
+    const/4 v0, 0x3
+
+    aget-object p1, p1, v0
+
+    new-instance v7, Lcom/beizi/fusion/g4$o;
+
+    invoke-direct {v7, p0}, Lcom/beizi/fusion/g4$o;-><init>(Lcom/beizi/fusion/g4;)V
+
+    move-object v0, v1
+
+    move-object v1, v2
+
+    move-object v2, v3
+
+    move-object v3, v4
+
+    move-object v4, v5
+
+    move-object v5, p1
+
+    move v6, p2
+
+    invoke-interface/range {v0 .. v7}, Lcom/beizi/fusion/pi;->a(Landroid/view/View;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILcom/beizi/fusion/mi;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_3
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 79
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 11
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->W0:Z
+
+    return p1
+.end method
+
+.method private a(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)Z
+    .locals 6
+
+    .line 61
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->h0:Ljava/lang/String;
+
+    const-wide/16 v2, 0x0
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v4
+
+    invoke-static {v0, v1, v4}, Lcom/beizi/fusion/go;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    cmp-long v2, v0, v2
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_1
+
+    .line 62
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    sub-long/2addr v4, v0
+
+    .line 63
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;->getCoolTime()J
+
+    move-result-wide v0
+
+    cmp-long v0, v4, v0
+
+    if-gez v0, :cond_0
+
+    .line 64
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-direct {v0}, Landroid/os/Handler;-><init>()V
+
+    new-instance v1, Lcom/beizi/fusion/g4$m;
+
+    invoke-direct {v1, p0, p1}, Lcom/beizi/fusion/g4$m;-><init>(Lcom/beizi/fusion/g4;Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)V
+
+    iget-object p1, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    .line 65
+    invoke-virtual {p1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;->getCoolTime()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v4
+
+    .line 66
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    const/4 p1, 0x1
+
+    return p1
+
+    .line 67
+    :cond_0
+    invoke-static {}, Lcom/beizi/fusion/tn;->a()Lcom/beizi/fusion/tn;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->h0:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Lcom/beizi/fusion/tn;->b(Ljava/lang/String;)V
+
+    :cond_1
+    return v3
+.end method
+
+.method private a(Landroid/view/View;Landroid/view/View;FFFF)[Ljava/lang/String;
+    .locals 16
+
+    move-object/from16 v0, p1
+
+    move-object/from16 v1, p2
+
+    move/from16 v2, p3
+
+    move/from16 v3, p4
+
+    const-string v4, ""
+
+    const/4 v5, 0x0
+
+    new-array v6, v5, [Ljava/lang/String;
+
+    const/4 v7, 0x4
+
+    :try_start_0
+    new-array v7, v7, [Ljava/lang/String;
+
+    .line 87
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    aput-object v8, v7, v5
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v9, 0x1
+
+    aput-object v8, v7, v9
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    move/from16 v10, p5
+
+    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v10, 0x2
+
+    aput-object v8, v7, v10
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    move/from16 v11, p6
+
+    invoke-virtual {v8, v11}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v11, 0x3
+
+    aput-object v8, v7, v11
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
+
+    if-eqz v0, :cond_1
+
+    if-nez v1, :cond_0
+
+    goto/16 :goto_0
+
+    :cond_0
+    :try_start_1
+    new-array v6, v10, [I
+
+    .line 88
+    invoke-virtual {v0, v6}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    .line 89
+    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getWidth()I
+
+    move-result v6
+
+    .line 90
+    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    float-to-double v12, v2
+
+    const-wide/high16 v14, 0x4059000000000000L    # 100.0
+
+    mul-double/2addr v12, v14
+
+    int-to-double v5, v6
+
+    div-double/2addr v12, v5
+
+    double-to-int v5, v12
+
+    float-to-double v12, v3
+
+    mul-double/2addr v12, v14
+
+    int-to-double v14, v0
+
+    div-double/2addr v12, v14
+
+    double-to-int v0, v12
+
+    .line 91
+    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getWidth()I
+
+    move-result v3
+
+    .line 92
+    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getHeight()I
+
+    move-result v6
+
+    new-array v8, v10, [I
+
+    .line 93
+    invoke-virtual {v1, v8}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    mul-int/2addr v3, v5
+
+    .line 94
+    div-int/lit8 v3, v3, 0x64
+
+    mul-int/2addr v6, v0
+
+    .line 95
+    div-int/lit8 v6, v6, 0x64
+
+    const/4 v0, 0x0
+
+    .line 96
+    aget v1, v8, v0
+
+    add-int/2addr v1, v3
+
+    .line 97
+    aget v0, v8, v9
+
+    add-int/2addr v0, v6
+
+    .line 98
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v2, 0x0
+
+    aput-object v3, v7, v2
+
+    .line 99
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    aput-object v2, v7, v9
+
+    .line 100
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    aput-object v1, v7, v10
+
+    .line 101
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    aput-object v0, v7, v11
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+
+    goto :goto_2
+
+    :catch_0
+    move-exception v0
+
+    .line 102
+    :try_start_2
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
+
+    goto :goto_2
+
+    :catch_1
+    move-exception v0
+
+    move-object v6, v7
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    return-object v7
+
+    :catch_2
+    move-exception v0
+
+    .line 103
+    :goto_1
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    move-object v7, v6
+
+    :goto_2
+    return-object v7
+.end method
+
+.method public static synthetic a(Lcom/beizi/fusion/g4;Landroid/view/View;Landroid/view/View;FFFF)[Ljava/lang/String;
+    .locals 0
+
+    .line 17
+    invoke-direct/range {p0 .. p6}, Lcom/beizi/fusion/g4;->a(Landroid/view/View;Landroid/view/View;FFFF)[Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic b(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 3
+    iput p1, p0, Lcom/beizi/fusion/g4;->j0:I
+
+    return p1
+.end method
+
+.method private b(Ljava/lang/String;III)I
+    .locals 2
+
+    .line 24
+    :try_start_0
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return p4
+
+    :cond_0
+    const-string v0, "top"
+
+    .line 25
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    const-string v0, "center"
+
+    .line 26
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    if-le p2, p3, :cond_2
+
+    sub-int/2addr p2, p3
+
+    .line 27
+    div-int/lit8 p2, p2, 0x2
+
+    :goto_0
+    sub-int/2addr p4, p2
+
+    goto :goto_2
+
+    :cond_2
+    sub-int/2addr p3, p2
+
+    .line 28
+    div-int/lit8 p3, p3, 0x2
+
+    :goto_1
+    add-int/2addr p4, p3
+
+    goto :goto_2
+
+    :cond_3
+    const-string v0, "bottom"
+
+    .line 29
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz p1, :cond_5
+
+    if-le p2, p3, :cond_4
+
+    sub-int/2addr p2, p3
+
+    goto :goto_0
+
+    :cond_4
+    sub-int/2addr p3, p2
+
+    goto :goto_1
+
+    :cond_5
+    move p4, v1
+
+    :goto_2
+    if-gez p4, :cond_6
+
+    return v1
+
+    :cond_6
+    return p4
+
+    :catch_0
+    move-exception p1
+
+    .line 30
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return p4
+.end method
+
+.method public static synthetic b(Lcom/beizi/fusion/g4;)J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->s0:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic b(Lcom/beizi/fusion/g4;J)J
+    .locals 0
+
+    .line 4
+    iput-wide p1, p0, Lcom/beizi/fusion/g4;->u0:J
+
+    return-wide p1
+.end method
+
+.method private b(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)V
+    .locals 3
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    .line 5
+    :cond_0
+    :try_start_0
+    iget-object p1, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    .line 6
+    :goto_0
+    invoke-virtual {p1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getRegulatoryAngle()I
+
+    move-result v0
+
+    .line 7
+    invoke-virtual {p1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getIsUnidirection()I
+
+    move-result v1
+
+    .line 8
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v2, :cond_1
+
+    .line 9
+    invoke-virtual {v2, v0}, Lcom/beizi/fusion/ui;->b(I)V
+
+    .line 10
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/ui;->d(I)V
+
+    .line 11
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    if-eqz v0, :cond_1
+
+    .line 12
+    invoke-virtual {v0}, Lcom/beizi/fusion/g5;->b()D
+
+    move-result-wide v0
+
+    .line 13
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    invoke-virtual {v2, v0, v1}, Lcom/beizi/fusion/ui;->a(D)V
+
+    .line 14
+    :cond_1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_2
+
+    .line 15
+    iput-boolean v1, p0, Lcom/beizi/fusion/g4;->i0:Z
+
+    .line 16
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    invoke-virtual {v0, p1}, Lcom/beizi/fusion/ui;->a(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)V
+
+    return-void
+
+    .line 17
+    :cond_2
+    invoke-direct {p0, p1}, Lcom/beizi/fusion/g4;->a(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    .line 18
+    iget-object p1, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    invoke-virtual {p1, v0}, Lcom/beizi/fusion/ui;->b(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;)V
+
+    return-void
+
+    .line 19
+    :cond_3
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->o1()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    .line 20
+    iget-object p1, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    invoke-virtual {p1, v0}, Lcom/beizi/fusion/ui;->b(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;)V
+
+    return-void
+
+    .line 21
+    :cond_4
+    iput-boolean v1, p0, Lcom/beizi/fusion/g4;->i0:Z
+
+    .line 22
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    invoke-virtual {v0, p1}, Lcom/beizi/fusion/ui;->a(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 23
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method private b(Ljava/util/List;)V
+    .locals 2
+
+    if-eqz p1, :cond_0
+
+    .line 31
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    .line 32
+    :cond_0
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 33
+    :cond_1
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->N0:Z
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_2
+
+    .line 34
+    invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 35
+    :cond_2
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    goto :goto_1
+
+    .line 36
+    :cond_3
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/View;
+
+    if-nez v0, :cond_4
+
+    goto :goto_0
+
+    .line 37
+    :cond_4
+    new-instance v1, Lcom/beizi/fusion/g4$c;
+
+    invoke-direct {v1, p0, v0}, Lcom/beizi/fusion/g4$c;-><init>(Lcom/beizi/fusion/g4;Landroid/view/View;)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    goto :goto_0
+
+    :cond_5
+    :goto_1
+    return-void
+.end method
+
+.method public static synthetic b(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 2
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->a1:Z
+
+    return p1
+.end method
+
+.method public static synthetic c(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 2
+    iput p1, p0, Lcom/beizi/fusion/g4;->k0:I
+
+    return p1
+.end method
+
+.method public static synthetic c(Lcom/beizi/fusion/g4;J)J
+    .locals 0
+
+    .line 4
+    iput-wide p1, p0, Lcom/beizi/fusion/g4;->M0:J
+
+    return-wide p1
+.end method
+
+.method public static synthetic c(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/events/EventBean;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    return-object p0
+.end method
+
+.method public static synthetic c(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 3
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->r0:Z
+
+    return p1
+.end method
+
+.method public static synthetic d(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 3
+    iput p1, p0, Lcom/beizi/fusion/g4;->z0:I
+
+    return p1
+.end method
+
+.method public static synthetic d(Lcom/beizi/fusion/g4;J)J
+    .locals 0
+
+    .line 4
+    iput-wide p1, p0, Lcom/beizi/fusion/g4;->g1:J
+
+    return-wide p1
+.end method
+
+.method public static synthetic d(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/events/EventBean;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    return-object p0
+.end method
+
+.method public static synthetic d(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 2
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    return p1
+.end method
+
+.method public static synthetic e(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 3
+    iput p1, p0, Lcom/beizi/fusion/g4;->e1:I
+
+    return p1
+.end method
+
+.method public static synthetic e(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    return-void
+.end method
+
+.method public static synthetic e(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 2
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    return p1
+.end method
+
+.method public static synthetic f(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 3
+    iput p1, p0, Lcom/beizi/fusion/e2;->F:I
+
+    return p1
+.end method
+
+.method public static synthetic f(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->g0()V
+
+    return-void
+.end method
+
+.method public static synthetic f(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 2
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->i0:Z
+
+    return p1
+.end method
+
+.method private f1()V
+    .locals 3
+
+    .line 1
+    :try_start_0
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->w0:Z
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    new-instance v0, Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v0, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    .line 3
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    .line 4
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    const/4 v2, -0x1
+
+    if-gtz v0, :cond_1
+
+    move v0, v2
+
+    :cond_1
+    if-gtz v1, :cond_2
+
+    move v1, v2
+
+    .line 5
+    :cond_2
+    new-instance v2, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-direct {v2, v0, v1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    .line 6
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 7
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->H0:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundColor(I)V
+
+    .line 8
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 9
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    new-instance v1, Lcom/beizi/fusion/g4$p;
+
+    invoke-direct {v1, p0}, Lcom/beizi/fusion/g4$p;-><init>(Lcom/beizi/fusion/g4;)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    .line 10
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->U0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->addOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_3
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 11
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic g(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 3
+    iput p1, p0, Lcom/beizi/fusion/e2;->G:I
+
+    return p1
+.end method
+
+.method public static synthetic g(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/mp;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    return-object p0
+.end method
+
+.method public static synthetic g(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 2
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->B0:Z
+
+    return p1
+.end method
+
+.method private g1()V
+    .locals 5
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->k()I
+
+    move-result v0
+
+    if-gtz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->L:Landroid/os/Handler;
+
+    if-eqz v1, :cond_1
+
+    .line 3
+    new-instance v2, Lcom/beizi/fusion/g4$h;
+
+    invoke-direct {v2, p0}, Lcom/beizi/fusion/g4$h;-><init>(Lcom/beizi/fusion/g4;)V
+
+    int-to-long v3, v0
+
+    invoke-virtual {v1, v2, v3, v4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_1
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 4
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic h(Lcom/beizi/fusion/g4;I)I
+    .locals 0
+
+    .line 3
+    iput p1, p0, Lcom/beizi/fusion/e2;->G:I
+
+    return p1
+.end method
+
+.method public static synthetic h(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/pi;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    return-object p0
+.end method
+
+.method public static synthetic h(Lcom/beizi/fusion/g4;Z)Z
+    .locals 0
+
+    .line 2
+    iput-boolean p1, p0, Lcom/beizi/fusion/g4;->f1:Z
+
+    return p1
+.end method
+
+.method private h1()V
+    .locals 14
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_10
+
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    if-eqz v0, :cond_10
+
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->e:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;
+
+    if-nez v0, :cond_0
+
+    goto/16 :goto_5
+
+    .line 2
+    :cond_0
+    iget-boolean v1, p0, Lcom/beizi/fusion/g4;->I0:Z
+
+    if-nez v1, :cond_1
+
+    iget-boolean v1, p0, Lcom/beizi/fusion/g4;->J0:Z
+
+    if-nez v1, :cond_1
+
+    goto/16 :goto_5
+
+    .line 3
+    :cond_1
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;->getNativeOptimize()Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;
+
+    move-result-object v0
+
+    if-nez v0, :cond_2
+
+    goto/16 :goto_5
+
+    .line 4
+    :cond_2
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeBean;->getClickArea()Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;
+
+    move-result-object v0
+
+    if-nez v0, :cond_3
+
+    goto/16 :goto_5
+
+    .line 5
+    :cond_3
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;->getRandomNum()I
+
+    move-result v1
+
+    .line 6
+    invoke-static {v1}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    goto/16 :goto_5
+
+    .line 7
+    :cond_4
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;->getReference()I
+
+    move-result v1
+
+    .line 8
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;->getWidth()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 9
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;->getHeight()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 10
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;->getHorizontalSpace()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 11
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$NativeOptimizeClickAreaBean;->getVerticalSpace()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 12
+    iget-object v5, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v5}, Landroid/view/View;->getRootView()Landroid/view/View;
+
+    move-result-object v5
+
+    if-nez v5, :cond_5
+
+    goto/16 :goto_5
+
+    :cond_5
+    const v6, 0x1020002
+
+    .line 13
+    invoke-virtual {v5, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/view/ViewGroup;
+
+    iput-object v5, p0, Lcom/beizi/fusion/g4;->K0:Landroid/view/ViewGroup;
+
+    if-nez v5, :cond_6
+
+    goto/16 :goto_5
+
+    .line 14
+    :cond_6
+    iget-object v5, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-static {v5}, Lcom/beizi/fusion/vo;->j(Landroid/content/Context;)I
+
+    move-result v5
+
+    .line 15
+    iget-object v6, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-static {v6}, Lcom/beizi/fusion/vo;->g(Landroid/content/Context;)I
+
+    move-result v6
+
+    .line 16
+    iget-object v7, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v7}, Landroid/view/View;->getWidth()I
+
+    move-result v7
+
+    .line 17
+    iget-object v8, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v8}, Landroid/view/View;->getHeight()I
+
+    move-result v8
+
+    const/4 v9, 0x2
+
+    new-array v9, v9, [I
+
+    .line 18
+    iget-object v10, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v10, v9}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    const/4 v10, 0x0
+
+    .line 19
+    aget v11, v9, v10
+
+    const/4 v12, 0x1
+
+    .line 20
+    aget v9, v9, v12
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/4 v13, -0x1
+
+    if-nez v1, :cond_7
+
+    move v5, v7
+
+    move v6, v8
+
+    goto :goto_0
+
+    :cond_7
+    if-ne v1, v12, :cond_8
+
+    goto :goto_0
+
+    :cond_8
+    move v5, v13
+
+    move v6, v5
+
+    .line 21
+    :goto_0
+    :try_start_1
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+    :try_end_1
+    .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    const-string v12, "%"
+
+    if-nez v1, :cond_a
+
+    .line 22
+    :try_start_2
+    invoke-virtual {v2, v12}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_9
+
+    .line 23
+    invoke-virtual {v2, v12}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
+
+    move-result v1
+
+    .line 24
+    invoke-virtual {v2, v10, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    mul-int/2addr v1, v5
+
+    div-int/lit8 v1, v1, 0x64
+
+    goto :goto_1
+
+    .line 25
+    :cond_9
+    invoke-static {v2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    :goto_1
+    move v5, v1
+
+    .line 26
+    :cond_a
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_c
+
+    .line 27
+    invoke-virtual {v3, v12}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_b
+
+    .line 28
+    invoke-virtual {v3, v12}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
+
+    move-result v1
+
+    .line 29
+    invoke-virtual {v3, v10, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    mul-int/2addr v1, v6
+
+    div-int/lit8 v1, v1, 0x64
+
+    goto :goto_2
+
+    .line 30
+    :cond_b
+    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+    :try_end_2
+    .catch Ljava/lang/NumberFormatException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    :goto_2
+    move v6, v1
+
+    goto :goto_3
+
+    :catch_0
+    move-exception v1
+
+    .line 31
+    :try_start_3
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    :cond_c
+    :goto_3
+    if-gez v5, :cond_d
+
+    move v5, v13
+
+    :cond_d
+    if-gez v6, :cond_e
+
+    goto :goto_4
+
+    :cond_e
+    move v13, v6
+
+    .line 32
+    :goto_4
+    new-instance v1, Landroid/widget/FrameLayout;
+
+    iget-object v2, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v1, v2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    iput-object v1, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    .line 33
+    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-direct {v1, v5, v13}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    .line 34
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v2, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 35
+    invoke-direct {p0, v4, v5, v7, v11}, Lcom/beizi/fusion/g4;->a(Ljava/lang/String;III)I
+
+    move-result v1
+
+    .line 36
+    invoke-direct {p0, v0, v13, v8, v9}, Lcom/beizi/fusion/g4;->b(Ljava/lang/String;III)I
+
+    move-result v0
+
+    .line 37
+    iget-object v2, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    const/high16 v3, 0x41c80000    # 25.0f
+
+    invoke-static {v2, v3}, Lcom/beizi/fusion/vo;->a(Landroid/content/Context;F)I
+
+    move-result v2
+
+    if-le v0, v2, :cond_f
+
+    sub-int/2addr v0, v2
+
+    .line 38
+    :cond_f
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    int-to-float v1, v1
+
+    invoke-virtual {v2, v1}, Landroid/widget/FrameLayout;->setX(F)V
+
+    .line 39
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    int-to-float v0, v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/FrameLayout;->setY(F)V
+
+    .line 40
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->H0:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundColor(I)V
+
+    .line 41
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->K0:Landroid/view/ViewGroup;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    const/4 v0, 0x4
+
+    new-array v0, v0, [F
+
+    .line 42
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    new-instance v2, Lcom/beizi/fusion/g4$a;
+
+    invoke-direct {v2, p0, v0}, Lcom/beizi/fusion/g4$a;-><init>(Lcom/beizi/fusion/g4;[F)V
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    .line 43
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->V0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->addOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    goto :goto_5
+
+    :catchall_0
+    move-exception v0
+
+    .line 44
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    :cond_10
+    :goto_5
+    return-void
+.end method
+
+.method public static synthetic i(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->W0:Z
+
+    return p0
+.end method
+
+.method private i1()V
+    .locals 12
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    if-nez v0, :cond_0
+
+    goto :goto_1
+
+    .line 2
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-nez v0, :cond_1
+
+    goto :goto_1
+
+    .line 3
+    :cond_1
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    if-nez v1, :cond_2
+
+    const-wide v1, 0x3ffe666666666666L    # 1.9
+
+    const-wide/high16 v3, 0x3ff8000000000000L    # 1.5
+
+    .line 4
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/beizi/fusion/ui;->a(DD)V
+
+    .line 5
+    :cond_2
+    iget v0, p0, Lcom/beizi/fusion/e2;->G:I
+
+    const/4 v1, 0x1
+
+    if-eq v0, v1, :cond_3
+
+    goto :goto_1
+
+    .line 6
+    :cond_3
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/g5;->b()D
+
+    move-result-wide v0
+
+    .line 7
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->E:Lcom/beizi/fusion/g5;
+
+    invoke-virtual {v2}, Lcom/beizi/fusion/g5;->a()D
+
+    move-result-wide v2
+
+    .line 8
+    iget-object v4, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    invoke-virtual {v4}, Lcom/beizi/fusion/ui;->c()D
+
+    move-result-wide v4
+
+    .line 9
+    iget-object v6, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    invoke-virtual {v6}, Lcom/beizi/fusion/ui;->d()D
+
+    move-result-wide v6
+
+    const-wide/16 v8, 0x0
+
+    cmpl-double v10, v2, v8
+
+    const/4 v11, 0x2
+
+    if-lez v10, :cond_4
+
+    cmpl-double v10, v4, v8
+
+    if-lez v10, :cond_4
+
+    cmpg-double v2, v4, v2
+
+    if-gez v2, :cond_4
+
+    .line 10
+    iput v11, p0, Lcom/beizi/fusion/e2;->G:I
+
+    goto :goto_0
+
+    :cond_4
+    cmpl-double v2, v0, v8
+
+    if-lez v2, :cond_5
+
+    cmpl-double v2, v6, v8
+
+    if-lez v2, :cond_5
+
+    cmpg-double v0, v6, v0
+
+    if-gez v0, :cond_5
+
+    .line 11
+    iput v11, p0, Lcom/beizi/fusion/e2;->G:I
+
+    .line 12
+    :cond_5
+    :goto_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_6
+
+    .line 13
+    iget v1, p0, Lcom/beizi/fusion/e2;->G:I
+
+    invoke-interface {v0, v1}, Lcom/beizi/fusion/pi;->a(I)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_6
+    :goto_1
+    return-void
+.end method
+
+.method public static synthetic j(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->a1:Z
+
+    return p0
+.end method
+
+.method private j1()V
+    .locals 3
+
+    const/4 v0, 0x1
+
+    .line 1
+    :try_start_0
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    const/4 v0, 0x0
+
+    .line 2
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    .line 3
+    iput-boolean v0, p0, Lcom/beizi/fusion/g4;->G0:Z
+
+    .line 4
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->p1()V
+
+    .line 5
+    iget-boolean v0, p0, Lcom/beizi/fusion/e2;->I:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->e:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;
+
+    if-eqz v0, :cond_0
+
+    .line 6
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;->getCallBackStrategyUuid()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Lcom/beizi/fusion/events/EventBean;->setCallBackStrategyUuid(Ljava/lang/String;)V
+
+    .line 7
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    .line 8
+    :cond_0
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->a0()V
+
+    .line 9
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->H:Ljava/lang/String;
+
+    invoke-virtual {p0, v0, v1, v2}, Lcom/beizi/fusion/e2;->a(Landroid/content/Context;Landroid/view/ViewGroup;Ljava/lang/String;)V
+
+    .line 10
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->O()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    .line 11
+    :cond_1
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/n3;->z()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_2
+
+    .line 12
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    invoke-virtual {p0}, Lcom/beizi/fusion/g4;->x()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/n3;->b(Ljava/lang/String;)V
+
+    .line 13
+    :cond_2
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->Z()V
+
+    .line 14
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->J0()V
+
+    .line 15
+    iget v0, p0, Lcom/beizi/fusion/g4;->l0:I
+
+    if-nez v0, :cond_3
+
+    goto :goto_0
+
+    .line 16
+    :cond_3
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v0, :cond_5
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->m0:Landroid/view/View;
+
+    if-nez v1, :cond_4
+
+    goto :goto_0
+
+    .line 17
+    :cond_4
+    invoke-virtual {v0}, Lcom/beizi/fusion/ui;->h()V
+
+    .line 18
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->m0:Landroid/view/View;
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_5
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 19
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic k(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->q1()V
+
+    return-void
+.end method
+
+.method private declared-synchronized k1()V
+    .locals 9
+
+    monitor-enter p0
+
+    .line 1
+    :try_start_0
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    if-nez v0, :cond_1
+
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    .line 3
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    int-to-double v2, v0
+
+    const-wide v4, 0x3fb999999999999aL    # 0.1
+
+    mul-double/2addr v4, v2
+
+    double-to-int v0, v4
+
+    const/4 v4, 0x2
+
+    .line 4
+    div-int/2addr v0, v4
+
+    int-to-double v5, v1
+
+    const-wide v7, 0x3fe999999999999aL    # 0.8
+
+    mul-double/2addr v5, v7
+
+    double-to-int v1, v5
+
+    new-array v5, v4, [I
+
+    const/4 v6, 0x0
+
+    aput v0, v5, v6
+
+    const/4 v0, 0x1
+
+    aput v1, v5, v0
+
+    const-wide v7, 0x3feccccccccccccdL    # 0.9
+
+    mul-double/2addr v2, v7
+
+    double-to-int v1, v2
+
+    .line 5
+    div-int/2addr v1, v4
+
+    iget-object v2, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    const/high16 v3, 0x42820000    # 65.0f
+
+    .line 6
+    invoke-static {v2, v3}, Lcom/beizi/fusion/vo;->a(Landroid/content/Context;F)I
+
+    move-result v2
+
+    div-int/2addr v2, v4
+
+    .line 7
+    invoke-static {v1, v2}, Lcom/beizi/fusion/rl;->b(II)[I
+
+    move-result-object v1
+
+    .line 8
+    aget v2, v1, v6
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 9
+    aget v3, v1, v0
+
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 10
+    aget v7, v1, v6
+
+    aget v8, v5, v6
+
+    add-int/2addr v7, v8
+
+    invoke-static {v7}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 11
+    aget v1, v1, v0
+
+    aget v5, v5, v0
+
+    add-int/2addr v1, v5
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v5, 0x4
+
+    new-array v5, v5, [Ljava/lang/String;
+
+    aput-object v2, v5, v6
+
+    aput-object v3, v5, v0
+
+    aput-object v7, v5, v4
+
+    const/4 v0, 0x3
+
+    aput-object v1, v5, v0
+
+    .line 12
+    invoke-direct {p0, v5, v6}, Lcom/beizi/fusion/g4;->a([Ljava/lang/String;I)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit p0
+
+    return-void
+
+    :cond_1
+    :goto_0
+    monitor-exit p0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    goto :goto_1
+
+    :catch_0
+    move-exception v0
+
+    .line 13
+    :try_start_1
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    monitor-exit p0
+
+    return-void
+
+    :goto_1
+    monitor-exit p0
+
+    throw v0
+.end method
+
+.method public static synthetic l(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/g4;->j0:I
+
+    return p0
+.end method
+
+.method private l1()V
+    .locals 4
+
+    const-string v0, "BeiZis"
+
+    const-string v1, "showNativeUnifiedAd Callback --> onAdShow()"
+
+    .line 1
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lcom/beizi/fusion/g4;->D0:J
+
+    .line 3
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    iput v0, p0, Lcom/beizi/fusion/g4;->j0:I
+
+    .line 4
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    iput v0, p0, Lcom/beizi/fusion/g4;->k0:I
+
+    .line 5
+    iget v1, p0, Lcom/beizi/fusion/g4;->j0:I
+
+    const/16 v2, 0x14
+
+    if-lt v1, v2, :cond_5
+
+    if-ge v0, v2, :cond_0
+
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    sget-object v0, Lcom/beizi/fusion/c2;->c:Lcom/beizi/fusion/c2;
+
+    iput-object v0, p0, Lcom/beizi/fusion/e2;->j:Lcom/beizi/fusion/c2;
+
+    .line 7
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->r0:Z
+
+    if-eqz v0, :cond_2
+
+    .line 8
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    const-string v1, "1"
+
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/events/EventBean;->setIsCacheAd(Ljava/lang/String;)V
+
+    .line 9
+    iget-wide v0, p0, Lcom/beizi/fusion/g4;->s0:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v0, v0, v2
+
+    if-lez v0, :cond_1
+
+    .line 10
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    iget-wide v2, p0, Lcom/beizi/fusion/g4;->s0:J
+
+    sub-long/2addr v0, v2
+
+    .line 11
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lcom/beizi/fusion/events/EventBean;->setCacheTime(Ljava/lang/String;)V
+
+    .line 12
+    :cond_1
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    .line 13
+    :cond_2
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/n3;->z()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_3
+
+    .line 14
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    invoke-virtual {p0}, Lcom/beizi/fusion/g4;->x()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/n3;->d(Ljava/lang/String;)V
+
+    .line 15
+    :cond_3
+    iget-boolean v0, p0, Lcom/beizi/fusion/o3;->a0:Z
+
+    if-nez v0, :cond_4
+
+    const/4 v0, 0x1
+
+    .line 16
+    iput-boolean v0, p0, Lcom/beizi/fusion/o3;->a0:Z
+
+    .line 17
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->j0()V
+
+    .line 18
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->e0()V
+
+    .line 19
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->M0()V
+
+    .line 20
+    :cond_4
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->f1()V
+
+    .line 21
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->h1()V
+
+    .line 22
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->g1()V
+
+    :cond_5
+    :goto_0
+    return-void
+.end method
+
+.method public static synthetic m(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/g4;->k0:I
+
+    return p0
+.end method
+
+.method private m1()V
+    .locals 6
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->b1:Lcom/beizi/fusion/qp;
+
+    if-eqz v0, :cond_6
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v1, :cond_6
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/qp;->b()I
+
+    move-result v0
+
+    .line 3
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->b1:Lcom/beizi/fusion/qp;
+
+    invoke-virtual {v1}, Lcom/beizi/fusion/qp;->a()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_3
+
+    .line 4
+    new-instance v3, Landroid/widget/FrameLayout;
+
+    iget-object v4, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v3, v4}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    iput-object v3, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    .line 5
+    iget-object v3, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v3}, Landroid/view/View;->getWidth()I
+
+    move-result v3
+
+    .line 6
+    iget-object v4, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v4}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    const/4 v5, -0x1
+
+    if-gtz v3, :cond_1
+
+    move v3, v5
+
+    :cond_1
+    if-gtz v4, :cond_2
+
+    move v4, v5
+
+    .line 7
+    :cond_2
+    new-instance v5, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-direct {v5, v3, v4}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    .line 8
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v3, v5}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 9
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    iget-object v4, p0, Lcom/beizi/fusion/g4;->H0:Ljava/lang/String;
+
+    invoke-static {v4}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v4
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setBackgroundColor(I)V
+
+    .line 10
+    iget-object v3, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    iget-object v4, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v3, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 11
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    new-instance v4, Lcom/beizi/fusion/g4$e;
+
+    invoke-direct {v4, p0}, Lcom/beizi/fusion/g4$e;-><init>(Lcom/beizi/fusion/g4;)V
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    if-ne v0, v2, :cond_3
+
+    .line 12
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->h1:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    invoke-virtual {v0, v3}, Landroid/view/ViewTreeObserver;->addOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+
+    .line 13
+    :cond_3
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    if-nez v0, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    if-ne v1, v2, :cond_5
+
+    .line 14
+    invoke-virtual {v0}, Lcom/beizi/fusion/widget/BZVideoView;->addPlayButton()V
+
+    .line 15
+    :cond_5
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    new-instance v2, Lcom/beizi/fusion/g4$f;
+
+    invoke-direct {v2, p0, v1}, Lcom/beizi/fusion/g4$f;-><init>(Lcom/beizi/fusion/g4;I)V
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_6
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic n(Lcom/beizi/fusion/g4;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/beizi/fusion/e2;->G:I
+
+    return p0
+.end method
+
+.method private n1()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->e0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    .line 2
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$ShakeViewBean;->getRenderRate()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/beizi/fusion/rl;->a(I)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static synthetic o(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->r0:Z
+
+    return p0
+.end method
+
+.method private o1()Z
+    .locals 5
+
+    const/4 v0, 0x0
+
+    .line 1
+    :try_start_0
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-static {v1}, Lcom/beizi/fusion/vo;->a(Landroid/content/Context;)Ljava/lang/Long;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v1
+
+    .line 2
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    sub-long/2addr v3, v1
+
+    .line 3
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    invoke-virtual {v1}, Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;->getUserProtectTime()J
+
+    move-result-wide v1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    cmp-long v1, v3, v1
+
+    if-gez v1, :cond_0
+
+    const/4 v0, 0x1
+
+    :cond_0
+    return v0
+
+    :catch_0
+    move-exception v1
+
+    .line 4
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return v0
+.end method
+
+.method public static synthetic p(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->I0:Z
+
+    return p0
+.end method
+
+.method private p1()V
+    .locals 3
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->U0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    if-eqz v1, :cond_0
+
+    .line 2
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->U0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->removeOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+
+    .line 3
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    if-eqz v2, :cond_1
+
+    .line 4
+    invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 5
+    iput-object v1, p0, Lcom/beizi/fusion/g4;->A0:Landroid/widget/FrameLayout;
+
+    .line 6
+    :cond_1
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_2
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->V0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    if-eqz v2, :cond_2
+
+    .line 7
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->V0:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    invoke-virtual {v0, v2}, Landroid/view/ViewTreeObserver;->removeOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+
+    .line 8
+    :cond_2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->K0:Landroid/view/ViewGroup;
+
+    if-eqz v0, :cond_3
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    if-eqz v2, :cond_3
+
+    .line 9
+    invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 10
+    iput-object v1, p0, Lcom/beizi/fusion/g4;->L0:Landroid/widget/FrameLayout;
+
+    .line 11
+    :cond_3
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_5
+
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_5
+
+    .line 12
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->h1:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    if-eqz v2, :cond_4
+
+    .line 13
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->h1:Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+
+    invoke-virtual {v0, v2}, Landroid/view/ViewTreeObserver;->removeOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+
+    .line 14
+    :cond_4
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 15
+    iput-object v1, p0, Lcom/beizi/fusion/g4;->d1:Landroid/widget/FrameLayout;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_5
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic q(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->J0:Z
+
+    return p0
+.end method
+
+.method private q1()V
+    .locals 5
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    iget-boolean v1, p0, Lcom/beizi/fusion/g4;->p0:Z
+
+    if-eqz v1, :cond_1
+
+    goto :goto_0
+
+    .line 3
+    :cond_1
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->p()Lcom/beizi/ad/lance/ApkBean;
+
+    move-result-object v0
+
+    if-nez v0, :cond_2
+
+    goto :goto_0
+
+    .line 4
+    :cond_2
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-static {v0, v1}, Lcom/beizi/fusion/si;->a(Landroid/content/Context;Lcom/beizi/fusion/pi;)Landroid/view/View;
+
+    move-result-object v0
+
+    if-nez v0, :cond_3
+
+    :goto_0
+    return-void
+
+    .line 5
+    :cond_3
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    iget v1, v1, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    mul-int/lit8 v1, v1, 0x2
+
+    div-int/lit8 v1, v1, 0x3
+
+    .line 6
+    new-instance v2, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/4 v3, -0x2
+
+    invoke-direct {v2, v1, v3}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    .line 7
+    invoke-virtual {v0, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 8
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    new-instance v2, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/16 v4, 0x33
+
+    invoke-direct {v2, v3, v3, v4}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
+
+    invoke-virtual {v1, v0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 9
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public static synthetic r(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->j1()V
+
+    return-void
+.end method
+
+.method public static synthetic s(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->m1()V
+
+    return-void
+.end method
+
+.method public static synthetic t(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->l1()V
+
+    return-void
+.end method
+
+.method public static synthetic u(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->F0:Z
+
+    return p0
+.end method
+
+.method public static synthetic v(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->v0:Z
+
+    return p0
+.end method
+
+.method public static synthetic w(Lcom/beizi/fusion/g4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->i1()V
+
+    return-void
+.end method
+
+.method public static synthetic x(Lcom/beizi/fusion/g4;)Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/beizi/fusion/g4;->i0:Z
+
+    return p0
+.end method
+
+.method public static synthetic y(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->f0:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean$CoolShakeViewBean;
+
+    return-object p0
+.end method
+
+.method public static synthetic z(Lcom/beizi/fusion/g4;)Lcom/beizi/fusion/ui;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public D0()V
+    .locals 1
+
+    .line 1
+    :try_start_0
+    invoke-static {}, Lcom/beizi/fusion/q1;->i()Lcom/beizi/fusion/q1;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/q1;->w()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    invoke-virtual {v0}, Lcom/beizi/fusion/ui;->g()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 4
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public N0()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->k()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 4
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->l()Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    .line 5
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x3
+
+    if-lt v2, v3, :cond_1
+
+    const/4 v0, 0x2
+
+    .line 6
+    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 7
+    :cond_1
+    :goto_0
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    const-string v0, "\u67e5\u770b\u8be6\u60c5"
+
+    :cond_2
+    return-object v0
+.end method
+
+.method public O0()Landroid/view/ViewGroup;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    return-object v0
+.end method
+
+.method public P0()Ljava/lang/String;
+    .locals 4
+
+    const/4 v0, 0x0
+
+    .line 1
+    :try_start_0
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->d()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    .line 2
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->d()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    .line 4
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->l()Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    .line 5
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x2
+
+    if-lt v2, v3, :cond_0
+
+    const/4 v2, 0x1
+
+    .line 6
+    invoke-interface {v1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    move-object v0, v1
+
+    .line 7
+    :cond_0
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 8
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->P0:[Ljava/lang/String;
+
+    iget v2, p0, Lcom/beizi/fusion/g4;->Q0:I
+
+    aget-object v0, v1, v2
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_1
+    return-object v0
+
+    :catch_0
+    move-exception v1
+
+    .line 9
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-object v0
+.end method
+
+.method public Q0()Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;
+    .locals 5
+
+    const/4 v0, 0x0
+
+    .line 1
+    :try_start_0
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->p()Lcom/beizi/ad/lance/ApkBean;
+
+    move-result-object v1
+
+    if-nez v1, :cond_0
+
+    return-object v0
+
+    .line 2
+    :cond_0
+    new-instance v2, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;
+
+    invoke-direct {v2}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;-><init>()V
+
+    .line 3
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getApkName()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppName(Ljava/lang/String;)V
+
+    .line 4
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppVersion()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppVersion(Ljava/lang/String;)V
+
+    .line 5
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppDeveloper()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppDeveloper(Ljava/lang/String;)V
+
+    .line 6
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppPermissionsUrl()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 7
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_1
+
+    .line 8
+    invoke-virtual {v2, v3}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppPermission(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    .line 9
+    :cond_1
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppPermissionsDesc()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 10
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_2
+
+    .line 11
+    invoke-virtual {v2, v3}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppPermission(Ljava/lang/String;)V
+
+    .line 12
+    :cond_2
+    :goto_0
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppPrivacyUrl()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 13
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    .line 14
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppPrivacyUrl()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppPrivacy(Ljava/lang/String;)V
+
+    .line 15
+    :cond_3
+    invoke-virtual {v1}, Lcom/beizi/ad/lance/ApkBean;->getAppintro()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1}, Lcom/beizi/fusion/model/UnifiedAdDownloadAppInfo;->setAppIntro(Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v2
+
+    :catch_0
+    move-exception v1
+
+    .line 16
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-object v0
+.end method
+
+.method public R0()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->getIconUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->getIconUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public S()Z
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    .line 3
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/k3;->v()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public S0()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->getImageUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->getImageUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public T()V
+    .locals 2
+
+    .line 2
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x1
+
+    .line 3
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/widget/BZVideoView;->onViewPause(Z)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_0
+    return-void
+.end method
+
+.method public T0()Ljava/util/List;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->j()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_0
+
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_0
+    move v0, v2
+
+    :goto_0
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v3}, Lcom/beizi/fusion/pi;->j()Ljava/util/ArrayList;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-lez v3, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    move v1, v2
+
+    :goto_1
+    and-int/2addr v0, v1
+
+    if-eqz v0, :cond_2
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->j()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public U()V
+    .locals 2
+
+    .line 2
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    invoke-virtual {v0}, Lcom/beizi/fusion/ui;->g()V
+
+    .line 4
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    if-eqz v0, :cond_1
+
+    const/4 v1, 0x1
+
+    .line 5
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/widget/BZVideoView;->onViewResume(Z)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_1
+    return-void
+.end method
+
+.method public U0()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return-object v1
+
+    .line 2
+    :cond_0
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->n()Lcom/beizi/fusion/rn$e;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    return-object v1
+
+    .line 3
+    :cond_1
+    invoke-virtual {v0}, Lcom/beizi/fusion/rn$e;->a()Ljava/lang/String;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
+    move-exception v0
+
+    .line 4
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-object v1
+.end method
+
+.method public V()V
+    .locals 2
+
+    .line 2
+    :try_start_0
+    invoke-static {}, Lcom/beizi/fusion/q1;->i()Lcom/beizi/fusion/q1;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/q1;->w()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/ui;->a(Z)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public V0()I
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public W0()Ljava/lang/String;
+    .locals 4
+
+    const/4 v0, 0x0
+
+    .line 1
+    :try_start_0
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v1, :cond_0
+
+    .line 2
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->b()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    .line 4
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->l()Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    .line 5
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    if-lt v2, v3, :cond_0
+
+    const/4 v2, 0x0
+
+    .line 6
+    invoke-interface {v1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    move-object v0, v1
+
+    .line 7
+    :cond_0
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 8
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->O0:[Ljava/lang/String;
+
+    iget v2, p0, Lcom/beizi/fusion/g4;->Q0:I
+
+    aget-object v0, v1, v2
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_1
+    return-object v0
+
+    :catch_0
+    move-exception v1
+
+    .line 9
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-object v0
+.end method
+
+.method public X0()Landroid/view/View;
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_1
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    if-eqz v1, :cond_1
+
+    .line 2
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->q()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    .line 4
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->g()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 5
+    new-instance v2, Lcom/beizi/fusion/widget/BZVideoView;
+
+    iget-object v3, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v2, v3}, Lcom/beizi/fusion/widget/BZVideoView;-><init>(Landroid/content/Context;)V
+
+    iput-object v2, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    .line 6
+    iget-boolean v2, p0, Lcom/beizi/fusion/g4;->R0:Z
+
+    if-eqz v2, :cond_0
+
+    .line 7
+    iget-boolean v2, p0, Lcom/beizi/fusion/g4;->S0:Z
+
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v2}, Lcom/beizi/fusion/pi;->h()Z
+
+    move-result v2
+
+    .line 9
+    :goto_0
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    new-instance v4, Lcom/beizi/fusion/g4$j;
+
+    invoke-direct {v4, p0}, Lcom/beizi/fusion/g4$j;-><init>(Lcom/beizi/fusion/g4;)V
+
+    invoke-virtual {v3, v4}, Lcom/beizi/fusion/widget/BZVideoView;->setPlayProgressCallback(Lcom/beizi/fusion/widget/BZVideoView$i;)V
+
+    .line 10
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    invoke-virtual {v3, v0, v1, v2}, Lcom/beizi/fusion/widget/BZVideoView;->initVideoResource(Ljava/lang/String;Ljava/lang/String;Z)V
+
+    .line 11
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    return-object v0
+
+    :cond_1
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public Y0()V
+    .locals 4
+
+    .line 1
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->v0()V
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->h:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Lcom/beizi/fusion/yq;->b(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 3
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->w0()V
+
+    .line 4
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 5
+    invoke-virtual {p0}, Lcom/beizi/fusion/g4;->x()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ":requestAd:"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->h:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "===="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->i:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "==="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, Lcom/beizi/fusion/o3;->V:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "BeiZis"
+
+    .line 6
+    invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7
+    iget-wide v0, p0, Lcom/beizi/fusion/o3;->V:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    const/4 v3, 0x1
+
+    if-lez v2, :cond_0
+
+    .line 8
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->L:Landroid/os/Handler;
+
+    invoke-virtual {v2, v3, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
+
+    return-void
+
+    .line 9
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/n3;->n()I
+
+    move-result v0
+
+    if-ge v0, v3, :cond_1
+
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/n3;->z()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_1
+
+    .line 10
+    invoke-virtual {p0}, Lcom/beizi/fusion/o3;->A0()V
+
+    :cond_1
+    return-void
+.end method
+
+.method public Z0()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->q()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public a(Landroid/view/View;)V
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    .line 68
+    :cond_0
+    new-instance v0, Lcom/beizi/fusion/g4$n;
+
+    invoke-direct {v0, p0}, Lcom/beizi/fusion/g4$n;-><init>(Lcom/beizi/fusion/g4;)V
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method
+
+.method public a(Ljava/util/List;)V
+    .locals 2
+
+    .line 19
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    if-eqz v0, :cond_0
+
+    .line 20
+    new-instance v1, Lcom/beizi/fusion/g4$k;
+
+    invoke-direct {v1, p0, p1}, Lcom/beizi/fusion/g4$k;-><init>(Lcom/beizi/fusion/g4;Ljava/util/List;)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_0
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    .line 21
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public b(I)V
+    .locals 2
+
+    .line 38
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 39
+    :cond_0
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0, v1, p1}, Lcom/beizi/fusion/k3;->a(Landroid/view/ViewGroup;I)V
+
+    return-void
+.end method
+
+.method public b1()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v0, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    .line 2
+    new-instance v0, Lcom/beizi/fusion/mp;
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->i:Ljava/lang/String;
+
+    new-instance v3, Lcom/beizi/fusion/g4$i;
+
+    invoke-direct {v3, p0}, Lcom/beizi/fusion/g4$i;-><init>(Lcom/beizi/fusion/g4;)V
+
+    invoke-direct {v0, v1, v2, v3}, Lcom/beizi/fusion/mp;-><init>(Landroid/content/Context;Ljava/lang/String;Lcom/beizi/fusion/ni;)V
+
+    iput-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    const/4 v1, 0x1
+
+    .line 3
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/k3;->b(Z)V
+
+    .line 4
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/events/EventBean;->clone()Lcom/beizi/fusion/events/EventBean;
+
+    move-result-object v0
+
+    .line 5
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    invoke-virtual {v2, v0}, Lcom/beizi/fusion/k3;->a(Lcom/beizi/fusion/events/EventBean;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v0
+
+    .line 6
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 7
+    :goto_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    iget-wide v2, p0, Lcom/beizi/fusion/g4;->t0:J
+
+    long-to-int v2, v2
+
+    invoke-virtual {v0, v2}, Lcom/beizi/fusion/k3;->a(I)V
+
+    .line 8
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->e:Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;
+
+    invoke-virtual {v0, v2}, Lcom/beizi/fusion/k3;->a(Lcom/beizi/fusion/model/AdSpacesBean$BuyerBean;)V
+
+    .line 9
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->l()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, "S2S"
+
+    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 10
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->l()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Lcom/beizi/fusion/k3;->c(Ljava/lang/String;)V
+
+    .line 11
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    if-eqz v0, :cond_0
+
+    .line 12
+    invoke-virtual {v0}, Lcom/beizi/fusion/n3;->q()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 13
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    .line 14
+    iget-object v2, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    invoke-virtual {v2, v0}, Lcom/beizi/fusion/k3;->b(Ljava/lang/String;)V
+
+    .line 15
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    if-eqz v0, :cond_2
+
+    .line 16
+    invoke-virtual {v0}, Lcom/beizi/fusion/n3;->y()Ljava/util/Map;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    const-string v2, "mute"
+
+    .line 17
+    invoke-interface {v0, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    .line 18
+    invoke-interface {v0, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    .line 19
+    instance-of v3, v2, Ljava/lang/Boolean;
+
+    if-eqz v3, :cond_1
+
+    .line 20
+    iput-boolean v1, p0, Lcom/beizi/fusion/g4;->R0:Z
+
+    .line 21
+    check-cast v2, Ljava/lang/Boolean;
+
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+
+    iput-boolean v1, p0, Lcom/beizi/fusion/g4;->S0:Z
+
+    .line 22
+    :cond_1
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    invoke-virtual {v1, v0}, Lcom/beizi/fusion/k3;->c(Ljava/util/Map;)V
+
+    .line 23
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    iget-object v1, p0, Lcom/beizi/fusion/e2;->d:Lcom/beizi/fusion/n3;
+
+    invoke-virtual {v1}, Lcom/beizi/fusion/n3;->v()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/beizi/fusion/k3;->d(Ljava/lang/String;)V
+
+    .line 24
+    :cond_2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    invoke-virtual {v0}, Lcom/beizi/fusion/k3;->w()V
+
+    return-void
+.end method
+
+.method public c(Ljava/util/Map;)V
+    .locals 4
+
+    const-string v0, "lossReason"
+
+    const-string v1, "adnId"
+
+    const-string v2, "winPrice"
+
+    .line 5
+    :try_start_0
+    iget-object v3, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v3, :cond_0
+
+    return-void
+
+    .line 6
+    :cond_0
+    invoke-virtual {v3, p1}, Lcom/beizi/fusion/k3;->a(Ljava/util/Map;)V
+
+    .line 7
+    invoke-interface {p1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    .line 8
+    invoke-interface {p1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    .line 9
+    instance-of v3, v2, Ljava/lang/String;
+
+    if-eqz v3, :cond_1
+
+    .line 10
+    check-cast v2, Ljava/lang/String;
+
+    .line 11
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    .line 12
+    iget-object v3, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v3, v2}, Lcom/beizi/fusion/events/EventBean;->setWinPrice(Ljava/lang/String;)V
+
+    .line 13
+    :cond_1
+    invoke-interface {p1, v1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    .line 14
+    invoke-interface {p1, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_2
+
+    .line 15
+    instance-of v2, v1, Ljava/lang/String;
+
+    if-eqz v2, :cond_2
+
+    .line 16
+    check-cast v1, Ljava/lang/String;
+
+    .line 17
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    .line 18
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v2, v1}, Lcom/beizi/fusion/events/EventBean;->setAdnId(Ljava/lang/String;)V
+
+    .line 19
+    :cond_2
+    invoke-interface {p1, v0}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    .line 20
+    invoke-interface {p1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_3
+
+    .line 21
+    instance-of v0, p1, Ljava/lang/String;
+
+    if-eqz v0, :cond_3
+
+    .line 22
+    check-cast p1, Ljava/lang/String;
+
+    .line 23
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    .line 24
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v0, p1}, Lcom/beizi/fusion/events/EventBean;->setLossReason(Ljava/lang/String;)V
+
+    .line 25
+    :cond_3
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    .line 26
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->s0()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 27
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public d(Ljava/util/Map;)V
+    .locals 5
+
+    const-string v0, "auctionExt"
+
+    const-string v1, "highestLossPrice"
+
+    const-string v2, "adnId"
+
+    const-string v3, "winPrice"
+
+    .line 5
+    :try_start_0
+    iget-object v4, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v4, :cond_0
+
+    return-void
+
+    .line 6
+    :cond_0
+    invoke-virtual {v4, p1}, Lcom/beizi/fusion/k3;->b(Ljava/util/Map;)V
+
+    .line 7
+    invoke-interface {p1, v3}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    .line 8
+    invoke-interface {p1, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_1
+
+    .line 9
+    instance-of v4, v3, Ljava/lang/String;
+
+    if-eqz v4, :cond_1
+
+    .line 10
+    check-cast v3, Ljava/lang/String;
+
+    .line 11
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_1
+
+    .line 12
+    iget-object v4, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v4, v3}, Lcom/beizi/fusion/events/EventBean;->setWinPrice(Ljava/lang/String;)V
+
+    .line 13
+    :cond_1
+    invoke-interface {p1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    .line 14
+    invoke-interface {p1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2
+
+    .line 15
+    instance-of v3, v2, Ljava/lang/String;
+
+    if-eqz v3, :cond_2
+
+    .line 16
+    check-cast v2, Ljava/lang/String;
+
+    .line 17
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_2
+
+    .line 18
+    iget-object v3, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v3, v2}, Lcom/beizi/fusion/events/EventBean;->setAdnId(Ljava/lang/String;)V
+
+    .line 19
+    :cond_2
+    invoke-interface {p1, v1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    .line 20
+    invoke-interface {p1, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_3
+
+    .line 21
+    instance-of v2, v1, Ljava/lang/String;
+
+    if-eqz v2, :cond_3
+
+    .line 22
+    check-cast v1, Ljava/lang/String;
+
+    .line 23
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    .line 24
+    iget-object v2, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v2, v1}, Lcom/beizi/fusion/events/EventBean;->setHighestLossPrice(Ljava/lang/String;)V
+
+    .line 25
+    :cond_3
+    invoke-interface {p1, v0}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    .line 26
+    invoke-interface {p1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_4
+
+    .line 27
+    instance-of v0, p1, Ljava/lang/String;
+
+    if-eqz v0, :cond_4
+
+    .line 28
+    check-cast p1, Ljava/lang/String;
+
+    .line 29
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    .line 30
+    iget-object v0, p0, Lcom/beizi/fusion/e2;->b:Lcom/beizi/fusion/events/EventBean;
+
+    invoke-virtual {v0, p1}, Lcom/beizi/fusion/events/EventBean;->setSecondPrice(Ljava/lang/String;)V
+
+    .line 31
+    :cond_4
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->I0()V
+
+    .line 32
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->t0()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 33
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public e1()V
+    .locals 7
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    iget-boolean v0, p0, Lcom/beizi/fusion/g4;->o0:Z
+
+    if-eqz v0, :cond_1
+
+    :goto_0
+    return-void
+
+    .line 3
+    :cond_1
+    new-instance v0, Landroid/widget/LinearLayout;
+
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-direct {v0, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+
+    .line 4
+    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/16 v2, 0x11
+
+    const/4 v3, -0x2
+
+    invoke-direct {v1, v3, v3, v2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 5
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->n()Lcom/beizi/fusion/rn$e;
+
+    move-result-object v1
+
+    .line 6
+    iget-object v4, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-static {v4, v1}, Lcom/beizi/fusion/eq;->b(Landroid/content/Context;Lcom/beizi/fusion/rn$e;)Landroid/widget/FrameLayout;
+
+    move-result-object v1
+
+    const/4 v4, 0x0
+
+    .line 7
+    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+
+    .line 8
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/high16 v6, 0x41880000    # 17.0f
+
+    invoke-direct {v5, v3, v3, v6}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    invoke-virtual {v0, v1, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 9
+    iget-object v1, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    invoke-interface {v1}, Lcom/beizi/fusion/pi;->a()Lcom/beizi/fusion/rn$e;
+
+    move-result-object v1
+
+    .line 10
+    iget-object v5, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    invoke-static {v5, v1}, Lcom/beizi/fusion/eq;->a(Landroid/content/Context;Lcom/beizi/fusion/rn$e;)Landroid/widget/FrameLayout;
+
+    move-result-object v1
+
+    .line 11
+    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+
+    .line 12
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+
+    invoke-direct {v5, v3, v3, v6}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    invoke-virtual {v0, v1, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 13
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v6, 0x5
+
+    .line 14
+    invoke-virtual {v5, v6, v4, v4, v4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
+
+    .line 15
+    iput v2, v5, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
+
+    .line 16
+    invoke-virtual {v1, v5}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 17
+    iget-object v1, p0, Lcom/beizi/fusion/o3;->Z:Landroid/widget/FrameLayout;
+
+    new-instance v2, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/16 v5, 0x55
+
+    invoke-direct {v2, v3, v3, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
+
+    invoke-virtual {v1, v0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 18
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 19
+    iget-object v2, p0, Lcom/beizi/fusion/o3;->U:Landroid/content/Context;
+
+    const/high16 v3, 0x40c00000    # 6.0f
+
+    invoke-static {v2, v3}, Lcom/beizi/fusion/vo;->a(Landroid/content/Context;F)I
+
+    move-result v2
+
+    .line 20
+    invoke-virtual {v1, v4, v4, v2, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
+
+    .line 21
+    invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 22
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public g()V
+    .locals 1
+
+    .line 4
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->d0:Lcom/beizi/fusion/pi;
+
+    if-eqz v0, :cond_0
+
+    .line 5
+    invoke-interface {v0}, Lcom/beizi/fusion/pi;->destroy()V
+
+    .line 6
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-eqz v0, :cond_1
+
+    .line 7
+    invoke-virtual {v0}, Lcom/beizi/fusion/k3;->a()V
+
+    .line 8
+    :cond_1
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->g0:Lcom/beizi/fusion/ui;
+
+    if-eqz v0, :cond_2
+
+    .line 9
+    invoke-virtual {v0}, Lcom/beizi/fusion/ui;->h()V
+
+    .line 10
+    :cond_2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->T0:Lcom/beizi/fusion/widget/BZVideoView;
+
+    if-eqz v0, :cond_3
+
+    .line 11
+    invoke-virtual {v0}, Lcom/beizi/fusion/widget/BZVideoView;->onViewDestroy()V
+
+    .line 12
+    :cond_3
+    invoke-direct {p0}, Lcom/beizi/fusion/g4;->p1()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    .line 13
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public n()Ljava/lang/String;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    .line 3
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/k3;->d()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public p()Lorg/json/JSONObject;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    .line 3
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/k3;->l()Lorg/json/JSONObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public s()Ljava/lang/String;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_0
+    invoke-virtual {v0}, Lcom/beizi/fusion/k3;->q()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public x()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "BEIZI"
+
+    return-object v0
+.end method
+
+.method public z()V
+    .locals 1
+
+    .line 2
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->L()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/beizi/fusion/g4;->c0:Lcom/beizi/fusion/mp;
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    invoke-virtual {p0}, Lcom/beizi/fusion/e2;->G0()V
+
+    :cond_0
+    return-void
+.end method

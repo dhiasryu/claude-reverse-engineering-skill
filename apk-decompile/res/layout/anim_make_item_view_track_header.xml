@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/anim_make_header_view" android:layout_width="wrap_content" android:layout_height="@dimen/dp_33"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBox android:gravity="center" android:id="@id/cb_enable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_style_paint" android:layout_marginStart="@dimen/dp_4" android:buttonTint="?anim_track_title_color" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="bottom" android:orientation="horizontal" android:id="@id/ll_track_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="@id/cb_enable" app:layout_constraintStart_toEndOf="@id/cb_enable" app:layout_constraintTop_toTopOf="@id/cb_enable">
+        <TextView android:textSize="@dimen/sp_13" android:textColor="?anim_track_title_color" android:ellipsize="end" android:id="@id/tv_track_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/dp_60" android:text="aa" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="@dimen/dp_4" />
+        <TextView android:textSize="@dimen/sp_9" android:textColor="?anim_track_title_color" android:id="@id/tv_track_alpha" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="@dimen/dp_4" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.constraintlayout.widget.ConstraintLayout>

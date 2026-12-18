@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/item_fan" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/include_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_centerVertical="true" layout="@layout/include_head_layout" />
+    <androidx.appcompat.widget.AppCompatImageView android:textSize="16.0sp" android:gravity="center" android:id="@id/button_focus" android:layout_width="50.0dp" android:layout_height="24.0dp" android:layout_marginRight="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginRight="20.0dp" android:layout_toLeftOf="@id/button_focus" android:layout_toRightOf="@id/include_head" android:layout_centerVertical="true">
+        <TextView android:textSize="14.0sp" android:textColor="?words_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/textView_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/member_real_level" android:layout_width="@dimen/dp_21" android:layout_height="@dimen/dp_11" android:layout_marginLeft="3.0dp" android:adjustViewBounds="true" />
+    </LinearLayout>
+</RelativeLayout>

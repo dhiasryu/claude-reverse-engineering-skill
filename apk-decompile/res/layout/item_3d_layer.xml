@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/item_3d_plane" android:layout_width="match_parent" android:layout_height="@dimen/item_layer_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/headview" android:layout_width="match_parent" android:layout_height="@dimen/item_layer_height">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_visible_eye" android:layout_width="@dimen/dp_30" android:layout_height="match_parent" android:scaleType="centerInside" app:srcCompat="@drawable/bg_layer_eye" />
+        <View android:id="@id/iv_layer_line" android:background="?all_line_gray" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_5" />
+        <androidx.cardview.widget.CardView android:id="@id/cv_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" app:cardCornerRadius="@dimen/dp_4" app:cardElevation="@dimen/dp_0">
+            <net.huanci.hsjpro.views.LayerImageView android:id="@id/layer_imageView" android:layout_width="@dimen/dp_45" android:layout_height="@dimen/dp_45" android:scaleType="fitCenter" android:layout_centerVertical="true" app:show_block="true" />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/cv_mask_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" app:cardCornerRadius="@dimen/dp_4" app:cardElevation="@dimen/dp_0">
+            <net.huanci.hsjpro.views.LayerImageView android:id="@id/layer_mask_imageView" android:layout_width="@dimen/dp_45" android:layout_height="@dimen/dp_45" android:scaleType="fitCenter" android:layout_centerVertical="true" app:show_block="true" />
+        </androidx.cardview.widget.CardView>
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?normal_text_color" android:id="@id/tv_layer_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:text="背景" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <View android:id="@id/line" android:background="?paint_view_bg_color" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+    <com.ruffian.library.widget.RImageView android:id="@id/layer_foreg" android:layout_width="match_parent" android:layout_height="match_parent" app:corner_radius="@dimen/corner" />
+</RelativeLayout>

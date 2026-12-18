@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.HeadPendantView android:layout_width="@dimen/dp_110" android:layout_height="@dimen/dp_110"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/iv_head" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_80" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_pendant" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="right|bottom" android:id="@id/iv_vip" android:visibility="gone" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_marginRight="@dimen/dp_17" android:layout_marginBottom="@dimen/dp_17" app:srcCompat="@drawable/bg_vip" />
+</net.huanci.hsjpro.views.HeadPendantView>

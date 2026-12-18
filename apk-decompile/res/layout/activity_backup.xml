@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootView" android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:imageRight="@drawable/questions" app:showType="showImg" app:title="@string/main_backup" />
+    <LinearLayout android:orientation="vertical" android:id="@id/notlogin_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <TextView android:textSize="@dimen/sp_16" android:textColor="?clouddesk_text_color" android:id="@id/tv_third_cloud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/third_cloud" />
+        <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_16" android:textColor="?third_clouddesk_login_text_color" android:gravity="center" android:id="@id/tv_login" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_marginTop="@dimen/dp_20" android:text="@string/login_baidu_clouddesk" app:background_normal="?third_clouddesk_login_bg_color" app:corner_radius="@dimen/dp_5" />
+        <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?clouddesk_text_color" android:id="@id/tv_desc_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_50" android:text="@string/backup_desc_title" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?clouddesk_sub_text_color" android:id="@id/tv_desc_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_14" android:text="@string/backup_desc_detail" android:lineSpacingExtra="@dimen/dp_5" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/login_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?paint_setting_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/baidu_clouddesk" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?third_clouddesk_logout_text_color" android:id="@id/tv_logout" android:paddingLeft="@dimen/dp_4" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/clouddesk_logout" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:paddingTop="@dimen/dp_20" android:paddingBottom="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_50">
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_used_space" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0KB" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_all_space" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0KB" />
+            </LinearLayout>
+            <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="@dimen/dp_4" android:layout_marginLeft="@dimen/dp_50" android:layout_marginTop="@dimen/dp_8" android:layout_marginRight="@dimen/dp_50" android:max="100" android:progress="0" android:progressDrawable="@drawable/level_progressbar" android:layout_centerHorizontal="true" style="?android:progressBarStyleHorizontal" />
+            <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/btn_backup" android:background="?colorAccent" android:layout_width="@dimen/dp_120" android:layout_height="@dimen/dp_36" android:layout_marginTop="@dimen/dp_20" android:text="@string/backup_start" />
+        </com.ruffian.library.widget.RLinearLayout>
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?paint_setting_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_40" android:text="@string/backup_history" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_10">
+            <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+                <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recylerview" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+            <include android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/search_editlayout" layout="@layout/view_no_data_and_error" />
+        </RelativeLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/bg_net_error" android:background="?clouddesk_content_bg_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-40.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_net_error" />
+            <TextView android:textColor="?title_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:text="@string/net_error" />
+            <TextView android:textColor="?colorAccent" android:id="@id/tv_retry" android:paddingLeft="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:text="@string/click_retry" />
+        </LinearLayout>
+    </FrameLayout>
+</RelativeLayout>

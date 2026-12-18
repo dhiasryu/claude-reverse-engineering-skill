@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.GifSettingSeekbarView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_25">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?liuyebi_dialog_text_color" android:id="@id/setting_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Gaussian_blur" android:layout_centerVertical="true" />
+        <FrameLayout android:id="@id/bg_value" android:background="?brush_seekbar_value_bg_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_2" android:minWidth="@dimen/brush_seekbar_value_bg_width" android:minHeight="@dimen/brush_seekbar_value_bg_height" android:layout_alignParentRight="true">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center" android:id="@id/setting_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_5" android:layout_marginRight="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_5" android:minWidth="@dimen/dp_30" android:text="100%" android:includeFontPadding="false" />
+        </FrameLayout>
+    </RelativeLayout>
+    <include android:id="@id/setting_seekbar" android:layout_width="match_parent" android:layout_height="@dimen/dp_25" android:layout_marginLeft="-12.0dp" android:layout_marginRight="-12.0dp" android:layout_marginBottom="4.0dp" android:layout_centerVertical="true" layout="@layout/seekbar_custom_horizontal" />
+</net.huanci.hsjpro.paint.views.GifSettingSeekbarView>

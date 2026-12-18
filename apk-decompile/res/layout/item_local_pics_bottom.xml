@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="@dimen/dp_69" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/iv_pic_cardview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerVertical="true" app:cardBackgroundColor="?bg_color_new" app:cardCornerRadius="@dimen/dp_2" app:cardElevation="@dimen/dp_0" app:cardUseCompatPadding="false">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="1.5dp" android:layout_marginRight="1.5dp" android:scaleType="centerCrop" />
+    </androidx.cardview.widget.CardView>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_delete" android:paddingLeft="@dimen/dp_7" android:paddingTop="@dimen/dp_3" android:paddingRight="@dimen/dp_3" android:paddingBottom="@dimen/dp_7" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:src="@mipmap/ic_local_pics_delete" android:layout_alignParentRight="true" />
+</RelativeLayout>

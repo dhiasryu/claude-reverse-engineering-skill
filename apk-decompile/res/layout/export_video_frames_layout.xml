@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.REditText android:textSize="12.0sp" android:textColor="?item_text_color" android:textColorHint="?normal_text_color" android:id="@id/file_name_et" android:paddingLeft="5.0dp" android:paddingTop="3.0dp" android:paddingRight="5.0dp" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="33.0dp" android:hint="文件夹名字" android:maxEms="64" android:singleLine="true" app:background_normal="?dialog_eidttext_bg_color" app:corner_radius="2.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="格式：" />
+        <RadioGroup android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/export_format_rg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="12.0sp" android:textColor="?item_text_color" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/jpg_rb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="JPG" />
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="12.0sp" android:textColor="?item_text_color" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/png_rb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:checked="true" android:text="PNG" />
+        </RadioGroup>
+    </LinearLayout>
+</LinearLayout>

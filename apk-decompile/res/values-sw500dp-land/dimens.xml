@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="brush_fast_setting_seekbar_h">110.0dp</dimen>
+    <dimen name="paint_setting_bar_margin">20.0dp</dimen>
+</resources>

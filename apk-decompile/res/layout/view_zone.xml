@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/country_area" />
+    <TextView android:textSize="@dimen/sp_15" android:textColor="?colorAccent" android:id="@id/tv_zone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_normal" />
+    <androidx.appcompat.widget.AppCompatImageView android:padding="@dimen/dp_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?colorAccent" app:srcCompat="@drawable/icon_arrow_down" />
+</LinearLayout>

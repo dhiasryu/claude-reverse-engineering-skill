@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.watermark.WaterMarkPosSettingView android:id="@id/waterMark_pos_setting" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.huanci.hsjpro.views.MaskImageView android:id="@id/bottom_iv" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.huanci.hsjpro.views.MaskImageView android:id="@id/water_mark_iv" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="matrix" />
+</net.huanci.hsjpro.watermark.WaterMarkPosSettingView>

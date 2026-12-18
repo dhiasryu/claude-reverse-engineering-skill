@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?export_item_text_color" android:gravity="bottom" android:id="@id/tv_gif_import_option" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gif_import_option" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_content_option" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16">
+                <RelativeLayout android:id="@id/rl_track_export" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                    <TextView android:textSize="14.0sp" android:textColor="?export_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/track_scope" android:layout_centerVertical="true" />
+                    <Spinner android:textSize="13.0sp" android:textColor="?export_item_second_text_color" android:gravity="right" android:id="@id/track_export_spinner" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toLeftOf="@id/iv_arrow_1" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_arrow_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:layout_marginRight="@dimen/dp_16" android:scaleType="fitXY" android:tint="#bdbdbd" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_arrow_down" />
+                </RelativeLayout>
+                <View android:background="?export_line_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+                <RelativeLayout android:id="@id/rl_time_export" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                    <TextView android:textSize="14.0sp" android:textColor="?export_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/time_range" android:layout_centerVertical="true" />
+                    <Spinner android:textSize="13.0sp" android:textColor="?export_item_second_text_color" android:gravity="right" android:id="@id/time_export_spinner" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toLeftOf="@id/iv_arrow_2" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_arrow_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:layout_marginRight="@dimen/dp_16" android:scaleType="fitXY" android:tint="#bdbdbd" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_arrow_down" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_gif_option" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?export_item_text_color" android:id="@id/tv_gif_quality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/gif_quality" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/gif_quality_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?export_item_third_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="-10.0dp" android:text="@string/gif_high_quality_tips" android:includeFontPadding="false" />
+                <View android:background="?export_line_color" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/dp_16" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?export_item_text_color" android:id="@id/tv_dithering" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/dithering" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/dithering_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?export_item_third_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="-10.0dp" android:text="@string/gif_dithering_tips" android:includeFontPadding="false" />
+                <View android:background="?export_line_color" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/dp_16" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?export_item_text_color" android:id="@id/tv_gif_gct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/gif_gct" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/gif_gct_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?export_item_third_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="-10.0dp" android:text="@string/gif_gct_tips" android:includeFontPadding="false" />
+                <View android:background="?export_line_color" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/dp_16" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?export_item_text_color" android:id="@id/tv_play_once" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/play_once" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/play_once_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?export_item_third_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="-10.0dp" android:layout_marginBottom="@dimen/dp_16" android:text="@string/gif_loop_time_tips" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?paint_setting_view_bg_not_transparent_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="@dimen/app_bar_height" app:title="@string/file_compatibility_settings" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/contentView" android:background="?item_color_new" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+            <RelativeLayout android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_45">
+                <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/open_gif_new_anim" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switch_open_gif" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </com.ruffian.library.widget.RLinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

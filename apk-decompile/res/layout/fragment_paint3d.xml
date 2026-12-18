@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" app:corner_radius="@dimen/corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/bg_head" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_add_layer" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="@dimen/dp_40" android:layout_height="match_parent" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_add_font" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_delete" android:padding="@dimen/dp_5" android:layout_width="@dimen/dp_33" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_4" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_delete_for_base_color" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_reset_all" android:padding="@dimen/dp_5" android:layout_width="@dimen/dp_33" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_4" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_reset_all_planes" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_rename" android:padding="@dimen/dp_5" android:layout_width="@dimen/dp_33" android:layout_height="match_parent" android:tint="?paint_setting_item_iv_tint_color" android:layout_toLeftOf="@id/iv_reset_all" app:srcCompat="@mipmap/ic_layer_rename" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_resee" android:padding="@dimen/dp_5" android:layout_width="@dimen/dp_33" android:layout_height="match_parent" android:tint="?paint_setting_item_iv_tint_color" android:layout_toLeftOf="@id/iv_rename" app:srcCompat="@mipmap/ic_3d_resee" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_item_layer" android:layout_below="@id/bg_head" />
+    <include android:id="@id/bottom_item_layer" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/item_layer_height" android:layout_alignParentBottom="true" layout="@layout/item_layer" />
+</com.ruffian.library.widget.RRelativeLayout>

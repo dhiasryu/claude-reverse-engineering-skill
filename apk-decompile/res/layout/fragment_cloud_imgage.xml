@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/contentView" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_12" android:layout_marginTop="@dimen/dp_3" android:layout_marginRight="@dimen/dp_12" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+        <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_no_data_and_error" />
+    </RelativeLayout>
+    <include android:id="@id/fragment_not_login" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/fragment_not_login" />
+</RelativeLayout>

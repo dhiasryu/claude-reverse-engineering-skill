@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.D3KeyFrameSettingView android:layout_width="match_parent" android:layout_height="wrap_content" app:hl_dt="2.0dp" app:hl_rightShow="false" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout android:orientation="vertical" android:id="@id/bubbleView" android:paddingLeft="@dimen/dp_14" android:paddingRight="@dimen/dp_14" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/corner" app:bb_fillColor="?paint_setting_view_bg_color">
+        <include android:id="@id/seekbarView_keyframe_time" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_4" layout="@layout/view_brush_setting" />
+        <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_text_color" android:gravity="center" android:id="@id/tv_delete" android:layout_width="match_parent" android:layout_height="@dimen/dp_30" android:layout_marginBottom="@dimen/dp_12" android:text="@string/keyframe_delete" app:background_normal="?brush_seekbar_value_bg_color" app:corner_radius="@dimen/dp_4" />
+    </net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout>
+</net.huanci.hsjpro.views.D3KeyFrameSettingView>

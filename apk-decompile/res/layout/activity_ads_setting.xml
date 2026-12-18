@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?paint_setting_view_bg_not_transparent_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="@dimen/app_bar_height" app:title="@string/ad_setting" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/contentView" android:background="?item_color_new" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+            <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:text="@string/hsjpro_ad" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?normal_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_18" android:text="@string/hsjpro_ad_content" android:lineSpacingExtra="@dimen/dp_4" />
+            <RelativeLayout android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_40">
+                <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_ad" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switch_personal_ad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?normal_text_color" android:id="@id/tv_personal_ad_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_18" android:layout_marginBottom="@dimen/dp_20" android:lineSpacingExtra="@dimen/dp_4" />
+        </com.ruffian.library.widget.RLinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

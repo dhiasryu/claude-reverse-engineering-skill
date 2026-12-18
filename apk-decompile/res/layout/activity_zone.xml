@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?item_clor" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/pad_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height">
+        <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?paint_setting_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/country_area" android:layout_centerInParent="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="right" android:id="@id/iv_close" android:padding="@dimen/dp_8" android:visibility="visible" android:layout_width="@dimen/dp_36" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_8" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_close" app:tint="?paint_setting_item_iv_tint_color" />
+    </RelativeLayout>
+    <LinearLayout android:id="@id/topview" android:background="?top_bar_color" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="@dimen/top_bar_height" android:layout_marginLeft="@dimen/dp_6" android:layout_marginRight="@dimen/dp_6" android:scaleType="centerInside" android:tint="?topbar_icon_color" app:srcCompat="@mipmap/ic_left_arrow" />
+        <net.huanci.hsjpro.views.ClearEditText android:textSize="@dimen/sp_14" android:textColor="?item_text_color" android:textColorHint="?normal_text_color" android:gravity="center_vertical" android:id="@id/et_search" android:background="@drawable/search_edittext_bg" android:padding="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:hint="@string/search_zone" android:singleLine="true" android:maxLength="20" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionSearch" style="@style/NormalStyle" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/beginSearch" android:padding="@dimen/dp_15" android:layout_width="@dimen/top_bar_height" android:layout_height="@dimen/top_bar_height" android:tint="?topbar_icon_color" app:srcCompat="@mipmap/search" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/margin_double_normal" android:layout_marginRight="@dimen/margin_double_normal" />
+</LinearLayout>

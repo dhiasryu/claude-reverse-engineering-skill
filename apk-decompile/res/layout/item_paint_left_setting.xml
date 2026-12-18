@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.LeftSettingItemView android:gravity="center" android:id="@id/item_paint_left_setting" android:layout_width="match_parent" android:layout_height="@dimen/left_setting_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/star_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:tint="?colorAccent" app:srcCompat="@mipmap/ic_brush_pen_star" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/corner_mark_iv" android:layout_width="@dimen/paint_corner_mark" android:layout_height="@dimen/paint_corner_mark" android:layout_marginLeft="-2.0dp" android:layout_marginTop="-2.0dp" android:tint="?colorAccent" android:layout_toRightOf="@id/icon_iv" android:layout_below="@id/icon_iv" app:srcCompat="@mipmap/ic_corner_mark" />
+    <RelativeLayout android:id="@id/color_view" android:visibility="gone" android:layout_width="@dimen/paint_color_icon_width" android:layout_height="@dimen/paint_color_icon_width" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/stroke_view" android:visibility="gone" android:layout_width="@dimen/paint_color_icon_width" android:layout_height="@dimen/paint_color_icon_width" android:layout_centerInParent="true" />
+</net.huanci.hsjpro.views.LeftSettingItemView>

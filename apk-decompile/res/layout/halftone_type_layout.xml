@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RRelativeLayout android:gravity="center_vertical" android:id="@id/colorful_overlying" android:layout_width="60.0dp" android:layout_height="@dimen/dp_26" android:layout_marginLeft="@dimen/dp_8" android:layout_marginTop="@dimen/dp_10" app:corner_radius="@dimen/dp_4">
+        <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_12" android:textColor="?quxian_btn_text_color" android:gravity="center" android:id="@id/colorful_overlying_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/halftone_colorful_overlying" app:corner_radius="@dimen/dp_4" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <com.ruffian.library.widget.RRelativeLayout android:gravity="center_vertical" android:id="@id/colorful" android:layout_width="60.0dp" android:layout_height="@dimen/dp_26" android:layout_marginLeft="@dimen/dp_8" android:layout_marginTop="@dimen/dp_10" app:corner_radius="@dimen/dp_4">
+        <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_12" android:textColor="?quxian_btn_text_color" android:gravity="center" android:id="@id/colorful_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/halftone_colorful" app:corner_radius="@dimen/dp_4" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <com.ruffian.library.widget.RRelativeLayout android:gravity="center_vertical" android:id="@id/black_white" android:layout_width="60.0dp" android:layout_height="@dimen/dp_26" android:layout_marginLeft="@dimen/dp_8" android:layout_marginTop="@dimen/dp_10" app:corner_radius="@dimen/dp_4">
+        <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_12" android:textColor="?quxian_btn_text_color" android:gravity="center" android:id="@id/black_white_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/halftone_black_white" app:corner_radius="@dimen/dp_4" />
+    </com.ruffian.library.widget.RRelativeLayout>
+</LinearLayout>

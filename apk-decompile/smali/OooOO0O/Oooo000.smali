@@ -1,0 +1,54 @@
+.class public final synthetic LOooOO0O/Oooo000;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements LOooOO0O/o000oOoO;
+
+
+# static fields
+.field public static final synthetic OooO00o:LOooOO0O/Oooo000;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LOooOO0O/Oooo000;
+
+    invoke-direct {v0}, LOooOO0O/Oooo000;-><init>()V
+
+    sput-object v0, LOooOO0O/Oooo000;->OooO00o:LOooOO0O/Oooo000;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final OooO00o(D)D
+    .locals 0
+
+    invoke-static {p1, p2}, LOooOO0O/Oooo0;->OooO0Oo(D)D
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public synthetic OooO0O0(LOooOO0O/o000oOoO;)LOooOO0O/o000oOoO;
+    .locals 0
+
+    invoke-static {p0, p1}, LOooOO0O/Oooo0;->OooO00o(LOooOO0O/o000oOoO;LOooOO0O/o000oOoO;)LOooOO0O/o000oOoO;
+
+    move-result-object p1
+
+    return-object p1
+.end method

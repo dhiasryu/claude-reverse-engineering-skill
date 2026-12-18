@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?main_content_bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:background="?main_content_bg_color" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:imageRight="@drawable/questions" app:title="@string/my_vip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <RelativeLayout android:orientation="horizontal" android:id="@id/header_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_86" android:layout_marginLeft="@dimen/dp_30" android:layout_marginRight="@dimen/dp_30">
+            <com.ruffian.library.widget.RImageView android:id="@id/iv_bg_head_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/bg_vip_head_view" android:scaleType="fitXY" android:layout_alignParentRight="true" app:corner_radius_bottom_right="@dimen/dp_6" app:corner_radius_top_right="@dimen/dp_6" app:srcCompat="@mipmap/bg_vip_head_view" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <FrameLayout android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_marginLeft="@dimen/dp_20" android:layout_marginTop="@dimen/dp_16">
+                    <View android:background="@drawable/bg_white_circle" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <net.huanci.hsjpro.views.MaskImageView android:id="@id/member_head" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_margin="1.0dp" app:srcCompat="@drawable/small_default_head" />
+                </FrameLayout>
+                <RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="@dimen/dp_50" android:layout_marginLeft="@dimen/dp_15" android:layout_marginTop="@dimen/dp_16">
+                    <TextView android:textSize="@dimen/sp_15" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/member_nick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:text="@string/not_login" android:maxLines="2" android:drawablePadding="3.0dp" />
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="#9999b8" android:id="@id/member_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal_half" android:layout_marginBottom="@dimen/dp_4" android:text="未开通会员" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:background="?main_content_bg_color" android:layout_width="match_parent" android:layout_height="@dimen/dp_42" android:layout_marginLeft="@dimen/dp_60" android:layout_marginRight="@dimen/dp_60" />
+            <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

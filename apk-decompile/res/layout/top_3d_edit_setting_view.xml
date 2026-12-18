@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.Top3DEditSettingView android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/paint_top_setting_view_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:id="@id/bg_rotate" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" app:background_normal="?paint_left_setting_bg_color" app:corner_radius_bottom_left="@dimen/dp_6" app:corner_radius_bottom_right="@dimen/dp_6">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_11" android:textColor="?paint_setting_item_text_color" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_rotate_stretch" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" android:text="@string/rotate_and_stretch" android:drawablePadding="@dimen/dp_2" android:drawableTint="?paint_setting_item_iv_tint_color" app:drawableLeftCompat="@mipmap/ic_create_canvas" />
+    </com.ruffian.library.widget.RLinearLayout>
+    <com.ruffian.library.widget.RLinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/bgView" android:layout_width="match_parent" android:layout_height="match_parent" app:background_normal="?paint_left_setting_bg_color" app:corner_radius_bottom_left="@dimen/dp_6">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/view_move" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_move" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_text_color" app:srcCompat="@mipmap/ic_move" />
+            <TextView android:textSize="@dimen/sp_11" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_move" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_2" android:text="@string/move" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/view_rorate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_rorate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_text_color" app:srcCompat="@mipmap/ic_3d_rorate" />
+            <TextView android:textSize="@dimen/sp_11" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_rorate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_2" android:text="@string/rorate" />
+        </LinearLayout>
+        <include android:id="@id/line_view" android:layout_width="1.0px" android:layout_height="@dimen/dp_18" android:layout_marginLeft="@dimen/dp_14" android:layout_marginRight="@dimen/dp_14" layout="@layout/layout_line" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/bg_reset" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_reset" android:layout_width="wrap_content" android:layout_height="match_parent" android:tint="?paint_setting_item_text_color" app:srcCompat="@mipmap/ic_3d_redo" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center" android:id="@id/bg_undo" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_undo" android:layout_width="wrap_content" android:layout_height="match_parent" android:tint="?paint_setting_item_text_color" app:srcCompat="@drawable/bg_undo" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center" android:id="@id/bg_redo" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_redo" android:layout_width="wrap_content" android:layout_height="match_parent" android:tint="?paint_setting_item_text_color" app:srcCompat="@drawable/bg_redo" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center" android:id="@id/bg_close" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="match_parent" android:tint="?paint_setting_item_text_color" app:srcCompat="@mipmap/ic_close_circle" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center" android:id="@id/bg_sure" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_14" android:layout_marginRight="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_sure" android:layout_width="wrap_content" android:layout_height="match_parent" android:tint="?paint_setting_item_text_color" app:srcCompat="@mipmap/ic_filter_sure" />
+        </FrameLayout>
+    </com.ruffian.library.widget.RLinearLayout>
+</net.huanci.hsjpro.views.Top3DEditSettingView>

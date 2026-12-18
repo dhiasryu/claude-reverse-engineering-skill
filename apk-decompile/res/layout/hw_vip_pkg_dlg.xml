@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/hw_vip_pkg" />
+    <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/vip_pkg_hint" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/vip_get_huawei_dialog_msg" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:theme="?checkbox_style" android:textSize="12.0sp" android:textColor="?item_text_color" android:id="@id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/no_more_hint" />
+</LinearLayout>

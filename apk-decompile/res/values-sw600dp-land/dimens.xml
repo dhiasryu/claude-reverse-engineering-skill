@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="brush_fast_setting_seekbar_h">120.0dp</dimen>
+</resources>

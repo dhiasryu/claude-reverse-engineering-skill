@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RLinearLayout android:id="@id/banner_parent" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?item_clor" app:corner_radius="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:srcCompat="@dimen/dp_12" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hsj_classroom" android:layout_toRightOf="@id/iv" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</com.ruffian.library.widget.RLinearLayout>

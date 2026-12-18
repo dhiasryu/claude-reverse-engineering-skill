@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/set_default" android:orderInCategory="100" android:title="@string/set_default_brush_data" app:showAsAction="never" />
+    <item android:id="@id/reset_brush" android:orderInCategory="100" android:title="@string/reset_brush_data" app:showAsAction="never" />
+    <item android:id="@id/change_name" android:orderInCategory="100" android:title="@string/change_name" app:showAsAction="never" />
+    <item android:id="@id/share_brush" android:visible="false" android:orderInCategory="100" android:title="@string/share_brush" app:showAsAction="never" />
+</menu>

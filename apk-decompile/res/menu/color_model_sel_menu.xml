@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/dci_p3_d65" android:visible="false" android:orderInCategory="100" android:title="DCI-P3-D65" app:showAsAction="never" />
+    <item android:id="@id/dci_p3_dci" android:visible="false" android:orderInCategory="100" android:title="DCI-P3-DCI" app:showAsAction="never" />
+    <item android:id="@id/display_p3" android:orderInCategory="100" android:title="Display P3" app:showAsAction="never" />
+    <item android:id="@id/srgb" android:orderInCategory="100" android:title="@string/srgb_icc" app:showAsAction="never" />
+    <item android:id="@id/iso22028_2_romm_rgb" android:visible="false" android:orderInCategory="100" android:title="ISO22028-2_ROMM-RGB" app:showAsAction="never" />
+    <item android:id="@id/cmyk_fogra39" android:visible="false" android:orderInCategory="100" android:title="Coated FOGRA 39" app:showAsAction="never" />
+    <item android:id="@id/cmyk_gracol_2006" android:visible="false" android:orderInCategory="100" android:title="GRACoL2006_Coated1v2" app:showAsAction="never" />
+    <item android:id="@id/cmyk_japan_2011" android:orderInCategory="100" android:title="JapanColor2011Coated" app:showAsAction="never" />
+    <item android:id="@id/cmyk_swop20063v2" android:visible="false" android:orderInCategory="100" android:title="SWOP2006_Coated3v2" app:showAsAction="never" />
+    <item android:id="@id/cmyk_swop20065v2" android:visible="false" android:orderInCategory="100" android:title="SWOP2006_Coated5v2" app:showAsAction="never" />
+</menu>

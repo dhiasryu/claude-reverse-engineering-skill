@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="31" android:compileSdkVersionCodename="12" package="net.huanci.hsjpro" platformBuildVersionCode="31" platformBuildVersionName="12">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.samsung.android.sdk.penremote.BIND_SPEN_REMOTE"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="com.oplus.ipemanager.permission.receiver.DOUBLE_CLICK"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="com.hihonor.globalwrite.permission.COLOR_PICKER"/>
+    <uses-permission android:name="com.hihonor.handoff.permisssion.HANDOFF_SERVICE"/>
+    <uses-feature android:glEsVersion="0x30000" android:required="true"/>
+    <queries>
+        <package android:name="com.tencent.mm"/>
+        <package android:name="com.tencent.mm.external"/>
+        <package android:name="com.tencent.mobileqq"/>
+        <intent>
+            <action android:name="*"/>
+            <data android:scheme="tbopen"/>
+        </intent>
+        <package android:name="com.eg.android.AlipayGphone"/>
+        <package android:name="com.eg.android.AlipayGphoneRC"/>
+        <package android:name="hk.alipay.wallet"/>
+        <package android:name="hk.alipay.walletRC"/>
+        <package android:name="com.xiaomi.touchservice"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+        <package android:name="com.google.android.gms"/>
+        <package android:name="com.android.vending"/>
+        <package android:name="com.android.creator"/>
+        <package android:name="com.mdid.msa"/>
+        <package android:name="com.samsung.android.deviceidservice"/>
+        <package android:name="com.coolpad.deviceidsupport"/>
+        <package android:name="com.heytap.openid"/>
+        <package android:name="com.huawei.hwid"/>
+        <package android:name="com.huawei.hwid.tv"/>
+        <package android:name="com.huawei.hms"/>
+        <package android:name="com.asus.msa.SupplementaryDID"/>
+        <package android:name="com.zui.deviceidservice"/>
+        <package android:name="com.qiku.id"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <package android:name="com.coloros.ocs.opencapabilityservice"/>
+        <package android:name="com.oplus.ocs"/>
+    </queries>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
+    <uses-permission android:name="com.asus.msa.SupplementaryDID.ACCESS"/>
+    <uses-permission android:name="freemme.permission.msa"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="com.hihonor.handover.permission.BIND_HANDOVER_SERVICE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/xm_app_name" android:largeHeap="true" android:name="net.huanci.hsjpro.DrawApplication" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:supportsRtl="false" android:theme="@style/AppTheme" android:usesCleartextTraffic="true">
+        <meta-data android:name="com.oplus.ocs.ipepencil.AUTH_CODE" android:value="ATBFAiEA2FKyTQgEPDCvkD3iAtqkxi9B+cRRZxf0MBIyW7y9bCQCIBr6z6/TC8HcOdGx0BdlD0LgwzsY0H1qCmU+Gni98yiqcLhVZ4AAAAA="/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="true" android:name="net.huanci.hsjpro.activities.ShareReceiverIntentActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/png"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/jpeg"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/gif"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/webp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/x-photoshop"/>
+                <data android:mimeType="image/vnd.adobe.photoshop"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:pathPattern=".*\\.hsj"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:pathPattern=".*\\.bru"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:pathPattern=".*\\.lbru"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:pathPattern=".*\\.abr"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="image/png"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="image/jpeg"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="image/gif"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/webp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/hsj"/>
+                <data android:pathPattern=".*\\.hsj"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/bru"/>
+                <data android:pathPattern=".*\\.bru"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/bru"/>
+                <data android:pathPattern=".*\\.lbru"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/abr"/>
+                <data android:pathPattern=".*\\.abr"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="image/x-photoshop"/>
+                <data android:mimeType="image/vnd.adobe.photoshop"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="image/png"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="image/jpeg"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="image/gif"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/webp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/hsj"/>
+                <data android:pathPattern=".*\\.hsj"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/bru"/>
+                <data android:pathPattern=".*\\.bru"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/bru"/>
+                <data android:pathPattern=".*\\.lbru"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/abr"/>
+                <data android:pathPattern=".*\\.abr"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="image/x-photoshop"/>
+                <data android:mimeType="image/vnd.adobe.photoshop"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="net.huanci.hsjpro.OPEN_LAST_EDIT_DRAFT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ShareReceiverActivity"/>
+        <meta-data android:name="net.huanci.hsjpro.views.GlideConfiguration" android:value="GlideModule"/>
+        <meta-data android:name="TD_APP_ID" android:value="1D3879C2FB394818B31643FFD4C943A9"/>
+        <meta-data android:name="TD_CHANNEL_ID" android:value="应用宝"/>
+        <meta-data android:name="com.hihonor.hcs.client.appid" android:value="104412215"/>
+        <meta-data android:name="com.hihonor.handover.allowstart.appids" android:value="104412215"/>
+        <meta-data android:name="custom-AppKey" android:value="33bb35b8ae68c"/>
+        <meta-data android:name="custom-AppSecret" android:value="989687f7d1eb2218a4951aaa3aa63716"/>
+        <meta-data android:name="Mob-Https" android:value="yes"/>
+        <provider android:authorities="net.huanci.hsjpro.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="net.huanci.hsjpro.gdt.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/gdt_file_path"/>
+        </provider>
+        <provider android:authorities="net.huanci.hsjpro.MeishuFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.meishu.sdk.core.service.MeishuFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/meishu_file_path"/>
+        </provider>
+        <receiver android:exported="false" android:name="net.huanci.paintlib.huaweipencilengine.PencilDbClickBroadCastReceiver">
+            <intent-filter>
+                <action android:name="com.huawei.stylus.action.BUTTON_DOUBLE_PRESSED"/>
+                <action android:name="com.hihonor.stylus.action.STYLUS_DOUBLE_CLICK"/>
+                <action android:name="lenovo.partner.intent.action.BT_PEN_KEY_EVENT"/>
+                <action android:name="net.huanci.hsjpro.action.SAMSUNG_SPEN_CLICK"/>
+                <action android:name="net.huanci.hsjpro.action.SAMSUNG_SPEN_LONG_CLICK"/>
+                <action android:name="net.huanci.hsjpro.action.XIAOMI_PEN_MAIN_CLICK"/>
+                <action android:name="net.huanci.hsjpro.action.XIAOMI_PEN_ASSIST_CLICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="cn.sharesdk.tencent.qq.ReceiveActivity" android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="tencent101958455"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="true" android:launchMode="singleTask" android:name="net.huanci.hsjpro.wxapi.WXEntryActivity" android:screenOrientation="behind" android:taskAffinity="net.huanci.hsjpro" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="true" android:launchMode="singleTop" android:name="net.huanci.hsjpro.wxapi.WXPayEntryActivity" android:screenOrientation="behind">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="true" android:launchMode="singleTask" android:name="net.huanci.hsjpro.activities.FlashActivity" android:screenOrientation="behind">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:host="huanci.app" android:pathPrefix="/open" android:scheme="huashijiepro"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:host="huanci.app" android:pathPrefix="/hwvip" android:scheme="huashijiepro"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:launchMode="singleTop" android:name="net.huanci.hsjpro.activities.ReplayActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:label="@string/title_activity_paint" android:launchMode="singleTop" android:name="net.huanci.hsjpro.activities.PaintActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.MainActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.AppSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.FilterActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ToolKeySettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.TestActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="com.yalantis.ucrop.UCropActivity" android:screenOrientation="behind" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="com.chs.filepicker.filepicker.FilePickerActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.BrushSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CreateCanvasActivity" android:screenOrientation="behind" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.RecentDelDraftActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CavansSizeChangeActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.LocalImageActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.views.commonImagepre.ImagePreviewActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.WebViewActivity" android:screenOrientation="behind" android:theme="@style/Webview_AppTheme.FullScreen.Translucent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.FastKeyActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.QuseSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.AboutActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.FactoryActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:launchMode="singleTask" android:name="net.huanci.hsjpro.activities.LoginActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ZoneActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.PublishActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ChooseAlbumActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.DrawIdeaActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.EditTagsActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.IdeaSearchActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.PreviewVideoActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.PublishSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.RecommendSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.TopicListActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.TopicListNewActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.SearchActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.watermark.WaterMarkSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.watermark.WaterMarkPosSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.DraftActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsj.addresspicker.ChooserActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ProfileActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.MemberPayActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.VipCenterActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:name="net.huanci.hsjpro.activities.FaceVerifyResultActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:name="net.huanci.hsjpro.activities.FaceVerifyActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.DeviceManagerActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ManualVerificationActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.BindPhoneActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.PaypwdResetActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.Register3Activity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.RegisterActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.Register2Activity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.VerifyTipActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.SecurityActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.EmptyActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ReportActivity" android:screenOrientation="behind" android:theme="@style/Webview_AppTheme.FullScreen.Translucent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.ChooseBrushActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CloudSelectFolderActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.MyCloudDeskActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CourseSquareActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.HotDetailActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CourseDetailActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CourseCateDetailActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CourseAllCollectedActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.UiSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.GestureSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.UiBrushSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.GoToWorkDetailFromIdActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.GeneralSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.DraftStorageSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.AdsSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.FileCompatibilitySettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.SelectDraftActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.SMSVerifyActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.UnRegisterActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:launchMode="singleTask" android:name="net.huanci.hsjpro.activities.PreLoginActivity" android:screenOrientation="behind"/>
+        <activity android:exported="true" android:launchMode="singleInstance" android:name="net.huanci.hsjpro.activities.HonorRecMsgActivity" android:permission="com.hihonor.handover.permission.HANDOVER_START_ACTIVITY" android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="com.hihonor.handover.ACTION_LAUNCH_APP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.hihonor.handover.ACTION_APP_DATA_HANDOVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.BackupActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.FontSizeSettingActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.CheckNetActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:name="net.huanci.hsjpro.activities.SystemMessageActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontWeightAdjustment|fontScale" android:exported="false" android:launchMode="singleTop" android:name="net.huanci.hsjpro.activities.LaboratoryActivity" android:screenOrientation="behind"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5PayActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5AuthActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleInstance" android:name="com.alipay.sdk.app.PayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.alipay.sdk.app.AlipayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5OpenAuthActivity" android:screenOrientation="behind" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.APayEntranceActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <uses-library android:name="com.hihonor.penkit.impl" android:required="false" android:version="1"/>
+        <uses-library android:name="libtflite_interface_wrap.touch.so" android:required="false"/>
+        <uses-library android:name="libestimate_interface.touch.so" android:required="false"/>
+        <uses-library android:name="libbrushstroke_interface.touch.so" android:required="false"/>
+        <uses-library android:name="librecognize_interface.touch.so" android:required="false"/>
+        <activity android:exported="false" android:label="" android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity" android:theme="@style/EasyPermissions.Transparent"/>
+        <meta-data android:name="com.bumptech.glide.integration.webp.WebpGlideModule" android:value="GlideModule"/>
+        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <provider android:authorities="update.plugin.net.huanci.hsjpro.UpdateInstallProvider" android:exported="false" android:grantUriPermissions="true" android:name="org.lzh.framework.updatepluginlib.util.UpdateInstallProvider"/>
+        <activity android:exported="false" android:name="com.beizi.ad.v2.activity.BeiZiNewInterstitialActivity" android:theme="@style/BeiZiTheme.Transparent"/>
+        <activity android:exported="false" android:name="com.beizi.ad.v2.activity.BeiZiNewRewardVideoActivity"/>
+        <activity android:exported="false" android:name="com.beizi.ad.internal.activity.DownloadAppInfoActivity"/>
+        <activity android:exported="false" android:name="com.beizi.ad.internal.activity.BeiZiDownloadDialogActivity" android:theme="@style/BeiZiTheme.Transparent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.beizi.ad.v2.activity.BeiZiLandingPageActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.beizi.ad.v2.activity.BeiZiNewLandingPageActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.beizi.ad.v2.activity.BeiZiLandingActivity"/>
+        <service android:exported="false" android:name="com.beizi.ad.DownloadService"/>
+        <activity android:name="com.beizi.fusion.asnp.adn.ad.widget.activity.ASNPDownloadPromptActivity" android:theme="@style/adscope_dialog_activity"/>
+        <activity android:name="com.beizi.fusion.asnp.adn.ad.widget.activity.ASNPDlInfoDetailActivity"/>
+        <activity android:name="com.beizi.fusion.asnp.adn.ad.widget.activity.ASNPAdActivity" android:theme="@style/adscope_theme_transparent"/>
+        <activity android:name="com.beizi.fusion.asnp.adn.ad.widget.activity.ASNPLandingPageActivity"/>
+        <activity android:name="com.beizi.fusion.asnp.adn.ad.widget.activity.ASNPRewardVideoActivity"/>
+        <service android:name="com.beizi.fusion.asnp.adn.ad.download.service.DownloadService"/>
+        <provider android:authorities="net.huanci.hsjpro.bz.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.beizi.fusion.provider.BZFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/beizi_file_path"/>
+        </provider>
+        <service android:exported="false" android:multiprocess="true" android:name="com.qq.e.comm.DownloadService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:multiprocess="true" android:name="com.qq.e.ads.ADActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:multiprocess="true" android:name="com.qq.e.ads.PortraitADActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:multiprocess="true" android:name="com.qq.e.ads.LandscapeADActivity" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:multiprocess="true" android:name="com.qq.e.ads.RewardvideoPortraitADActivity" android:theme="@android:style/Theme.Light.NoTitleBar">
+            <meta-data android:name="android.notch_support" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:multiprocess="true" android:name="com.qq.e.ads.RewardvideoLandscapeADActivity" android:screenOrientation="landscape" android:theme="@android:style/Theme.Light.NoTitleBar">
+            <meta-data android:name="android.notch_support" android:value="true"/>
+        </activity>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.qq.e.ads.DialogActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.baidu.oauth.sdk.view.WebViewActivity" android:screenOrientation="portrait" android:theme="@style/OauthSdkTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:hardwareAccelerated="true" android:name="com.octopus.ad.AdActivity" android:theme="@style/OctopusDialogStyle"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:hardwareAccelerated="true" android:name="com.octopus.ad.internal.activity.BrowserAdActivity" android:theme="@style/OctopusTheme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="com.octopus.ad.internal.activity.DownloadDialogActivity" android:theme="@style/OctopusDialogStyle"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="com.octopus.ad.internal.activity.StopoverDialogActivity" android:theme="@style/OctopusDialogStyle"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="com.octopus.ad.internal.activity.EndingPageActivity" android:theme="@style/OctopusDialogStyle"/>
+        <activity android:launchMode="singleTop" android:name="com.octopus.ad.TransparentActivity" android:taskAffinity="" android:theme="@style/OctopusThemeTranslucentNoTitleBar"/>
+        <service android:exported="false" android:name="com.octopus.ad.DownloadService"/>
+        <provider android:authorities="net.huanci.hsjpro.octopus.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.octopus.ad.OctopusProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/octopus_file_path"/>
+        </provider>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.meishu.sdk.activity.SdkInterstitialActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:exported="false" android:name="com.meishu.sdk.activity.MeishuDownloadDetailActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.meishu.sdk.activity.MeishuOpenDeepLinkActivity" android:theme="@style/InstitialTranspant"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.meishu.sdk.activity.MeishuRewardVideoPlayerActivity" android:screenOrientation="behind" android:theme="@style/MeishuFullScreen"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.meishu.sdk.activity.MeishuRewardH5Activity" android:screenOrientation="behind" android:theme="@style/MeishuFullScreen"/>
+        <activity android:exported="false" android:name="com.meishu.sdk.activity.MeishuWebviewActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.meishu.sdk.meishu_ad.view.DownLoadDialogActivity" android:theme="@style/MyTranslucentTheme"/>
+        <activity android:exported="false" android:name="com.meishu.sdk.activity.MeishuAlertDialogActivity" android:theme="@style/MeishuDownloadDialog"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.meishu.sdk.activity.MeishuDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <provider android:authorities="net.huanci.hsjpro.MsLifeCycleContent" android:exported="false" android:name="com.meishu.sdk.core.service.MsLifeCycleContent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:launchMode="singleTop" android:name="cn.fly.verify.login.impl.cmcc.CmccOAuthProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity-alias android:name="com.cmic.gen.sdk.view.GenLoginAuthActivity" android:targetActivity="cn.fly.verify.login.impl.cmcc.CmccOAuthProxyActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:launchMode="singleTop" android:name="cn.com.chinatelecom.account.sdk.ui.AuthActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:name="cn.fly.tools.FlyUIShell" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:hardwareAccelerated="true" android:name="com.wangmai.appsdkdex.WMPortraitActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="com.wangmai.appsdkdex.WMLandscapeActivity" android:screenOrientation="landscape"/>
+        <provider android:authorities="net.huanci.hsjpro.wmLifecycleProvider" android:exported="false" android:name="com.wangmai.appsdkdex.provider.WMLifecycleProvider"/>
+        <provider android:authorities="net.huanci.hsjpro.wmfileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.wangmai.appsdkdex.WMFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/wm_file_path"/>
+        </provider>
+        <provider android:authorities="net.huanci.hsjpro.cn.fly.FlyProvider" android:exported="false" android:multiprocess="true" android:name="cn.fly.FlyProvider"/>
+        <meta-data android:name="com.huawei.penengine.apilevel" android:value="2"/>
+        <uses-library android:name="com.huawei.penkit.impl" android:required="false" android:version="1"/>
+        <meta-data android:name="Mob-AppKey" android:value="33bb35b8ae68c"/>
+        <meta-data android:name="Mob-AppSecret" android:value="989687f7d1eb2218a4951aaa3aa63716"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.mob.tools.MobUIShell" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="cn.sharesdk.framework.loopshare.RestoreTempActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="cn.sharesdk.loopshare.LoopShareActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cn.sharesdk.loop" android:scheme="ssdk33bb35b8ae68c"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.tencent.tauth.AuthActivity" android:noHistory="true"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.tencent.connect.common.AssistActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="cn.sharesdk.wechat.utils.WechatHandlerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="net.huanci.hsjpro.com.mob.MobProvider" android:exported="false" android:multiprocess="true" android:name="com.mob.MobProvider"/>
+        <provider android:authorities="net.huanci.hsjpro.cn.sharesdk.ShareSDKFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="cn.sharesdk.framework.utils.ShareSDKFileProvider"/>
+    </application>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <queries>
+        <package android:name="com.tencent.mm"/>
+    </queries>
+</manifest>

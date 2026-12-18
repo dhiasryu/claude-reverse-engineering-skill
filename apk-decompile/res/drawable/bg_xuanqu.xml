@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="false" android:drawable="@mipmap/ic_xuan_qu" />
+    <item android:state_selected="true" android:drawable="@mipmap/ic_xuan_qu_selected" />
+</selector>

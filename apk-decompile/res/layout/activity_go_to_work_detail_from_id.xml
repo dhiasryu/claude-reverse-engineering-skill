@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?item_clor" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/topBar">
+        <EditText android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:textColorHint="?time_text_color" android:id="@id/et_id" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginLeft="@dimen/dp_20" android:layout_marginTop="@dimen/dp_30" android:layout_marginRight="@dimen/dp_20" android:hint="请输入作品id" android:inputType="number" />
+        <Button android:textSize="@dimen/title_font_size" android:textColor="@color/colorPrimary" android:id="@id/button_search" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginLeft="@dimen/margin_double_normal" android:layout_marginTop="@dimen/dp_20" android:layout_marginRight="@dimen/margin_double_normal" android:minHeight="@dimen/dp_40" android:text="搜索" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/topBar" layout="@layout/shadow_bottom" />
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="根据id搜索作品" />
+</RelativeLayout>

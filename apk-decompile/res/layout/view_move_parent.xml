@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.MoveColorViewParent android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/paint_left_setting" android:layout_width="@dimen/paint_left_setting_view_width_phone_portrait" android:layout_height="match_parent" android:layout_marginLeft="@dimen/paint_left_setting_view_margin_left" android:layout_marginTop="@dimen/paint_left_setting_view_margin_top" android:layout_marginBottom="@dimen/paint_left_setting_view_margin_bottom" layout="@layout/layout_paint_left_setting" />
+    <View android:id="@id/colorView" android:visibility="invisible" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" />
+</net.huanci.hsjpro.views.MoveColorViewParent>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_folder_cloud" android:paddingLeft="@dimen/dp_4" android:layout_width="match_parent" android:layout_height="@dimen/dp_36"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_arror" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:srcCompat="@drawable/drawable_cloud_folder_arrow" />
+    <TextView android:textSize="@dimen/sp_13" android:textColor="?normal_text_color" android:ellipsize="end" android:id="@id/tv_group_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:maxLines="1" android:singleLine="true" android:layout_toRightOf="@id/iv_arror" android:layout_centerVertical="true" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/sp_13" android:textColor="?normal_text_color" android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_2" android:layout_toLeftOf="@id/iv_more" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_more" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="match_parent" app:srcCompat="@mipmap/ic_cloud_more" app:tint="?normal_text_color" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</RelativeLayout>

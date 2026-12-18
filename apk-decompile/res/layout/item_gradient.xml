@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="@dimen/gradient_item_width" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.paint.views.GradientMapView android:id="@id/gradientMapView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="2.0dp" app:GM_stroke_color="?gradient_stroke_color" />
+</RelativeLayout>

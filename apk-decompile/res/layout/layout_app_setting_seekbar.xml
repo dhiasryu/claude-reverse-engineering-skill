@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.AppSettingSeekbar android:id="@id/app_setting_seekbar" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?liuyebi_dialog_text_color" android:id="@id/pressure_sensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pressure_sensitivity" android:layout_centerVertical="true" />
+    <include android:id="@id/seek_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="-4.0dp" android:layout_marginRight="@dimen/dp_20" android:layout_toRightOf="@id/pressure_sensitivity" android:layout_centerVertical="true" layout="@layout/seekbar_custom_horizontal" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="?liuyebi_dialog_text_color" android:gravity="left" android:id="@id/pressure_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</net.huanci.hsjpro.paint.views.AppSettingSeekbar>

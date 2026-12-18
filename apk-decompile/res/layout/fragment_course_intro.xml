@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:background="?item_clor" android:paddingLeft="@dimen/dp_20" android:paddingTop="@dimen/dp_24" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_course_info" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="?name_text_color" android:id="@id/tv_course_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_study_type" app:tint="?course_normal_text_color" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?course_normal_text_color" android:id="@id/tv_course_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:text="初学者" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_24">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_person" app:tint="?course_normal_text_color" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?course_normal_text_color" android:id="@id/tv_course_learners" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:text="100人学习" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_24">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_duration" app:tint="?course_normal_text_color" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?course_normal_text_color" android:id="@id/tv_course_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:text="56分钟" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_24">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_video" app:tint="?course_normal_text_color" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?course_normal_text_color" android:id="@id/tv_course_video" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:text="5个视频" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bg_gift_like" android:layout_width="@dimen/dp_180" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_14">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/collect_view" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_collect" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_collect" app:tint="@color/text_gray1" />
+                <TextView android:textSize="@dimen/sp_11" android:textColor="?course_normal_text_color" android:id="@id/tv_collect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/course_collect" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/like_view" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_praise" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_like" app:tint="@color/text_gray1" />
+                <TextView android:textSize="@dimen/sp_11" android:textColor="?course_normal_text_color" android:id="@id/tv_zan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/like" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/share_view" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_share" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_course_share" app:tint="@color/text_gray1" />
+                <TextView android:textSize="@dimen/sp_11" android:textColor="?course_normal_text_color" android:id="@id/tv_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/share" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="?all_line_gray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/dp_16" />
+        <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_14" android:text="讲师" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_avatar" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_avatar" android:layout_centerInParent="true">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?name_text_color" android:id="@id/tv_creator_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:text="讲师" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?course_normal_text_color" android:id="@id/tv_creator_intro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_2" android:text="讲师" android:includeFontPadding="false" android:layout_toRightOf="@id/iv_avatar" android:layout_below="@id/tv_creator_name" />
+            </LinearLayout>
+            <RelativeLayout android:id="@id/bg_focus" android:layout_width="@dimen/dp_54" android:layout_height="@dimen/dp_24" android:layout_alignParentRight="true">
+                <Button android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/focus_auther_btn" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:includeFontPadding="false" android:layout_centerVertical="true" style="?android:borderlessButtonStyle" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <net.huanci.hsjpro.views.AtTextView android:textSize="14.0sp" android:textColor="?normal_text_color" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_16" android:lineSpacingExtra="3.0dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

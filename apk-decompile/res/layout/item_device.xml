@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="?item_color_new" android:layout_width="match_parent" android:layout_height="@dimen/dp_52"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="10.0">
+        <TextView android:textColor="?item_text_color" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="小米 RedMi 5" />
+        <TextView android:textSize="@dimen/smallest_font_size" android:textColor="?normal_text_color" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2018-08-19 19:30:21" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?colorAccent" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/btn_del" android:background="@color/transparent" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="32.0dp" android:text="@string/delete" />
+</LinearLayout>

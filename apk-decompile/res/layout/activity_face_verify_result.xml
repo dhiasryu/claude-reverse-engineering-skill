@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:naviIcon="@mipmap/close" app:title="@string/face_verify_title" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/topBar">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_result" android:layout_width="@dimen/dp_72" android:layout_height="@dimen/dp_72" android:layout_marginTop="@dimen/dp_48" />
+        <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?name_text_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_28" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?name_text_color" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?name_text_color" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?time_text_color" android:id="@id/tv_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_32" android:text="@string/face_verify_tip" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/topBar" layout="@layout/shadow_bottom" />
+</RelativeLayout>

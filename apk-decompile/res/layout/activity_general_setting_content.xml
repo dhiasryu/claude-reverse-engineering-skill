@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/rl_top_content" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="@string/main_general_setting" />
+    <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/sub_contentView" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" android:layout_below="@id/rl_top_content" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+        <RelativeLayout android:id="@id/ad_setting_view" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/ad_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ad_setting" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_general_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+        </RelativeLayout>
+        <View android:id="@id/line" android:background="?all_line_gray_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" />
+        <RelativeLayout android:id="@id/restore_pre_drafts_setting_view" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/restore_pre_drafts_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/restore_pre_drafts" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:id="@id/line2" android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" />
+        <RelativeLayout android:id="@id/font_size_view" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/font_size" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+        </RelativeLayout>
+        <View android:id="@id/line_net_check" android:background="?all_line_gray_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" />
+        <RelativeLayout android:id="@id/net_check" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_check_net" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+        </RelativeLayout>
+        <View android:id="@id/line_draft_storage_setting" android:background="?all_line_gray_new" android:visibility="visible" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" />
+        <RelativeLayout android:id="@id/draft_storage_setting" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_draft_storage" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+        </RelativeLayout>
+        <View android:id="@id/line_open_gif_setting" android:background="?all_line_gray_new" android:visibility="visible" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" />
+        <RelativeLayout android:id="@id/open_gif_setting" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/file_compatibility_settings" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+        </RelativeLayout>
+    </com.ruffian.library.widget.RLinearLayout>
+</RelativeLayout>

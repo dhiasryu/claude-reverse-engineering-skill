@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/export_pixel" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="16.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/export_size" android:includeFontPadding="false" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="20.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/xs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="像素" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/size_pixel" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:minHeight="40.0dp" android:layout_toLeftOf="@id/xs" android:layout_centerVertical="true">
+                <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:id="@id/kuandu" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="宽度：256" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:id="@id/hori_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:includeFontPadding="false" />
+                <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:id="@id/gaodu" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="高度：256" android:includeFontPadding="false" android:layout_weight="1.0" />
+            </LinearLayout>
+        </RelativeLayout>
+        <TextView android:textSize="13.0sp" android:textColor="?time_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="5.0dp" android:text="范围（16 - 4096）" android:includeFontPadding="false" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="20.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/bei" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="倍    " android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <RelativeLayout android:id="@id/bei_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:minHeight="40.0dp" android:layout_toLeftOf="@id/bei" android:layout_centerVertical="true">
+                <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/fangda" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="放大" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatEditText android:textSize="14.0sp" android:textColor="?item_text_color" android:textColorHint="?item_text_color" android:gravity="right" android:id="@id/bei_num" android:background="@null" android:paddingTop="8.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="3" android:layout_toRightOf="@id/fangda" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:inputType="number" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <View android:background="?all_line_gray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="15.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="45.0dp">
+            <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:gravity="center" android:id="@id/quxiao" android:background="?android:selectableItemBackground" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/cancel" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <View android:background="?all_line_gray" android:layout_width="1.0px" android:layout_height="match_parent" />
+            <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:gravity="center" android:id="@id/queding" android:background="?android:selectableItemBackground" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/sure" android:includeFontPadding="false" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/export_3d_video" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="18.0dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:minHeight="44.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?item_text_color" android:id="@id/layout_setting_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/export_size" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="18.0dp" android:baselineAligned="false">
+            <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:minHeight="30.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="?item_text_color" android:id="@id/d3_720" android:paddingLeft="17.0dp" android:paddingTop="9.0dp" android:paddingRight="17.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="720" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:minHeight="30.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="?item_text_color" android:id="@id/d3_1080" android:paddingLeft="17.0dp" android:paddingTop="9.0dp" android:paddingRight="17.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1080" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/d3_1080_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginRight="2.0dp" android:layout_alignRight="@id/d3_1080" app:srcCompat="@mipmap/ic_vip" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/bg_2k" android:layout_width="0.0dp" android:layout_height="wrap_content" android:minHeight="30.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="?item_text_color" android:id="@id/d3_2k" android:paddingLeft="17.0dp" android:paddingTop="9.0dp" android:paddingRight="17.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2K" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/d3_2k_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginRight="2.0dp" android:layout_alignRight="@id/d3_2k" app:srcCompat="@mipmap/ic_vip" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/bg_4k" android:layout_width="0.0dp" android:layout_height="wrap_content" android:minHeight="30.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="?item_text_color" android:id="@id/d3_4K" android:paddingLeft="17.0dp" android:paddingTop="9.0dp" android:paddingRight="17.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4K" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/d3_4k_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginRight="2.0dp" android:layout_alignRight="@id/d3_4K" app:srcCompat="@mipmap/ic_vip" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

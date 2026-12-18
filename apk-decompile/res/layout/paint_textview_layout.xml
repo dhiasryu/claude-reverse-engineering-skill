@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.PaintTextView android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.huanci.hsjpro.views.SpacingTextView android:textSize="40.0sp" android:layout_gravity="center" android:id="@id/words_tv_horizontal" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <net.huanci.hsjpro.paint.views.TextViewVertical android:layout_gravity="center" android:id="@id/words_tv_vercical" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</net.huanci.hsjpro.paint.views.PaintTextView>

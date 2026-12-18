@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/gesture_setting_item_view" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="@dimen/dp_40"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0sp" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center_vertical" android:id="@id/func_name" android:layout_width="0.0dp" android:layout_height="match_parent" android:drawablePadding="@dimen/dp_10" android:layout_weight="1.0" android:paddingStart="@dimen/dp_12" android:paddingEnd="@dimen/dp_12" app:drawableTint="?paint_setting_item_iv_tint_color" />
+</LinearLayout>

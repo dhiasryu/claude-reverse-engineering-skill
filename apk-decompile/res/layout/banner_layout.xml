@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RFrameLayout android:id="@id/banner_parent" android:paddingBottom="@dimen/dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_8" app:background_normal="@color/transparent" app:corner_radius="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.youth.banner.Banner android:id="@id/banner_view" android:layout_width="match_parent" android:layout_height="match_parent" app:image_scale_type="center_crop" />
+    <net.huanci.hsjpro.views.MaskImageView android:id="@id/banner_mask" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:miv_is_ignore_alpha="false" />
+</com.ruffian.library.widget.RFrameLayout>

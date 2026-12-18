@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/head_bg_view" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?liuyebi_dialog_text_color" android:id="@id/head_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_20" android:text="@string/setting_filter" android:layout_centerVertical="true" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/add_iv" android:visibility="gone" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_marginRight="@dimen/dp_20" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_add_font" />
+</RelativeLayout>

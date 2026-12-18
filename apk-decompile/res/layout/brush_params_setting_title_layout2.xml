@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_45"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?name_text_color" android:id="@id/brush_setting_title_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/salixleaf_brush_setting" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_16" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/choose_dual_brush_layout" android:layout_width="wrap_content" android:layout_height="26.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="11.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/first_name_iv" android:layout_width="40.0dp" android:layout_height="match_parent" android:scaleType="centerInside" app:srcCompat="@mipmap/dual_bru_main" app:tint="?brush_params_bold_title_color" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="6.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/secondary_name_iv" android:layout_width="26.0dp" android:layout_height="match_parent" android:scaleType="centerInside" app:srcCompat="@mipmap/dual_bru_assist" app:tint="?brush_params_bold_title_color" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/add_secondary_brush_iv" android:layout_width="26.0dp" android:layout_height="match_parent" android:scaleType="centerInside" android:alpha="0.5" app:srcCompat="@mipmap/dual_bru_add" app:tint="?brush_params_bold_title_color" />
+        </FrameLayout>
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/close_iv2" android:padding="5.0dp" android:layout_width="@dimen/dp_34" android:layout_height="@dimen/dp_34" android:layout_marginTop="6.0dp" android:layout_marginRight="@dimen/dp_16" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_close_circle" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/more" android:background="?android:selectableItemBackground" android:padding="5.0dp" android:layout_width="@dimen/dp_34" android:layout_height="@dimen/dp_34" android:layout_marginTop="6.0dp" android:layout_marginRight="6.0dp" android:scaleType="fitCenter" android:tint="?paint_icon_tink" android:layout_toLeftOf="@id/close_iv2" app:srcCompat="@mipmap/ic_gif_menu" />
+</RelativeLayout>

@@ -1,0 +1,441 @@
+.class public Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;
+.super Ljava/lang/Object;
+.source "QikuIdmanager.java"
+
+
+# static fields
+.field public static CODE_GET_OAID:I = 0x4
+
+.field public static CODE_IS_SUPPORTED:I = 0x2
+
+.field public static final CODE_LIMIT_READ_OAID:I = 0x9
+
+.field public static final CODE_RESET_OAID:I = 0x8
+
+
+# instance fields
+.field public mIBinder:Landroid/os/IBinder;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 8
+
+    .line 1
+    const-class v0, Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v1, 0x0
+
+    .line 2
+    iput-object v1, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    :try_start_0
+    const-string v2, "boespje/pt/TztufnQspqfsujft"
+
+    .line 3
+    invoke-static {v2}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v2
+
+    const-string v3, "hfu"
+
+    .line 4
+    invoke-static {v3}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x2
+
+    new-array v5, v4, [Ljava/lang/Class;
+
+    const/4 v6, 0x0
+
+    aput-object v0, v5, v6
+
+    const/4 v7, 0x1
+
+    aput-object v0, v5, v7
+
+    invoke-virtual {v2, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v3
+
+    new-array v4, v4, [Ljava/lang/Object;
+
+    const-string v5, "sp/cvjme/vjwfstjpo"
+
+    .line 5
+    invoke-static {v5}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    aput-object v5, v4, v6
+
+    const-string v5, ""
+
+    aput-object v5, v4, v7
+
+    invoke-virtual {v3, v2, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    const-string v3, "471VJ"
+
+    .line 6
+    invoke-static {v3}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    const-string v2, "boespje/pt/TfswjdfNbobhfs"
+
+    .line 7
+    invoke-static {v2}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v2
+
+    const-string v3, "hfuTfswjdf"
+
+    .line 8
+    invoke-static {v3}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-array v4, v7, [Ljava/lang/Class;
+
+    aput-object v0, v4, v6
+
+    invoke-virtual {v2, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    new-array v2, v7, [Ljava/lang/Object;
+
+    const-string v3, "rjlvje"
+
+    .line 9
+    invoke-static {v3}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    aput-object v3, v2, v6
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/os/IBinder;
+
+    iput-object v0, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v0
+
+    .line 10
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "RjlvJenbobhfs!joju!gbjm-"
+
+    invoke-static {v2}, Lcom/wangmai/dexg;->dexa(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/wangmai/adIdUtils/oaid/OAIDLog;->printE(Ljava/lang/Object;)V
+
+    :cond_0
+    :goto_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public getOAID()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    move-result-object v1
+
+    .line 4
+    :try_start_0
+    iget-object v2, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    sget v3, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->CODE_GET_OAID:I
+
+    const/4 v4, 0x0
+
+    invoke-interface {v2, v3, v0, v1, v4}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    .line 5
+    invoke-virtual {v1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v2
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 6
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 7
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+
+    return-object v2
+
+    :catchall_0
+    move-exception v2
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v2
+
+    .line 8
+    :try_start_1
+    invoke-virtual {v2}, Landroid/os/RemoteException;->printStackTrace()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 9
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 10
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+
+    goto :goto_1
+
+    .line 11
+    :goto_0
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 12
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+
+    .line 13
+    throw v2
+
+    :cond_0
+    :goto_1
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public isLimited()Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    move-result-object v2
+
+    .line 4
+    :try_start_0
+    iget-object v3, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    const/16 v4, 0x9
+
+    invoke-interface {v3, v4, v0, v2, v1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    .line 5
+    invoke-virtual {v2}, Landroid/os/Parcel;->readBoolean()Z
+
+    move-result v1
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 6
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 7
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v3
+
+    .line 8
+    :try_start_1
+    invoke-virtual {v3}, Landroid/os/RemoteException;->printStackTrace()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 9
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 10
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
+    goto :goto_1
+
+    .line 11
+    :goto_0
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 12
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
+    .line 13
+    throw v1
+
+    :cond_0
+    :goto_1
+    return v1
+.end method
+
+.method public isSupported()Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    .line 2
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    move-result-object v2
+
+    .line 4
+    :try_start_0
+    iget-object v3, p0, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->mIBinder:Landroid/os/IBinder;
+
+    sget v4, Lcom/wangmai/adIdUtils/oaid/lib/qiku/id/QikuIdmanager;->CODE_IS_SUPPORTED:I
+
+    invoke-interface {v3, v4, v0, v2, v1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    .line 5
+    invoke-virtual {v2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v3
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/4 v4, 0x1
+
+    if-ne v3, v4, :cond_0
+
+    move v1, v4
+
+    .line 6
+    :cond_0
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 7
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v3
+
+    .line 8
+    :try_start_1
+    invoke-virtual {v3}, Landroid/os/RemoteException;->printStackTrace()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 9
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 10
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
+    goto :goto_1
+
+    .line 11
+    :goto_0
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 12
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
+    .line 13
+    throw v1
+
+    :cond_1
+    :goto_1
+    return v1
+.end method

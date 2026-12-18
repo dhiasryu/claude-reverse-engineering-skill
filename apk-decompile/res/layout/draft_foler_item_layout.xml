@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/draft_folder_item_layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lihang.ShadowLayout android:id="@id/shadowLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pad_view" app:hl_cornerRadius="4.0dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color_44" app:hl_shadowLimit="@dimen/dp_0">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/draft_folder_img_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" app:srcCompat="@mipmap/draft_folder_img" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/bg_child_cover" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:layout_marginRight="@dimen/dp_10">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_child_1" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_child_2" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="1.2999878dp" android:scaleType="fitXY" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_child_3" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="1.2999878dp" android:scaleType="fitXY" />
+            </LinearLayout>
+            <com.ruffian.library.widget.RFrameLayout android:id="@id/left_time_fl" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:layout_marginRight="@dimen/dp_8" android:minWidth="29.0dp" android:minHeight="16.0dp" android:layout_alignTop="@id/draft_folder_img_view" android:layout_alignRight="@id/draft_folder_img_view" app:background_normal="?replied_comment_bg" app:corner_radius="3.0dp">
+                <TextView android:textSize="11.0sp" android:textColor="?main_draft_name_text_color" android:layout_gravity="center" android:id="@id/left_item_tv" android:paddingLeft="5.0dp" android:paddingTop="2.0dp" android:paddingRight="5.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            </com.ruffian.library.widget.RFrameLayout>
+            <RelativeLayout android:id="@id/layout_foreview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignLeft="@id/draft_folder_img_view" android:layout_alignTop="@id/draft_folder_img_view" android:layout_alignRight="@id/draft_folder_img_view" android:layout_alignBottom="@id/draft_folder_img_view">
+                <net.huanci.hsjpro.views.DraftSelFlagView android:id="@id/draft_item_foreview" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </RelativeLayout>
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/checkbtn" android:padding="@dimen/dp_7" android:visibility="gone" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_alignRight="@id/draft_folder_img_view" android:layout_alignBottom="@id/draft_folder_img_view" />
+        </RelativeLayout>
+    </com.lihang.ShadowLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/pad_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_53" android:layout_alignLeft="@id/shadowLayout" android:layout_alignRight="@id/shadowLayout" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="12.0sp" android:textColor="?main_draft_name_text_color" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/folder_name_for_pad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+        <TextView android:textSize="11.0sp" android:textColor="?brush_preview_secondary_color" android:layout_gravity="center_horizontal" android:id="@id/item_count_for_pad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:includeFontPadding="false" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:hl_dt="2.0dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout android:orientation="vertical" android:id="@id/bubbleView" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="@color/paint_setting_view_bg_color_not_tranparent" app:bb_cornerRadius="@dimen/dp_4" app:bb_fillColor="?paint_setting_view_bg_color">
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="魔棒设置" />
+        <include android:id="@id/expand_seekb" android:layout_width="match_parent" android:layout_height="@dimen/dp_53" android:layout_marginTop="6.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/tolerance_seekb" android:layout_width="match_parent" android:layout_height="@dimen/dp_53" layout="@layout/view_brush_setting" />
+        <RelativeLayout android:id="@id/antialias_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="35.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="?paint_setting_item_sub_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="抗锯齿优化" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/pot_antiAlias" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/pick_continuous_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="35.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="?paint_setting_item_sub_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pick_continuous" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/pick_continuous_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout>
+</com.lihang.ShadowLayout>

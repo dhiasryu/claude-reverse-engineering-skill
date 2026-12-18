@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/top_layout" android:background="?top_bar_color" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/top_back" android:padding="@dimen/icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:tint="?topbar_icon_color" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_left_arrow" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/draw_idea" android:layout_centerInParent="true" style="@style/AppTitleStyle" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_idea_add" android:visibility="gone" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginLeft="@dimen/dp_16" android:scaleType="centerCrop" android:layout_alignParentRight="true" app:srcCompat="@drawable/idea_add" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_search" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:scaleType="centerCrop" android:layout_toLeftOf="@id/iv_idea_add" app:srcCompat="@drawable/ic_search_for_drawidea" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:background="?item_clor" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_below="@id/top_layout" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/magic_indicator" />
+</RelativeLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_view" android:background="?bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_top" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:imageRight="@mipmap/ic_course_search" app:title="@string/hsj_classroom" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center" android:orientation="horizontal" android:id="@id/bg_search" android:background="@drawable/search_edittext_bg_2" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_30">
+            <net.huanci.hsjpro.views.ClearEditText android:textSize="@dimen/sp_12" android:textColor="?course_search_text_color" android:textColorHint="?time_text_color" android:gravity="center_vertical" android:id="@id/searchEt" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_6" android:hint="@string/search_hint" android:drawablePadding="@dimen/dp_8" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionSearch" android:paddingStart="@dimen/dp_18" android:paddingEnd="@dimen/dp_2" android:drawableTint="?course_search_icon_color" />
+        </LinearLayout>
+    </FrameLayout>
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:background="?item_clor" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/fl_top">
+        <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/fl_top" layout="@layout/view_no_data_and_error" />
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/fl_top" layout="@layout/shadow_bottom" />
+</RelativeLayout>

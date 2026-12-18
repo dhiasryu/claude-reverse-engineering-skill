@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="@string/face_verify_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_20" android:layout_below="@id/topBar">
+        <TextView android:textSize="@dimen/sp_13" android:textColor="?time_text_color" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/face_verify_explain" android:lineSpacingExtra="@dimen/dp_2" />
+        <net.huanci.hsjpro.views.CompatibalTextInputLayut android:id="@id/editText_real_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" />
+        <net.huanci.hsjpro.views.CompatibalTextInputLayut android:id="@id/editText_id_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_30">
+            <androidx.appcompat.widget.AppCompatCheckBox android:theme="?checkbox_style" android:id="@id/cb_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:id="@id/tv_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <Button android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="@color/white" android:id="@id/btn" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_18" android:text="@string/face_verify_button" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/topBar" layout="@layout/shadow_bottom" />
+</RelativeLayout>

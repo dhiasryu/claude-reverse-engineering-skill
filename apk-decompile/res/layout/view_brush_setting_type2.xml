@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.BrushSettingView android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/group_name_switch" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp">
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="?item_text_color" android:id="@id/group_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="不透明度" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/group_switch" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/group_name_switch">
+            <LinearLayout android:orientation="horizontal" android:id="@id/aaaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                <TextView android:textSize="14.0sp" android:textColor="?paint_setting_item_sub_text_color" android:layout_gravity="bottom" android:id="@id/setting_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" android:text="最大" />
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/setting_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.5dp" android:text="最小" android:layout_alignBottom="@id/aaaa" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/add_minus_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/setting_minus" android:paddingLeft="-2.0dp" android:paddingRight="4.0dp" android:layout_width="26.0dp" android:layout_height="26.0dp" android:scaleType="centerInside" app:srcCompat="@mipmap/ic_minus" />
+        <include android:id="@id/setting_seekbar" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_weight="1.0" layout="@layout/seekbar_custom_horizontal" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/setting_add" android:paddingLeft="4.0dp" android:layout_width="26.0dp" android:layout_height="26.0dp" android:scaleType="centerInside" app:srcCompat="@mipmap/ic_add" />
+    </LinearLayout>
+</net.huanci.hsjpro.paint.views.BrushSettingView>

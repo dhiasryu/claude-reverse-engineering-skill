@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?main_found_topbar_bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:showType="showText" app:textRight="保存" app:title="画题投稿" />
+    <androidx.core.widget.NestedScrollView android:scrollbarSize="4.0dp" android:scrollbarThumbVertical="?main_found_topbar_bg_color" android:id="@id/nestedScrollView" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topBar" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="?main_found_item_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?bold_text_color" android:layout_marginStart="@dimen/margin_normal_plus" app:srcCompat="@drawable/ic_offical_topic" />
+                    <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_8" android:text="选择作品分类（必选）" />
+                </LinearLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView_sys" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:textSize="14.0sp" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/click_load_again" android:padding="@dimen/margin_normal_plus" android:visibility="gone" android:layout_width="match_parent" android:layout_height="100.0dp" android:text="@string/load_fail_click_load_again" />
+                </FrameLayout>
+            </LinearLayout>
+            <View android:background="?publish_tags_line_color" android:layout_width="match_parent" android:layout_height="8.0dp" />
+            <LinearLayout android:orientation="vertical" android:background="?main_found_item_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_add_topic" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?bold_text_color" android:layout_marginStart="@dimen/margin_normal_plus" app:srcCompat="@drawable/topic_add" />
+                    <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="添加画题" android:layout_weight="1.0" android:layout_marginStart="@dimen/dp_8" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView13" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?bold_text_color" android:layout_marginStart="@dimen/margin_normal_plus" android:layout_marginEnd="@dimen/margin_normal_plus" app:srcCompat="@drawable/go_next" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView_new" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/sp_13" android:textColor="?item_text_color" android:id="@id/textView_stored" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/margin_normal_plus" android:text="最近添加" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView_custom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_15" />
+            </LinearLayout>
+            <View android:background="?publish_tags_line_color" android:layout_width="match_parent" android:layout_height="8.0dp" />
+            <LinearLayout android:orientation="vertical" android:id="@id/draw_idea_view" android:background="?main_found_item_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_add_draw_idea" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView15" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?bold_text_color" android:layout_marginStart="@dimen/margin_normal_plus" app:srcCompat="@drawable/ic_publish_draw_idea" />
+                    <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/add_draw_idea" android:layout_weight="1.0" android:layout_marginStart="@dimen/dp_8" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?bold_text_color" android:layout_marginStart="@dimen/margin_normal_plus" android:layout_marginEnd="@dimen/margin_normal_plus" app:srcCompat="@drawable/go_next" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView_drawIdea" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <View android:id="@id/draw_idea_line" android:background="?publish_tags_line_color" android:layout_width="match_parent" android:layout_height="8.0dp" />
+            <LinearLayout android:orientation="vertical" android:id="@id/bottom_tips" android:background="?main_found_item_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal_plus" android:text="@string/hint" />
+                <TextView android:textSize="12.0sp" android:textColor="?words_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal_half" android:layout_marginBottom="@dimen/margin_double_normal" android:text="@string/tags_hint" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

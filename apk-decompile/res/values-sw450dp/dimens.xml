@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="color_palette_content_width">330.0dp</dimen>
+    <dimen name="corner">8.0dp</dimen>
+    <dimen name="paper_item_image_height">66.0dp</dimen>
+    <dimen name="select_pen_view_width">340.0dp</dimen>
+</resources>

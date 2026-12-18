@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.Top3DSettingView android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/paint_top_setting_view_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/bgView" android:layout_width="wrap_content" android:layout_height="match_parent" app:background_normal="?paint_left_setting_bg_color" app:corner_radius_bottom_left="@dimen/dp_6" app:corner_radius_bottom_right="@dimen/dp_6">
+        <View android:id="@id/lineView" android:background="?line_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/view_edit" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_14" android:layout_marginRight="@dimen/dp_14">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_text_color" app:srcCompat="@mipmap/ic_3d_edit" />
+            <TextView android:textSize="@dimen/sp_11" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_2" android:text="@string/edit" />
+        </LinearLayout>
+    </com.ruffian.library.widget.RLinearLayout>
+</net.huanci.hsjpro.views.Top3DSettingView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="43.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/item_bg" android:layout_width="match_parent" android:layout_height="43.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <net.huanci.hsjpro.paint.views.LayerImageView android:id="@id/layer_thumb_iv" android:layout_width="33.0dp" android:layout_height="33.0dp" android:layout_marginLeft="5.0dp" app:content_height="43.0dp" app:content_width="43.0dp" app:show_block="true" />
+        <net.huanci.hsjpro.paint.views.LayerImageView android:id="@id/layer_mask_thumb_iv" android:layout_width="33.0dp" android:layout_height="33.0dp" android:layout_marginLeft="5.0dp" app:content_height="43.0dp" app:content_width="43.0dp" app:show_block="false" />
+        <TextView android:textSize="12.0sp" android:textColor="?paint_setting_item_text_color" android:id="@id/layer_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="5.0dp" android:includeFontPadding="false" />
+    </LinearLayout>
+</RelativeLayout>

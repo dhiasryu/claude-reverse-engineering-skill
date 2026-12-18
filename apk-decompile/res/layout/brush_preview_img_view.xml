@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/brush_pre_rootView" android:background="@color/white" android:layout_width="match_parent" android:layout_height="43.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/brush_icon" android:layout_width="match_parent" android:layout_height="35.0dp" android:scaleType="fitCenter" android:scaleY="-1.0" />
+    <TextView android:textSize="11.0sp" android:textColor="?brush_preview_color" android:id="@id/tv_brush" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="6.0dp" />
+    <TextView android:textSize="9.0sp" android:textColor="?brush_width_font_color" android:id="@id/tv_brush_width" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:layout_marginBottom="8.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <FrameLayout android:id="@id/fragView" android:layout_width="match_parent" android:layout_height="43.0dp" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/drag_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dp" android:layout_marginLeft="@dimen/dp_2" android:layout_marginTop="@dimen/dp_2" android:minWidth="16.0dp" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+</RelativeLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?create_canvas_input_bg_color" app:background_pressed="?create_canvas_input_press_bg_color" app:corner_radius="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RImageView android:id="@id/paper_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:corner_radius="@dimen/dp_8" />
+    <RelativeLayout android:id="@id/phone_view" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_marginHorizontal="12.0dp">
+        <FrameLayout android:id="@id/tagview" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_centerVertical="true">
+            <View android:layout_gravity="center" android:id="@id/iv_tag" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" />
+        </FrameLayout>
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?create_canvas_input_text_color" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:layout_toRightOf="@id/tagview" android:layout_centerVertical="true" />
+        <TextView android:textSize="13.0sp" android:textColor="?create_canvas_templete_sub_text_color" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_toLeftOf="@id/tv_count" android:layout_centerVertical="true" />
+        <TextView android:textSize="13.0sp" android:textColor="?create_canvas_templete_sub_text_color" android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_24" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/pad_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_centerVertical="true" android:layout_marginHorizontal="12.0dp">
+        <FrameLayout android:layout_gravity="end" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20">
+            <View android:layout_gravity="center" android:id="@id/iv_tag2" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_centerVertical="true" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-20.0dp">
+            <TextView android:textSize="@dimen/create_canvas_pad_name_size" android:textStyle="bold" android:textColor="?create_canvas_input_text_color" android:gravity="left" android:id="@id/tv_name2" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:paddingEnd="@dimen/dp_28" />
+            <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10">
+                <TextView android:textSize="@dimen/create_canvas_pad_desc_size" android:textColor="?create_canvas_templete_sub_text_color" android:id="@id/tv_desc2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/create_canvas_pad_desc_size" android:textColor="?create_canvas_templete_sub_text_color" android:id="@id/tv_count2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:includeFontPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <TextView android:textSize="@dimen/create_canvas_pad_pixel_size" android:textColor="?colorAccent" android:id="@id/tv_anim" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/anim" android:layout_marginEnd="@dimen/dp_11" />
+                <TextView android:textSize="@dimen/create_canvas_pad_pixel_size" android:textColor="?colorAccent" android:id="@id/tv_pixel_canvas" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pixel" android:layout_marginEnd="@dimen/dp_11" />
+                <TextView android:textSize="@dimen/create_canvas_pad_pixel_size" android:textColor="?create_canvas_templete_sub_2_text_color" android:id="@id/tv_color_space" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/color_mode_cmyk" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/pad_menu" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" app:background_normal="?paint_setting_view_bg_not_transparent_color" app:corner_radius="@dimen/dp_4">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/edit_user_canvas" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" app:srcCompat="@mipmap/ic_layer_rename_small" app:tint="?item_text_color" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?item_text_color" android:gravity="center" android:background="?android:selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:text="@string/edit" android:includeFontPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/delete_user_canvas" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" app:srcCompat="@mipmap/ic_delete_for_base_color_small" app:tint="?item_text_color" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?item_text_color" android:gravity="center" android:background="?android:selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:text="@string/delete" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.ruffian.library.widget.RRelativeLayout>
+</com.ruffian.library.widget.RRelativeLayout>

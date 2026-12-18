@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.XuanquMoveView android:layout_width="@dimen/xuanqu_move_view_width" android:layout_height="@dimen/xuanqu_move_view_width"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/leftView" android:layout_width="@dimen/xuanqu_move_itemview_width" android:layout_height="@dimen/xuanqu_move_itemview_width" android:layout_centerVertical="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="3.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_xuanqu_move_left" android:layout_centerInParent="true" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/topView" android:layout_width="@dimen/xuanqu_move_itemview_width" android:layout_height="@dimen/xuanqu_move_itemview_width" android:layout_centerHorizontal="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="3.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_xuanqu_move_top" android:layout_centerInParent="true" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/rightView" android:layout_width="@dimen/xuanqu_move_itemview_width" android:layout_height="@dimen/xuanqu_move_itemview_width" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="3.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_xuanqu_move_right" android:layout_centerInParent="true" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/bottomView" android:layout_width="@dimen/xuanqu_move_itemview_width" android:layout_height="@dimen/xuanqu_move_itemview_width" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="3.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_xuanqu_move_bottom" android:layout_centerInParent="true" />
+    </com.ruffian.library.widget.RRelativeLayout>
+</net.huanci.hsjpro.paint.views.XuanquMoveView>

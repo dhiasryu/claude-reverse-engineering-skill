@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.SymmetrySettingView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/seekbar_view" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height">
+        <include android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/dp_4" layout="@layout/layout_app_setting_seekbar" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tools_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_52" android:layout_marginTop="@dimen/dp_1">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/hori_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_5" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/hori_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/hori_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/hori" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/vertical_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/vertical_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/vertical_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/vertical" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/oridial_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/oridial_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/oridial_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/oridial" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/wave_view" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/wave_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/wave_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="波纹" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/circle_view" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/circle_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/circle_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="圆形" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/spiral_view" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/spiral_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/spiral_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="螺旋" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/parallel_view" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/parallel_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/parallel_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="平行" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/datura_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/datura_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/datura_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/datura" android:layout_below="@id/datura_iv" android:layout_centerHorizontal="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_datura_vip" android:layout_width="@dimen/dp_10" android:layout_height="@dimen/dp_10" android:layout_marginRight="-6.0dp" android:layout_alignRight="@id/datura_iv" app:srcCompat="@mipmap/ic_vip" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/reset_pos_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/reset_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" android:tint="?paint_setting_item_iv_tint_color" android:layout_centerHorizontal="true" app:srcCompat="@mipmap/ic_reset" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/reset_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="重置" android:layout_below="@id/reset_iv" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/close_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/close_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_close_circle" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/close_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/close" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/sure_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/sure_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@mipmap/ic_filter_sure" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/sure_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/sure" />
+        </LinearLayout>
+    </LinearLayout>
+</net.huanci.hsjpro.paint.views.SymmetrySettingView>

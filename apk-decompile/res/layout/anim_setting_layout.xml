@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:id="@id/rootView" android:layout_width="match_parent" android:layout_height="wrap_content" app:hl_cornerRadius="@dimen/app_setting_view_corner" app:hl_dt="1.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleFrameLayout android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/app_setting_view_corner" app:bb_fillColor="@color/transparent">
+        <com.ruffian.library.widget.RRelativeLayout android:id="@id/opt_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/app_setting_view_corner">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/dp_16" android:paddingRight="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_19">
+                    <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/anim_setting" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:padding="@dimen/dp_2" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginRight="@dimen/dp_20" android:tint="?paint_setting_item_iv_tint_color" android:layout_toLeftOf="@id/iv_sure" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_close_circle" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_sure" android:paddingLeft="@dimen/dp_2" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_width="@dimen/dp_22" android:layout_height="@dimen/dp_24" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_filter_sure" />
+                </RelativeLayout>
+                <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_15" android:layout_marginBottom="@dimen/dp_20">
+                    <include android:id="@id/frame_rate_seekb" android:layout_width="match_parent" android:layout_height="@dimen/dp_38" layout="@layout/view_brush_setting_type4" />
+                    <include android:id="@id/time_seekb" android:layout_width="match_parent" android:layout_height="@dimen/dp_38" android:layout_marginTop="@dimen/dp_4" layout="@layout/view_time_setting" />
+                    <include android:id="@id/width_seekb" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_38" android:layout_marginTop="@dimen/dp_4" layout="@layout/view_brush_setting_type4" />
+                    <include android:id="@id/height_seekb" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_38" android:layout_marginTop="@dimen/dp_4" layout="@layout/view_brush_setting_type4" />
+                </androidx.appcompat.widget.LinearLayoutCompat>
+            </LinearLayout>
+        </com.ruffian.library.widget.RRelativeLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleFrameLayout>
+</com.lihang.ShadowLayout>

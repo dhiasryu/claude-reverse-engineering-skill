@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/hw_db_click_switch_last_tool" android:orderInCategory="100" android:title="当前工具与上次使用工具切换" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_color_tool" android:orderInCategory="100" android:title="显示颜色面板" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_layer_mgr" android:orderInCategory="100" android:title="图层面板" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_flip_canvas" android:orderInCategory="100" android:title="翻转画布" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_close" android:orderInCategory="100" android:title="关闭" app:showAsAction="never" />
+</menu>

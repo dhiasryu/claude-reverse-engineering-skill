@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:naviIcon="@mipmap/close" app:showType="showImg" app:title="@string/upload_to_cloud" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view" android:layout_below="@id/topbar">
+        <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_8" android:layout_marginRight="@dimen/dp_8" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <include android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/topbar" layout="@layout/shadow_bottom" />
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view" android:layout_below="@id/topbar" layout="@layout/view_no_data_and_error" />
+    <RelativeLayout android:id="@id/bottom_view" android:background="?item_clor" android:layout_width="match_parent" android:layout_height="@dimen/dp_50" android:layout_alignParentBottom="true">
+        <View android:background="?all_line_gray" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="14.0sp" android:textColor="?name_text_color" android:gravity="center_vertical" android:id="@id/tv_create_folder" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/create_folder" android:drawableLeft="@mipmap/group_unsel" android:drawablePadding="@dimen/dp_4" android:layout_centerVertical="true" android:drawableTint="?paint_icon_tink" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/white" android:id="@id/tv_upload" android:paddingLeft="@dimen/dp_30" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_30" android:paddingBottom="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upload_to" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="13.0sp" android:textColor="?item_text_color" android:gravity="center_vertical" android:padding="@dimen/margin_normal" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawablePadding="6.0dp" app:drawableTint="?colorAccent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

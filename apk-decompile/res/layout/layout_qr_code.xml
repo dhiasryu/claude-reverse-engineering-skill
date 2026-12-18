@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RRelativeLayout android:background="@color/_FFE265" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" app:background_normal="@color/_FFE265" app:corner_radius_top_left="@dimen/dp_4" app:corner_radius_top_right="@dimen/dp_4">
+        <TextView android:textSize="@dimen/sp_30" android:textStyle="bold" android:textColor="@color/name_text_color" android:id="@id/tv_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:padding="@dimen/dp_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_close_circle" app:tint="@color/_C8A145" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <FrameLayout android:layout_gravity="center_horizontal" android:layout_width="@dimen/dp_130" android:layout_height="@dimen/dp_130" android:layout_marginTop="@dimen/dp_16">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_scanqr" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <WebView android:id="@id/web_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_18" android:layout_marginBottom="@dimen/dp_24">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_icon" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/normal_text_color" android:id="@id/tv_intro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" />
+    </LinearLayout>
+</LinearLayout>

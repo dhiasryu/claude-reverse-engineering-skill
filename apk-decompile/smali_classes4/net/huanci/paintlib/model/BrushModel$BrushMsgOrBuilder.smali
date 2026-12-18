@@ -1,0 +1,31 @@
+.class public interface abstract Lnet/huanci/paintlib/model/BrushModel$BrushMsgOrBuilder;
+.super Ljava/lang/Object;
+.source "BrushModel.java"
+
+# interfaces
+.implements Lcom/google/protobuf/MessageOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/huanci/paintlib/model/BrushModel;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "BrushMsgOrBuilder"
+.end annotation
+
+
+# virtual methods
+.method public abstract getBrush()Lnet/huanci/paintlib/model/BrushModel$Brush;
+.end method
+
+.method public abstract getBrushOrBuilder()Lnet/huanci/paintlib/model/BrushModel$BrushOrBuilder;
+.end method
+
+.method public abstract getCertificate()I
+.end method
+
+.method public abstract hasBrush()Z
+.end method

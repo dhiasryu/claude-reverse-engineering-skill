@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.LayerManagerView android:id="@id/rootView" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v_frame" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.lihang.ShadowLayout android:layout_gravity="right" android:id="@id/shadowLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layer_manager_view_margin_top" app:hl_dt="1.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color" app:hl_shadowLimit="@dimen/dp_10">
+        <net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout android:orientation="vertical" android:id="@id/contenView" android:layout_width="@dimen/layer_manger_view_width" android:layout_height="wrap_content" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_arrowTo="@id/layers_iv" app:bb_cornerRadius="@dimen/corner" app:bb_fillColor="?paint_setting_view_bg_color">
+            <net.huanci.hsjpro.views.ToggleSwitchView android:id="@id/toggleView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_28" android:layout_marginLeft="@dimen/dp_20" android:layout_marginTop="@dimen/dp_6" android:layout_marginRight="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_6" app:toggleView_animatorTime="150" app:toggleView_font_color="?name_text_color" app:toggleView_font_size="@dimen/sp_12" app:toggleView_select_font_color="?toggleviews_select_font_color" app:toggleView_switchCloseBg="?toggleviews_close_bg_color" app:toggleView_switchOpenBg="?toggleviews_open_bg_color" />
+            <net.huanci.hsjpro.views.NoScrollViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout>
+    </com.lihang.ShadowLayout>
+</net.huanci.hsjpro.paint.views.LayerManagerView>

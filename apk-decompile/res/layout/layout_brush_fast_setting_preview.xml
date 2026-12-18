@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RRelativeLayout android:layout_width="@dimen/brush_fast_setting_seekbar_h" android:layout_height="@dimen/brush_fast_setting_seekbar_h" app:corner_radius="@dimen/dp_4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.BrushFastSettingPreviewView android:id="@id/previewView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_brush_fast_preview_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_8" android:includeFontPadding="false" android:shadowColor="#5f000000" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="1.0" />
+</com.ruffian.library.widget.RRelativeLayout>

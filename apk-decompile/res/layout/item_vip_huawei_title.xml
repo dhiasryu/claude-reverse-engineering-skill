@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RRelativeLayout android:id="@id/rootView" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" app:background_normal="?vip_item_title_bg_color_hw" app:corner_radius_top_left="@dimen/dp_6" app:corner_radius_top_right="@dimen/dp_6"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?vip_item_title_color_hw" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_46" android:text="@string/vip_huawei_exclusive" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?vip_item_title_color_hw" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_46" android:text="@string/vip_huawei_exclusive_time" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</com.ruffian.library.widget.RRelativeLayout>

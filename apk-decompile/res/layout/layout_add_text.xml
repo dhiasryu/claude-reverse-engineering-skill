@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?paint_setting_view_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="?line_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <RelativeLayout android:id="@id/bg_editview" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_marginTop="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+        <EditText android:textSize="@dimen/sp_14" android:textColor="?words_text_color" android:textColorHint="?time_text_color" android:gravity="center_vertical" android:id="@id/editText" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_marginTop="@dimen/dp_8" android:layout_marginRight="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_8" android:hint="@string/font_hint" android:inputType="textMultiLine" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" android:layout_below="@id/bg_editview">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_14" android:textColor="@color/layer_item_bg_color_select" android:gravity="center_vertical" android:id="@id/tv_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/font_edit" android:drawableLeft="@mipmap/ic_font" android:drawablePadding="@dimen/dp_3" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_sure" android:padding="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="match_parent" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_filter_sure" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:padding="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_16" android:tint="?paint_setting_item_iv_tint_color" android:layout_toLeftOf="@id/iv_sure" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_close_circle" />
+    </RelativeLayout>
+</RelativeLayout>

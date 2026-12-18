@@ -1,0 +1,213 @@
+.class Lcom/beizi/fusion/widget/ScrollClickView$b;
+.super Ljava/lang/Object;
+.source "r8-map-id-d007a8eaf87895aaf1a06fd8d6d8b179a2300dc879fc547804d7e1b4ef0fea40"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/beizi/fusion/widget/ScrollClickView;->a()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+
+# direct methods
+.method public constructor <init>(Lcom/beizi/fusion/widget/ScrollClickView;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 6
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v0}, Lcom/beizi/fusion/widget/ScrollClickView;->a(Lcom/beizi/fusion/widget/ScrollClickView;)Landroid/widget/FrameLayout;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v1, "ScrollClickUtil"
+
+    if-eqz v0, :cond_3
+
+    :try_start_1
+    iget-object v0, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v0}, Lcom/beizi/fusion/widget/ScrollClickView;->b(Lcom/beizi/fusion/widget/ScrollClickView;)Landroid/widget/FrameLayout;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    goto/16 :goto_0
+
+    .line 2
+    :cond_0
+    iget-object v0, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    iget-object v0, v0, Lcom/beizi/fusion/widget/ScrollClickView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_1
+
+    .line 3
+    :cond_1
+    iget-object v0, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    iget-object v0, v0, Lcom/beizi/fusion/widget/ScrollClickView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    .line 4
+    iget-object v2, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v2}, Lcom/beizi/fusion/widget/ScrollClickView;->d(Lcom/beizi/fusion/widget/ScrollClickView;)I
+
+    move-result v3
+
+    const/4 v4, 0x2
+
+    new-array v4, v4, [I
+
+    const/4 v5, 0x0
+
+    aput v0, v4, v5
+
+    const/4 v5, 0x1
+
+    aput v3, v4, v5
+
+    invoke-static {v4}, Landroid/animation/ValueAnimator;->ofInt([I)Landroid/animation/ValueAnimator;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, Lcom/beizi/fusion/widget/ScrollClickView;->a(Lcom/beizi/fusion/widget/ScrollClickView;Landroid/animation/ValueAnimator;)Landroid/animation/ValueAnimator;
+
+    .line 5
+    iget-object v2, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    iget-object v2, v2, Lcom/beizi/fusion/widget/ScrollClickView;->c:Landroid/widget/ImageView;
+
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v2
+
+    .line 6
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "handHeight = "
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v1, v3}, Lcom/beizi/fusion/mh;->c(Ljava/lang/String;Ljava/lang/String;)V
+
+    if-eqz v2, :cond_2
+
+    .line 7
+    iget-object v1, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v1}, Lcom/beizi/fusion/widget/ScrollClickView;->d(Lcom/beizi/fusion/widget/ScrollClickView;)I
+
+    move-result v1
+
+    iput v1, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    .line 8
+    :cond_2
+    iget-object v1, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v1}, Lcom/beizi/fusion/widget/ScrollClickView;->c(Lcom/beizi/fusion/widget/ScrollClickView;)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    const-wide/16 v2, 0x3e8
+
+    invoke-virtual {v1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    .line 9
+    iget-object v1, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v1}, Lcom/beizi/fusion/widget/ScrollClickView;->c(Lcom/beizi/fusion/widget/ScrollClickView;)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    const/4 v2, -0x1
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
+
+    .line 10
+    iget-object v1, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v1}, Lcom/beizi/fusion/widget/ScrollClickView;->c(Lcom/beizi/fusion/widget/ScrollClickView;)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v5}, Landroid/animation/ValueAnimator;->setRepeatMode(I)V
+
+    .line 11
+    iget-object v1, p0, Lcom/beizi/fusion/widget/ScrollClickView$b;->a:Lcom/beizi/fusion/widget/ScrollClickView;
+
+    invoke-static {v1}, Lcom/beizi/fusion/widget/ScrollClickView;->c(Lcom/beizi/fusion/widget/ScrollClickView;)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    new-instance v2, Lcom/beizi/fusion/widget/ScrollClickView$b$a;
+
+    invoke-direct {v2, p0, v0}, Lcom/beizi/fusion/widget/ScrollClickView$b$a;-><init>(Lcom/beizi/fusion/widget/ScrollClickView$b;I)V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    return-void
+
+    :cond_3
+    :goto_0
+    const-string v0, "scrollContainer or scrollBarContainer is null , please check !"
+
+    .line 12
+    invoke-static {v1, v0}, Lcom/beizi/fusion/mh;->c(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+
+    :catch_0
+    :goto_1
+    return-void
+.end method

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="wrap_content" android:layout_height="match_parent" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout android:id="@id/bubbleView" android:layout_width="wrap_content" android:layout_height="wrap_content" app:bb_cornerRadius="@dimen/dp_4">
+        <com.ruffian.library.widget.RRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/dp_4">
+            <include android:id="@id/head_view" android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height" android:layout_marginTop="@dimen/dp_4" layout="@layout/item_filter_title2" />
+            <androidx.recyclerview.widget.RecyclerView android:scrollbarSize="@dimen/dp_2" android:id="@id/recyclerview" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_4" android:layout_below="@id/head_view" android:scrollbarFadeDuration="0" android:fadeScrollbars="false" />
+        </com.ruffian.library.widget.RRelativeLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout>
+</com.lihang.ShadowLayout>

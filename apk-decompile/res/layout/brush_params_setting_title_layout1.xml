@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?paint_setting_view_bg_color" android:layout_width="match_parent" android:layout_height="@dimen/dp_40"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/close_iv1" android:padding="8.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginLeft="@dimen/dp_5" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_8" app:srcCompat="@mipmap/ic_close" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/choose_dual_brush_layout" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="11.0dp" android:layout_centerInParent="true">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/first_name_iv" android:layout_width="45.0dp" android:layout_height="match_parent" android:scaleType="centerInside" app:srcCompat="@mipmap/dual_bru_main" app:tint="?brush_params_bold_title_color" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/secondary_name_iv" android:layout_width="30.0dp" android:layout_height="match_parent" android:scaleType="centerInside" app:srcCompat="@mipmap/dual_bru_assist" app:tint="?brush_params_bold_title_color" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/add_secondary_brush_iv" android:layout_width="30.0dp" android:layout_height="match_parent" android:scaleType="centerInside" android:alpha="0.5" app:srcCompat="@mipmap/dual_bru_add" app:tint="?brush_params_bold_title_color" />
+        </FrameLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?name_text_color" android:id="@id/brush_setting_title_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/salixleaf_brush_setting" android:layout_centerInParent="true" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/more" android:background="?android:selectableItemBackground" android:padding="6.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:scaleType="fitCenter" android:tint="?paint_icon_tink" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_2" app:srcCompat="@mipmap/ic_gif_menu" />
+</RelativeLayout>

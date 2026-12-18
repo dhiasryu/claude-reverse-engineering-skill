@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/normal" android:orderInCategory="100" android:title="正常" app:showAsAction="never" />
+    <item android:id="@id/multiply" android:orderInCategory="100" android:title="正片叠底" app:showAsAction="never" />
+    <item android:id="@id/screen" android:orderInCategory="100" android:title="屏幕（滤色）" app:showAsAction="never" />
+    <item android:id="@id/lineardoge" android:orderInCategory="100" android:title="发光" app:showAsAction="never" />
+</menu>

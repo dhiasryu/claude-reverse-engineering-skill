@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.AnimMakeView android:orientation="horizontal" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:corner_radius="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lihang.ShadowLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:hl_bottomShow="false" app:hl_cornerRadius="0.0dp" app:hl_leftShow="false" app:hl_rightShow="false" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color" app:hl_shadowLimit="@dimen/dp_0">
+        <com.ruffian.library.widget.RFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:corner_radius="0.0dp">
+            <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:gravity="center_vertical" android:id="@id/opt_btns" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/play_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@drawable/bg_gif_play" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/add_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="@dimen/gif_item_margin_left" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" android:layout_toRightOf="@id/play_btn" app:srcCompat="@mipmap/ic_gif_add_frame" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/audio_switch_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="@dimen/gif_item_margin_left" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" android:layout_toRightOf="@id/add_btn" app:srcCompat="@mipmap/gif_audio_switch" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/setting_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="@dimen/gif_item_margin_left" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" android:layout_toRightOf="@id/audio_switch_btn" app:srcCompat="@mipmap/ic_paint_setting" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/close_menu" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_close_circle" />
+                    </RelativeLayout>
+                    <include layout="@layout/gif_make_audio_top_layout" />
+                    <include android:layout_gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/anim_make_top_layout_pad" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/fl_gif_scroll_wrapper" android:background="?paint_setting_view_bg_not_transparent_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/opt_btns1_" android:paddingLeft="@dimen/dp_15" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dp">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/dp_40">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/play_btn1" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitCenter" android:tint="?paint_setting_item_iv_tint_color" app:srcCompat="@drawable/bg_gif_play" />
+                        </LinearLayout>
+                        <View android:layout_width="1.0dp" android:layout_height="35.0dp" android:layout_marginTop="-3.0dp" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/audio_panel_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <net.huanci.hsj.paint.anim2.GifContentView android:orientation="vertical" android:id="@id/gif_content_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <net.huanci.hsj.paint.anim2.GifTimeIndicateView android:id="@id/gif_indicate_line_view" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="@dimen/anim_time_indicate_height" />
+                            <net.huanci.hsj.paint.anim2.GifScrollLinearLayout android:gravity="left" android:orientation="vertical" android:id="@id/gif_scroll_view" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="192.0dp" android:layout_marginTop="@dimen/anim_time_indicate_height">
+                                <androidx.recyclerview.widget.RecyclerView android:id="@id/gif_rv_wrapper" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                                <net.huanci.hsj.paint.anim2.GifAudioMixWaveView android:id="@id/gif_audio_mix" android:visibility="gone" android:layout_width="match_parent" android:layout_height="35.0dp" />
+                                <net.huanci.hsj.paint.anim2.GifAudioChannelView android:id="@id/gif_audio_channel_view" android:layout_width="match_parent" android:layout_height="624.0dp" />
+                            </net.huanci.hsj.paint.anim2.GifScrollLinearLayout>
+                            <net.huanci.hsj.paint.anim2.GifMiddleLineView android:id="@id/gif_position_line_view" android:paddingTop="@dimen/dp_30" android:layout_width="match_parent" android:layout_height="240.0dp" />
+                            <ImageView android:id="@id/gif_disable_cover" android:paddingLeft="100000.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="?anim_disable_cover_color" />
+                            <FrameLayout android:id="@id/fl_one_track_info" android:paddingTop="@dimen/dp_54" android:visibility="gone" android:layout_width="@dimen/dp_90" android:layout_height="118.0dp">
+                                <include android:layout_gravity="top" android:id="@id/rv_one_track_indicator" android:layout_width="@dimen/dp_4" android:layout_height="match_parent" layout="@layout/anim_track_indicator_layout" />
+                                <ViewStub android:layout_gravity="top" android:id="@id/rv_one_track_indicator_stub" android:layout="@layout/anim_track_indicator_layout" android:layout_width="4.0dp" android:layout_height="match_parent" />
+                                <View android:layout_gravity="top" android:id="@id/v_indicator_cover" android:layout_width="@dimen/dp_4" android:layout_height="match_parent" />
+                                <CheckBox android:layout_gravity="center_vertical" android:id="@id/cb_one_track" android:padding="@dimen/dp_4" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginStart="@dimen/dp_16" />
+                                <TextView android:textSize="9.0sp" android:textColor="?paint_setting_item_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_one_track_alpha" android:layout_width="@dimen/dp_24" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginStart="@dimen/dp_16" />
+                            </FrameLayout>
+                        </net.huanci.hsj.paint.anim2.GifContentView>
+                        <FrameLayout android:layout_gravity="right|bottom" android:id="@id/record_layout" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_16">
+                            <FrameLayout android:layout_gravity="center" android:id="@id/record_btn" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="45.0dp" android:layout_height="45.0dp" android:tint="?colorAccent" app:srcCompat="@drawable/record_mic" />
+                                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/record_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" app:srcCompat="@mipmap/gif_audio_start_record" />
+                            </FrameLayout>
+                        </FrameLayout>
+                        <ProgressBar android:layout_gravity="center" android:id="@id/loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </FrameLayout>
+                </FrameLayout>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+        </com.ruffian.library.widget.RFrameLayout>
+    </com.lihang.ShadowLayout>
+</net.huanci.hsjpro.paint.views.AnimMakeView>

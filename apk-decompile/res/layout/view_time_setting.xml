@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.BrushSeekbarView android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="@dimen/dp_40"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/head_view" android:paddingLeft="@dimen/dp_16" android:paddingRight="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" android:paddingHorizontal="@dimen/dp_16">
+        <RelativeLayout android:id="@id/bg_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/setting_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Gaussian_blur" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/corner_mark_iv" android:visibility="gone" android:layout_width="@dimen/dp_5" android:layout_height="@dimen/dp_5" android:layout_marginLeft="@dimen/dp_3" android:layout_marginBottom="@dimen/dp_2" android:layout_alignBottom="@id/setting_name" android:layout_toEndOf="@id/setting_name" app:srcCompat="@mipmap/ic_corner_mark" app:tint="?colorAccent" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/bg_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <androidx.appcompat.widget.LinearLayoutCompat android:id="@id/ll_bg_value" android:layout_width="wrap_content" android:layout_height="@dimen/dp_40">
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center" android:id="@id/setting_value" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="00" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center" android:id="@id/setting_value2" android:layout_width="wrap_content" android:layout_height="match_parent" android:text=":00" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center" android:id="@id/setting_value3" android:layout_width="wrap_content" android:layout_height="match_parent" android:text=":12" android:includeFontPadding="false" />
+            </androidx.appcompat.widget.LinearLayoutCompat>
+        </FrameLayout>
+    </RelativeLayout>
+    <include android:id="@id/setting_seekbar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="-12.0dp" android:layout_marginRight="-12.0dp" android:layout_marginBottom="4.0dp" android:layout_below="@id/head_view" android:layout_alignParentBottom="true" layout="@layout/seekbar_custom_horizontal" />
+</net.huanci.hsjpro.paint.views.BrushSeekbarView>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?item_clor" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topBar">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/head_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_34" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/bg_classify" android:background="?course_classic_bg_color" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_4">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="?colorAccent" android:id="@id/tv_classify" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hot" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_2" android:layout_marginTop="@dimen/dp_1" app:srcCompat="@drawable/down_arrow" app:tint="?colorAccent" />
+                </LinearLayout>
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/type_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_4" />
+        </LinearLayout>
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recylerview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </LinearLayout>
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_54" android:layout_below="@id/topBar" layout="@layout/view_no_data_and_error" />
+</RelativeLayout>

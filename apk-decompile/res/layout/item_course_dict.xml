@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_course_video_item" android:paddingLeft="@dimen/dp_16" android:paddingRight="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:paddingHorizontal="@dimen/dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?course_normal_text_color" android:id="@id/tv_no" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_14" android:includeFontPadding="false" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_14" android:layout_marginRight="@dimen/dp_14" android:layout_toLeftOf="@id/tv_duration" android:layout_toRightOf="@id/tv_no" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/sp_9" android:textColor="@color/white" android:id="@id/tv_test_look" android:paddingLeft="@dimen/dp_3" android:paddingTop="@dimen/dp_2" android:paddingRight="@dimen/dp_3" android:paddingBottom="@dimen/dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_12" android:text="试看" android:includeFontPadding="false" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_lock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_12" app:srcCompat="@mipmap/ic_course_lock" app:tint="?course_normal_text_color" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?course_normal_text_color" android:id="@id/tv_video_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_14" android:textColor="#999999" android:id="@id/tv_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_14" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:id="@id/line" android:background="?all_line_gray" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+</RelativeLayout>

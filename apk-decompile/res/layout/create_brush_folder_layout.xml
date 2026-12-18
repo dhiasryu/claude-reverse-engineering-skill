@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_15" android:textColor="?bold_text_color" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="画笔组名称" />
+    <EditText android:textSize="14.0sp" android:textColor="?paint_setting_item_text_color" android:textColorHint="?time_text_color" android:gravity="center_vertical" android:id="@id/group_name" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:minHeight="40.0dp" android:hint="" android:singleLine="true" android:inputType="text" />
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.fragments.BrushParamsSettingWrapperView android:orientation="vertical" android:id="@id/brush_params_setting_wrapper_view" android:background="?paint_setting_view_bg_not_transparent_color" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/title_layout_stub" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="45.0dp" android:paddingStart="@dimen/dp_18" />
+    <net.huanci.hsjpro.paint.views.BrushParamsSettingView android:orientation="horizontal" android:id="@id/brush_params_setting_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="2.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/vertical_tabs_layout" android:layout_width="72.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16">
+            <include android:id="@id/verticalSwitchView" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/view_pager_title_verti_scroll_view" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include layout="@layout/horizontal_divider_small" />
+            <LinearLayout android:orientation="vertical" android:id="@id/brush_params_setting_view_right_part" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="0.5dp">
+                <net.huanci.paintlib.views.BasePaintView android:id="@id/brush_setting_base_paint_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_70" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" />
+                <include android:id="@id/horiSwitchView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_20" android:layout_marginRight="@dimen/dp_16" layout="@layout/view_pager_title_hori_scroll_view" />
+                <androidx.viewpager2.widget.ViewPager2 android:id="@id/brush_setting_viewpager" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="18.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </net.huanci.hsjpro.paint.views.BrushParamsSettingView>
+</net.huanci.hsjpro.fragments.BrushParamsSettingWrapperView>

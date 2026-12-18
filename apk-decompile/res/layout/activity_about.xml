@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootView" android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topBar">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollview" android:paddingLeft="@dimen/about_margin_left" android:paddingRight="@dimen/about_margin_left" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/dp_24" android:layout_above="@id/bottomView">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/imageView_logo" android:layout_width="@dimen/dp_85" android:layout_height="@dimen/dp_85" android:layout_marginTop="@dimen/dp_35" app:srcCompat="@mipmap/ic_logo_round" />
+                <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?bold_text_color" android:layout_gravity="center_horizontal" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_13" android:text="@string/xm_app_name" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?normal_text_color" android:layout_gravity="center_horizontal" android:id="@id/tv_ver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:includeFontPadding="false" />
+                <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/contentView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_30" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+                    <RelativeLayout android:orientation="vertical" android:id="@id/version_layout" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/version_code_desc" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                    <View android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:orientation="vertical" android:id="@id/check_new_version" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/check_new_version" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                    <View android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:orientation="vertical" android:id="@id/open_source_introduction" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/open_source_code_introduction" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                    <View android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/user_protocol" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_protocol" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                    <View android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/privacy_protocol" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_protocol" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                    <View android:id="@id/line_privacy_protocol" android:background="?all_line_gray_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/third_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/third_info" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                    <View android:id="@id/line_third_info" android:background="?all_line_gray_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/personal_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                        <TextView android:textSize="@dimen/sp_15" android:textColor="?name_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_info" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+                    </RelativeLayout>
+                </com.ruffian.library.widget.RLinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/bottomView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_12" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?words_text_color" android:id="@id/textView_icp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_4" android:text="ICP备案号：浙ICP备2020044285号-5A >" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?words_text_color" android:id="@id/textView_company" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Copyright©2026 杭州摸鲸科技有限公司" />
+        </LinearLayout>
+    </RelativeLayout>
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/topBar" layout="@layout/shadow_bottom" />
+</RelativeLayout>

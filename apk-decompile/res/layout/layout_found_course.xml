@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_found" android:background="?main_found_item_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_title" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_marginLeft="@dimen/dp_40" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_home_course" />
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?name_text_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:text="@string/course" android:layout_toRightOf="@id/iv_title" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_more" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/more" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

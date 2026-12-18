@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:hl_cornerRadius="@dimen/app_setting_view_corner" app:hl_dt="1.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/app_setting_view_corner" app:bb_fillColor="@color/transparent">
+        <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/audio_opt_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:background_normal="?dialog_bg_color" app:corner_radius="5.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/audio_import" android:background="?selectableItemBackground" android:paddingLeft="10.0dp" android:paddingTop="7.0dp" android:paddingRight="10.0dp" android:paddingBottom="7.0dp" android:layout_width="110.0dp" android:layout_height="wrap_content" android:layout_marginTop="3.0dp">
+                <androidx.appcompat.widget.AppCompatImageView android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:scaleType="centerCrop" app:srcCompat="@mipmap/gif_audio_import" app:tint="?paint_icon_tink" />
+                <TextView android:textSize="11.0sp" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:text="@string/audio_import" />
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/audio_import_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" app:srcCompat="@mipmap/ic_vip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/audio_record" android:background="?selectableItemBackground" android:paddingLeft="10.0dp" android:paddingTop="7.0dp" android:paddingRight="10.0dp" android:paddingBottom="7.0dp" android:layout_width="110.0dp" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp">
+                <androidx.appcompat.widget.AppCompatImageView android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:scaleType="centerCrop" app:srcCompat="@mipmap/gif_audio_start_record" app:tint="?paint_icon_tink" />
+                <TextView android:textSize="11.0sp" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:text="@string/audio_record" />
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/audio_record_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" app:srcCompat="@mipmap/ic_vip" />
+            </LinearLayout>
+        </com.ruffian.library.widget.RLinearLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout>
+</com.lihang.ShadowLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/item_paint_left_dialog_setting" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:tint="?paint_setting_item_iv_tint_color" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="?liuyebi_dialog_text_color" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/icon_iv" android:layout_centerHorizontal="true" />
+</RelativeLayout>

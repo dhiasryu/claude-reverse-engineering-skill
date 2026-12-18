@@ -1,0 +1,138 @@
+.class public Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;
+.super Ljava/lang/Object;
+.source "S2sbCacheEntity.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "S2SBDataBean"
+.end annotation
+
+
+# instance fields
+.field private appId:Ljava/lang/String;
+
+.field private pid:Ljava/lang/String;
+
+.field private platform:Ljava/lang/String;
+
+.field private updateTime:J
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAppId()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->appId:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getPid()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->pid:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getPlatform()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->platform:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getUpdateTime()J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->updateTime:J
+
+    return-wide v0
+.end method
+
+.method public isValid()Z
+    .locals 4
+
+    .line 1
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    iget-wide v2, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->updateTime:J
+
+    sub-long/2addr v0, v2
+
+    const-wide/32 v2, 0x240c8400
+
+    cmp-long v0, v0, v2
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public setAppId(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->appId:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public setPid(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->pid:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public setPlatform(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->platform:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public setUpdateTime(J)V
+    .locals 0
+
+    .line 1
+    iput-wide p1, p0, Lcom/meishu/sdk/core/loader/serverbidding/S2sbCacheEntity$S2SBDataBean;->updateTime:J
+
+    return-void
+.end method

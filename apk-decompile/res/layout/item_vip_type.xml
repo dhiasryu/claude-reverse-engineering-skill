@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:layout_marginRight="@dimen/dp_6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/container" android:background="@drawable/selector_vip_type" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/margin_normal">
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?bold_text_color" android:id="@id/tv_vip_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal_plus" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?normal_text_color" android:id="@id/tv_vip_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal">
+            <TextView android:textSize="@dimen/sp_16" android:textColor="#f6af18" android:id="@id/tv_rmb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="¥" />
+            <TextView android:textSize="@dimen/sp_20" android:textColor="#f6af18" android:id="@id/tv_price" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="#f6af18" android:id="@id/tv_sjb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="世界币" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?normal_text_color" android:id="@id/tv_original_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin_normal_half" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_11" android:textColor="#ffeea9" android:id="@id/tv_time_limit" android:background="@drawable/shape_vip_time_limit_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="限时折扣" />
+</FrameLayout>

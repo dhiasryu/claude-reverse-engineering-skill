@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lihang.ShadowLayout android:id="@id/shadowLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:hl_bottomShow="false" app:hl_db="-0.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color">
+        <net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout android:orientation="vertical" android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="match_parent" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/dp_4" app:bb_fillColor="@color/transparent">
+            <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="match_parent" app:background_normal="@color/transparent" app:corner_radius="@dimen/dp_4">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8">
+                    <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?name_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="@dimen/dp_30" android:text="重建" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <include android:id="@id/liquid_recreate_seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/view_gif_setting_seekbar" />
+            </com.ruffian.library.widget.RLinearLayout>
+        </net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout>
+    </com.lihang.ShadowLayout>
+</RelativeLayout>

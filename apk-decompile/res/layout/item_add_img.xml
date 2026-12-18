@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RFrameLayout android:id="@id/bg_view" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_50" android:layout_marginRight="@dimen/margin_normal" app:background_normal="#f2f3f5" app:corner_radius="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_jubao" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" app:srcCompat="@drawable/icon_add_pic" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/iv_clear" android:visibility="gone" android:layout_width="@dimen/dp_15" android:layout_height="@dimen/dp_15" android:tint="?colorAccent" app:srcCompat="@mipmap/ic_clear" />
+</com.ruffian.library.widget.RFrameLayout>

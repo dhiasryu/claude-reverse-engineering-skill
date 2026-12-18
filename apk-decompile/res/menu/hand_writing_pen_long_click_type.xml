@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/hw_db_click_switch_eraser" android:orderInCategory="100" android:title="当前工具与橡皮切换" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_color_picker" android:orderInCategory="100" android:title="吸管工具" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_close" android:orderInCategory="100" android:title="关闭" app:showAsAction="never" />
+</menu>

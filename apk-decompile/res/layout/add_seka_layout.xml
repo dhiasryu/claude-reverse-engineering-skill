@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="match_parent" app:hl_cornerRadius="15.0dp" app:hl_dx="0.0dp" app:hl_dy="0.0dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/hsj_shadow_color_deep" app:hl_shadowLimit="@dimen/dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:paddingLeft="@dimen/dp_10" android:layout_width="@dimen/paint_more_layout_width" android:layout_height="wrap_content" app:background_normal="?item_clor" app:corner_radius="6.0dp">
+        <TextView android:textColor="?item_text_color" android:gravity="center_vertical" android:id="@id/create_seka" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:text="@string/create_new_seka" style="@style/TimeStyle" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/create_seka_from_pic" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+            <TextView android:textColor="?item_text_color" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/create_new_seka_from_pic" style="@style/TimeStyle" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_seka_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_5" app:srcCompat="@mipmap/ic_vip" />
+        </LinearLayout>
+        <TextView android:textColor="?item_text_color" android:gravity="center_vertical" android:id="@id/create_hw_seka" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:text="@string/add_hw_seka" style="@style/TimeStyle" />
+    </com.ruffian.library.widget.RLinearLayout>
+</com.lihang.ShadowLayout>

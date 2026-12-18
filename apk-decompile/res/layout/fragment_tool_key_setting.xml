@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:id="@id/shadowLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:hl_cornerRadius="@dimen/app_setting_view_corner" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/rootview" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/app_setting_view_corner">
+        <RelativeLayout android:id="@id/title_bg_view" android:paddingLeft="@dimen/dp_18" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="@dimen/filter_item_height">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/close_iv1" android:padding="@dimen/dp_2" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_marginRight="@dimen/dp_10" android:tint="?paint_setting_item_iv_tint_color" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_close" />
+            <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tool_key_setting_title" android:layout_toRightOf="@id/close_iv1" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/close_iv2" android:padding="@dimen/dp_2" android:visibility="gone" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_close_circle" />
+        </RelativeLayout>
+        <com.ruffian.library.widget.RRelativeLayout android:id="@id/content_bg_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_bg_view" app:corner_radius="@dimen/app_setting_view_corner">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:paddingLeft="@dimen/dp_7" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/dp_56" android:overScrollMode="never" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="@color/time_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="@dimen/dp_20" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_16" android:text="@string/move_to_sort" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </com.ruffian.library.widget.RRelativeLayout>
+    </com.ruffian.library.widget.RRelativeLayout>
+</com.lihang.ShadowLayout>

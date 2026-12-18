@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/rootview" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tv_back" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+        <TextView android:textSize="14.0sp" android:textColor="?words_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="返回上一层" />
+    </com.ruffian.library.widget.RLinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rl_all_file" android:background="?item_color_new" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_below="@id/tv_back" />
+    <TextView android:textSize="16.0sp" android:textColor="?words_text_color" android:gravity="center_horizontal" android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_40" android:text="@string/empty_data" android:layout_below="@id/tv_back" android:layout_centerInParent="true" />
+</RelativeLayout>

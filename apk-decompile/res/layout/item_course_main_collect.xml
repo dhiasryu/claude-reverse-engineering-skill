@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_course_collect" android:layout_width="@dimen/dp_126" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/cover_parent" android:layout_width="match_parent" android:layout_height="@dimen/dp_72">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?course_normal_text_color" android:id="@id/tv_look_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/look_all_course" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/sp_13" android:textColor="?normal_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_2" android:layout_marginTop="@dimen/dp_8" android:layout_marginRight="@dimen/dp_2" android:maxLines="1" android:singleLine="true" android:layout_below="@id/cover_parent" android:layout_centerVertical="true" />
+</RelativeLayout>

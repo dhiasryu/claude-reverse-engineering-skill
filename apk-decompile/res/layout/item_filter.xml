@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/item_paint_left_dialog_setting" android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height" android:layout_above="@id/line2">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginLeft="@dimen/dp_20" android:tint="?paint_setting_item_iv_tint_color" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?liuyebi_dialog_text_color" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_20" android:layout_toRightOf="@id/icon_iv" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_16" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/right_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_16" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" />
+        <View android:id="@id/line" android:background="?line_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/dp_20" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <View android:id="@id/line2" android:background="?filter_line_bg_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

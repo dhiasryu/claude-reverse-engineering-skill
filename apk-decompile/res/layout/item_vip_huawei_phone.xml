@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/rootView" android:background="?vip_item_bg_color" android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?vip_item_color_hw" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16" />
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?colorAccent" android:id="@id/tv_click" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="12.0dp" android:text="@string/vip_tv_click" android:layout_below="@id/tv_title" />
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?vip_item_color_hw" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginRight="@dimen/dp_16" android:layout_below="@id/tv_title" android:layout_alignParentRight="true" />
+    <View android:id="@id/line" android:background="?vip_item_bg_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.2999878dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

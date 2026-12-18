@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RRelativeLayout android:id="@id/item_brush_width" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_50" app:background_normal="?item_brush_width_bg_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/tv_width">
+        <View android:layout_gravity="center" android:id="@id/view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_iv_tint_color" android:gravity="center" android:id="@id/tv_width" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/dp_18" android:includeFontPadding="false" android:layout_alignParentBottom="true" />
+</com.ruffian.library.widget.RRelativeLayout>

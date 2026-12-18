@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:id="@id/key_setting_item_view" android:background="?android:selectableItemBackground" android:paddingLeft="@dimen/dp_18" android:paddingRight="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="@dimen/dp_40"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="?paint_setting_item_sub_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/gesture_name" android:layout_width="0.0dp" android:layout_height="match_parent" android:singleLine="true" android:layout_weight="1.0" />
+    <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switch_compat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?main_top_bar_bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="@string/pay" />
+    <RelativeLayout android:id="@id/content_view" android:background="?main_top_bar_bg_color" android:padding="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2">
+            <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?bold_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:layout_marginBottom="@dimen/margin_normal" android:text="充值" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <include android:id="@id/loading_layout1" android:layout_width="match_parent" android:layout_height="200.0dp" layout="@layout/loading_layout" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal">
+                <LinearLayout android:orientation="vertical" android:id="@id/pay_type_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal_half">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_52">
+                        <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?bold_text_color" android:id="@id/tv_pay_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pay_type" android:layout_centerVertical="true" />
+                        <RelativeLayout android:id="@id/bg_learn_device" android:layout_width="wrap_content" android:layout_height="match_parent">
+                            <RelativeLayout android:id="@id/bg_scanqr" android:layout_width="wrap_content" android:layout_height="match_parent">
+                                <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?paint_setting_item_text_color" android:gravity="center" android:id="@id/tv_scanqr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:text="@string/vip_pay_scanqr" />
+                                <View android:id="@id/indicator_scanqr" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_2" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_4" android:layout_below="@id/tv_scanqr" android:layout_centerHorizontal="true" />
+                            </RelativeLayout>
+                            <RelativeLayout android:id="@id/bg_login_app" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_toRightOf="@id/bg_scanqr">
+                                <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?paint_setting_item_text_color" android:gravity="center" android:id="@id/tv_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:text="@string/vip_pay_third" />
+                                <View android:id="@id/indicator_app" android:visibility="invisible" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_2" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_4" android:layout_below="@id/tv_app" android:layout_centerHorizontal="true" />
+                            </RelativeLayout>
+                        </RelativeLayout>
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:textColor="?item_text_color" android:id="@id/charge_coin" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/charge_coin" android:drawableRight="@mipmap/right_arrow1" android:drawablePadding="@dimen/margin_normal_half" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:drawableTint="#ffae00" />
+                    </RelativeLayout>
+                    <View android:background="?bg_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/sjb_relativeLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+                        <com.ruffian.library.widget.RTextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/shijiebi_count_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/coin_remain" android:drawablePadding="@dimen/margin_normal" android:layout_toLeftOf="@id/shijiebi_count_rb" android:layout_centerVertical="true" app:icon_src_normal="@drawable/hsj_coin" />
+                        <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:id="@id/shijiebi_count_rb" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_alignParentRight="true" />
+                    </RelativeLayout>
+                    <View android:background="?bg_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/webchat_relativeLayout" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+                        <com.ruffian.library.widget.RTextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/webchat_count_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/wallet_wechat" android:drawablePadding="@dimen/margin_normal" android:layout_toLeftOf="@id/webchat_count_rb" android:layout_centerVertical="true" app:icon_src_normal="@drawable/wallet_wechat" />
+                        <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:id="@id/webchat_count_rb" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <View android:background="?bg_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    <RelativeLayout android:id="@id/alipay_relativeLayout" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+                        <com.ruffian.library.widget.RTextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/zhifubao_count_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/wallet_draw_des_alipay" android:drawablePadding="@dimen/margin_normal" android:layout_toLeftOf="@id/zhifubao_count_rb" android:layout_centerVertical="true" app:icon_src_normal="@drawable/wallet_alipay" />
+                        <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:id="@id/zhifubao_count_rb" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <View android:background="?bg_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+                </LinearLayout>
+                <include android:id="@id/loading_layout2" android:layout_width="match_parent" android:layout_height="200.0dp" layout="@layout/loading_layout" />
+            </FrameLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/sp_15" android:textColor="@color/bold_text_color" android:gravity="center" android:id="@id/button_pay" android:background="@drawable/bg_vip_open" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:text="支付" android:layout_above="@id/privacy_view" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/privacy_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_20" android:layout_alignParentBottom="true">
+            <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/cb_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:text="@string/vip_policy_title_pre" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?item_text_color" android:gravity="center" android:id="@id/tv_vip_protocol" android:paddingTop="@dimen/dp_2" android:paddingRight="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_policy_title" android:includeFontPadding="false" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

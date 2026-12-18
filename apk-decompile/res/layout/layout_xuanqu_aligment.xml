@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="match_parent" app:hl_cornerRadius="@dimen/dp_4" app:hl_db="-1.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout android:orientation="vertical" android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="match_parent" app:bb_arrowColor="@color/paint_setting_view_bg_color_not_tranparent" app:bb_cornerRadius="@dimen/dp_4" app:bb_fillColor="@color/transparent">
+        <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?paint_setting_item_iv_tint_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" android:text="@string/align_setting" android:layout_marginStart="@dimen/dp_16" />
+        <RelativeLayout android:id="@id/align_bg" android:paddingTop="@dimen/dp_6" android:paddingBottom="@dimen/dp_6" android:layout_width="match_parent" android:layout_height="@dimen/dp_36" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_6" android:paddingVertical="@dimen/dp_6">
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?liuyebi_dialog_text_color" android:id="@id/tv_align" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/align" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/align_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_16" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/angle_adsorption_bg" android:paddingTop="@dimen/dp_6" android:paddingBottom="@dimen/dp_6" android:layout_width="match_parent" android:layout_height="@dimen/dp_36" android:layout_marginLeft="@dimen/dp_16" android:paddingVertical="@dimen/dp_6">
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?liuyebi_dialog_text_color" android:id="@id/angle_adsorption_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/angle_adsorption" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/angle_adsorption_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_16" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout>
+</com.lihang.ShadowLayout>

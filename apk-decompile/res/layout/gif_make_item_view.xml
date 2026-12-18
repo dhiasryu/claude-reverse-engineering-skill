@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/gif_make_item_view" android:layout_width="43.0dp" android:layout_height="43.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.paint.views.LayerImageView android:id="@id/bg_view" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:content_height="43.0dp" app:content_width="43.0dp" app:sel_stroke_color="?colorAccent" app:show_block="true" app:stroke_width="1.0dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/thumb_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="1.0dp" android:scaleType="fitCenter" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/item_text_color" android:id="@id/index" android:paddingLeft="5.0dp" android:paddingTop="1.0px" android:paddingRight="5.0dp" android:paddingBottom="1.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    <TextView android:textSize="9.0sp" android:textColor="@color/words_text_color" android:id="@id/coverTv" android:background="@color/white" android:paddingLeft="2.0dp" android:paddingTop="1.0dp" android:paddingRight="2.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="封面" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <View android:id="@id/frame" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/selected_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/frame_foreview" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

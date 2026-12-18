@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:hl_dt="2.0dp" app:hl_rightShow="false" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout android:orientation="vertical" android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="@color/paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/corner" app:bb_fillColor="@color/transparent">
+        <include layout="@layout/layout_setting_content" />
+    </net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout>
+</com.lihang.ShadowLayout>

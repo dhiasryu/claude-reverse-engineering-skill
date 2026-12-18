@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:hl_cornerRadius="@dimen/corner" app:hl_dt="1.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout android:orientation="vertical" android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="@color/paint_setting_view_bg_color_not_tranparent" app:bb_cornerRadius="@dimen/corner" app:bb_fillColor="@color/transparent">
+        <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/bg_take_out_color" android:layout_width="match_parent" android:layout_height="@dimen/dp_35" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_take_out_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/take_out_color" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switch_take_out_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/bg_allow_rotate" android:layout_width="match_parent" android:layout_height="@dimen/dp_35" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_allow_rotate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/allow_rotate" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switch_allow_rotate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/bg_flip_hori" android:layout_width="match_parent" android:layout_height="@dimen/dp_35" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_flip_hori" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/layer_flip_hori" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_10" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_reverse_hori" app:tint="?paint_setting_item_iv_tint_color" />
+            </RelativeLayout>
+            <View android:background="?all_line_gray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/dp_6" android:layout_marginBottom="@dimen/dp_6" />
+            <RelativeLayout android:id="@id/bg_add_pics" android:layout_width="match_parent" android:layout_height="@dimen/dp_35" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_add_pics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/add_reference_pic" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/bg_clear_pics" android:layout_width="match_parent" android:layout_height="@dimen/dp_35" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_clear_pics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_8" android:text="@string/reference_clear_pics" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout>
+</com.lihang.ShadowLayout>

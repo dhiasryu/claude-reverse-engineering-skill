@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?main_content_bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/bg_view" android:paddingLeft="@dimen/dp_30" android:paddingRight="@dimen/dp_30" android:paddingBottom="@dimen/margin_normal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom">
+        <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="?bold_text_color" android:id="@id/member_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_8" android:text="会员权益" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottom" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginLeft="@dimen/dp_20" android:layout_marginTop="@dimen/dp_8" android:layout_marginRight="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_8" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/zengsong_huiyuan" android:background="?android:selectableItemBackground" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="?bold_text_color" android:gravity="center" android:layout_gravity="right" android:background="@drawable/bg_vip_zengsong" android:layout_width="164.0dp" android:layout_height="match_parent" android:layout_marginRight="@dimen/margin_normal_half" android:text="@string/give_vip" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/xufei_huiyuan" android:background="?android:selectableItemBackground" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="@color/bold_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/textView_buy" android:background="@drawable/bg_vip_open" android:layout_width="match_parent" android:layout_height="match_parent" android:text="续费会员" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

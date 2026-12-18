@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/deleteLastNLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/deleteLastN" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_checkbox_unselected" />
+            <TextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="删除最后N笔" />
+        </LinearLayout>
+        <EditText android:textSize="11.0sp" android:textColor="?item_text_color" android:textColorHint="?words_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/inputN" android:layout_width="wrap_content" android:layout_height="40.0dp" android:minWidth="100.0dp" android:hint="点击输入N值" android:maxLines="1" android:maxLength="6" android:inputType="number" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/currentPlaceLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/currentPlace" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_checkbox_unselected" />
+        <TextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="删除当前播放位置后面的过程" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/generateNewLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/generateNew" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_checkbox_unselected" />
+        <TextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="生成新的草稿" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="360.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_gravity="bottom" android:id="@id/inc_fragment_cloud_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/dp_33" layout="@layout/fragment_cloud_desk_pic" />
+    <TextView android:textSize="12.0sp" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center" android:layout_gravity="bottom" android:id="@id/tv_manger_cloud" android:layout_width="match_parent" android:layout_height="@dimen/dp_33" android:text="@string/manager_cloud" />
+</FrameLayout>

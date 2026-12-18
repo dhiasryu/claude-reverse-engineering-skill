@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="?item_text_color" android:id="@id/opt_type_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:textSize="14.0sp" android:textColor="?words_text_color" android:textColorHint="?time_text_color" android:gravity="center_vertical" android:id="@id/edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:minHeight="36.0dp" android:hint="@string/draft_name_hint" android:maxEms="10" android:singleLine="true" android:maxLength="50" android:inputType="text" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+</LinearLayout>

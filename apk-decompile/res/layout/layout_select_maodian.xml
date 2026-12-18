@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/select_maodian_bg_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lihang.ShadowLayout android:id="@id/shadowLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:hl_cornerRadius="@dimen/dp_4" app:hl_rightShow="false" app:hl_shadowBackColor="?paint_setting_view_bg_not_transparent_color" app:hl_shadowColor="@color/mask_color_night_22" app:hl_shadowLimit="@dimen/dp_7">
+        <net.huanci.hsjpro.paint.views.MaoDianView android:id="@id/select_maodian_view" android:layout_width="@dimen/dp_110" android:layout_height="@dimen/dp_110" android:layout_margin="@dimen/dp_20" app:column_space="@dimen/dp_20" app:item_stroke_color="?paint_view_bg_line_color" app:item_stroke_width="@dimen/dp_1" app:maodain_bg_color="?paint_setting_view_bg_not_transparent_color" app:miaodian_height="@dimen/dp_110" app:miaodian_width="@dimen/dp_110" app:row_space="@dimen/dp_20" app:show_line="true" />
+    </com.lihang.ShadowLayout>
+</RelativeLayout>

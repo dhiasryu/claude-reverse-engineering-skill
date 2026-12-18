@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootview" android:background="?item_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/dialogView" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ruffian.library.widget.RRelativeLayout android:id="@id/contentView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:corner_radius="@dimen/dp_8">
+            <WebView android:id="@id/webview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar" />
+            <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:naviIcon="@mipmap/close" app:showType="showNone" />
+            <View android:id="@id/line" android:background="@color/line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/topbar" />
+            <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="5.0dp" android:max="100" android:progress="0" android:layout_below="@id/topbar" style="?android:progressBarStyleHorizontal" />
+            <com.ruffian.library.widget.RView android:id="@id/mask" android:background="?mask_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:background_normal="?mask_color" />
+        </com.ruffian.library.widget.RRelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

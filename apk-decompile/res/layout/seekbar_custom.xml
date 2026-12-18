@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.CustomSeekbar android:layout_width="match_parent" android:layout_height="wrap_content" app:bg_color_mode="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/seekbar_card" android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="@dimen/dp_8" app:cardElevation="@dimen/dp_0">
+        <net.huanci.hsjpro.views.VerticalSeekBar android:layout_gravity="center" android:id="@id/hsj_seek_bar" android:layout_width="wrap_content" android:layout_height="match_parent" android:max="100" android:splitTrack="false" android:min="0" style="@style/Widget.SeekBar.Paint" />
+    </androidx.cardview.widget.CardView>
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_seekbar_type" android:visibility="gone" android:layout_width="@dimen/dp_18" android:layout_height="@dimen/dp_1">
+        <View android:id="@id/v_line_left" android:background="?paint_setting_item_iv_tint_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Space android:layout_width="12.0dp" android:layout_height="0.0dp" />
+        <View android:id="@id/v_line_right" android:background="?paint_setting_item_iv_tint_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_10" android:textStyle="bold" android:textColor="?paint_setting_item_iv_tint_color" android:gravity="center" android:id="@id/tv_seekbar_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+        <TextView android:textSize="@dimen/sp_10" android:textStyle="bold" android:textColor="?paint_setting_item_iv_tint_color" android:gravity="center" android:id="@id/tv_seekbar_type_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:singleLine="true" android:includeFontPadding="false" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</net.huanci.hsjpro.views.CustomSeekbar>

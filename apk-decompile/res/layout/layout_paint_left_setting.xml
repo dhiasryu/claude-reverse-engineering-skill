@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.PaintLeftSettingView android:id="@id/leftSettingView" android:background="?paint_left_setting_bg_color" android:layout_width="@dimen/paint_left_setting_view_width_phone_portrait" android:layout_height="match_parent" app:background_normal="?paint_left_setting_bg_color" app:corner_radius="@dimen/paint_left_setting_view_corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/rl_left_setting_root" android:layout_width="@dimen/paint_left_setting_view_width" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/recyclerview_parent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/seekbars_view">
+            <include android:id="@id/line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" layout="@layout/layout_line" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerviews" android:layout_width="match_parent" android:layout_height="@dimen/dp_50" />
+            <RelativeLayout android:id="@id/setting_view" android:layout_width="match_parent" android:layout_height="@dimen/left_setting_item_height" android:layout_marginTop="@dimen/dp_6">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_iv" android:visibility="visible" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:scaleType="centerCrop" android:layout_centerInParent="true" app:srcCompat="?ic_left_setting" />
+                <RelativeLayout android:id="@id/select_item_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_iv_target" android:layout_width="7.0dp" android:layout_height="7.0dp" android:layout_marginLeft="-1.5dp" android:scaleType="centerCrop" android:layout_alignStart="@id/item_iv" app:srcCompat="?ic_left_setting_tag" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/item_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:scaleType="centerCrop" android:layout_centerInParent="true" app:srcCompat="@mipmap/ic_bucket_selected" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/seekbars_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <FrameLayout android:id="@id/brush_seekbar_fl" android:paddingBottom="12.0dp" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/brush_fast_setting_seekbar_h">
+                <include android:id="@id/brush_seekbar" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/brush_width_seekbar" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/opacity_seekbar_fl" android:paddingBottom="12.0dp" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/brush_fast_setting_seekbar_h">
+                <include android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/opacity_seekbar" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/seekbar_custom" />
+                <include android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/flow_seekbar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/seekbar_custom" />
+            </FrameLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/rl_left_setting_root_seekbar" android:layout_width="@dimen/paint_left_setting_view_width" android:layout_height="wrap_content" android:layout_toRightOf="@id/rl_left_setting_root" android:layout_centerVertical="true" />
+</net.huanci.hsjpro.paint.views.PaintLeftSettingView>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?item_text_color" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:text="@string/hint" />
+    <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:id="@id/opt_type_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp" />
+    <EditText android:textSize="14.0sp" android:textColor="?words_text_color" android:textColorHint="?time_text_color" android:gravity="center_vertical" android:id="@id/edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="36.0dp" android:hint="@string/draft_name_hint" android:maxEms="10" android:singleLine="true" android:maxLength="50" android:inputType="text" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_switch" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?item_text_color" android:id="@id/tv_swi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_8" android:layout_toStartOf="@id/iv_question" />
+        <ImageView android:id="@id/iv_question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/question" android:layout_toLeftOf="@id/swi" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_10" app:tint="?item_text_color" />
+        <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/swi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

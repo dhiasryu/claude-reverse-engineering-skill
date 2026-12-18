@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" />
+    <com.ruffian.library.widget.RLinearLayout android:gravity="center" android:id="@id/start_paint_view" android:layout_width="300.0dp" android:layout_height="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_70" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:background_normal="?colorAccent" app:corner_radius="@dimen/dp_8">
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:text="@string/laborat_start_paint" android:includeFontPadding="false" />
+    </com.ruffian.library.widget.RLinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="100.0dp">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/anim_iv" android:layout_width="200.0dp" android:layout_height="200.0dp" android:src="@drawable/wiggly_icon" />
+        <TextView android:textSize="34.0sp" android:textStyle="bold" android:textColor="?bold_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dp" android:text="@string/wiggly_lines" />
+        <TextView android:textSize="12.0sp" android:textColor="?words_text_color" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="42.0dp" android:layout_marginTop="19.0dp" android:layout_marginRight="42.0dp" android:text="@string/laborat_intro" />
+    </LinearLayout>
+</RelativeLayout>

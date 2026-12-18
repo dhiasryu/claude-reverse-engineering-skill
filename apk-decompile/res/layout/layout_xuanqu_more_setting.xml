@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:layout_width="match_parent" android:layout_height="match_parent" app:hl_cornerRadius="@dimen/dp_4" app:hl_db="1.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="wrap_content" app:bb_arrowColor="@color/paint_setting_view_bg_color_not_tranparent" app:bb_cornerRadius="@dimen/dp_4" app:bb_fillColor="@color/transparent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/line_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginLeft="@dimen/dp_12">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_type" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:scaleType="centerCrop" app:srcCompat="@mipmap/ic_fanxuan" app:tint="?paint_setting_item_iv_tint_color" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?liuyebi_dialog_text_color" android:id="@id/tv_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:text="@string/fanxuan" android:layout_weight="1.0" />
+        </LinearLayout>
+        <View android:id="@id/line" android:background="?line_color" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/line_view" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/view2" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginLeft="@dimen/dp_12" android:layout_below="@id/line">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?liuyebi_dialog_text_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/sawtooth_optimize" android:layout_weight="1.0" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_10" />
+        </LinearLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout>
+</com.lihang.ShadowLayout>

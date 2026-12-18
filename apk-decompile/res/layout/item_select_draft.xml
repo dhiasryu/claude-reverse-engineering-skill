@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RRelativeLayout android:id="@id/item_select_draft" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?select_draft_item_bg_color" app:corner_radius="@dimen/dp_6"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RImageView android:id="@id/iv_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:corner_radius="@dimen/dp_6" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:layout_marginRight="@dimen/dp_4" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_vip" />
+</com.ruffian.library.widget.RRelativeLayout>

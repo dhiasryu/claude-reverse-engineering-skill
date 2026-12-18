@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?paint_setting_item_text_color" android:gravity="bottom" android:id="@id/tv_cloud_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cloud_setting" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/item_left_setting_dialog_height">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_sync_to_cloud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_to_cloud" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/sync_to_cloud_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/sp_12" android:textColor="?time_text_color" android:id="@id/tv_sync_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-8.0dp" android:text="@string/open_sync_tips" android:includeFontPadding="false" />
+</LinearLayout>

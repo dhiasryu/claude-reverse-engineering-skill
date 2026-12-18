@@ -1,0 +1,52 @@
+.class Lcom/meishu/sdk/platform/bd/interstitial/BDInterstitialAdLoader$3;
+.super Ljava/lang/Object;
+.source "BDInterstitialAdLoader.java"
+
+# interfaces
+.implements Lcom/baidu/mobads/sdk/api/BiddingListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/meishu/sdk/platform/bd/interstitial/BDInterstitialAdLoader;->sendGdtWinResult(ZI)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/meishu/sdk/platform/bd/interstitial/BDInterstitialAdLoader;
+
+
+# direct methods
+.method public constructor <init>(Lcom/meishu/sdk/platform/bd/interstitial/BDInterstitialAdLoader;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/meishu/sdk/platform/bd/interstitial/BDInterstitialAdLoader$3;->this$0:Lcom/meishu/sdk/platform/bd/interstitial/BDInterstitialAdLoader;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onBiddingResult(ZLjava/lang/String;Ljava/util/HashMap;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(Z",
+            "Ljava/lang/String;",
+            "Ljava/util/HashMap<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    return-void
+.end method

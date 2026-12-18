@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?dialog_bg_color" app:corner_radius="@dimen/corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dialog_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_25" android:layout_marginTop="@dimen/dp_13">
+        <RelativeLayout android:id="@id/title_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_marginBottom="9.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?item_text_color" android:id="@id/dialog_title_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/question_iv" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?item_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/question" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/msg_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_25" android:minHeight="43.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/msg_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_25">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?words_text_color" android:id="@id/msg_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:maxLines="18" android:lineSpacingExtra="3.5dp" />
+            <androidx.appcompat.widget.AppCompatCheckBox android:theme="?checkbox_style" android:textSize="12.0sp" android:textColor="?words_text_color" android:layout_gravity="left" android:id="@id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_switch" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_swi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/swi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/view_divider_1" android:background="?dialog_line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="vertical" android:id="@id/btn_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_25" android:layout_marginTop="20.0dp" android:layout_marginRight="@dimen/dp_25" android:layout_marginBottom="@dimen/dp_20">
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?colorAccent" android:gravity="center" android:id="@id/tv_sure" android:layout_width="match_parent" android:layout_height="40.0dp" android:foreground="?android:selectableItemBackground" android:text="@string/sure" />
+        <View android:id="@id/divider" android:background="?dialog_line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?colorAccent" android:gravity="center" android:id="@id/tv_middle" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="15.0dp" android:foreground="?android:selectableItemBackground" android:text="@string/sure" />
+        <View android:id="@id/divider1" android:background="?dialog_line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?colorAccent" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="15.0dp" android:foreground="?android:selectableItemBackground" android:text="@string/cancel" />
+    </LinearLayout>
+</com.ruffian.library.widget.RLinearLayout>

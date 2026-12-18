@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootView" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/bg_view" android:background="@mipmap/bg_hw_seka" android:paddingLeft="@dimen/dp_20" android:paddingTop="@dimen/dp_16" android:paddingRight="@dimen/dp_20" android:paddingBottom="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_hw_draw_title" />
+        <TextView android:textSize="@dimen/sp_13" android:textColor="@color/_FFF8D6" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:lineSpacingExtra="@dimen/dp_2" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dp_34" android:layout_marginTop="@dimen/dp_16">
+            <FrameLayout android:id="@id/bg_skip" android:background="@mipmap/bg_hw_btn_skip" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_10" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/sp_13" android:textColor="@color/_FFF8D6" android:gravity="center" android:id="@id/tv_skip" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/skip" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/sp_13" android:textColor="@color/_FFF8D6" android:gravity="center" android:id="@id/tv_detail" android:background="@mipmap/bg_hw_btn_skip_long" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_10" android:text="@string/hw_seka_story" android:layout_weight="1.5" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

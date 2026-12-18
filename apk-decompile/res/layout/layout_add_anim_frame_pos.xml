@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/bubbleView" android:layout_width="match_parent" android:layout_height="match_parent" app:bb_cornerRadius="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/title_bg_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_32">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?brush_preview_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/anim_create_frame_pos" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_16" />
+    </RelativeLayout>
+    <include android:id="@id/count_setting_bar" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="@dimen/dp_14" android:layout_marginTop="6.0dp" android:layout_marginRight="@dimen/dp_16" layout="@layout/view_brush_setting" />
+    <View android:id="@id/divider" android:background="?dialog_line" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/btn_layout_1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?brush_preview_color" android:gravity="center" android:id="@id/tv_cancel" android:background="?android:selectableItemBackground" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+        <View android:id="@id/divider1" android:background="?dialog_line" android:layout_width="1.0px" android:layout_height="match_parent" />
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?brush_preview_color" android:gravity="center" android:id="@id/tv_sure" android:background="?android:selectableItemBackground" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/sure" android:layout_weight="1.0" />
+    </LinearLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>

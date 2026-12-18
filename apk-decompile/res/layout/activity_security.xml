@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="@string/setting_account_safe" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topbar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.ruffian.library.widget.RRelativeLayout android:id="@id/rl_modify_password" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginTop="@dimen/margin_normal" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+                <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/tv_modify_password" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Resetting_passwords" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+            </com.ruffian.library.widget.RRelativeLayout>
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?time_text_color" android:id="@id/tv_bind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:layout_marginBottom="@dimen/dp_10" android:text="@string/Bind_on_account" />
+            <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/bg_bind" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+                <RelativeLayout android:id="@id/rl_bind_phone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                    <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/tv_bind_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Bind_with_mobile_number" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_bind_phone" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginLeft="@dimen/margin_normal" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="?item_text_color" android:gravity="center_vertical" android:id="@id/tv_bind_phone_result" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/Bind_with_mobile_number" android:layout_toLeftOf="@id/iv_bind_phone" />
+                </RelativeLayout>
+                <View android:background="?all_line_gray_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+                <RelativeLayout android:id="@id/rl_bind_wechat" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginTop="1.0dp">
+                    <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/tv_bind_wechat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Bind_with_Wechat" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_bind_wechat" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginLeft="@dimen/margin_normal" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="?item_text_color" android:gravity="center_vertical" android:id="@id/tv_bind_wechat_result" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/Bind_with_Wechat" android:layout_toLeftOf="@id/iv_bind_wechat" />
+                </RelativeLayout>
+            </com.ruffian.library.widget.RLinearLayout>
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?time_text_color" android:id="@id/tv_safe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:layout_marginBottom="@dimen/dp_10" android:text="@string/Account_security" />
+            <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/bg_account" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+                <RelativeLayout android:id="@id/rl_device_m" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                    <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/tv_device_m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Login_device_management" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginLeft="@dimen/margin_normal" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                </RelativeLayout>
+                <View android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+                <RelativeLayout android:id="@id/logoff_layout" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginTop="1.0dp">
+                    <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/logoff_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logoff_account" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginLeft="@dimen/margin_normal" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                </RelativeLayout>
+            </com.ruffian.library.widget.RLinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

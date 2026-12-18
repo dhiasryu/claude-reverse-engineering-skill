@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.LiquefySettingView android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" app:background_normal="?paint_left_setting_bg_color" app:corner_radius_bottom_left="0.0dp" app:corner_radius_bottom_right="0.0dp" app:corner_radius_top_left="@dimen/corner" app:corner_radius_top_right="@dimen/corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/liquefy_pad_view" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/liquid_setting_pad" />
+    <include android:id="@id/liquefy_phone_view" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/liquid_setting_phone" />
+</net.huanci.hsjpro.paint.views.LiquefySettingView>

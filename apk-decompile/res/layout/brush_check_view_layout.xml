@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.BrushCheckView android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="@dimen/brush_check_view_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:includeFontPadding="false" android:layout_centerVertical="true" />
+</net.huanci.hsjpro.paint.views.BrushCheckView>

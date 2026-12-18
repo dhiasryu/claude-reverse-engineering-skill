@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/navigation_root" android:background="?bg_color_new" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/navigation_back" android:background="?android:selectableItemBackground" android:paddingLeft="@dimen/dp_14" android:paddingTop="@dimen/dp_6" android:paddingRight="@dimen/dp_6" android:paddingBottom="@dimen/dp_2" android:layout_width="@dimen/dp_42" android:layout_height="wrap_content" android:tint="?topbar_icon_color" android:layout_centerVertical="true" app:srcCompat="@mipmap/close" />
+        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?colorAccent" android:id="@id/okbtn" android:padding="@dimen/margin_normal_half" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_10" android:text="@string/sure_with_count" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="match_parent" android:layout_height="@dimen/dp_360" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottomLayout" android:layout_below="@id/navigation_root" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bottomLayout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginBottom="@dimen/dp_12" />
+        <TextView android:textSize="@dimen/sp_15" android:textColor="?paint_setting_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_13" android:text="@string/reference_pics" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView_selected" android:layout_width="match_parent" android:layout_height="@dimen/dp_66" android:layout_marginLeft="@dimen/dp_12" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_10" />
+    </LinearLayout>
+</RelativeLayout>

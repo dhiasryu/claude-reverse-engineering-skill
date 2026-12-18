@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:orientation="vertical" android:id="@id/shadowLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:hl_bottomShow="false" app:hl_cornerRadius="@dimen/corner" app:hl_db="-1.0dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout android:orientation="vertical" android:id="@id/bubbleView" android:paddingLeft="@dimen/dp_14" android:paddingRight="@dimen/dp_14" android:layout_width="match_parent" android:layout_height="match_parent" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/corner" app:bb_fillColor="?paint_setting_view_bg_color">
+        <include android:id="@id/seekbar_grid" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_8" layout="@layout/view_brush_setting" />
+        <include android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_4" android:layout_below="@id/seekbar_grid" layout="@layout/view_brush_setting" />
+        <include android:id="@id/seekbar_thickness" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_4" android:layout_below="@id/seekbar" layout="@layout/view_brush_setting" />
+    </net.huanci.hsjpro.views.bubbleview.BubbleRelativeLayout>
+</com.lihang.ShadowLayout>

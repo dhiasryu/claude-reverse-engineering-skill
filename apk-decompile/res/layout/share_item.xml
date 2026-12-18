@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="?android:selectableItemBackground" android:paddingTop="@dimen/margin_normal_plus" android:paddingBottom="@dimen/margin_normal_plus" android:layout_width="@dimen/dp_66" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/share_img_parent" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_50">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/image_bg" android:layout_width="match_parent" android:layout_height="match_parent" app:srcCompat="@drawable/shape_share_icon_bg" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/share_img" android:layout_width="@dimen/dp_31" android:layout_height="@dimen/dp_31" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textColor="?bold_text_color" android:id="@id/share_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" style="@style/tinyStyle" />
+</LinearLayout>

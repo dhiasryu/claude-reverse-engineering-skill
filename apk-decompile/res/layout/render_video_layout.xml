@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RTextView android:textSize="12.0sp" android:textColor="?item_text_color" android:gravity="center" android:id="@id/export_video" android:layout_width="120.0dp" android:layout_height="33.0dp" android:text="MP4视频" app:background_normal="?dialog_eidttext_bg_color" app:corner_radius="2.0dp" />
+    <com.ruffian.library.widget.RTextView android:textSize="12.0sp" android:textColor="?item_text_color" android:gravity="center" android:id="@id/export_video_frames" android:layout_width="120.0dp" android:layout_height="33.0dp" android:layout_marginLeft="5.0dp" android:text="图像序列帧" app:background_normal="?dialog_eidttext_bg_color" app:corner_radius="2.0dp" />
+</LinearLayout>

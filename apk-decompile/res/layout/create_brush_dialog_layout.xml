@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0sp" android:textColor="?item_text_color" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="添加自定义画笔" android:includeFontPadding="false" />
+    <RelativeLayout android:id="@id/group_choose_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:minHeight="36.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/triangle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="11.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/down_arrow" />
+        <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:ellipsize="end" android:id="@id/group_name_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:layout_marginRight="5.0dp" android:text="@string/preset_size" android:singleLine="true" android:includeFontPadding="false" android:layout_toLeftOf="@id/triangle" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/bottom_setting_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+        <net.huanci.hsjpro.paint.views.LayerImageView android:id="@id/shape_iv" android:background="@color/transparent" android:layout_width="95.0dp" android:layout_height="95.0dp" app:content_height="95.0dp" app:content_width="95.0dp" app:sel_stroke_color="?colorAccent" app:show_block="true" app:stroke_width="0.0dp" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="95.0dp" android:layout_marginLeft="15.0dp" android:layout_toRightOf="@id/shape_iv">
+            <RelativeLayout android:id="@id/use_curbrush_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="13.0sp" android:textColor="?words_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/use_current_brush_params" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/use_curbrush_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="?words_text_color" android:id="@id/current_brush_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:lines="1" android:layout_below="@id/use_curbrush_layout" />
+            <RelativeLayout android:id="@id/cut_edge_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:layout_alignParentBottom="true">
+                <TextView android:textSize="13.0sp" android:textColor="?words_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cut_empty_border" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/cut_edge_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

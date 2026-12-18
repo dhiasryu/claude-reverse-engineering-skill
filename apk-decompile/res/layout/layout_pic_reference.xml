@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.ParentPicReferenceView android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent" app:corner_radius="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ruffian.library.widget.RView android:id="@id/bg_color_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view" android:layout_below="@id/head_view" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/dp_8" />
+        <FrameLayout android:id="@id/bg_content" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.huanci.paintlib.views.NavigatorView android:id="@id/navigator_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.ruffian.library.widget.RFrameLayout android:id="@id/bg_pics" android:layout_width="match_parent" android:layout_height="match_parent" app:clip_layout="true" app:corner_radius="@dimen/dp_8">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView" android:background="?paint_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="matrix" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?name_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_add_pic" android:visibility="gone" android:layout_width="@dimen/dp_110" android:layout_height="@dimen/dp_30" android:text="@string/add_reference_pic" />
+            </com.ruffian.library.widget.RFrameLayout>
+            <net.huanci.hsjpro.paint.views.PaintColorIndicatorView android:id="@id/colorIndicatorView" android:visibility="gone" android:layout_width="100.0dp" android:layout_height="100.0dp" />
+        </FrameLayout>
+        <View android:id="@id/dragView" android:layout_width="match_parent" android:layout_height="@dimen/pic_reference_title_view_height" android:layout_marginRight="@dimen/dp_80" />
+        <com.ruffian.library.widget.RRelativeLayout android:id="@id/bottom_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_alignParentBottom="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius_bottom_left="@dimen/dp_8" app:corner_radius_bottom_right="@dimen/dp_8">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/toggleView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_4" android:layout_marginRight="@dimen/dp_4">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/bg_pic" android:paddingLeft="@dimen/dp_4" android:paddingRight="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_pic" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/save_to_photo" app:tint="?colorAccent" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_11" android:textColor="?colorAccent" android:gravity="center" android:id="@id/tv_pic" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_2" android:text="@string/tupian" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/bg_canvas" android:paddingLeft="@dimen/dp_4" android:paddingRight="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_30">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_canvas" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_reference_canvas" app:tint="?paint_setting_item_iv_tint_color" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_11" android:textColor="?paint_setting_item_text_color" android:gravity="center" android:id="@id/tv_canvas" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_2" android:text="@string/canvas" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.ruffian.library.widget.RRelativeLayout>
+        <com.ruffian.library.widget.RRelativeLayout android:id="@id/head_view" android:layout_width="match_parent" android:layout_height="@dimen/pic_reference_title_view_height" app:background_normal="?paint_setting_view_bg_color" app:corner_radius_top_left="@dimen/dp_8" app:corner_radius_top_right="@dimen/dp_8">
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?name_text_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reference" android:layout_centerVertical="true" android:paddingStart="@dimen/dp_12" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_setting" android:padding="8.0dp" android:layout_width="@dimen/dp_36" android:layout_height="match_parent" android:scaleType="centerInside" android:tint="?paint_setting_item_iv_tint_color" android:layout_toLeftOf="@id/iv_close" android:layout_centerVertical="true" app:srcCompat="@mipmap/pot_seting" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:padding="8.0dp" android:layout_width="@dimen/dp_36" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_4" android:scaleType="centerInside" android:tint="?paint_setting_item_iv_tint_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_close_circle" />
+        </com.ruffian.library.widget.RRelativeLayout>
+        <net.huanci.hsjpro.paint.views.MyView android:id="@id/myView1" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_marginLeft="@dimen/dp_0" android:layout_marginBottom="@dimen/dp_0" android:layout_alignParentBottom="true" />
+        <net.huanci.hsjpro.paint.views.MyView android:id="@id/myView2" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_marginRight="@dimen/dp_0" android:layout_marginBottom="@dimen/dp_0" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_move_tag" android:visibility="gone" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:srcCompat="@mipmap/ic_linmo_move_tag" />
+        <TextView android:textSize="@dimen/sp_15" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_loading" android:background="@color/shadow_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/reference_loading" />
+        <View android:id="@id/cover_stroke_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <View android:id="@id/dragLineView" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_3" android:layout_marginTop="@dimen/dp_4" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</net.huanci.hsjpro.paint.views.ParentPicReferenceView>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/audio_volume_view" android:paddingLeft="@dimen/dp_11" android:paddingTop="@dimen/dp_6" android:paddingRight="@dimen/dp_11" android:layout_width="match_parent" android:layout_height="match_parent" app:background_normal="?dialog_bg_color" app:corner_radius="5.0dp">
+        <include android:id="@id/audio_volume_seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/view_gif_setting_seekbar" />
+    </com.ruffian.library.widget.RLinearLayout>
+    <View android:id="@id/separate_line" android:background="?all_line_gray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+    <com.ruffian.library.widget.RLinearLayout android:orientation="horizontal" android:id="@id/audio_opt_layout" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:background_normal="?dialog_bg_color" app:corner_radius="5.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_volume" android:paddingLeft="7.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width_max" android:layout_height="@dimen/paint_icon_width_max" android:scaleType="centerCrop" app:srcCompat="@mipmap/audio_volume" app:tint="?paint_icon_tink" />
+            <TextView android:textSize="10.0sp" android:textColor="?item_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_volume" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_separate" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width_max" android:layout_height="@dimen/paint_icon_width_max" android:scaleType="centerCrop" app:srcCompat="@mipmap/audio_seperate" app:tint="?paint_icon_tink" />
+            <TextView android:textSize="10.0sp" android:textColor="?item_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_separate" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_copy" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width_max" android:layout_height="@dimen/paint_icon_width_max" android:scaleType="centerCrop" app:srcCompat="@mipmap/ic_layer_copy" app:tint="?paint_icon_tink" />
+            <TextView android:textSize="10.0sp" android:textColor="?item_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copy" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_rename" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width_max" android:layout_height="@dimen/paint_icon_width_max" android:scaleType="centerCrop" app:srcCompat="@mipmap/ic_layer_rename" app:tint="?paint_icon_tink" />
+            <TextView android:textSize="10.0sp" android:textColor="?item_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rename" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_delete" android:paddingLeft="12.0dp" android:paddingRight="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:padding="2.0dp" android:layout_width="@dimen/paint_icon_width_max" android:layout_height="@dimen/paint_icon_width_max" android:scaleType="centerCrop" app:srcCompat="@drawable/ic_delete" app:tint="?paint_icon_tink" />
+            <TextView android:textSize="10.0sp" android:textColor="?item_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete" />
+        </LinearLayout>
+    </com.ruffian.library.widget.RLinearLayout>
+</LinearLayout>

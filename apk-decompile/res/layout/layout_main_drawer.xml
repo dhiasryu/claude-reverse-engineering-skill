@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.views.MainDrawerLayout android:layout_gravity="start" android:id="@id/drawerView" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/scroll_view" android:background="?main_drawlayout_bg_color" android:layout_width="260.0dp" android:layout_height="match_parent">
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/dp_24" android:paddingTop="30.0dp" android:paddingRight="@dimen/dp_24" android:layout_width="match_parent" android:layout_height="match_parent">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include android:id="@id/head_pendant" android:layout_width="@dimen/dp_68" android:layout_height="@dimen/dp_68" layout="@layout/layout_head_pendant_view" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_close" android:padding="@dimen/dp_6" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="-4.0dp" android:layout_marginRight="-4.0dp" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_close" app:tint="?paint_setting_item_iv_tint_color" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/user_header_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_14">
+                    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?name_text_color" android:id="@id/tv_nick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/imageView_paid_user" android:layout_width="@dimen/dp_28" android:layout_height="@dimen/dp_14" android:layout_marginLeft="@dimen/dp_6" android:adjustViewBounds="true" app:srcCompat="@drawable/selector_paid_user" />
+                    </LinearLayout>
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="id:0" />
+                </LinearLayout>
+                <RelativeLayout android:id="@id/vip_view" android:background="@mipmap/bg_open_vip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_36" android:layout_marginTop="@dimen/dp_16">
+                    <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/layer_item_bg_color_select" android:id="@id/tv_open_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_open_vip" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_open_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" app:srcCompat="@mipmap/ic_vip_right" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_login" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_36" android:layout_marginTop="@dimen/dp_5" android:text="@string/login" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20">
+                    <RelativeLayout android:id="@id/user_profile_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_profile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_profile" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_profile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/account_safe_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_account_safe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_account_safe" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_account_safe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/question_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/question" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                        <TextView android:textSize="@dimen/sp_10" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_has_message" android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:layout_marginRight="@dimen/dp_4" android:minWidth="16.0dp" android:text="9" android:includeFontPadding="false" android:layout_toLeftOf="@id/iv_question" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/draw_setting_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_draw_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_draw_setting" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_draw_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/general_setting_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_general_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_general_setting" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_general_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/backup_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_backup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_backup" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_backup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/notification_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_notification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_system_notification" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_notification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                        <View android:id="@id/v_new_notification" android:background="@color/colorAccent" android:visibility="gone" android:layout_width="@dimen/dp_6" android:layout_height="@dimen/dp_6" android:layout_marginRight="@dimen/dp_4" android:layout_toLeftOf="@id/iv_notification" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/share_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_share" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/mark_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_mark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_mark" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_mark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/about_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_about" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_about" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_about" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/logout_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_40">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="?normal_text_color" android:gravity="center" android:id="@id/tv_logout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logout" android:layout_centerVertical="true" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_logout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_right" app:tint="?main_drawer_right_tint_color" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+</net.huanci.hsjpro.views.MainDrawerLayout>

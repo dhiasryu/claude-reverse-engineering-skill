@@ -1,0 +1,35 @@
+.class public Lcom/meishu/sdk/core/utils/c$a;
+.super Ljava/lang/Object;
+.source "CacheUtil.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/meishu/sdk/core/utils/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/meishu/sdk/core/utils/c;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/meishu/sdk/core/utils/c;
+
+    .line 2
+    invoke-direct {v0}, Lcom/meishu/sdk/core/utils/c;-><init>()V
+
+    .line 3
+    sput-object v0, Lcom/meishu/sdk/core/utils/c$a;->a:Lcom/meishu/sdk/core/utils/c;
+
+    return-void
+.end method

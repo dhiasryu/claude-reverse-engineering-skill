@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?sub_title_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/my_cloud_desk" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?normal_text_color" android:id="@id/tv_use" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cloud_desk_use" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="@dimen/dp_16" android:layout_marginTop="@dimen/dp_12" android:max="100" android:progress="10" android:progressDrawable="@drawable/cloud_progressbar" style="?android:progressBarStyleHorizontal" />
+</LinearLayout>

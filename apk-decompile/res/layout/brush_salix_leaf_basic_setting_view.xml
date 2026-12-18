@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="12.5dp" android:layout_marginRight="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/tv_attrs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="@string/font_property" />
+        <include android:id="@id/line_alpha" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/line_doudongxiuz_sl" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="15.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/tv_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/miaobian" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_miaobian" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/choose_bru_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="13.0dp" android:layout_marginRight="4.0dp">
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/stroke_brush_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stroke_brush" android:layout_centerVertical="true" />
+            <RelativeLayout android:id="@id/stroke_brush_name_layout" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="60.0dp" android:minHeight="@dimen/brush_check_view_item_height" android:layout_toRightOf="@id/stroke_brush_tv" android:layout_alignParentRight="true">
+                <TextView android:textSize="12.0sp" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/stroke_brush_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/stroke_brush_name_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?brush_setting_down_arrow_tint" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/down_arrow" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <include android:id="@id/stroke_width" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="4.0dp">
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_stroke_color_ind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/stroke_color_ind_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/border_color_ind" android:layout_toLeftOf="@id/switchView_stroke_color_ind" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/tv_fill" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="20.0dp" android:text="@string/liuyebi_fill" />
+        <include android:id="@id/fill_alpha" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

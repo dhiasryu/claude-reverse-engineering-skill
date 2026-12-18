@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootView" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/bg_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" app:background_normal="?item_template_detail_bg_color" app:corner_radius="@dimen/dp_8">
+        <ScrollView android:id="@id/scroll_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/head" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ViewStub android:id="@id/head_viewStub" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </FrameLayout>
+                <RelativeLayout android:id="@id/bg_user_appraise_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_10" android:layout_below="@id/head">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_user_appraises" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_text_color" android:id="@id/tv_user_appraises_all" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/look_all_course" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="270.0dp" android:layout_marginBottom="@dimen/dp_20" android:layout_below="@id/bg_user_appraise_head" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:padding="@dimen/dp_4" android:layout_width="@dimen/dp_28" android:layout_height="@dimen/dp_28" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="@dimen/dp_12" android:scaleType="fitXY" android:layout_alignParentRight="true" app:srcCompat="@mipmap/ic_close" app:tint="?paint_setting_item_iv_tint_color" />
+            </RelativeLayout>
+        </ScrollView>
+    </com.ruffian.library.widget.RRelativeLayout>
+    <TextView android:textSize="@dimen/sp_13" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/tv_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading" android:layout_centerInParent="true" />
+</RelativeLayout>

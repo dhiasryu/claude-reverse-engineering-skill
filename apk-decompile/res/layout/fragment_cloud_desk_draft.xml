@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.huanci.hsjpro.views.cloud.PinnedHeaderRecyclerView android:id="@id/recyclerView" android:background="?bg_color" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_8" android:layout_marginRight="@dimen/dp_8" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+        <View android:layout_gravity="right" android:id="@id/anchorView" android:visibility="visible" android:layout_width="100.0px" android:layout_height="90.0px" />
+    </FrameLayout>
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_no_data_and_error" />
+</RelativeLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootView" android:background="#33000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/bg_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:background_normal="?item_clor" app:corner_radius_top_left="@dimen/dp_10" app:corner_radius_top_right="@dimen/dp_10">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="right" android:orientation="horizontal" android:id="@id/bg_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="@dimen/dp_20" android:layout_above="@id/button_view" android:layout_alignParentRight="true">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_4" android:text="边看边画" android:layout_toLeftOf="@id/switchView" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:id="@id/switchView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:checked="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/button_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:layout_above="@id/exit">
+            <com.lihang.ShadowLayout android:id="@id/bg_single_view" android:layout_width="0.0dp" android:layout_height="@dimen/dp_54" android:layout_marginLeft="@dimen/dp_20" android:layout_marginRight="@dimen/dp_20" android:layout_weight="1.0" app:hl_bottomShow="true" app:hl_cornerRadius="@dimen/dp_8" app:hl_leftShow="false" app:hl_rightShow="true" app:hl_shadowColor="#15000000" app:hl_topShow="false">
+                <RelativeLayout android:id="@id/stroke_view" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/single_view" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:tint="@color/name_text_color" app:srcCompat="@mipmap/menu_huihua" />
+                        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:text="绘画" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.lihang.ShadowLayout>
+            <com.lihang.ShadowLayout android:id="@id/bg_local_draft_view" android:layout_width="0.0dp" android:layout_height="@dimen/dp_54" android:layout_marginRight="@dimen/dp_20" android:layout_weight="1.0" android:layout_above="@id/exit" android:layout_alignParentRight="true" app:hl_bottomShow="true" app:hl_cornerRadius="@dimen/dp_8" app:hl_leftShow="false" app:hl_rightShow="true" app:hl_shadowColor="#15000000" app:hl_topShow="false">
+                <RelativeLayout android:id="@id/stroke_view2" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/draft_view" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:tint="@color/name_text_color" app:srcCompat="@mipmap/menu_caogao" />
+                        <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/name_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:text="@string/activity_draft" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.lihang.ShadowLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/exit" android:layout_width="@dimen/dp_66" android:layout_height="@dimen/dp_66" android:scaleType="centerInside" android:tint="?item_text_color" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:srcCompat="@mipmap/menu_close" />
+    </com.ruffian.library.widget.RLinearLayout>
+</RelativeLayout>

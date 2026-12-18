@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/view_3d_camere" android:layout_width="@dimen/dp_90" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.huanci.hsjpro.paint.views.D3KeyframeTimeView android:id="@id/timeView" android:layout_width="@dimen/dp_90" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/bgIvView" android:background="@color/white" android:layout_width="@dimen/d3_camera_recyclerview_item_iv_width" android:layout_height="match_parent" android:layout_margin="@dimen/dp_1" android:layout_alignParentRight="true">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:scaleY="-1.0" />
+        <TextView android:textSize="@dimen/sp_9" android:textColor="@color/white" android:gravity="center" android:layout_gravity="right|bottom" android:id="@id/tv_keep_time" android:background="@color/_99000000" android:paddingTop="@dimen/dp_1" android:paddingBottom="@dimen/dp_1" android:layout_width="@dimen/dp_22" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/sp_10" android:textColor="?d3_keyframe_camera_title_color" android:gravity="center" android:id="@id/tv_pre_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" />
+</RelativeLayout>

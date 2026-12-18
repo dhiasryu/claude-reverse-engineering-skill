@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" ver:background_normal="@color/dialog_bg_night" ver:corner_radius="@dimen/dp_7"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ver="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_18" android:textStyle="bold" android:textColor="@color/item_text_color_night" android:layout_gravity="center_horizontal" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/margin_double_normal" android:text="@string/policy_update_title" />
+    <ScrollView android:scrollbarSize="8.0dp" android:scrollbarThumbVertical="?all_line_gray" android:id="@id/scroll_privacy" android:background="@color/transparent" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="250.0dp" android:layout_marginLeft="@dimen/margin_double_normal" android:layout_marginRight="@dimen/margin_double_normal" android:fadeScrollbars="false">
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:scrollbarThumbVertical="?all_line_gray" android:textSize="@dimen/sp_14" android:textColor="@color/item_text_color_night" android:id="@id/tv_privacy" android:scrollbars="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:layout_marginRight="@dimen/dp_6" android:lineSpacingMultiplier="1.3" android:fadeScrollbars="false" />
+            <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:paddingBottom="@dimen/dp_15" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_15">
+                <androidx.appcompat.widget.AppCompatCheckBox android:theme="?checkbox_style" android:id="@id/cb_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <TextView android:textSize="@dimen/sp_14" android:textColor="@color/item_text_color_night" android:id="@id/tv_privacy2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.3" />
+            </androidx.appcompat.widget.LinearLayoutCompat>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </ScrollView>
+    <LinearLayout android:orientation="horizontal" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_margin="@dimen/dp_20">
+        <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_ok" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_60" android:layout_marginRight="@dimen/dp_60" android:text="@string/ok" android:layout_weight="1.0" ver:background_normal="@color/_1A8CFF" ver:corner_radius="@dimen/dp_8" />
+    </LinearLayout>
+</com.ruffian.library.widget.RLinearLayout>

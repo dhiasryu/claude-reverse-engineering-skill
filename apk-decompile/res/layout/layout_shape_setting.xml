@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.ShapeSettingView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:corner_radius="@dimen/corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ruffian.library.widget.RRelativeLayout android:id="@id/seekbar_bg" android:visibility="gone" android:layout_width="@dimen/dp_240" android:layout_height="@dimen/dp_60" android:layout_marginBottom="0.39999998dp" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/corner">
+        <include android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_15" android:layout_marginRight="@dimen/dp_15" layout="@layout/view_brush_setting" />
+    </com.ruffian.library.widget.RRelativeLayout>
+    <com.ruffian.library.widget.RLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dp_52">
+        <com.ruffian.library.widget.RLinearLayout android:orientation="horizontal" android:id="@id/content_view" android:paddingTop="@dimen/dp_2" android:layout_width="@dimen/dp_240" android:layout_height="match_parent" android:layout_centerVertical="true" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/corner">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/rect_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_5" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/rect_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/rect_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/rect" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/oval_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/oval_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/oval_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/oval" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/line_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/line_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/line_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/line" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/mutil_line_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/mutil_line_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/mutil_line_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/mutilline" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/curves_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_5" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/curves_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/curves_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/curves_line" />
+            </LinearLayout>
+        </com.ruffian.library.widget.RLinearLayout>
+        <com.ruffian.library.widget.RLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/standard_view" android:layout_width="@dimen/dp_52" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_3" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/corner">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/standard_click_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/standard_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                <TextView android:textSize="@dimen/sp_10" android:textColor="?paint_setting_item_text_color" android:id="@id/standard_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/standard" />
+            </LinearLayout>
+        </com.ruffian.library.widget.RLinearLayout>
+    </com.ruffian.library.widget.RLinearLayout>
+</net.huanci.hsjpro.paint.views.ShapeSettingView>

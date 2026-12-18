@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="@dimen/dp_4" android:paddingRight="@dimen/dp_4" android:paddingBottom="@dimen/dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxWidth="@dimen/dp_66" android:paddingHorizontal="@dimen/dp_4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_paper" android:padding="0.5dp" android:layout_width="match_parent" android:layout_height="@dimen/paper_item_image_height" android:foreground="@drawable/corner_8dp_mask_selector" android:scaleType="fitXY" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_add" app:tint="@color/paint_setting_item_color" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/sp_12" android:textColor="?im_group_search_text_color" android:id="@id/tv_paper_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" />
+</LinearLayout>

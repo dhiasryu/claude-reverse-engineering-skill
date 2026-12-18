@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="12.5dp" android:layout_marginRight="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/dualSwitchLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/tv_dual_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" android:text="双重笔刷" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/useDualSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/dual_setting_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp">
+            <RelativeLayout android:id="@id/choose_bru_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dp">
+                <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/assist_brush_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/assist_brush" android:layout_centerVertical="true" />
+                <RelativeLayout android:id="@id/assist_brush_name_layout" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="60.0dp" android:minHeight="@dimen/brush_check_view_item_height" android:layout_toRightOf="@id/assist_brush_tv" android:layout_alignParentRight="true">
+                    <TextView android:textSize="12.0sp" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/assist_brush_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="铅笔" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/assist_brush_name_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?brush_setting_down_arrow_tint" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/down_arrow" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/choose_blend_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/assist_blend_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/blend_mode_" android:layout_centerVertical="true" />
+                <RelativeLayout android:id="@id/assist_blend_name_layout" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="60.0dp" android:minHeight="@dimen/brush_check_view_item_height" android:layout_toRightOf="@id/assist_blend_tv" android:layout_alignParentRight="true">
+                    <TextView android:textSize="12.0sp" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/assist_blend_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/assist_blend_name_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?brush_setting_down_arrow_tint" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/down_arrow" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="?brush_check_view_text_check_color" android:gravity="center" android:id="@id/tv_swap_main_assist_brush" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginTop="@dimen/dp_23" android:text="@string/swap_main_assist_brush" />
+            <TextView android:textSize="13.0sp" android:textColor="?brush_check_view_text_check_color" android:gravity="center" android:id="@id/tv_remove_assist_brush" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginTop="@dimen/dp_12" android:text="@string/remove_assist_brush" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

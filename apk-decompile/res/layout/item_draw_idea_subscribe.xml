@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ll_root" android:background="?item_clor" android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/data_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/img_head" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="@dimen/margin_normal" app:srcCompat="@drawable/add" />
+        <TextView android:textSize="16.0sp" android:textColor="?item_text_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_4" android:text="#画手挑战" android:layout_toLeftOf="@id/imageView11" android:layout_centerVertical="true" android:layout_marginStart="@dimen/margin_normal" android:layout_toEndOf="@id/img_head" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="?setting_arrow_color" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/margin_normal" android:layout_alignParentEnd="true" app:srcCompat="@drawable/go_next" />
+        <View android:id="@id/divider" android:background="?all_line_gray" android:layout_width="match_parent" android:layout_height="@dimen/divider" android:layout_alignParentBottom="true" />
+        <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+    <include android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_no_data_and_error" />
+</RelativeLayout>

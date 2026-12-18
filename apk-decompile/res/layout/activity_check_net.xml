@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="@string/setting_check_net" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/tv_user_id" android:layout_below="@id/topBar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.ruffian.library.widget.RLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/contentView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+                <FrameLayout android:paddingLeft="@dimen/dp_48" android:paddingRight="@dimen/dp_48" android:layout_width="match_parent" android:layout_height="@dimen/dp_80" android:layout_marginTop="@dimen/dp_30">
+                    <TextView android:textSize="@dimen/sp_15" android:textColor="?normal_text_color" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/check_net_desc" android:lineSpacingExtra="@dimen/dp_3" />
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/bg_check_result" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp_24" android:textStyle="bold" android:textColor="?colorAccent" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/check_net_finish" />
+                        <TextView android:textSize="@dimen/sp_13" android:textColor="?normal_text_color" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_check_result_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:maxLines="1" android:singleLine="true" />
+                    </LinearLayout>
+                </FrameLayout>
+                <net.huanci.hsjpro.views.CantScrollRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" />
+            </com.ruffian.library.widget.RLinearLayout>
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?time_text_color" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_checking_tips" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:text="@string/check_neting_tips" />
+            <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_check_btn" android:layout_width="@dimen/dp_160" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_20" android:text="@string/check_net_start" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <TextView android:textSize="@dimen/sp_13" android:textColor="?time_text_color" android:gravity="center_horizontal" android:id="@id/tv_user_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_1" android:layout_above="@id/tv_report_id" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/sp_13" android:textColor="?time_text_color" android:gravity="center_horizontal" android:id="@id/tv_report_id" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_40" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.MotionBlurCircleView android:id="@id/filter_setting_view" android:paddingBottom="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/contenView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="角度" />
+        <com.ruffian.library.widget.RFrameLayout android:id="@id/bg_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_14" android:minWidth="@dimen/brush_seekbar_value_bg_width" android:minHeight="@dimen/brush_seekbar_value_bg_height" app:background_normal="?brush_seekbar_value_bg_color" app:corner_radius="@dimen/dp_4">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:gravity="center" android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_5" android:layout_marginRight="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_5" android:minWidth="@dimen/dp_30" android:text="100%" android:includeFontPadding="false" />
+        </com.ruffian.library.widget.RFrameLayout>
+        <net.huanci.hsjpro.views.RotateCircleView android:id="@id/circle_view" android:layout_width="@dimen/dp_70" android:layout_height="@dimen/dp_70" android:layout_marginLeft="@dimen/dp_38" />
+    </LinearLayout>
+</net.huanci.hsjpro.paint.views.MotionBlurCircleView>

@@ -1,0 +1,68 @@
+.class public Lo000Oo0/OooO00o$OooO0O0;
+.super Ljava/lang/Object;
+.source "RBaseHelper.java"
+
+# interfaces
+.implements Lo000O0O/OooO0O0$OooO00o;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lo000Oo0/OooO00o;->OooO()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic OooO00o:Lo000Oo0/OooO00o;
+
+
+# direct methods
+.method public constructor <init>(Lo000Oo0/OooO00o;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lo000Oo0/OooO00o$OooO0O0;->OooO00o:Lo000Oo0/OooO00o;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public OooO00o(II)Landroid/graphics/Path;
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/graphics/Path;
+
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
+
+    .line 2
+    new-instance v1, Landroid/graphics/RectF;
+
+    int-to-float p1, p1
+
+    int-to-float p2, p2
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2, v2, p1, p2}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    iget-object p1, p0, Lo000Oo0/OooO00o$OooO0O0;->OooO00o:Lo000Oo0/OooO00o;
+
+    invoke-static {p1}, Lo000Oo0/OooO00o;->OooO00o(Lo000Oo0/OooO00o;)[F
+
+    move-result-object p1
+
+    sget-object p2, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
+
+    invoke-virtual {v0, v1, p1, p2}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;[FLandroid/graphics/Path$Direction;)V
+
+    return-object v0
+.end method

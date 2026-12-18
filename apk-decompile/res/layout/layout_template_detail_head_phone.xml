@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/dp_16" android:paddingTop="@dimen/dp_18" android:paddingRight="@dimen/dp_16" android:paddingBottom="@dimen/dp_6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="131.0dp">
+        <FrameLayout android:id="@id/bg_pic" android:layout_width="@dimen/dp_100" android:layout_height="match_parent">
+            <com.ruffian.library.widget.RImageView android:id="@id/iv_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:corner_radius="@dimen/dp_4" />
+        </FrameLayout>
+        <RelativeLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_18" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/sp_15" android:textColor="?paint_setting_item_text_color" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:text="@string/template_default" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_sub_text_color" android:ellipsize="end" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:maxLines="5" android:includeFontPadding="false" android:layout_below="@id/tv_name" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.ruffian.library.widget.RTextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_download" android:layout_width="match_parent" android:layout_height="@dimen/dp_36" android:layout_marginTop="@dimen/dp_15" app:background_normal="?colorAccent" app:corner_radius="@dimen/dp_4" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bg_allow_forbid" android:paddingLeft="@dimen/dp_14" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_14" android:paddingBottom="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_4">
+        <RelativeLayout android:id="@id/bg_allow" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/_43B508" android:id="@id/tv_allow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/allow" android:includeFontPadding="false" android:drawablePadding="@dimen/dp_3" app:drawableLeftCompat="@mipmap/ic_template_allow" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_allow_dsc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toRightOf="@id/tv_allow" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/bg_deny" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/_EA382F" android:id="@id/tv_forbid" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/forbid" android:includeFontPadding="false" android:drawablePadding="@dimen/dp_3" app:drawableLeftCompat="@mipmap/ic_template_forbid" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_forbid_dsc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toRightOf="@id/tv_forbid" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

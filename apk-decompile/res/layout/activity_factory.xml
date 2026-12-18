@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topBar">
+        <RelativeLayout android:id="@id/layout_zip_crash" android:background="?item_clor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="@dimen/dp_8">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/profile_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="@string/zip_crash_log" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/profile_iv" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="@dimen/margin_double_normal" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/layout_switch_wide_color" android:background="?item_clor" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="宽色域支持" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/wide_color_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_double_normal" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/reset_all_buildin_brushes" android:background="?item_clor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/reset_brushes_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="@string/reset_all_build_in_brush" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/reset_brushes_iv" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="@dimen/margin_double_normal" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/create_draft_in_internal_storage" android:background="?item_clor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/internal_storage_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="@string/create_draft_in_internal_storage" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/internal_storage_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_double_normal" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/open_paint_topbar_margin" android:background="?item_clor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:id="@id/paint_topbar_margin_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="@string/open_paint_topbar_margin" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/paint_topbar_margin_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_double_normal" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/layout_decode_draft_log" android:background="?item_clor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="解密草稿日志" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="@dimen/margin_double_normal" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/layout_refresh_draft" android:background="?item_clor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="刷新草稿箱" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="@dimen/margin_double_normal" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/layout_go_to_work_detail" android:background="?item_clor" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="根据作品id搜索" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="@dimen/margin_double_normal" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/paint_touch_debug" android:background="?item_clor" android:visibility="invisible" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_double_normal" android:text="绘画界面触摸事件调试" android:layout_centerVertical="true" />
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="@dimen/margin_double_normal" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+        </RelativeLayout>
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/shadow_width" android:layout_below="@id/topBar" layout="@layout/shadow_bottom" />
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" app:title="@string/factory" />
+</RelativeLayout>

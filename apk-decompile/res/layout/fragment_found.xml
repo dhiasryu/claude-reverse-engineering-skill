@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?main_found_topbar_bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="?topbar_words_color" android:gravity="center" android:id="@id/tv_title" android:background="?main_found_topbar_bg_color" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" android:text="@string/main_found" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tv_title">
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <net.huanci.hsjpro.views.emptyview.EmptyRecyclerView android:id="@id/recylerview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.core.widget.NestedScrollView>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tv_title" layout="@layout/view_no_data_and_error" />
+</RelativeLayout>

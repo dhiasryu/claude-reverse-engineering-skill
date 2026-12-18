@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.huanci.hsjpro.paint.views.LiuyebiSettingView android:layout_width="wrap_content" android:layout_height="wrap_content" app:background_normal="@color/transparent" app:corner_radius="@dimen/corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lihang.ShadowLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:hl_cornerRadius="@dimen/corner" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color" app:hl_shadowLimit="@dimen/dp_0">
+        <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:id="@id/contentView" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dp_100" android:layout_height="wrap_content" app:background_normal="?paint_setting_view_bg_color" app:corner_radius="@dimen/corner">
+            <net.huanci.hsjpro.views.ToggleSwitchView android:id="@id/switchView" android:layout_width="match_parent" android:layout_height="@dimen/dp_27" android:layout_marginLeft="@dimen/dp_12" android:layout_marginTop="@dimen/dp_8" android:layout_marginRight="@dimen/dp_12" app:toggleView_animatorTime="250" app:toggleView_corner="@dimen/dp_4" app:toggleView_font_color="?name_text_color" app:toggleView_font_size="@dimen/sp_12" app:toggleView_select_font_color="?toggleviews_select_font_color" app:toggleView_switchCloseBg="?toggleviews_close_bg_color" app:toggleView_switchOpenBg="?toggleviews_open_bg_color" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/bottom_setting_layout" android:layout_width="match_parent" android:layout_height="@dimen/dp_50" android:layout_marginTop="@dimen/dp_2" android:baselineAligned="false" android:layout_centerVertical="true">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/fill_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_5" android:layout_weight="1.0">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/fill_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                    <TextView android:textSize="@dimen/sp_10" android:id="@id/fill_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/liuyebi_fill" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/eraser_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/eraser_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                    <TextView android:textSize="@dimen/sp_10" android:id="@id/eraser_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/liuyebi_eraser" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/pot_setting_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/pot_setting_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_marginTop="@dimen/dp_4" />
+                    <TextView android:textSize="@dimen/sp_10" android:id="@id/pot_setting_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:text="@string/pot_setting" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/border_setting_view" android:layout_width="90.0dp" android:layout_height="30.0dp" android:layout_marginLeft="@dimen/dp_5">
+                    <LinearLayout android:background="@color/white" android:layout_width="66.0dp" android:layout_height="match_parent" />
+                    <View android:background="@color/_f1f1f1" android:layout_width="1.0px" android:layout_height="match_parent" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:scaleType="centerInside" android:layout_weight="1.0" app:srcCompat="@mipmap/ic_arrow_down" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.ruffian.library.widget.RLinearLayout>
+    </com.lihang.ShadowLayout>
+</net.huanci.hsjpro.paint.views.LiuyebiSettingView>

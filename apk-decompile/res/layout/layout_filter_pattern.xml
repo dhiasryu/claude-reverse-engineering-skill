@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout android:orientation="vertical" android:id="@id/shadowLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:hl_bottomShow="false" app:hl_cornerRadius="@dimen/corner" app:hl_db="-0.5dp" app:hl_shadowBackColor="@color/transparent" app:hl_shadowColor="@color/shadow_color"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout android:orientation="vertical" android:id="@id/bubbleView" android:paddingLeft="@dimen/dp_14" android:paddingRight="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="match_parent" app:bb_arrowColor="?paint_setting_view_bg_color" app:bb_cornerRadius="@dimen/corner" app:bb_fillColor="?paint_setting_view_bg_color">
+        <RelativeLayout android:orientation="horizontal" android:id="@id/layer_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_35" android:layout_marginTop="@dimen/dp_5">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/layer_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_layer_night" app:tint="?paint_setting_item_iv_tint_color" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:text="@string/filter_pattern_layer" android:layout_toRightOf="@id/layer_iv" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/layer_select_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_xuanqu_select" app:tint="?colorAccent" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="horizontal" android:id="@id/pen_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_35">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/pen_iv" android:layout_width="@dimen/paint_icon_width" android:layout_height="@dimen/paint_icon_width" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_brush" app:tint="?paint_setting_item_iv_tint_color" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?paint_setting_item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:text="@string/filter_pattern_pen" android:layout_toRightOf="@id/pen_iv" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/pen_select_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/ic_xuanqu_select" app:tint="?colorAccent" />
+        </RelativeLayout>
+    </net.huanci.hsjpro.views.bubbleview.BubbleLinearLayout>
+</com.lihang.ShadowLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootView" android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_back" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="@dimen/dp_48" android:layout_marginLeft="@dimen/dp_6" app:srcCompat="@mipmap/ic_left_arrow" app:tint="?topbar_icon_color" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/iv_back">
+        <LinearLayout android:orientation="vertical" android:id="@id/contentView" android:paddingLeft="@dimen/dp_30" android:paddingRight="@dimen/dp_30" android:layout_width="match_parent" android:layout_height="match_parent">
+            <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/bg_logo" android:layout_width="91.0dp" android:layout_height="91.0dp" android:layout_marginTop="@dimen/dp_70">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_logo" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="1.3299866dp" app:srcCompat="@mipmap/ic_logo_round" />
+            </FrameLayout>
+            <LinearLayout android:gravity="center" android:id="@id/bg_webchat" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_80">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/dp_21" android:layout_height="@dimen/dp_21" app:srcCompat="@drawable/login_wechat" />
+                <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="?prelogin_webchat_text_color" android:id="@id/tv_login_webchat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:text="@string/login_with_webchat" android:includeFontPadding="false" />
+            </LinearLayout>
+            <com.ruffian.library.widget.RLinearLayout android:gravity="center" android:id="@id/bg_xm" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_20" app:background_normal="?colorAccent" app:corner_radius="@dimen/dp_8">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/dp_21" android:layout_height="@dimen/dp_21" app:srcCompat="@mipmap/ic_xm_transparent" />
+                <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_login_xm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:text="@string/login_with_xm" android:includeFontPadding="false" />
+            </com.ruffian.library.widget.RLinearLayout>
+            <com.ruffian.library.widget.RLinearLayout android:gravity="center" android:id="@id/bg_phone" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_20" app:background_normal="?prelogin_phone_bg_color" app:corner_radius="@dimen/dp_8">
+                <TextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_login_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:text="@string/login_with_phone" android:includeFontPadding="false" />
+            </com.ruffian.library.widget.RLinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/privacy_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20">
+                <androidx.appcompat.widget.AppCompatCheckBox android:theme="?checkbox_style" android:id="@id/cb_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/sp_12" android:textColor="?item_text_color" android:id="@id/tv_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

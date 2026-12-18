@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="12.5dp" android:layout_marginRight="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/line_property" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="3.0dp" android:layout_marginRight="4.0dp" android:text="线条属性" />
+        <include android:id="@id/width_max" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/opacity_max" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/liuliang_max" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/spacing" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="6.0dp">
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_ribbon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/ribbon_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="丝带" android:layout_toLeftOf="@id/switchView_ribbon" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/line_property_dynamic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="25.0dp" android:layout_marginRight="4.0dp" android:text="动态" />
+        <include android:id="@id/width_random" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="9.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/dynamic_opacity_setting" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="@dimen/dp_3" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/liuliang_random" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <include android:id="@id/dynamic_spacing" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/line_doudongxiuz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="4.0dp" android:text="@string/doudongxiuzheng" />
+        <include android:id="@id/line_smooth" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="20.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/tv_spread" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="散布" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_spread" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/spread_content_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/spread_seekbar" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp">
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_two_axle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/tv_two_axle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="两轴" android:layout_toLeftOf="@id/switchView_two_axle" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <include android:id="@id/spread_num_seekbar" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+            <include android:id="@id/spread_num_random_seekbar" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/taper_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?brush_params_bold_title_color" android:id="@id/tv_taper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="锥度" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_taper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="4.0dp">
+                <net.huanci.hsjpro.paint.views.TaperView android:id="@id/taper_length" android:layout_width="match_parent" android:layout_height="55.0dp" />
+            </FrameLayout>
+            <include android:id="@id/taper_size" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+            <include android:id="@id/taper_opacity" android:layout_width="match_parent" android:layout_height="@dimen/dp_60" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" layout="@layout/view_brush_setting" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp">
+                <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/switchView_taper_effect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_12" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="@dimen/sp_13" android:textColor="?paint_setting_item_sub_text_color" android:id="@id/taper_effect_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="尾部动效" android:layout_toLeftOf="@id/switchView_taper_effect" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

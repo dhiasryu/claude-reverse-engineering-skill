@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/words_font_item" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="42.0dp">
+        <View android:id="@id/downloadProgress" android:background="?colorAccent" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0sp" android:textColor="?item_text_color" android:ellipsize="end" android:gravity="left" android:id="@id/fontname" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="字体名称" android:singleLine="true" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_delete" android:paddingLeft="@dimen/dp_5" android:paddingRight="@dimen/dp_5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_delete" app:tint="?item_text_color" />
+    </RelativeLayout>
+</RelativeLayout>

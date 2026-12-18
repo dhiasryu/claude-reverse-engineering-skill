@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?bg_color_new" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="@dimen/top_bar_height" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topBar">
+        <TextView android:textSize="@dimen/sp_12" android:layout_gravity="center_horizontal" android:id="@id/tv_status" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_7" android:layout_marginBottom="-3.0dp" />
+        <com.ruffian.library.widget.RRelativeLayout android:id="@id/layout_head" android:background="?item_color_new" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginTop="@dimen/margin_normal" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+            <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Profile_photo" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_right11" android:layout_width="15.0dp" android:layout_height="15.0dp" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+            <net.huanci.hsjpro.views.MaskImageView android:id="@id/imageView_head" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_marginRight="@dimen/margin_normal" android:layout_toLeftOf="@id/imageView_right11" android:layout_centerVertical="true" app:srcCompat="@mipmap/default_head_image" />
+        </com.ruffian.library.widget.RRelativeLayout>
+        <com.ruffian.library.widget.RLinearLayout android:orientation="vertical" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" app:background_normal="?item_color_new" app:corner_radius="@dimen/dp_8">
+            <com.ruffian.library.widget.RRelativeLayout android:id="@id/layout_nick" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" app:corner_radius_top_left="@dimen/dp_8" app:corner_radius_top_right="@dimen/dp_8">
+                <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nick" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_right" android:layout_width="15.0dp" android:layout_height="15.0dp" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                <TextView android:textSize="@dimen/small_font_size" android:textColor="?normal_text_color" android:id="@id/textView_nick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_normal" android:layout_toLeftOf="@id/imageView_right" android:layout_centerVertical="true" />
+            </com.ruffian.library.widget.RRelativeLayout>
+            <View android:id="@id/line1" android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:id="@id/layout_sex" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+                <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Gender" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_right2" android:layout_width="15.0dp" android:layout_height="15.0dp" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                <TextView android:textSize="@dimen/small_font_size" android:textColor="?normal_text_color" android:id="@id/textView_sex" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_normal" android:text="男" android:layout_toLeftOf="@id/imageView_right2" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <View android:id="@id/line2" android:background="?all_line_gray_new" android:layout_width="match_parent" android:layout_height="1.0px" />
+            <com.ruffian.library.widget.RRelativeLayout android:id="@id/layout_area" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" app:corner_radius_bottom_left="@dimen/dp_8" app:corner_radius_bottom_right="@dimen/dp_8">
+                <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Place" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_right3" android:layout_width="15.0dp" android:layout_height="15.0dp" android:tint="?time_text_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                <TextView android:textSize="@dimen/small_font_size" android:textColor="?normal_text_color" android:id="@id/textView_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_normal" android:text="北京" android:layout_toLeftOf="@id/imageView_right3" android:layout_centerVertical="true" />
+            </com.ruffian.library.widget.RRelativeLayout>
+            <View android:id="@id/line3" android:background="?all_line_gray_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:id="@id/layout_sig" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/item_height">
+                <View android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <TextView android:textSize="@dimen/normal_text_size" android:textColor="?item_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Signature" android:layout_centerVertical="true" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_right4" android:layout_width="15.0dp" android:layout_height="15.0dp" android:tint="?setting_arrow_color" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/right" />
+                <TextView android:textSize="@dimen/small_font_size" android:textColor="?words_text_color" android:id="@id/textView_sig" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_normal" android:text="什么都没有说" android:layout_toLeftOf="@id/imageView_right4" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </com.ruffian.library.widget.RLinearLayout>
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?time_text_color" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_last_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_26" android:lineSpacingExtra="@dimen/dp_2" />
+    </LinearLayout>
+</RelativeLayout>

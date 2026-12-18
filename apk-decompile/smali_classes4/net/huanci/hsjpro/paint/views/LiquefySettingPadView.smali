@@ -1,0 +1,1603 @@
+.class public Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;
+.super Landroid/widget/LinearLayout;
+.source "LiquefySettingPadView.java"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+.implements Lnet/huanci/hsjpro/paint/views/BrushSeekbarView$OooO0O0;
+.implements Lo00Oo000/OooO;
+
+
+# instance fields
+.field private bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+.field private liquidListener:Lo00OOOo0/OooO0OO;
+
+.field private liquid_cancel:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_inflate:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_left_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_push:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_recreate:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_reset:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_right_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_sharping:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_sharping_iv:Landroid/widget/ImageView;
+
+.field private liquid_sharping_tv:Landroid/widget/TextView;
+
+.field private liquid_shrink:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+.field private liquid_smooth:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field private liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+.field private liquid_sure:Lcom/ruffian/library/widget/RLinearLayout;
+
+.field public mActivity:Lnet/huanci/hsjpro/activities/BaseActivity;
+
+.field private final mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+.field private pixelCanvas:Z
+
+.field private selected_view:Landroid/view/View;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+
+    .line 2
+    new-instance p1, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p1, v0, v0}, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;-><init>(II)V
+
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 0
+    .param p2    # Landroid/util/AttributeSet;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    .line 3
+    invoke-direct {p0, p1, p2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    .line 4
+    new-instance p1, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p1, p2, p2}, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;-><init>(II)V
+
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 0
+    .param p2    # Landroid/util/AttributeSet;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    .line 5
+    invoke-direct {p0, p1, p2, p3}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 6
+    new-instance p1, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p1, p2, p2}, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;-><init>(II)V
+
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
+    .annotation build Landroidx/annotation/RequiresApi;
+        api = 0x15
+    .end annotation
+
+    .line 7
+    invoke-direct {p0, p1, p2, p3, p4}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    .line 8
+    new-instance p1, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p1, p2, p2}, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;-><init>(II)V
+
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;)Lo00OOOo0/OooO0OO;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    return-object p0
+.end method
+
+.method private changeColor(Landroid/view/ViewGroup;I)V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x2
+
+    if-lt v0, v2, :cond_0
+
+    .line 2
+    invoke-virtual {p1, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/ImageView;
+
+    const/4 v1, 0x1
+
+    .line 3
+    invoke-virtual {p1, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/TextView;
+
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    invoke-virtual {p1, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/TextView;
+
+    const/4 v0, 0x0
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 5
+    invoke-static {v0, p2}, Lo00Oo000/OooOo;->OooO0Oo(Landroid/widget/ImageView;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 6
+    :cond_1
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+.end method
+
+.method private setLiquefySharpingUIState()V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_iv:Landroid/widget/ImageView;
+
+    if-eqz v0, :cond_4
+
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_tv:Landroid/widget/TextView;
+
+    if-nez v0, :cond_0
+
+    goto :goto_2
+
+    .line 2
+    :cond_0
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object v0
+
+    .line 3
+    iget-boolean v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->pixelCanvas:Z
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->Oooo000()F
+
+    move-result v0
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->OooOooo()F
+
+    move-result v0
+
+    :goto_0
+    const v1, 0x3dcccccd    # 0.1f
+
+    cmpl-float v0, v0, v1
+
+    if-lez v0, :cond_2
+
+    .line 4
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const v1, 0x7f0406cc
+
+    invoke-static {v0, v1}, Lo00Oo000/OooOo;->OooO0o0(Landroid/content/Context;I)Landroid/util/TypedValue;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/TypedValue;->data:I
+
+    .line 5
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const v2, 0x7f0e00d2
+
+    invoke-static {v1, v2}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v1
+
+    goto :goto_1
+
+    .line 6
+    :cond_2
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const v1, 0x7f040481
+
+    invoke-static {v0, v1}, Lo00Oo000/OooOo;->OooO0o0(Landroid/content/Context;I)Landroid/util/TypedValue;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/TypedValue;->data:I
+
+    .line 7
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const v2, 0x7f0e00cc
+
+    invoke-static {v1, v2}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v1
+
+    :goto_1
+    if-eqz v1, :cond_3
+
+    .line 8
+    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->getMinimumWidth()I
+
+    move-result v2
+
+    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->getMinimumHeight()I
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v1, v4, v4, v2, v3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    .line 9
+    iget-object v2, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_iv:Landroid/widget/ImageView;
+
+    invoke-virtual {v2, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 10
+    :cond_3
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_iv:Landroid/widget/ImageView;
+
+    invoke-static {v1, v0}, Lo00Oo000/OooOo;->OooO0oO(Landroid/widget/ImageView;I)V
+
+    .line 11
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_tv:Landroid/widget/TextView;
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_4
+    :goto_2
+    return-void
+.end method
+
+.method private showRecreateSettingView(Landroid/view/View;)V
+    .locals 13
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 2
+    :cond_0
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->isShowing()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    .line 3
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    invoke-virtual {v0}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->dismiss()V
+
+    .line 4
+    :cond_1
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object v0
+
+    const v1, 0x7f0c0202
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/ViewGroup;
+
+    const v1, 0x7f09026a
+
+    .line 5
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Lnet/huanci/hsjpro/views/bubbleview/BubbleRelativeLayout;
+
+    const v2, 0x7f090747
+
+    .line 6
+    invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView;
+
+    const/4 v4, 0x0
+
+    const-string v3, "jubamfXg"
+
+    .line 7
+    invoke-static {v3}, Lo00OO000/OooO0o;->OooO00o(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v6, 0x0
+
+    const/high16 v7, 0x3f800000    # 1.0f
+
+    const/high16 v8, 0x3f800000    # 1.0f
+
+    const/4 v9, 0x0
+
+    sget-object v10, Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView$SettingType;->SettingType_Normal:Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView$SettingType;
+
+    const v11, 0x3c23d70a    # 0.01f
+
+    new-instance v12, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView$OooO00o;
+
+    invoke-direct {v12, p0, v2}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView$OooO00o;-><init>(Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView;)V
+
+    move-object v3, v2
+
+    invoke-virtual/range {v3 .. v12}, Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView;->setupInfo(Ljava/lang/String;Ljava/lang/String;FFFILnet/huanci/hsjpro/paint/views/GifSettingSeekbarView$SettingType;FLnet/huanci/hsjpro/paint/views/GifSettingSeekbarView$OooO0O0;)V
+
+    .line 8
+    new-instance v3, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView$OooO0O0;
+
+    invoke-direct {v3, p0}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView$OooO0O0;-><init>(Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;)V
+
+    invoke-virtual {v2, v3}, Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView;->setViewClickListner(Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView$OooO00o;)V
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 9
+    invoke-virtual {v2, v3}, Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView;->setProgressFromBrushValue(F)V
+
+    .line 10
+    new-instance v3, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    invoke-direct {v3, v0, v1}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;-><init>(Landroid/view/View;Lnet/huanci/hsjpro/views/bubbleview/BubbleStyle;)V
+
+    iput-object v3, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    const/4 v0, 0x0
+
+    .line 11
+    invoke-virtual {v3, v0}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->OooOO0o(Z)V
+
+    .line 12
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v1, v3}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->OooOOO0(Z)V
+
+    const/high16 v1, 0x43700000    # 240.0f
+
+    .line 13
+    invoke-static {v1}, LOooOOO/OooO;->OooO00o(F)I
+
+    move-result v1
+
+    const/high16 v4, 0x42f00000    # 120.0f
+
+    .line 14
+    invoke-static {v4}, LOooOOO/OooO;->OooO00o(F)I
+
+    move-result v4
+
+    .line 15
+    iget-object v5, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    invoke-virtual {v5, v0}, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;->OooO0o(I)V
+
+    .line 16
+    iget-object v5, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    invoke-virtual {v5, v3}, Lnet/huanci/hsjpro/views/bubbleview/OooO0o;->OooO0oO(I)V
+
+    .line 17
+    iget-object v3, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    invoke-virtual {v3, v1, v4}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->OooOOo0(II)V
+
+    .line 18
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    const/high16 v3, 0x422c0000    # 43.0f
+
+    invoke-static {v3}, LOooOOO/OooO;->OooO00o(F)I
+
+    move-result v3
+
+    invoke-virtual {v1, v3, v0, v0, v0}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->OooOOOo(IIII)V
+
+    .line 19
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    iget-object v3, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mRelativePos:Lnet/huanci/hsjpro/views/bubbleview/OooO0o;
+
+    const/high16 v4, 0x40c00000    # 6.0f
+
+    invoke-static {v4}, LOooOOO/OooO;->OooO00o(F)I
+
+    move-result v4
+
+    invoke-virtual {v1, p1, v3, v0, v4}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->OooOo00(Landroid/view/View;Lnet/huanci/hsjpro/views/bubbleview/OooO0o;II)V
+
+    .line 20
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->bubblePopupWindow:Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;
+
+    new-instance v0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView$OooO0OO;
+
+    invoke-direct {v0, p0, v2}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView$OooO0OO;-><init>(Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;Lnet/huanci/hsjpro/paint/views/GifSettingSeekbarView;)V
+
+    invoke-virtual {p1, v0}, Lnet/huanci/hsjpro/views/bubbleview/OooO0OO;->setOnDismissListener(Landroid/widget/PopupWindow$OnDismissListener;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public init(Lnet/huanci/hsjpro/activities/BaseActivity;Z)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->mActivity:Lnet/huanci/hsjpro/activities/BaseActivity;
+
+    .line 2
+    iput-boolean p2, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->pixelCanvas:Z
+
+    .line 3
+    invoke-direct {p0}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->setLiquefySharpingUIState()V
+
+    .line 4
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lo00OO0o0/o00Ooo;->OooOooO()Lnet/huanci/paintlib/model/LiquefySetting;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lnet/huanci/paintlib/model/LiquefySetting;->getCurType()Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;
+
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p1}, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;->getType()I
+
+    move-result p1
+
+    const/4 p2, 0x1
+
+    if-eq p1, p2, :cond_4
+
+    const/4 p2, 0x2
+
+    if-eq p1, p2, :cond_3
+
+    const/4 p2, 0x3
+
+    if-eq p1, p2, :cond_2
+
+    const/4 p2, 0x4
+
+    if-eq p1, p2, :cond_1
+
+    const/4 p2, 0x5
+
+    if-eq p1, p2, :cond_0
+
+    .line 6
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_push:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {p0, p1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->onClick(Landroid/view/View;)V
+
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_smooth:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {p0, p1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->onClick(Landroid/view/View;)V
+
+    goto :goto_0
+
+    .line 8
+    :cond_1
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_left_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {p0, p1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->onClick(Landroid/view/View;)V
+
+    goto :goto_0
+
+    .line 9
+    :cond_2
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_right_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {p0, p1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->onClick(Landroid/view/View;)V
+
+    goto :goto_0
+
+    .line 10
+    :cond_3
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_shrink:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {p0, p1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->onClick(Landroid/view/View;)V
+
+    goto :goto_0
+
+    .line 11
+    :cond_4
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_inflate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {p0, p1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->onClick(Landroid/view/View;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public onClick(Landroid/view/View;)V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 2
+    :cond_0
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_4
+
+    .line 3
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object p1
+
+    .line 4
+    iget-boolean v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->pixelCanvas:Z
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Lo00OO0o0/o00Ooo;->Oooo000()F
+
+    move-result v0
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p1}, Lo00OO0o0/o00Ooo;->OooOooo()F
+
+    move-result v0
+
+    :goto_0
+    const v1, 0x3dcccccd    # 0.1f
+
+    cmpg-float v0, v0, v1
+
+    if-gez v0, :cond_2
+
+    const/high16 v0, 0x3f400000    # 0.75f
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 5
+    :goto_1
+    iget-boolean v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->pixelCanvas:Z
+
+    if-eqz v1, :cond_3
+
+    .line 6
+    invoke-virtual {p1, v0}, Lo00OO0o0/o00Ooo;->o000oOoo(F)V
+
+    goto :goto_2
+
+    .line 7
+    :cond_3
+    invoke-virtual {p1, v0}, Lo00OO0o0/o00Ooo;->o000o0oo(F)V
+
+    .line 8
+    :goto_2
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    invoke-interface {p1, v0}, Lo00OOOo0/OooO0OO;->OooOO0(F)V
+
+    .line 9
+    invoke-direct {p0}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->setLiquefySharpingUIState()V
+
+    goto/16 :goto_4
+
+    .line 10
+    :cond_4
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_cancel:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_5
+
+    .line 11
+    invoke-interface {v0}, Lo00OOOo0/OooO0OO;->cancel()V
+
+    goto/16 :goto_4
+
+    .line 12
+    :cond_5
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sure:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_6
+
+    .line 13
+    invoke-interface {v0}, Lo00OOOo0/OooO0OO;->OooO0oo()V
+
+    goto/16 :goto_4
+
+    .line 14
+    :cond_6
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_recreate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_7
+
+    .line 15
+    invoke-direct {p0, v1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->showRecreateSettingView(Landroid/view/View;)V
+
+    goto/16 :goto_4
+
+    .line 16
+    :cond_7
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_push:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x2
+
+    const/4 v4, 0x4
+
+    const/4 v5, 0x3
+
+    const/4 v6, 0x5
+
+    const/4 v7, 0x0
+
+    const/4 v8, -0x1
+
+    if-ne p1, v1, :cond_8
+
+    .line 17
+    invoke-interface {v0, v7}, Lo00OOOo0/OooO0OO;->OooO0o(I)V
+
+    move v2, v7
+
+    goto :goto_3
+
+    .line 18
+    :cond_8
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_smooth:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_9
+
+    .line 19
+    invoke-interface {v0, v6}, Lo00OOOo0/OooO0OO;->OooO0o(I)V
+
+    move v2, v6
+
+    goto :goto_3
+
+    .line 20
+    :cond_9
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_right_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_a
+
+    .line 21
+    invoke-interface {v0, v5}, Lo00OOOo0/OooO0OO;->OooO0o(I)V
+
+    move v2, v5
+
+    goto :goto_3
+
+    .line 22
+    :cond_a
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_left_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_b
+
+    .line 23
+    invoke-interface {v0, v4}, Lo00OOOo0/OooO0OO;->OooO0o(I)V
+
+    move v2, v4
+
+    goto :goto_3
+
+    .line 24
+    :cond_b
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_shrink:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_c
+
+    .line 25
+    invoke-interface {v0, v3}, Lo00OOOo0/OooO0OO;->OooO0o(I)V
+
+    move v2, v3
+
+    goto :goto_3
+
+    .line 26
+    :cond_c
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_inflate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_d
+
+    .line 27
+    invoke-interface {v0, v2}, Lo00OOOo0/OooO0OO;->OooO0o(I)V
+
+    goto :goto_3
+
+    .line 28
+    :cond_d
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_reset:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-ne p1, v1, :cond_e
+
+    .line 29
+    invoke-interface {v0}, Lo00OOOo0/OooO0OO;->reset()V
+
+    :cond_e
+    move v2, v8
+
+    :goto_3
+    if-eq v2, v8, :cond_11
+
+    .line 30
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->OooOooO()Lnet/huanci/paintlib/model/LiquefySetting;
+
+    move-result-object v0
+
+    .line 31
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting;->getCurType()Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;
+
+    move-result-object v1
+
+    .line 32
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting;->getLiquefySettingItems()Ljava/util/HashMap;
+
+    move-result-object v3
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;
+
+    if-eqz v3, :cond_f
+
+    .line 33
+    iget-object v4, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting;->getWidth()F
+
+    move-result v5
+
+    invoke-virtual {v4, v5}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setProgressFromBrushValue(F)V
+
+    .line 34
+    iget-object v4, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {v3}, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;->getStrength()F
+
+    move-result v5
+
+    invoke-virtual {v4, v5}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setProgressFromBrushValue(F)V
+
+    .line 35
+    :cond_f
+    invoke-virtual {v0, v3}, Lnet/huanci/paintlib/model/LiquefySetting;->setCurType(Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;)V
+
+    if-eqz v1, :cond_10
+
+    .line 36
+    invoke-virtual {v1}, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;->getType()I
+
+    move-result v0
+
+    if-eq v0, v2, :cond_11
+
+    .line 37
+    :cond_10
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->o000()V
+
+    .line 38
+    :cond_11
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_reset:Lcom/ruffian/library/widget/RLinearLayout;
+
+    if-eq p1, v0, :cond_13
+
+    .line 39
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const v1, 0x7f0406cc
+
+    invoke-static {v0, v1}, Lo00Oo000/OooOo;->OooO0o0(Landroid/content/Context;I)Landroid/util/TypedValue;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/TypedValue;->data:I
+
+    .line 40
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const v2, 0x7f040481
+
+    invoke-static {v1, v2}, Lo00Oo000/OooOo;->OooO0o0(Landroid/content/Context;I)Landroid/util/TypedValue;
+
+    move-result-object v1
+
+    iget v1, v1, Landroid/util/TypedValue;->data:I
+
+    .line 41
+    iget-object v2, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->selected_view:Landroid/view/View;
+
+    if-eqz v2, :cond_12
+
+    .line 42
+    check-cast v2, Landroid/view/ViewGroup;
+
+    invoke-direct {p0, v2, v1}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->changeColor(Landroid/view/ViewGroup;I)V
+
+    .line 43
+    :cond_12
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->selected_view:Landroid/view/View;
+
+    .line 44
+    check-cast p1, Landroid/view/ViewGroup;
+
+    invoke-direct {p0, p1, v0}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->changeColor(Landroid/view/ViewGroup;I)V
+
+    :cond_13
+    :goto_4
+    return-void
+.end method
+
+.method public onClickEditValueView(Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onFinishInflate()V
+    .locals 15
+
+    .line 1
+    invoke-super {p0}, Landroid/widget/LinearLayout;->onFinishInflate()V
+
+    const v0, 0x7f090740
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_push:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090761
+
+    .line 3
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_smooth:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090750
+
+    .line 4
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_right_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f09073c
+
+    .line 5
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_left_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090759
+
+    .line 6
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_shrink:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090738
+
+    .line 7
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_inflate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090743
+
+    .line 8
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_recreate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f09074a
+
+    .line 9
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_reset:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090753
+
+    .line 10
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090732
+
+    .line 11
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_cancel:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090767
+
+    .line 12
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ruffian/library/widget/RLinearLayout;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sure:Lcom/ruffian/library/widget/RLinearLayout;
+
+    const v0, 0x7f090754
+
+    .line 13
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/ImageView;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_iv:Landroid/widget/ImageView;
+
+    const v0, 0x7f090757
+
+    .line 14
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping_tv:Landroid/widget/TextView;
+
+    .line 15
+    invoke-direct {p0}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->setLiquefySharpingUIState()V
+
+    .line 16
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_push:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 17
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_smooth:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 18
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_right_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 19
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_left_rotate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 20
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_shrink:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 21
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_inflate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 22
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_recreate:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 23
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_reset:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 24
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sharping:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 25
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_cancel:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 26
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_sure:Lcom/ruffian/library/widget/RLinearLayout;
+
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    const v0, 0x7f09075d
+
+    .line 27
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    const v0, 0x7f090764
+
+    .line 28
+    invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    iput-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    .line 29
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setNumberKeyboardEnable(Z)V
+
+    .line 30
+    iget-object v2, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    const-string v0, "jcPQld3X"
+
+    invoke-static {v0}, Lo00OO000/OooO0o;->OooO00o(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    sget-object v12, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView$SettingType;->SettingType_Persent:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView$SettingType;
+
+    const/4 v3, 0x0
+
+    const v5, 0x3c23d70a    # 0.01f
+
+    const/high16 v6, 0x3f800000    # 1.0f
+
+    const v7, 0x3c23d70a    # 0.01f
+
+    const/4 v8, 0x0
+
+    const v10, 0x3c23d70a    # 0.01f
+
+    move-object v9, v12
+
+    move-object v11, p0
+
+    invoke-virtual/range {v2 .. v11}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setupInfo(Ljava/lang/String;Ljava/lang/String;FFFILnet/huanci/hsjpro/paint/views/BrushSeekbarView$SettingType;FLnet/huanci/hsjpro/paint/views/BrushSeekbarView$OooO0O0;)V
+
+    .line 31
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {v0, v1}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setNumberKeyboardEnable(Z)V
+
+    .line 32
+    iget-object v5, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    const-string v0, "jc/QlcjJ"
+
+    invoke-static {v0}, Lo00OO000/OooO0o;->OooO00o(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    const/4 v6, 0x0
+
+    const/4 v8, 0x0
+
+    const/high16 v9, 0x3f800000    # 1.0f
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const v13, 0x3c23d70a    # 0.01f
+
+    move-object v14, p0
+
+    invoke-virtual/range {v5 .. v14}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setupInfo(Ljava/lang/String;Ljava/lang/String;FFFILnet/huanci/hsjpro/paint/views/BrushSeekbarView$SettingType;FLnet/huanci/hsjpro/paint/views/BrushSeekbarView$OooO0O0;)V
+
+    return-void
+.end method
+
+.method public onRequestGetPreview(Z)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onStartTrackListener(Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-ne p1, v0, :cond_0
+
+    .line 2
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    if-eqz p1, :cond_1
+
+    .line 3
+    invoke-interface {p1}, Lo00OOOo0/OooO0OO;->OooO()V
+
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-ne p1, v0, :cond_1
+
+    .line 5
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    if-eqz p1, :cond_1
+
+    .line 6
+    invoke-interface {p1}, Lo00OOOo0/OooO0OO;->OooO0oO()V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public onStopTrackListener(Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;F)V
+    .locals 3
+
+    .line 1
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->OooOooO()Lnet/huanci/paintlib/model/LiquefySetting;
+
+    move-result-object v0
+
+    .line 2
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting;->getCurType()Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_2
+
+    .line 3
+    iget-object v2, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-ne p1, v2, :cond_0
+
+    .line 4
+    invoke-virtual {v0, p2}, Lnet/huanci/paintlib/model/LiquefySetting;->setWidth(F)V
+
+    .line 5
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    if-eqz p1, :cond_1
+
+    .line 6
+    invoke-interface {p1}, Lo00OOOo0/OooO0OO;->OooOO0O()V
+
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-ne p1, v0, :cond_1
+
+    .line 8
+    invoke-virtual {v1, p2}, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;->setStrength(F)V
+
+    .line 9
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    if-eqz p1, :cond_1
+
+    .line 10
+    invoke-interface {p1}, Lo00OOOo0/OooO0OO;->OooO0O0()V
+
+    .line 11
+    :cond_1
+    :goto_0
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lo00OO0o0/o00Ooo;->o000()V
+
+    :cond_2
+    return-void
+.end method
+
+.method public onSwitchCheckListener(Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;Z)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onUiModeChange(Landroid/content/res/Resources$Theme;I)V
+    .locals 3
+
+    .line 1
+    new-instance p1, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;
+
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/Activity;
+
+    invoke-direct {p1, v0}, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;-><init>(Landroid/app/Activity;)V
+
+    const/16 v0, 0xa
+
+    new-array v1, v0, [I
+
+    .line 2
+    fill-array-data v1, :array_0
+
+    const v2, 0x7f040481
+
+    invoke-virtual {p1, v2, v1}, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;->OooOOoo(I[I)Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;
+
+    move-result-object v1
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_1
+
+    .line 3
+    invoke-virtual {v1, v2, v0}, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;->OooOoO0(I[I)Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;
+
+    .line 4
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {p1, v0}, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;->OooO00o(Lo00Oo000/OooO;)Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;
+
+    .line 5
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {p1, v0}, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;->OooO00o(Lo00Oo000/OooO;)Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;
+
+    .line 6
+    invoke-virtual {p1}, Lnet/huanci/hsjpro/theme/OooO00o$OooO0O0;->OooO0oO()Lnet/huanci/hsjpro/theme/OooO00o;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2}, Lnet/huanci/hsjpro/theme/OooO00o;->OooO00o(I)V
+
+    .line 7
+    invoke-direct {p0}, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->setLiquefySharpingUIState()V
+
+    return-void
+
+    :array_0
+    .array-data 4
+        0x7f09072c
+        0x7f09072e
+        0x7f09072d
+        0x7f090729
+        0x7f09073b
+        0x7f09075c
+        0x7f090748
+        0x7f09074e
+        0x7f090736
+        0x7f09076b
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x7f090741
+        0x7f090762
+        0x7f090751
+        0x7f09073d
+        0x7f090739
+        0x7f09075a
+        0x7f090744
+        0x7f09074b
+        0x7f090733
+        0x7f090768
+    .end array-data
+.end method
+
+.method public onValueChangeListener(Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;F)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    if-eqz v0, :cond_1
+
+    .line 2
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-ne p1, v1, :cond_0
+
+    .line 3
+    invoke-interface {v0, p2}, Lo00OOOo0/OooO0OO;->OooO0OO(F)V
+
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    iget-object v1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-ne p1, v1, :cond_1
+
+    .line 5
+    invoke-interface {v0, p2}, Lo00OOOo0/OooO0OO;->OooO00o(F)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public restoreBrushSize(F)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->OooOooO()Lnet/huanci/paintlib/model/LiquefySetting;
+
+    move-result-object v0
+
+    .line 3
+    invoke-virtual {v0, p1}, Lnet/huanci/paintlib/model/LiquefySetting;->setWidth(F)V
+
+    .line 4
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_size:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting;->getWidth()F
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setProgressFromBrushValue(F)V
+
+    .line 5
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lo00OO0o0/o00Ooo;->o000()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public restoreBrushStrength(F)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lo00OO0o0/o00Ooo;->OooOooO()Lnet/huanci/paintlib/model/LiquefySetting;
+
+    move-result-object v0
+
+    .line 3
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting;->getCurType()Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    .line 4
+    invoke-virtual {v0, p1}, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;->setStrength(F)V
+
+    .line 5
+    iget-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquid_strength:Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;
+
+    invoke-virtual {v0}, Lnet/huanci/paintlib/model/LiquefySetting$LiquefySettingItem;->getStrength()F
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lnet/huanci/hsjpro/paint/views/BrushSeekbarView;->setProgressFromBrushValue(F)V
+
+    .line 6
+    invoke-static {}, Lo00OO0o0/o00Ooo;->OooOoOO()Lo00OO0o0/o00Ooo;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lo00OO0o0/o00Ooo;->o000()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setLiquidListener(Lo00OOOo0/OooO0OO;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lnet/huanci/hsjpro/paint/views/LiquefySettingPadView;->liquidListener:Lo00OOOo0/OooO0OO;
+
+    return-void
+.end method

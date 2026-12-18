@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView_no_data" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_50" android:layout_centerHorizontal="true" app:srcCompat="@drawable/no_data_draft" />
+    <TextView android:textSize="12.0sp" android:textColor="?time_text_color" android:id="@id/textView_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="@dimen/dp_5" android:text="还没有数据" android:layout_below="@id/imageView_no_data" android:layout_centerHorizontal="true" />
+</RelativeLayout>
