@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.nend.android.NendAdFullBoardView android:background="@color/nend_full_board_ad_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <net.nend.android.internal.ui.views.fullboard.NendCardView android:layout_gravity="center" android:id="@id/nend_full_board_ad_card" android:layout_width="wrap_content" android:layout_height="wrap_content" app:boardPreventCornerOverlap="true">
+            <net.nend.android.internal.ui.views.fullboard.NendAdFullBoardLandscapeContainer android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/nend_full_board_ad_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitXY" />
+                <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@color/nend_full_board_ad_band_background" android:padding="@dimen/nend_full_board_ad_logo_margin" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/nend_full_board_ad_logo" android:layout_width="@dimen/nend_full_board_ad_logo_size" android:layout_height="@dimen/nend_full_board_ad_logo_size" />
+                    <TextView android:gravity="center_vertical" android:id="@id/nend_full_board_ad_promotion" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/nend_full_board_ad_logo_margin" android:layout_marginRight="@dimen/nend_full_board_ad_logo_margin" android:layout_weight="1.0" style="@style/TextView.NendAd.FullBoard.Promotion" />
+                </LinearLayout>
+            </net.nend.android.internal.ui.views.fullboard.NendAdFullBoardLandscapeContainer>
+        </net.nend.android.internal.ui.views.fullboard.NendCardView>
+    </FrameLayout>
+    <ImageView android:layout_gravity="right|top" android:id="@id/nend_full_board_ad_close_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/nend_full_board_ad_close_button_margin" android:layout_marginRight="@dimen/nend_full_board_ad_close_button_margin" android:src="@drawable/nend_ad_full_board_close" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:layout_gravity="left|bottom" android:id="@id/nend_full_board_ad_information_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/nend_full_board_ad_information_offset" android:src="@drawable/nend_ad_full_board_info" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/nend_full_board_ad_margin_spacer" />
+    <androidx.legacy.widget.Space android:id="@id/nend_full_board_ad_margin_spacer" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintLeft_toRightOf="@id/nend_full_board_ad_information_button" app:layout_constraintRight_toRightOf="parent" />
+</net.nend.android.NendAdFullBoardView>

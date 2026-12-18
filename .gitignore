@@ -11,3 +11,13 @@ __pycache__/
 # OS cruft
 .DS_Store
 Thumbs.db
+
+# Abaikan folder referensi baca dan file mentah APK
+jadx_output/
+*.apk
+
+# Alat lokal dan catatan kerja (tidak di-push)
+agent.md
+tools/
+jadx/
+reverse-engineering/

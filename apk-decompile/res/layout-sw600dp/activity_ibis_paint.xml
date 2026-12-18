@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ibis_paint_container" android:paddingLeft="@dimen/activity_default_margin" android:paddingTop="@dimen/activity_default_margin" android:paddingRight="@dimen/activity_default_margin" android:paddingBottom="@dimen/activity_default_margin" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ads="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/ibis_paint_frame" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <View android:id="@id/ibis_paint_focus_dummy_view" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="1.0px" android:layout_height="1.0px">
+            <requestFocus />
+        </View>
+        <jp.ne.ibis.ibispaintx.app.glwtk.IbisPaintView android:id="@id/ibis_paint_gl_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ibis_paint_wait_indicator_container" android:background="@drawable/wait_indicator_background" android:paddingLeft="@dimen/wait_indicator_space" android:paddingTop="@dimen/wait_indicator_space" android:paddingRight="@dimen/wait_indicator_space" android:paddingBottom="@dimen/wait_indicator_progress_bar_space" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/ibis_paint_wait_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/wait_indicator_space" android:layout_marginTop="@dimen/wait_indicator_space" android:layout_marginRight="@dimen/wait_indicator_space" style="@style/App.Widget.ProgressBar.Large" />
+            <TextView android:textColor="#ffffff" android:ellipsize="end" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/ibis_paint_wait_indicator_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0.0dp" android:maxWidth="@dimen/wait_indicator_text_view_max_width" android:maxLines="1" android:layout_weight="1.0" />
+            <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/ibis_paint_wait_indicator_progress_bar" android:layout_width="@dimen/wait_indicator_progress_bar_width" android:layout_height="@dimen/wait_indicator_progress_bar_height" android:layout_marginTop="@dimen/wait_indicator_progress_bar_space" style="@style/App.Widget.ProgressBar.Horizontal" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <jp.ne.ibis.ibispaintx.app.glwtk.view.GlapeEditText android:textColor="@android:color/black" android:id="@id/glapeEditText1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp" android:inputType="text" android:imeOptions="actionDone" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewFlipper android:id="@id/flipper" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="false">
+        <FrameLayout android:id="@id/video_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include layout="@layout/fluctsdk_layout_player" />
+            <ImageButton android:layout_gravity="right|bottom" android:id="@id/sound_toggle_button" android:background="@drawable/fluctsdk_button_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:layout_marginBottom="15.0dp" android:src="@drawable/fluctsdk_ic_volume_up" />
+        </FrameLayout>
+        <WebView android:id="@id/endcard_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ViewFlipper>
+    <ImageButton android:layout_gravity="right|top" android:id="@id/close_button" android:background="@drawable/fluctsdk_button_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:src="@drawable/fluctsdk_ic_action_close" />
+</FrameLayout>
