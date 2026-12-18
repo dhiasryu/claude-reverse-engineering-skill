@@ -1,0 +1,76 @@
+.class Lcn/fly/tools/utils/e$4;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcn/fly/tools/utils/ReflectHelper$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcn/fly/tools/utils/e;->f()Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcn/fly/tools/utils/ReflectHelper$a<",
+        "[",
+        "Ljava/lang/Object;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lcn/fly/tools/utils/e;
+
+
+# direct methods
+.method public constructor <init>(Lcn/fly/tools/utils/e;I)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcn/fly/tools/utils/e$4;->b:Lcn/fly/tools/utils/e;
+
+    iput p2, p0, Lcn/fly/tools/utils/e$4;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, [Ljava/lang/Object;
+
+    invoke-virtual {p0, p1}, Lcn/fly/tools/utils/e$4;->a([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public a([Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 2
+    iget p1, p0, Lcn/fly/tools/utils/e$4;->a:I
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    return-object p1
+.end method

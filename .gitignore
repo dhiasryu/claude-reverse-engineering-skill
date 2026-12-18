@@ -17,7 +17,7 @@ jadx_output/
 *.apk
 
 # Alat lokal dan catatan kerja (tidak di-push)
-agent.md
-tools/
-jadx/
-reverse-engineering/
+/agent.md
+/tools/
+/jadx/
+/reverse-engineering/
