@@ -1,0 +1,66 @@
+package p099g3;
+
+/* JADX INFO: renamed from: g3.d */
+/* JADX INFO: loaded from: classes.dex */
+public final class C7340d {
+    public static final int action0 = 2131230761;
+    public static final int action_container = 2131230769;
+    public static final int action_divider = 2131230771;
+    public static final int action_image = 2131230772;
+    public static final int action_text = 2131230779;
+    public static final int actions = 2131230780;
+    public static final int async = 2131230800;
+    public static final int blocking = 2131230809;
+    public static final int cancel_action = 2131230847;
+    public static final int chronometer = 2131230855;
+    public static final int end_padder = 2131230890;
+    public static final int exo_artwork = 2131230892;
+    public static final int exo_buffering = 2131230893;
+    public static final int exo_content_frame = 2131230894;
+    public static final int exo_controller = 2131230895;
+    public static final int exo_controller_placeholder = 2131230896;
+    public static final int exo_duration = 2131230897;
+    public static final int exo_error_message = 2131230898;
+    public static final int exo_ffwd = 2131230899;
+    public static final int exo_next = 2131230900;
+    public static final int exo_overlay = 2131230901;
+    public static final int exo_pause = 2131230902;
+    public static final int exo_play = 2131230903;
+    public static final int exo_position = 2131230904;
+    public static final int exo_prev = 2131230905;
+    public static final int exo_progress = 2131230906;
+    public static final int exo_repeat_toggle = 2131230907;
+    public static final int exo_rew = 2131230908;
+    public static final int exo_shuffle = 2131230909;
+    public static final int exo_shutter = 2131230910;
+    public static final int exo_subtitles = 2131230911;
+    public static final int exo_track_selection_view = 2131230912;
+    public static final int fill = 2131230915;
+    public static final int fit = 2131230918;
+    public static final int fixed_height = 2131230919;
+    public static final int fixed_width = 2131230920;
+    public static final int forever = 2131230923;
+    public static final int icon = 2131230961;
+    public static final int icon_group = 2131230962;
+    public static final int info = 2131230967;
+    public static final int italic = 2131230973;
+    public static final int line1 = 2131230978;
+    public static final int line3 = 2131230979;
+    public static final int media_actions = 2131230983;
+    public static final int none = 2131231044;
+    public static final int normal = 2131231045;
+    public static final int notification_background = 2131231046;
+    public static final int notification_main_column = 2131231047;
+    public static final int notification_main_column_container = 2131231048;
+    public static final int right_icon = 2131231085;
+    public static final int right_side = 2131231086;
+    public static final int status_bar_latest_event_content = 2131231126;
+    public static final int surface_view = 2131231130;
+    public static final int tag_transition_group = 2131231142;
+    public static final int text = 2131231146;
+    public static final int text2 = 2131231147;
+    public static final int texture_view = 2131231150;
+    public static final int time = 2131231151;
+    public static final int title = 2131231152;
+    public static final int zoom = 2131231225;
+}

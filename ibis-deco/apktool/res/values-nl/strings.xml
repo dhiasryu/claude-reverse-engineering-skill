@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Browser_Error_Connection">Verbindingsfout</string>
+    <string name="Browser_Error_Connection_Offline">De internetverbinding lijkt offline te zijn.</string>
+    <string name="Browser_Reload">Herlaad</string>
+    <string name="abc_action_bar_home_description">Navigeren naar startpositie</string>
+    <string name="abc_action_bar_up_description">Omhoog navigeren</string>
+    <string name="abc_action_menu_overflow_description">Meer opties</string>
+    <string name="abc_action_mode_done">Klaar</string>
+    <string name="abc_activity_chooser_view_see_all">Alles weergeven</string>
+    <string name="abc_activitychooserview_choose_application">Een app selecteren</string>
+    <string name="abc_capital_off">UIT</string>
+    <string name="abc_capital_on">AAN</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Functie +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">spatie</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Menu +</string>
+    <string name="abc_search_hint">Zoeken…</string>
+    <string name="abc_searchview_description_clear">Zoekopdracht wissen</string>
+    <string name="abc_searchview_description_query">Zoekopdracht</string>
+    <string name="abc_searchview_description_search">Zoeken</string>
+    <string name="abc_searchview_description_submit">Zoekopdracht verzenden</string>
+    <string name="abc_searchview_description_voice">Gesproken zoekopdracht</string>
+    <string name="abc_shareactionprovider_share_with">Delen met</string>
+    <string name="abc_shareactionprovider_share_with_application">Delen met %s</string>
+    <string name="abc_toolbar_collapse_description">Samenvouwen</string>
+    <string name="action">Actie</string>
+    <string name="app_name">ibisPaint X</string>
+    <string name="app_version_prefix">ver.</string>
+    <string name="back">Terug</string>
+    <string name="background">Achtergrond</string>
+    <string name="browser_download_progress">###NOW###/###ALL###</string>
+    <string name="browser_download_rest">Rest:###NUM###</string>
+    <string name="browser_download_status">Downloaden...</string>
+    <string name="browser_error_detail">Detail:###DETAIL###</string>
+    <string name="browser_error_login_service">"Inloggen op de dienst is mislukt.
+Detail:###DETAIL###"</string>
+    <string name="browser_loading">Laden...</string>
+    <string name="browser_logging_in">Bezig met inloggen...</string>
+    <string name="browser_open_by_browser">Openen met the browser</string>
+    <string name="browser_show_url">URL tonen</string>
+    <string name="browser_title">Browser</string>
+    <string name="cancel">Annuleren</string>
+    <string name="canvas">Canvas</string>
+    <string name="canvas_configuration_addon">Uitbreiding</string>
+    <string name="close">Sluiten</string>
+    <string name="collection">Lokale galerij</string>
+    <string name="com.crashlytics.CrashSubmissionAlwaysSendTitle">Verstuur Altijd</string>
+    <string name="com.crashlytics.CrashSubmissionCancelTitle">Verstuur Niet</string>
+    <string name="com.crashlytics.CrashSubmissionPromptMessage">"De app is gecrasht en er is een crashrapport gevonden.
+Dit rapport kan helpen bij het oplossen van het probleem.
+Wilt u het volgende bestand naar ibis inc. versturen?"</string>
+    <string name="com.crashlytics.CrashSubmissionPromptTitle">Foutrapport</string>
+    <string name="com.crashlytics.CrashSubmissionSendTitle">Verstuur</string>
+    <string name="com_facebook_device_auth_instructions">Ga naar &lt;b>facebook.com/device&lt;/b> en voer de bovenstaande code in.</string>
+    <string name="com_facebook_image_download_unknown_error">Onverwachte fout bij downloaden van afbeelding.</string>
+    <string name="com_facebook_internet_permission_error_message">Voor WebView-aanmelding is INTERNET-toestemming vereist</string>
+    <string name="com_facebook_internet_permission_error_title">AndroidManifest-fout</string>
+    <string name="com_facebook_like_button_liked">Vind ik leuk</string>
+    <string name="com_facebook_like_button_not_liked">Vind ik leuk</string>
+    <string name="com_facebook_loading">Laden…</string>
+    <string name="com_facebook_loginview_cancel_action">Annuleren</string>
+    <string name="com_facebook_loginview_log_in_button">Aanmelden</string>
+    <string name="com_facebook_loginview_log_in_button_continue">Doorgaan met Facebook</string>
+    <string name="com_facebook_loginview_log_in_button_long">Aanmelden met Facebook</string>
+    <string name="com_facebook_loginview_log_out_action">Afmelden</string>
+    <string name="com_facebook_loginview_log_out_button">Afmelden</string>
+    <string name="com_facebook_loginview_logged_in_as">Aangemeld als: %1$s</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">Aangemeld via Facebook</string>
+    <string name="com_facebook_send_button_text">Verzenden</string>
+    <string name="com_facebook_share_button_text">Delen</string>
+    <string name="com_facebook_smart_device_instructions">Als je je account wilt koppelen, open je de Facebook-app op je mobiele apparaat en controleer je je meldingen.</string>
+    <string name="com_facebook_smart_device_instructions_or">- OF -</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">Ben jij dit niet?</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">Doorgaan als %1$s</string>
+    <string name="com_facebook_smart_login_confirmation_title">Aanmelding bevestigen</string>
+    <string name="com_facebook_tooltip_default">Jij hebt de controle: bepaal welke informatie je met apps wilt delen.</string>
+    <string name="common_google_play_services_enable_button">Inschakelen</string>
+    <string name="common_google_play_services_enable_text">%1$s werkt niet, tenzij je Google Play-services inschakelt.</string>
+    <string name="common_google_play_services_enable_title">Google Play-services inschakelen</string>
+    <string name="common_google_play_services_install_button">Installeren</string>
+    <string name="common_google_play_services_install_text">%1$s kan niet worden uitgevoerd zonder Google Play-services, die je nog niet op je apparaat hebt.</string>
+    <string name="common_google_play_services_install_title">Google Play-services ophalen</string>
+    <string name="common_google_play_services_notification_channel_name">Beschikbaarheid van Google Play-services</string>
+    <string name="common_google_play_services_notification_ticker">Fout met Google Play-services</string>
+    <string name="common_google_play_services_unknown_issue">%1$s ondervindt problemen met Google Play-services. Probeer het opnieuw.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s kan niet worden uitgevoerd zonder Google Play-services, die niet worden ondersteund op je apparaat.</string>
+    <string name="common_google_play_services_update_button">Updaten</string>
+    <string name="common_google_play_services_update_text">%1$s kan niet worden uitgevoerd, tenzij je Google Play-services updatet.</string>
+    <string name="common_google_play_services_update_title">Google Play-services updaten</string>
+    <string name="common_google_play_services_updating_text">%1$s kan niet worden uitgevoerd zonder Google Play-services, die momenteel worden geüpdatet.</string>
+    <string name="common_google_play_services_wear_update_text">Er is een nieuwe versie van Google Play-services vereist. De update wordt binnenkort automatisch uitgevoerd.</string>
+    <string name="common_open_on_phone">Openen op telefoon</string>
+    <string name="common_signin_button_text">Inloggen</string>
+    <string name="common_signin_button_text_long">Inloggen met Google</string>
+    <string name="configuration">Configuratie</string>
+    <string name="configuration_apple_account">Aanmelden met Apple</string>
+    <string name="configuration_google_account">YouTube-kanalen</string>
+    <string name="configurations">Configuraties</string>
+    <string name="copy_toast_msg">Link naar klembord gekopieerd</string>
+    <string name="create">Creëren</string>
+    <string name="delete">Verwijderen</string>
+    <string name="detail">Detail</string>
+    <string name="done">Klaar</string>
+    <string name="download_complete_message">U kunt het bekijken in de Lokale galerij.</string>
+    <string name="download_complete_title">Downloaden voltooid</string>
+    <string name="download_error_file_not_found">Een kunstwerk kon niet worden gevonden.</string>
+    <string name="download_error_message">"Downloaden is mislukt.
+"</string>
+    <string name="download_error_title">Fout bij het downloaden</string>
+    <string name="edit">Bewerken</string>
+    <string name="edit_small">bewerken</string>
+    <string name="exo_controls_fastforward_description">Vooruitspoelen</string>
+    <string name="exo_controls_fullscreen_description">"Modus 'Volledig scherm'"</string>
+    <string name="exo_controls_next_description">Volgende track</string>
+    <string name="exo_controls_pause_description">Pauzeren</string>
+    <string name="exo_controls_play_description">Afspelen</string>
+    <string name="exo_controls_previous_description">Vorige track</string>
+    <string name="exo_controls_repeat_all_description">Alles herhalen</string>
+    <string name="exo_controls_repeat_off_description">Niets herhalen</string>
+    <string name="exo_controls_repeat_one_description">Eén herhalen</string>
+    <string name="exo_controls_rewind_description">Terugspoelen</string>
+    <string name="exo_controls_shuffle_description">Shuffle</string>
+    <string name="exo_controls_stop_description">Stoppen</string>
+    <string name="exo_download_completed">Downloaden voltooid</string>
+    <string name="exo_download_description">Downloaden</string>
+    <string name="exo_download_downloading">Downloaden</string>
+    <string name="exo_download_failed">Downloaden mislukt</string>
+    <string name="exo_download_notification_channel_name">Downloads</string>
+    <string name="exo_download_removing">Downloads verwijderen</string>
+    <string name="exo_item_list">%1$s, %2$s</string>
+    <string name="exo_track_bitrate">%1$.2f Mbps</string>
+    <string name="exo_track_mono">Mono</string>
+    <string name="exo_track_resolution">%1$d × %2$d</string>
+    <string name="exo_track_selection_auto">Auto</string>
+    <string name="exo_track_selection_none">Geen</string>
+    <string name="exo_track_selection_title_audio">Audio</string>
+    <string name="exo_track_selection_title_text">Tekst</string>
+    <string name="exo_track_selection_title_video">Video</string>
+    <string name="exo_track_stereo">Stereo</string>
+    <string name="exo_track_surround">Surround sound</string>
+    <string name="exo_track_surround_5_point_1">5.1 surroundgeluid</string>
+    <string name="exo_track_surround_7_point_1">7.1 surroundgeluid</string>
+    <string name="exo_track_unknown">Onbekend</string>
+    <string name="facebook">Facebook</string>
+    <string name="fallback_menu_item_copy_link">Link kopiëren</string>
+    <string name="fallback_menu_item_open_in_browser">Openen in browser</string>
+    <string name="fallback_menu_item_share_link">Link delen</string>
+    <string name="fcm_fallback_notification_channel_label">Overige</string>
+    <string name="google">Google</string>
+    <string name="help">Help</string>
+    <string name="language">nl</string>
+    <string name="log_in">Inloggen</string>
+    <string name="movie">Film</string>
+    <string name="my_gallery">Mijn Galerij</string>
+    <string name="next">Volgende</string>
+    <string name="offline_notification_text">Tik om advertentie te openen</string>
+    <string name="offline_notification_title">De advertentie bekijken die je hebt opgeslagen toen je offline was</string>
+    <string name="offline_opt_in_confirm">OK</string>
+    <string name="offline_opt_in_confirmation">Je krijgt een melding met de link als je weer online bent</string>
+    <string name="offline_opt_in_decline">Nee, bedankt</string>
+    <string name="offline_opt_in_message">We sturen je een melding met een link naar de site van de adverteerder.</string>
+    <string name="offline_opt_in_title">Advertentie openen als je weer online bent</string>
+    <string name="ok">OK</string>
+    <string name="online_gallery">Online galerij</string>
+    <string name="play">Afspelen</string>
+    <string name="play_small">afspelen</string>
+    <string name="property">Kunstwerkinformatie</string>
+    <string name="reload">Opnieuw laden</string>
+    <string name="remote_notification_art_artist_comment_title">###USER_NAME###, die de kunstenaar is van ###ART_NAME###, heeft een reactie geplaatst.</string>
+    <string name="remote_notification_art_like_title">###ART_NAME### werd leuk gevonden door ###USER_NAME###.</string>
+    <string name="remote_notification_comment_title">Er is een reactie geplaatst op ###ART_NAME###.</string>
+    <string name="remote_notification_general_text">Open de website van ibisPaint door hier te tikken.</string>
+    <string name="remote_notification_publish_error_text_common">Neem alstublieft contact op met de klantenondersteuning van ibisPaint.</string>
+    <string name="remote_notification_publish_error_text_duplicate">Dezelfde video is al geüpload naar YouTube. Na een paar wijzigingen aan het beeld kunt u de film uploaden naar YouTube.</string>
+    <string name="remote_notification_publish_error_title">Kunstwerk ###ART_NAME### publiceren is mislukt.</string>
+    <string name="remote_notification_publish_open_website">Open de website</string>
+    <string name="remote_notification_publish_share_error">"Delen op ###SERVICE### is mislukt.
+Detail:###DETAIL###"</string>
+    <string name="remote_notification_publish_share_facebook">Delen op Facebook</string>
+    <string name="remote_notification_publish_share_text">"Ik teken met de ###DEVICE### en de ###APP_NAME###:'###ART_NAME###'"</string>
+    <string name="remote_notification_publish_share_twitter">Delen op Twitter</string>
+    <string name="remote_notification_publish_text">U kunt de URL van uw kunstwerk delen door hier te tikken.</string>
+    <string name="remote_notification_publish_title">###ART_NAME### is gepubliceerd.</string>
+    <string name="remote_notification_system_news">###TITLE###</string>
+    <string name="remote_notification_system_news_text">Toon nieuws door hier te tikken.</string>
+    <string name="restore">Herstellen</string>
+    <string name="restore_small">herstellen</string>
+    <string name="s1">Afbeelding opslaan</string>
+    <string name="s2">Advertentie toestaan om afbeelding op te slaan in fotogalerij?</string>
+    <string name="s3">Accepteren</string>
+    <string name="s4">Weigeren</string>
+    <string name="s5">Agenda-afspraak maken</string>
+    <string name="s6">Advertentie toestaan om een agenda-afspraak te maken?</string>
+    <string name="s7">Testadvertentie</string>
+    <string name="save">Opslaan</string>
+    <string name="search_menu_title">Zoeken</string>
+    <string name="setting">Instelling</string>
+    <string name="settings">Voorkeuren</string>
+    <string name="share">Delen</string>
+    <string name="sign_in">Aanmelden</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="storage_error_read_only">Kan niet schrijven naar ###TYPE###.</string>
+    <string name="storage_error_unavailable">Kan geen toegang krijgen tot ###TYPE###.</string>
+    <string name="storage_type_external">externe opslag</string>
+    <string name="storage_type_external_capitalize">Externe opslag</string>
+    <string name="storage_type_internal">interne opslag</string>
+    <string name="storage_type_internal1">interne geheugen nr.1</string>
+    <string name="storage_type_internal1_capitalize">Interne opslag no. 1</string>
+    <string name="storage_type_internal2">interne geheugen nr.2</string>
+    <string name="storage_type_internal2_capitalize">Interne opslag no. 2</string>
+    <string name="storage_type_internal_capitalize">Interne opslag</string>
+    <string name="title">Titel</string>
+    <string name="tutorial">Handleiding</string>
+    <string name="tw__composer_hint">Wat gebeurt er?</string>
+    <string name="tw__like_tweet">Tweet leuk vinden</string>
+    <string name="tw__liked_tweet">Niet meer leuk</string>
+    <string name="tw__loading_tweet">Tweet laden…</string>
+    <string name="tw__login_btn_txt">Inloggen met Twitter</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__pause">pauzeren</string>
+    <string name="tw__play">afspelen</string>
+    <string name="tw__post_tweet">Tweet</string>
+    <string name="tw__relative_date_format_long">d-M-y</string>
+    <string name="tw__relative_date_format_short">d MMM</string>
+    <string name="tw__replay">opnieuw afspelen</string>
+    <string name="tw__retweeted_by_format">Geretweet door %1$s</string>
+    <string name="tw__share_content_format">Bekijk de Tweet van @%1$s: https://twitter.com/%1$s/status/%2$s</string>
+    <string name="tw__share_subject_format">Tweet van %1$s (@%2$s)</string>
+    <string name="tw__share_tweet">Tweet delen</string>
+    <string name="tw__tweet_content_description">%1$s. %2$s. %3$s.</string>
+    <string name="tw__tweet_media">Tweetmedia</string>
+    <string name="twitter">Twitter</string>
+    <string name="unknown">Onbekend</string>
+    <string name="upload">Uploaden</string>
+    <string name="upload_small">uploaden</string>
+    <string name="view">Weergave</string>
+    <string name="webview_error_authentication">"Verificatie van gebruiker is mislukt op de server.
+"</string>
+    <string name="webview_error_bad_url">"Verminkte URL.
+"</string>
+    <string name="webview_error_connect">"Kan geen verbinding maken met de server.
+"</string>
+    <string name="webview_error_failed_ssl_handshake">"SSL-handshake uitvoeren is mislukt.
+"</string>
+    <string name="webview_error_file">"Bestandsfout.
+"</string>
+    <string name="webview_error_file_not_found">"Bestand niet gevonden.
+"</string>
+    <string name="webview_error_host_lookup">"Opzoeken van server- of proxy-hostnaam is mislukt.
+"</string>
+    <string name="webview_error_io">"Lezen van of schrijven naar de server is mislukt.
+"</string>
+    <string name="webview_error_proxy_authentication">"Verificatie van gebruiker is mislukt op de proxy.
+"</string>
+    <string name="webview_error_redirect_loop">"Te veel omleidingen.
+"</string>
+    <string name="webview_error_timeout">"Verbindingstime-out.
+"</string>
+    <string name="webview_error_too_many_requests">"Te veel requests tijdens het laden.
+"</string>
+    <string name="webview_error_unknown">"Onbekende fout.
+"</string>
+    <string name="webview_error_unsupported_auth_scheme">"Niet-ondersteund verificatie-schema.
+"</string>
+    <string name="webview_error_unsupported_scheme">"Niet-ondersteund URI-schema.
+"</string>
+    <string name="webview_ssl_error_date_invalid">"De datum van het certificaat is ongeldig.
+"</string>
+    <string name="webview_ssl_error_expired">"Het certificaat is verlopen.
+"</string>
+    <string name="webview_ssl_error_id_mismatch">"Hostnaam klopt niet.
+"</string>
+    <string name="webview_ssl_error_invalid">"Er is een fout opgetreden.
+"</string>
+    <string name="webview_ssl_error_not_yet_valid">"Het certificaat is nog niet geldig.
+"</string>
+    <string name="webview_ssl_error_untrusted">"De certificaatautoriteit wordt niet vertrouwd.
+"</string>
+    <string name="youtube">YouTube</string>
+</resources>

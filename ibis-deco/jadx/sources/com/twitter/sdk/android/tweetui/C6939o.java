@@ -1,0 +1,66 @@
+package com.twitter.sdk.android.tweetui;
+
+/* JADX INFO: renamed from: com.twitter.sdk.android.tweetui.o */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C6939o {
+    public static final int action_container = 2131230769;
+    public static final int action_divider = 2131230771;
+    public static final int action_image = 2131230772;
+    public static final int action_text = 2131230779;
+    public static final int actions = 2131230780;
+    public static final int async = 2131230800;
+    public static final int blocking = 2131230809;
+    public static final int bottom_separator = 2131230811;
+    public static final int call_to_action_view = 2131230846;
+    public static final int chronometer = 2131230855;
+    public static final int forever = 2131230923;
+    public static final int heart_off = 2131230947;
+    public static final int heart_on = 2131230948;
+    public static final int height = 2131230949;
+    public static final int icon = 2131230961;
+    public static final int icon_group = 2131230962;
+    public static final int info = 2131230967;
+    public static final int italic = 2131230973;
+    public static final int item_touch_helper_previous_elevation = 2131230974;
+    public static final int line1 = 2131230978;
+    public static final int line3 = 2131230979;
+    public static final int normal = 2131231045;
+    public static final int notification_background = 2131231046;
+    public static final int notification_main_column = 2131231047;
+    public static final int notification_main_column_container = 2131231048;
+    public static final int quote_tweet_holder = 2131231076;
+    public static final int right_icon = 2131231085;
+    public static final int right_side = 2131231086;
+    public static final int text = 2131231146;
+    public static final int text2 = 2131231147;
+    public static final int time = 2131231151;
+    public static final int title = 2131231152;
+    public static final int tw__aspect_ratio_media_container = 2131231169;
+    public static final int tw__author_attribution = 2131231170;
+    public static final int tw__current_time = 2131231180;
+    public static final int tw__duration = 2131231181;
+    public static final int tw__entity_index = 2131231183;
+    public static final int tw__gif_badge = 2131231184;
+    public static final int tw__progress = 2131231187;
+    public static final int tw__spinner = 2131231188;
+    public static final int tw__state_control = 2131231189;
+    public static final int tw__tweet_action_bar = 2131231190;
+    public static final int tw__tweet_author_avatar = 2131231191;
+    public static final int tw__tweet_author_full_name = 2131231192;
+    public static final int tw__tweet_author_screen_name = 2131231193;
+    public static final int tw__tweet_like_button = 2131231194;
+    public static final int tw__tweet_media_badge = 2131231195;
+    public static final int tw__tweet_retweeted_by = 2131231196;
+    public static final int tw__tweet_share_button = 2131231197;
+    public static final int tw__tweet_text = 2131231198;
+    public static final int tw__tweet_timestamp = 2131231199;
+    public static final int tw__twitter_logo = 2131231200;
+    public static final int tw__video_duration = 2131231201;
+    public static final int tw__view_pager = 2131231202;
+    public static final int tw__web_view = 2131231203;
+    public static final int tweet_media_view = 2131231204;
+    public static final int video_control_view = 2131231213;
+    public static final int video_progress_view = 2131231214;
+    public static final int video_view = 2131231215;
+    public static final int width = 2131231221;
+}

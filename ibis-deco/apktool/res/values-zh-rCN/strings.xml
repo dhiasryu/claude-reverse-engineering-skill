@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Browser_Error_Connection">连接错误</string>
+    <string name="Browser_Error_Connection_Offline">网络连接似乎是脱机状态。</string>
+    <string name="Browser_Reload">重新加载</string>
+    <string name="abc_action_bar_home_description">转到首页</string>
+    <string name="abc_action_bar_up_description">转到上一层级</string>
+    <string name="abc_action_menu_overflow_description">更多选项</string>
+    <string name="abc_action_mode_done">完成</string>
+    <string name="abc_activity_chooser_view_see_all">查看全部</string>
+    <string name="abc_activitychooserview_choose_application">选择应用</string>
+    <string name="abc_capital_off">关闭</string>
+    <string name="abc_capital_on">开启</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete 键</string>
+    <string name="abc_menu_enter_shortcut_label">Enter 键</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">空格键</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">搜索…</string>
+    <string name="abc_searchview_description_clear">清除查询</string>
+    <string name="abc_searchview_description_query">搜索查询</string>
+    <string name="abc_searchview_description_search">搜索</string>
+    <string name="abc_searchview_description_submit">提交查询</string>
+    <string name="abc_searchview_description_voice">语音搜索</string>
+    <string name="abc_shareactionprovider_share_with">分享对象</string>
+    <string name="abc_shareactionprovider_share_with_application">与%s分享</string>
+    <string name="abc_toolbar_collapse_description">收起</string>
+    <string name="action">操作</string>
+    <string name="app_name">爱笔思画X</string>
+    <string name="app_version_prefix">ver.</string>
+    <string name="back">返回</string>
+    <string name="background">背景</string>
+    <string name="browser_download_progress">###NOW###/###ALL###</string>
+    <string name="browser_download_rest">保持：###NUM###</string>
+    <string name="browser_download_status">正在下载...</string>
+    <string name="browser_error_detail">详细信息:###DETAIL###</string>
+    <string name="browser_error_login_service">"登录服务失败。
+详细信息：###DETAIL###"</string>
+    <string name="browser_loading">正在加载...</string>
+    <string name="browser_logging_in">正在登录...</string>
+    <string name="browser_open_by_browser">用 the browser 浏览器打开</string>
+    <string name="browser_show_url">显示 URL</string>
+    <string name="browser_title">浏览器</string>
+    <string name="cancel">取消</string>
+    <string name="canvas">画布</string>
+    <string name="canvas_configuration_addon">插件</string>
+    <string name="close">关闭</string>
+    <string name="collection">本地图库</string>
+    <string name="com.crashlytics.CrashSubmissionAlwaysSendTitle">总是发送</string>
+    <string name="com.crashlytics.CrashSubmissionCancelTitle">不要发送</string>
+    <string name="com.crashlytics.CrashSubmissionPromptMessage">"应用程序崩溃了，找到了程序崩溃报告。
+此报告有助于解决崩溃问题。
+您想要向 ibis inc. 发送此报告吗？"</string>
+    <string name="com.crashlytics.CrashSubmissionPromptTitle">崩溃报告</string>
+    <string name="com.crashlytics.CrashSubmissionSendTitle">发送</string>
+    <string name="com_facebook_device_auth_instructions">请访问&lt;b>facebook.com/device&lt;/b>并输入以上验证码。</string>
+    <string name="com_facebook_image_download_unknown_error">下载图片时出现意外错误。</string>
+    <string name="com_facebook_internet_permission_error_message">WebView 登录需要访问网络</string>
+    <string name="com_facebook_internet_permission_error_title">AndroidManifest 错误</string>
+    <string name="com_facebook_like_button_liked">赞了</string>
+    <string name="com_facebook_like_button_not_liked">赞</string>
+    <string name="com_facebook_loading">正在加载…</string>
+    <string name="com_facebook_loginview_cancel_action">取消</string>
+    <string name="com_facebook_loginview_log_in_button">登录</string>
+    <string name="com_facebook_loginview_log_in_button_continue">使用 Facebook 登录</string>
+    <string name="com_facebook_loginview_log_in_button_long">使用 Facebook 登录</string>
+    <string name="com_facebook_loginview_log_out_action">退出</string>
+    <string name="com_facebook_loginview_log_out_button">退出</string>
+    <string name="com_facebook_loginview_logged_in_as">登录身份：%1$s</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">已通过 Facebook 登录</string>
+    <string name="com_facebook_send_button_text">发送</string>
+    <string name="com_facebook_share_button_text">分享</string>
+    <string name="com_facebook_smart_device_instructions">要关联帐户，请在移动设备上打开 Facebook 应用并查看通知。</string>
+    <string name="com_facebook_smart_device_instructions_or">- 或 -</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">不是你？</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">以%1$s的身份继续</string>
+    <string name="com_facebook_smart_login_confirmation_title">确认登录</string>
+    <string name="com_facebook_tooltip_default">应用分享内容由你掌控。</string>
+    <string name="common_google_play_services_enable_button">启用</string>
+    <string name="common_google_play_services_enable_text">您必须先启用 Google Play 服务，然后才能运行%1$s。</string>
+    <string name="common_google_play_services_enable_title">启用 Google Play 服务</string>
+    <string name="common_google_play_services_install_button">安装</string>
+    <string name="common_google_play_services_install_text">您的设备没有安装 Google Play 服务，因此无法运行%1$s。</string>
+    <string name="common_google_play_services_install_title">获取 Google Play 服务</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 服务的适用范围</string>
+    <string name="common_google_play_services_notification_ticker">Google Play服务出错</string>
+    <string name="common_google_play_services_unknown_issue">%1$s无法访问 Google Play 服务，请重试。</string>
+    <string name="common_google_play_services_unsupported_text">您的设备不支持 Google Play 服务，因此无法运行%1$s。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">您必须先更新 Google Play 服务，然后才能运行%1$s。</string>
+    <string name="common_google_play_services_update_title">更新 Google Play 服务</string>
+    <string name="common_google_play_services_updating_text">Google Play 服务当前正在更新，因此您无法运行%1$s。</string>
+    <string name="common_google_play_services_wear_update_text">必须使用新版 Google Play 服务。该服务很快就会自行更新。</string>
+    <string name="common_open_on_phone">在手机上打开</string>
+    <string name="common_signin_button_text">登录</string>
+    <string name="common_signin_button_text_long">使用 Google 帐号登录</string>
+    <string name="configuration">配置</string>
+    <string name="configuration_apple_account">通过 Apple 登录</string>
+    <string name="configuration_google_account">YouTube频道</string>
+    <string name="configurations">配置</string>
+    <string name="copy_toast_msg">链接已复制到剪贴板</string>
+    <string name="create">创建</string>
+    <string name="delete">删除</string>
+    <string name="detail">详细信息</string>
+    <string name="done">已完成</string>
+    <string name="download_complete_message">可以在“本地图库”中查看图片。</string>
+    <string name="download_complete_title">下载已完成</string>
+    <string name="download_error_file_not_found">未找到艺术作品文件。</string>
+    <string name="download_error_message">"下载失败。
+"</string>
+    <string name="download_error_title">下载出错</string>
+    <string name="edit">编辑</string>
+    <string name="edit_small">编辑</string>
+    <string name="exo_controls_fastforward_description">快进</string>
+    <string name="exo_controls_fullscreen_description">全屏模式</string>
+    <string name="exo_controls_next_description">下一曲</string>
+    <string name="exo_controls_pause_description">暂停</string>
+    <string name="exo_controls_play_description">播放</string>
+    <string name="exo_controls_previous_description">上一曲</string>
+    <string name="exo_controls_repeat_all_description">全部重复播放</string>
+    <string name="exo_controls_repeat_off_description">不重复播放</string>
+    <string name="exo_controls_repeat_one_description">重复播放一项</string>
+    <string name="exo_controls_rewind_description">快退</string>
+    <string name="exo_controls_shuffle_description">随机播放</string>
+    <string name="exo_controls_stop_description">停止</string>
+    <string name="exo_download_completed">下载完毕</string>
+    <string name="exo_download_description">下载</string>
+    <string name="exo_download_downloading">正在下载</string>
+    <string name="exo_download_failed">下载失败</string>
+    <string name="exo_download_notification_channel_name">下载内容</string>
+    <string name="exo_download_removing">正在移除下载内容</string>
+    <string name="exo_item_list">%1$s，%2$s</string>
+    <string name="exo_track_bitrate">%1$.2f Mbps</string>
+    <string name="exo_track_mono">单声道</string>
+    <string name="exo_track_resolution">%1$d × %2$d</string>
+    <string name="exo_track_selection_auto">自动</string>
+    <string name="exo_track_selection_none">无</string>
+    <string name="exo_track_selection_title_audio">音频</string>
+    <string name="exo_track_selection_title_text">文字</string>
+    <string name="exo_track_selection_title_video">视频</string>
+    <string name="exo_track_stereo">立体声</string>
+    <string name="exo_track_surround">环绕声</string>
+    <string name="exo_track_surround_5_point_1">5.1 环绕声</string>
+    <string name="exo_track_surround_7_point_1">7.1 环绕声</string>
+    <string name="exo_track_unknown">未知</string>
+    <string name="facebook">Facebook</string>
+    <string name="fallback_menu_item_copy_link">复制链接</string>
+    <string name="fallback_menu_item_open_in_browser">在浏览器中打开</string>
+    <string name="fallback_menu_item_share_link">分享链接</string>
+    <string name="fcm_fallback_notification_channel_label">其他</string>
+    <string name="google">Google</string>
+    <string name="help">帮助</string>
+    <string name="language">zh-Hans</string>
+    <string name="log_in">登录</string>
+    <string name="movie">影片</string>
+    <string name="my_gallery">我的图库</string>
+    <string name="next">下一个</string>
+    <string name="offline_notification_text">点按即可打开广告</string>
+    <string name="offline_notification_title">查看您在离线时保存的广告</string>
+    <string name="offline_opt_in_confirm">确定</string>
+    <string name="offline_opt_in_confirmation">您会在重新联网后收到包含该链接的通知</string>
+    <string name="offline_opt_in_decline">不用了</string>
+    <string name="offline_opt_in_message">我们会向您发送包含广告客户网站链接的通知。</string>
+    <string name="offline_opt_in_title">在您重新联网后打开广告。</string>
+    <string name="ok">确认</string>
+    <string name="online_gallery">在线图库</string>
+    <string name="play">播放</string>
+    <string name="play_small">播放</string>
+    <string name="property">艺术作品信息</string>
+    <string name="reload">重新加载</string>
+    <string name="remote_notification_art_artist_comment_title">###USER_NAME### ###ART_NAME### 的作者发表了评论。</string>
+    <string name="remote_notification_art_like_title">###USER_NAME### 赞了 ###ART_NAME###。</string>
+    <string name="remote_notification_comment_title">有人对 ###ART_NAME### 发表了评论。</string>
+    <string name="remote_notification_general_text">可点击此处来打开 ibisPaint 网站。</string>
+    <string name="remote_notification_publish_error_text_common">请联系 ibisPaint 支持。</string>
+    <string name="remote_notification_publish_error_text_duplicate">相同视频已上传至 YouTube。修改图像，即可上传影片至 YouTube。</string>
+    <string name="remote_notification_publish_error_title">发表 ###ART_NAME### 失败。</string>
+    <string name="remote_notification_publish_open_website">打开网站</string>
+    <string name="remote_notification_publish_share_error">"在 ###SERVICE### 上共享失败。
+详细信息：###DETAIL###"</string>
+    <string name="remote_notification_publish_share_facebook">共享至 Facebook</string>
+    <string name="remote_notification_publish_share_text">我使用 ###DEVICE### 和 ###APP_NAME### 进行绘画：‘###ART_NAME###’</string>
+    <string name="remote_notification_publish_share_twitter">共享至 Twitter</string>
+    <string name="remote_notification_publish_text">可点击此处来分享图片的 URL。</string>
+    <string name="remote_notification_publish_title">###ART_NAME### 已被发布。</string>
+    <string name="remote_notification_system_news">###TITLE###</string>
+    <string name="remote_notification_system_news_text">可点击此处来显示新闻。</string>
+    <string name="restore">恢复</string>
+    <string name="restore_small">恢复</string>
+    <string name="s1">保存图片</string>
+    <string name="s2">允许广告将图片存储在图库中吗？</string>
+    <string name="s3">接受</string>
+    <string name="s4">拒绝</string>
+    <string name="s5">创建日历活动</string>
+    <string name="s6">允许广告创建日历活动吗？</string>
+    <string name="s7">测试广告</string>
+    <string name="save">保存</string>
+    <string name="search_menu_title">搜索</string>
+    <string name="setting">设置</string>
+    <string name="settings">偏好</string>
+    <string name="share">分享</string>
+    <string name="sign_in">登录</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="storage_error_read_only">无法写入 ###TYPE###。</string>
+    <string name="storage_error_unavailable">无法访问 ###TYPE###。</string>
+    <string name="storage_type_external">外部存储器</string>
+    <string name="storage_type_external_capitalize">外部存储器</string>
+    <string name="storage_type_internal">内部存储器</string>
+    <string name="storage_type_internal1">内部存储 No.1</string>
+    <string name="storage_type_internal1_capitalize">1 号内部存储器</string>
+    <string name="storage_type_internal2">内部存储 No.2</string>
+    <string name="storage_type_internal2_capitalize">2 号内部存储器</string>
+    <string name="storage_type_internal_capitalize">内部存储器</string>
+    <string name="title">标题</string>
+    <string name="tutorial">向导</string>
+    <string name="tw__composer_hint">正在发生什么事情？</string>
+    <string name="tw__like_tweet">喜欢推文</string>
+    <string name="tw__liked_tweet">取消喜欢</string>
+    <string name="tw__loading_tweet">加载推文</string>
+    <string name="tw__login_btn_txt">登录 Twitter</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__pause">暂停</string>
+    <string name="tw__play">播放</string>
+    <string name="tw__post_tweet">推文</string>
+    <string name="tw__relative_date_format_long">y/M/d</string>
+    <string name="tw__relative_date_format_short">M月d日</string>
+    <string name="tw__replay">重播</string>
+    <string name="tw__retweeted_by_format">由 %1$s 转推</string>
+    <string name="tw__share_content_format">看看 @%1$s 的推文：https://twitter.com/%1$s/status/%2$s</string>
+    <string name="tw__share_subject_format">来自 %1$s 的推文 (@%2$s)</string>
+    <string name="tw__share_tweet">分享推文</string>
+    <string name="tw__tweet_content_description">%1$s. %2$s. %3$s.</string>
+    <string name="tw__tweet_media">推文媒体</string>
+    <string name="twitter">Twitter</string>
+    <string name="unknown">未知</string>
+    <string name="upload">上传</string>
+    <string name="upload_small">上传</string>
+    <string name="view">视图</string>
+    <string name="webview_error_authentication">"在服务器上验证用户身份失败。
+"</string>
+    <string name="webview_error_bad_url">"畸形 URL。
+"</string>
+    <string name="webview_error_connect">"连接服务器失败。
+"</string>
+    <string name="webview_error_failed_ssl_handshake">"执行 SSL 握手失败。
+"</string>
+    <string name="webview_error_file">"文件错误。
+"</string>
+    <string name="webview_error_file_not_found">"未找到文件。
+"</string>
+    <string name="webview_error_host_lookup">"未能查找到服务器或代理服务器的主机名称。
+"</string>
+    <string name="webview_error_io">"读取或写入到服务器失败。
+"</string>
+    <string name="webview_error_proxy_authentication">"在代理服务器上验证用户身份失败。
+"</string>
+    <string name="webview_error_redirect_loop">"重定向过多。
+"</string>
+    <string name="webview_error_timeout">"连接超时。
+"</string>
+    <string name="webview_error_too_many_requests">"加载期间出现过多请求。
+"</string>
+    <string name="webview_error_unknown">"未知错误。
+"</string>
+    <string name="webview_error_unsupported_auth_scheme">"不支持的验证方案。
+"</string>
+    <string name="webview_error_unsupported_scheme">"不支持的 URI 方案。
+"</string>
+    <string name="webview_ssl_error_date_invalid">"凭证日期无效。
+"</string>
+    <string name="webview_ssl_error_expired">"凭证已经过期。
+"</string>
+    <string name="webview_ssl_error_id_mismatch">"主机名称不匹配。
+"</string>
+    <string name="webview_ssl_error_invalid">"出错。
+"</string>
+    <string name="webview_ssl_error_not_yet_valid">"凭证尚未生效。
+"</string>
+    <string name="webview_ssl_error_untrusted">"凭证授权不可信。
+"</string>
+    <string name="youtube">YouTube</string>
+</resources>

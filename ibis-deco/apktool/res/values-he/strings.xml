@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Browser_Error_Connection">שגיאה בחיבור</string>
+    <string name="Browser_Error_Connection_Offline">נראה כי החיבור לאינטרנט מנותק.</string>
+    <string name="Browser_Reload">טען מחדש</string>
+    <string name="action">פעולה</string>
+    <string name="app_name">X אייביס פיינט</string>
+    <string name="app_version_prefix">ver.</string>
+    <string name="back">חזור</string>
+    <string name="background">רקע</string>
+    <string name="browser_download_progress">###NOW###/###ALL###</string>
+    <string name="browser_download_rest">שאר:###NUM###</string>
+    <string name="browser_download_status">מוריד...</string>
+    <string name="browser_error_detail">פירוט:###DETAIL###</string>
+    <string name="browser_error_login_service">"נכשל בכניסה לשירות. 
+ פירוט:###DETAIL###"</string>
+    <string name="browser_loading">טוען...</string>
+    <string name="browser_logging_in">מתחבר</string>
+    <string name="browser_open_by_browser">פתח באמצעות the browser</string>
+    <string name="browser_show_url">הצג כתובת אתר אינטרנט</string>
+    <string name="browser_title">דפדפן</string>
+    <string name="cancel">בטל</string>
+    <string name="canvas">בד</string>
+    <string name="canvas_configuration_addon">תוסף</string>
+    <string name="close">סגור</string>
+    <string name="collection">גלריה מקומית</string>
+    <string name="com.crashlytics.CrashSubmissionAlwaysSendTitle">שלח תמיד</string>
+    <string name="com.crashlytics.CrashSubmissionCancelTitle">אל תשלח</string>
+    <string name="com.crashlytics.CrashSubmissionPromptMessage">"האפליקציה התרסקה ונמצא דוח התאונה. 
+דוח זה עוזר לפתרון הבעיה.
+הייתם רוצים לשלוח דוח זה ל ibis inc.?"</string>
+    <string name="com.crashlytics.CrashSubmissionPromptTitle">ההתרסקות דווח</string>
+    <string name="com.crashlytics.CrashSubmissionSendTitle">שלח</string>
+    <string name="configuration">תצורה</string>
+    <string name="configuration_apple_account">היכנסו באמצעות Apple</string>
+    <string name="configuration_google_account">YouTube Channel</string>
+    <string name="configurations">תצורות</string>
+    <string name="create">צור</string>
+    <string name="delete">מחק</string>
+    <string name="detail">פירוט</string>
+    <string name="done">נעשה</string>
+    <string name="download_complete_message">תוכל לצפות בזה בגלריה המקומית.</string>
+    <string name="download_complete_title">ההורדה השולמה</string>
+    <string name="download_error_file_not_found">קובץ אומנות לא נמצאה.</string>
+    <string name="download_error_message">"נכשל בהורדה.
+"</string>
+    <string name="download_error_title">שגיאה בהורדה</string>
+    <string name="edit">ערוך</string>
+    <string name="edit_small">ערוך</string>
+    <string name="facebook">Facebook</string>
+    <string name="google">Google</string>
+    <string name="help">עזרה</string>
+    <string name="language">he</string>
+    <string name="log_in">התחבר</string>
+    <string name="movie">סרט</string>
+    <string name="my_gallery">הגלריה שלי</string>
+    <string name="next">הבא</string>
+    <string name="ok">אוקיי</string>
+    <string name="online_gallery">גלריה ברשת</string>
+    <string name="play">נגן</string>
+    <string name="play_small">נגן</string>
+    <string name="property">מידע על יצירות אומנות</string>
+    <string name="reload">טען מחדש</string>
+    <string name="remote_notification_art_artist_comment_title">###USER_NAME### שהוא אמן של ###ART_NAME### כתב תגובה.</string>
+    <string name="remote_notification_art_like_title">"###ART_NAME### סומן ב-'אהבתי' ע\"י ###USER_NAME###."</string>
+    <string name="remote_notification_comment_title">תגובה התפרסמה ב ###ART_NAME###.</string>
+    <string name="remote_notification_general_text">פתח את אתר הibisPaint אם תלחץ כאן.</string>
+    <string name="remote_notification_publish_error_text_common">אנא פנה לתמיכת ibisPaint.</string>
+    <string name="remote_notification_publish_error_text_duplicate">אותו סרטון כבר הועלה בעבר לYouTube. כמה שינויים לתמונות מאפשרים לך להעלות את הסרטון הזה ל-YouTube.</string>
+    <string name="remote_notification_publish_error_title">נכשל בפירסום ###ART_NAME###.</string>
+    <string name="remote_notification_publish_open_website">פתח את אתר האינטרנט</string>
+    <string name="remote_notification_publish_share_error">"נכשל לשתף ב###SERVICE###.
+ פירוט:###DETAIL###"</string>
+    <string name="remote_notification_publish_share_facebook">שתף בFacebook</string>
+    <string name="remote_notification_publish_share_text">"אני מצייר עם ה###DEVICE### וה###APP_NAME###;'###ART_NAME###'"</string>
+    <string name="remote_notification_publish_share_twitter">שתף בTwitter</string>
+    <string name="remote_notification_publish_text">ביכולתך לשתף את כתובת האינטרנט של עבודות האומנות שלך אם תלחץ כאן.</string>
+    <string name="remote_notification_publish_title">###ART_NAME###כבר פורסם.</string>
+    <string name="remote_notification_system_news">###TITLE###</string>
+    <string name="remote_notification_system_news_text">מציג חדשות אם תיגע כאן.</string>
+    <string name="restore">שחזר</string>
+    <string name="restore_small">שחזר</string>
+    <string name="save">שמור</string>
+    <string name="setting">הגדרה</string>
+    <string name="settings">העדפות</string>
+    <string name="share">שתף</string>
+    <string name="sign_in">התחבר</string>
+    <string name="storage_error_read_only">לא ניתן לכתוב ל###TYPE###.</string>
+    <string name="storage_error_unavailable">אין גישה ל ###TYPE###.</string>
+    <string name="storage_type_external">האחסון החיצוני</string>
+    <string name="storage_type_external_capitalize">האחסון החיצוני</string>
+    <string name="storage_type_internal">האיסטו הפנימי.</string>
+    <string name="storage_type_internal1">"האחסון הפנימי מס' 1"</string>
+    <string name="storage_type_internal1_capitalize">"האיסטו הפנימי מס' 1"</string>
+    <string name="storage_type_internal2">"האחסון הפנימי מס' 2"</string>
+    <string name="storage_type_internal2_capitalize">"האיסטו הפנימי מס' 2"</string>
+    <string name="storage_type_internal_capitalize">האיסטו הפנימי</string>
+    <string name="title">כותרת</string>
+    <string name="tutorial">תדריך</string>
+    <string name="twitter">Twitter</string>
+    <string name="unknown">לא ידוע</string>
+    <string name="upload">העלה</string>
+    <string name="upload_small">העלה</string>
+    <string name="view">צפה</string>
+    <string name="webview_error_authentication">"אימות משתמש נכשל בשרת.
+"</string>
+    <string name="webview_error_bad_url">"כתובת אתר אינטרנט פגומה.
+"</string>
+    <string name="webview_error_connect">"נכשל בחיבור לשרת. 
+"</string>
+    <string name="webview_error_failed_ssl_handshake">"נכשל בביצוע SSL Handshake. 
+"</string>
+    <string name="webview_error_file">"שגיאת קובץ.
+"</string>
+    <string name="webview_error_file_not_found">"קובץ לא נמצא.
+"</string>
+    <string name="webview_error_host_lookup">"חיפוש שרת או מארח פרוקסי נכשל.
+"</string>
+    <string name="webview_error_io">"נכשל בקריאה או כתיבה לשרת. 
+"</string>
+    <string name="webview_error_proxy_authentication">"אימות משתמש נכשל בפרוקסי.
+"</string>
+    <string name="webview_error_redirect_loop">"יותר מדי הפניות מחדש.
+"</string>
+    <string name="webview_error_timeout">"החיבור הופסק.
+"</string>
+    <string name="webview_error_too_many_requests">"יותר מדי בקשות במהלך טעינה זו.
+"</string>
+    <string name="webview_error_unknown">"שגיאה לא ידועה.
+"</string>
+    <string name="webview_error_unsupported_auth_scheme">"תרשים אימות לא תנמך.
+"</string>
+    <string name="webview_error_unsupported_scheme">"תרשים URI לא נתמך.
+"</string>
+    <string name="webview_ssl_error_date_invalid">"התאריך של התעודה לא תקין.
+"</string>
+    <string name="webview_ssl_error_expired">"התעודה פגה תוקף.
+"</string>
+    <string name="webview_ssl_error_id_mismatch">"חוסר תאימות בשם מארח.
+"</string>
+    <string name="webview_ssl_error_invalid">"קרתה שגיאה.
+"</string>
+    <string name="webview_ssl_error_not_yet_valid">"התעודה עדיין לא תקפה. 
+"</string>
+    <string name="webview_ssl_error_untrusted">"סמכות האישור לא אמינה.
+"</string>
+    <string name="youtube">YouTube</string>
+</resources>

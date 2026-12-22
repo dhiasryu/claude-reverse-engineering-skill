@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes2.dex */
+final class g51 implements zzgge {
+
+    /* JADX INFO: renamed from: a */
+    static final zzgge f9347a = new g51();
+
+    private g51() {
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzgge
+    /* JADX INFO: renamed from: q */
+    public final boolean mo6787q(int i9) {
+        return i9 == 0 || i9 == 1 || i9 == 2 || i9 == 3 || i9 == 4;
+    }
+}

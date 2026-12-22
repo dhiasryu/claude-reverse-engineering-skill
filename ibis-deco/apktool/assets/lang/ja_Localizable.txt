@@ -1,0 +1,5650 @@
+/*
+   IbisPaint.strings
+   IbisPaint
+
+   Created by kamiya on 11/03/28.
+   Copyright 2011 ibis, inc. All rights reserved.
+ */
+
+//全体
+"ApplicationName" = "ibisPaint";
+"ApplicationName_Localization" = "アイビスペイント";
+// 2016/01/21 井亦
+"ApplicationName_AprilFool_0" = "((*ﾟ∀ﾟ))アイビスちゃん(´Д` )";
+"ApplicationName_AprilFool_1" = "((*ﾟ∀ﾟ))アイビス先輩(´Д` )";
+"ApplicationName_AprilFool_2" = "((*ﾟ∀ﾟ))アイビスくん(´Д` )";
+"ApplicationName_AprilFool_3" = "((*ﾟ∀ﾟ))アイビス先生(´Д` )";
+"ApplicationName_AprilFool_4" = "アイビス様(´◉◞౪◟◉)どや";
+"Language" = "ja";
+"OK" = "OK";
+"Cancel" = "キャンセル";
+"Yes" = "はい";
+"No" = "いいえ";
+"Delete" = "削除";
+"Close" = "閉じる";
+// 2020/05/25 丸山 
+"I_Understand" = "理解しました。";
+// 2021/04/07 井亦
+"On" = "On";
+// 2021/04/07 井亦
+"Off" = "Off";
+"Save" = "保存";
+"Done" = "完了";
+"Back" = "戻る";
+"Edit" = "編集";
+"Login" = "ログイン";
+"Error" = "エラー";
+"Alert" = "警告";
+"Confirm" = "確認";
+"Reset" = "リセット";
+"Information" = "情報";
+"Twitter" = "Twitter";
+// 2020/07/07 大中
+"Apple" = "Apple";
+"Facebook" = "Facebook";
+"YouTube" = "YouTube";
+"Google" = "Google";
+"HttpsColonSlashSlash" = "https://";
+// 2019/03/11 丸山 
+"All" = "すべて";
+// 2017/02/20 大中 
+"PleaseSelect" = "選択してください";
+"Detail" = "詳細";
+// 2011/07/20 大中
+"Unknown" = "不明";
+// 2012/06/28 大中
+"View" = "表示";
+// 2012/03/26 大中
+"edit" = "編集";
+// 2012/03/26 大中
+"play" = "再生";
+// 2015/01/05 井亦
+"Play" = "再生";
+// 2012/03/26 大中
+"upload" = "アップロード";
+// 2012/03/26 大中
+"restore" = "修復";
+// 2015/01/05 井亦
+"Restore" = "修復";
+// 2014/04/15 大中
+"movie" = "動画";
+// 2016/02/26 岡本
+"Retry" = "リトライ";
+// 2019/10/08 西村 
+"Select" = "選択";
+// 2019/10/10 西村 
+"SelectAll" = "すべて選択";
+// 2019/10/10 西村 
+"DeselectAll" = "すべて選択解除";
+// 2020/02/07 丸山 
+"Free_Up_Storage" = "「設定」アプリ＞「一般」＞「ストレージ」で、空き容量が%ls以上になるようにストレージを空けてください。";
+// 2020/02/07 丸山 
+"Free_Up_Storage_Android" = "「設定」アプリ＞「ストレージ」で、空き容量が%ls以上になるようにストレージを空けてください。";
+// 2020/07/30 稲垣 
+"Updating" = "更新中...";
+// 2020/09/28 稲垣 
+"Download" = "ダウンロード";
+
+// 全体メッセージ
+"Error_Server_LD_LS" = "サーバからエラーが返されました。\n詳細: %1$ld %2$ls";
+"Error_Server_AT" = "サーバからエラーが返されました。\n詳細: %@";
+// 2017/04/17 丸山
+"Error_Service_No_Longer_Available" = "本サービスは終了しました。詳しくはお知らせを参照ください。";
+"Error_ConnectionFailed" = "サーバに接続できませんでした。\n接続環境を確認してください。";
+// 2018/12/12 丸山 
+"Error_Storage_Permission_Android" = "「設定」アプリ＞「アプリケーション」＞「%1$s」＞「許可」で、%2$sのストレージへのアクセスを許可してください。";
+// 2018/12/12 丸山 
+"Error_Storage_Permission_LS_LS_Android" = "「設定」アプリ＞「アプリケーション」＞「%1$ls」＞「許可」で、%2$lsのストレージへのアクセスを許可してください。";
+// 2019/02/21 大中 
+"Error_GlapeScreen_CanBack" = "エラーが発生しました。\n前の画面に戻ります。\n詳細: %ls";
+// 2019/07/08 大中 
+"Error_GlapeScreen_CannotBack" = "エラーが発生しました。\nアプリを終了します。\n詳細: %ls";
+// 2019/07/17 大中 
+"Error_PlaceHolder" = "エラー: %ls\n";
+
+// デバイス名
+// 2011/09/06 大中
+"DeviceName_IPhone" = "iPhone";
+// 2011/09/06 大中
+"DeviceName_IPhone3G" = "iPhone 3G";
+// 2011/09/06 大中
+"DeviceName_IPhone3GS" = "iPhone 3GS";
+// 2011/09/06 大中
+"DeviceName_IPhone4" = "iPhone 4";
+// 2011/12/14 大中
+"DeviceName_IPhone4S" = "iPhone 4S";
+// 2012/09/19 大中
+"DeviceName_IPhone5" = "iPhone 5";
+// 2013/09/25 大中
+"DeviceName_IPhone5c" = "iPhone 5c";
+// 2013/09/25 大中
+"DeviceName_IPhone5s" = "iPhone 5s";
+// 2011/09/06 大中
+"DeviceName_IPhone_Unknown" = "iPhone";
+// 2018/05/24 近藤
+"DeviceName_IPodTouch1" = "iPod touch (1st Gen)";
+// 2018/05/24 近藤
+"DeviceName_IPodTouch2" = "iPod touch (2nd Gen)";
+// 2018/05/24 近藤
+"DeviceName_IPodTouch3" = "iPod touch (3rd Gen)";
+// 2018/05/24 近藤
+"DeviceName_IPodTouch4" = "iPod touch (4th Gen)";
+// 2018/05/24 近藤
+"DeviceName_IPodTouch5" = "iPod touch (5th Gen)";
+// 2011/09/06 大中
+"DeviceName_IPodTouch_Unknown" = "iPod touch";
+// 2011/09/06 大中
+"DeviceName_IPad" = "iPad";
+// 2011/09/06 大中
+"DeviceName_IPad2" = "iPad 2";
+// 2018/05/24 近藤
+"DeviceName_IPad3" = "iPad (3rd Gen)";
+// 2018/05/24 近藤
+"DeviceName_IPad4" = "iPad (4th Gen)";
+// 2012/11/03 大中
+"DeviceName_IPadMini" = "iPad mini";
+// 2011/09/06 大中
+"DeviceName_IPad_Unknown" = "iPad";
+// 2012/09/18 大中
+"DeviceName_AppleTV_Unkwown" = "Apple TV";
+// 2018/05/24 近藤
+"DeviceName_AppleTV2" = "Apple TV (2nd Gen)";
+// 2018/05/24 近藤
+"DeviceName_AppleTV3" = "Apple TV (3rd Gen)";
+// 2011/09/06 大中
+"DeviceName_IPhoneSimulator" = "iPhone Simulator";
+// 2018/05/24 近藤
+"DeviceName_IPhoneSimulatorRetina" = "iPhone Simulator (Retina)";
+// 2018/05/24 近藤
+"DeviceName_IPhoneSimulatorRetina4inch" = "iPhone Simulator (Retina 4-inch)";
+// 2011/09/06 大中
+"DeviceName_IPadSimulator" = "iPad Simulator";
+// 2018/05/24 近藤
+"DeviceName_IPadSimulatorRetina" = "iPad Simulator (Retina)";
+
+// ストレージ
+// 2018/08/31 大中 
+"Storage_Type_Storage" = "ストレージ";
+// 2018/08/31 大中 
+"Storage_Type_Storage_Capitalize" = "ストレージ";
+// 2018/09/03 大中
+"Storage_Error_Unavailable" = "%lsにアクセスできません。";
+// 2018/09/03 大中
+"Storage_Error_ReadOnly" = "%lsに書き込めません。";
+
+// ライセンス
+// 2021/07/19 大中 
+"License_Authorization_Failed" = "ライセンス認証に失敗しました。";
+// 2021/07/19 大中 
+"License_Authorization_Retry" = "リトライします。";
+// 2021/07/19 大中 
+"License_Authorization_Google_Account" ="お使いの端末にアプリを購入したGoogleアカウントが設定されているかご確認ください。";
+// 2021/07/19 大中 
+"License_Authorization_Error_Code" = "エラーコード: ";
+
+//タイトル画面
+"Title_Version" = "Ver.%@";
+"Title_VersionNumber" = "%1$d.%2$d.%3$d";
+"Title_MyGallery" = "マイギャラリー";
+"Title_LocalGallery" = "コレクション";
+"Title_OnlineGallery" = "オンラインギャラリー";
+"Title_DailyRanking" = "デイリーランキング";
+// 2015/03/06 井亦
+"Title_WeeklyRanking" = "週間ランキング";
+"Title_MonthlyRanking" = "月間ランキング";
+"Title_ConnectionError" = "サーバに接続できませんでした。";
+// 2019/07/01 大中 
+"Title_Ranking_ParseError" = "ランキングを取得できませんでした。";
+"Title_DailyRankingRank" = "%d位";
+"Title_DailyRankingArtName" = "%@";
+// 2020/05/01 中村 
+"Title_Directing_Hms_Version_Title" = "HMS版";
+// 2020/05/01 中村 
+"Title_Directing_Hms_Version_Message" = "最新の機能が使えるHMS版アイビスペイントのインストールをお願いします。今後のアップデートはHMS版で配信されます。";
+// 2020/05/01 中村 
+"Title_Directing_Hms_Version_Note" = "注意: 広告除去アドオン、プレミアム会員はHMS版に引き継がれません。このアプリでプレミアム会員を契約中の場合は解約してください。";
+// 2019/06/20 大中
+"Title_RankingNews" = "お知らせ";
+// 2015/08/10 大中
+"Title_VersionUp_Title" = "ver.%@の新機能！！";
+// 2015/10/09 大中
+"Title_VersionUp_Title_Android" = "ver.%sの新機能！！";
+// 2015/08/10 大中
+"Title_VersionUp_Message_Base" = "%1$@ ver.%2$@で以下が追加されました！\n%3$@";
+// 2015/10/09 大中
+"Title_VersionUp_Message_Base_Android" = "%1$s ver.%2$sで以下が追加されました！\n%3$s";
+
+//チュートリアル画面
+"Tutorial" = "チュートリアル";
+// 2016/11/25 中村 
+"Greeting" = "グリーティング";
+// 2011/09/08
+"Tutorial_DeviceRotation_iPad" = "デバイスを横にすると見やすくなります。";
+// 2011/09/08
+"Tutorial_DeviceRotation_iPhone" = "デバイスを縦にすると見やすくなります。";
+
+//マイギャラリー（またはコレクション）
+// 2018/05/24 近藤
+"MyGallery" = "マイギャラリー (%zu)";
+// 2017/03/28 大中 
+"MyGallery_PlayVectorFile" = "作品ファイル (ipv) を再生";
+"MyGallery_PlayMovFile" = "movファイルを再生";
+// 2015/10/22 鈴木
+"MyGallery_FileTypeTitle" = "ファイル形式";
+// 2018/05/24 近藤
+"MyGallery_ExportOpaquePng" = "画像 (PNG)";
+// 2018/05/24 近藤
+"MyGallery_ExportTransparentPng" = "画像 (透過PNG)";
+// 2018/05/24 近藤
+"MyGallery_ExportJpg" = "画像 (JPEG)";
+// 2018/05/24 近藤
+"MyGallery_ExportMov" = "動画 (MOV)";
+// 2018/05/24 近藤
+"MyGallery_ExportMov_Android" = "動画 (MP4)";
+// 2018/05/24 近藤
+"MyGallery_SaveMov_Android" = "動画を保存 (MP4)";
+// 2018/05/24 近藤
+"MyGallery_SaveOpaquePng" = "画像を保存 (PNG)";
+// 2018/05/24 近藤
+"MyGallery_SaveTransparentPng" = "画像を保存 (透過PNG)";
+// 2018/05/24 近藤
+"MyGallery_SaveJpeg" = "画像を保存 (JPEG)";
+// 2018/05/24 近藤
+"MyGallery_ExportIpv" = "作品ファイル (IPV)";
+// 2018/05/24 近藤
+"MyGallery_UploadClipIpv" = "クリップスタジオ (CLIP)";
+// 2016/04/07 井亦
+"MyGallery_ClipCloud" = "CLIP STUDIO";
+// 2018/10/24 西村 
+"MyGallery_ExportPsd" = "PSD (レイヤー維持)";
+// 2018/10/24 西村 
+"MyGallery_ExportFlatPsd" = "PSD (レイヤー統合)";
+// 2017/03/28 大中
+"MyGallery_ShareTitle" = "共有先";
+// 2015/11/20 大中
+"MyGallery_ShareFailed" = "作品の共有が失敗しました。\n詳細: %@";
+// 2015/12/01 井上
+"MyGallery_ExportMovLengthTitle" = "動画の長さ";
+// 2015/12/01 井上
+"MyGallery_ExportMovLengthSecond" = "%d秒";
+// 2016/01/15 岡本 
+"MyGallery_IPVShare" = "作品を投稿";
+// 2017/02/20 大中 
+"MyGallery_Duplicate" = "作品を複製";
+// 2017/02/20 大中 
+"MyGallery_Delete" = "選択した作品を削除しますか？";
+// 2020/09/10 稲垣 
+"MyGallery_Delete_Cloud" = "選択した作品をクラウドから削除しますか？";
+// 2020/09/10 稲垣 
+"MyGallery_Delete_And_Cloud" = "クラウドからも削除しますか？";
+// 2018/09/06 大中 
+"MyGallery_Delete_Error" = "作品の削除が失敗しました。\n詳細: %ls";
+// 2018/09/03 大中
+"MyGallery_ChangeStorage" = "保存先を%lsに変更";
+// 2018/09/03 大中
+"MyGallery_ShowStorage_Primary" = "読み込みフォルダのパスを表示";
+// 2018/09/03 大中
+"MyGallery_ShowStorage_Secondary" = "保存先フォルダのパスを表示";
+"MyGallery_Title" = "タイトル: %@";
+"MyGallery_Artist" = "アーティスト:";
+"MyGallery_Untitled" = "無題%d";
+"MyGallery_UnknownArtist" = "不明";
+"MyGallery_Time" = "制作時間: %@";
+// 2017/03/28 大中 
+"MyGallery_FoundVectorFile" = "新しい作品ファイル (ipv) が見つかりました。索引ファイルを再構築します。";
+// 2017/03/28 大中 
+"MyGallery_FoundVectorFile_Other" = "###TYPE###に作品ファイルが見つかりました。";
+// 2018/09/07 大中 
+"MyGallery_CheckVectorFileError" = "作品ファイル(ipv)の確認が失敗しました。\n詳細: %ls";
+// 2017/03/28 大中 
+"MyGallery_NotFoundVectorFile" = "作品ファイル (ipv) が見つかりません。索引ファイルを再構築します。";
+// 2017/03/28 大中 
+"MyGallery_ImportVectorError_Main" = "作品ファイル (ipv) の自動読み込み処理が失敗しました。\n";
+// 2015/07/28 大中
+"MyGallery_ImportVectorError_File" = "\nファイル名: %1$@\n詳細: %2$@\n";
+// 2017/02/20 大中 
+"MyGallery_ImportVectorError_Space" = "###TYPE###の空き容量が###FREE_SIZE###しかないため移動を中断します。 (必要空きストレージ: ###REQUIRE_SIZE###)";
+// 2017/02/20 大中 
+"MyGallery_NoArt" = "作品がありません。\n+ボタンで作品を作成しましょう。";
+"MyGallery_SavingPhoto" = "フォトライブラリへ保存しています...";
+"MyGallery_SavePhotoFinish" = "フォトライブラリへの保存を完了しました。";
+"MyGallery_SavePhotoFailed" = "フォトライブラリへの保存に失敗しました。\n詳細: %@";
+// 2018/12/14 大中
+"MyGallery_SavePhotoFailed_Android" = "ギャラリーへの保存に失敗しました。\n詳細: %ls";
+// 2019/02/05 大中
+"MyGallery_PleaseChangePrivacy" = "フォトライブラリにアクセスできませんでした。\n「設定」アプリの「プライバシー」＞「写真」で%lsを許可してください。";
+// 2020/11/11 大中 
+"MyGallery_PleaseChangePrivacy_Limited" = "選択された写真にアクセスできませんでした。\nアクセス可能な写真を選択する画面を表示しますか？\n設定アプリで全ての写真へのアクセスを許可することもできます。";
+// 2020/11/11 大中 
+"MyGallery_PleaseChangePrivacy_Limited_Select" = "選択した写真を編集";
+// 2020/11/11 大中 
+"MyGallery_PleaseChangePrivacy_Limitied_Settings" = "設定アプリを表示";
+// 2018/12/14 大中 2020/10/06 大中 
+"MyGallery_UnavailablePhotoLibrary" = "フォトライブラリを利用できません。スクリーンタイム設定または機能制限設定の写真のプライバシー設定を確認してください。";
+// 2018/12/14 大中 
+"MyGallery_UnavailablePhotoLibrary_Android" = "ギャラリーを利用できません。";
+// 2018/12/18 大中 
+"MyGallery_NotCompatiblePhoto" = "フォトライブラリに保存できない画像です。";
+// 2018/12/18 大中 
+"MyGallery_NotCompatiblePhoto_Android" = "ギャラリーに保存できない画像です。";
+"MyGallery_NotCompatibleVideo" = "フォトライブラリに保存できない動画です。";
+// 2018/12/14 大中 
+"MyGallery_NotCompatibleVideo_Android" = "ギャラリーに保存できない動画です。";
+// 2018/09/27 西村 
+"MyGallery_ConvertPsdFailed" = "PSDファイルへの変換に失敗しました。\n詳細: %@";
+// 2017/02/20 大中 
+"MyGallery_DuplicateArtFailed" = "作品の複製に失敗しました。\n詳細: %@";
+// 2012/03/28 大中 
+"MyGallery_NeedRestoreVectorFile" = "作品ファイル (ipv) の破損を検出しました。\n再生して修復する必要があります。\n時間がかかりますが、実行しますか？";
+// 2019/04/02 大中 
+"MyGallery_NeedRestoreVectorFile_Crash" = "作品ファイル (ipv) の修復でクラッシュが発生しました。\n再生して修復する必要があります。\n時間がかかりますが、実行しますか？";
+// 2017/03/28 大中 
+"MyGallery_NeedRestoreVectorFile_NoCache" = "作品ファイル (ipv) の破損を検出しましたが、編集キャッシュが存在しないため修復できませんでした。\n再生して修復する必要があります。\n時間がかかりますが、実行しますか？";
+// 2015/11/11 大中
+"MyGallery_NewCanvas" = "新規キャンバス";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_SD" = "SDサイズ";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_HD" = "HDサイズ";
+// 2020/10/08 境 
+"MyGallery_CanvasSize_Label_SD" = "SD";
+// 2020/10/08 境 
+"MyGallery_CanvasSize_Label_HD" = "HD";
+// 2020/10/08 境 
+"MyGallery_CanvasSize_Label_Speed" = "(高速)";
+// 2020/10/08 境 
+"MyGallery_CanvasSize_Label_Quality" = "(高画質)";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_Aspect" = "%1$d:%2$d";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_A4" = "A4 %ddpi";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_B5" = "B5 %ddpi";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_LetterJp" = "ハガキ %ddpi";
+// 2015/11/12 大中
+"MyGallery_CanvasSize_TwitterHeader" = "Twitterヘッダー";
+// 2015/12/17 神谷
+"MyGallery_CanvasSize_LineStamp" = "LINEスタンプ";
+// 2015/12/17 神谷
+"MyGallery_CanvasSize_Comico" = "comico";
+// 2016/02/05 岡本
+"MyGallery_CanvasSize_Photo" = "写真読み込み";
+// 2016/05/25 岡本 
+"MyGallery_CanvasSize_Dpi" = "dpi";
+// 2016/05/25 岡本 
+"MyGallery_CanvasSize_Mm" = "mm";
+// 2016/05/25 岡本 
+"MyGallery_CanvasSize_Inch" = "inch";
+// 2018/05/23 浅田
+"MyGallery_CanvasSize_Description" = "高速 ↔︎ 高画質";
+// 2017/02/20 大中 
+"MyGallery_OverMaxSize_Edit" = "%1$dx%2$dより大きい作品はこのデバイスでは編集できません。";
+// 2018/04/03 丸山 
+"MyGallery_TooLargeForRam_Edit" = "この作品のサイズ (%1$dx%2$d) は大きすぎるため、このデバイスでは編集できません。";
+// 2017/02/20 大中 
+"MyGallery_OverMaxSize_Restore" = "%1$dx%2$dより大きい作品はこのデバイスでは修復できません。";
+// 2017/02/20 大中 
+"MyGallery_OverMaxSize_Play" = "%1$dx%2$dより大きい作品はこのデバイスでは再生できません。";
+// 2017/02/20 大中 
+"MyGallery_OverMaxSize_Upload" = "%1$dx%2$dより大きい作品はこのデバイスではアップロードできません。";
+// 2018/09/10 大中 
+"MyGallery_OverMaxSize_Save" = "%1$dx%2$dより大きい作品はこのデバイスでは動画を作成できません。";
+// 2017/02/20 大中 
+"MyGallery_LowerVersion_Edit" = "この作品を編集するにはver.%@以上が必要です。\nアプリをアップデートしてください。";
+// 2017/02/20 大中 
+"MyGallery_LowerVersion_Restore" = "この作品を修復するにはver.%@以上が必要です。\nアプリをアップデートしてください。";
+// 2017/02/20 大中 
+"MyGallery_LowerVersion_Play" = "この作品を再生するにはver.%@以上が必要です。\nアプリをアップデートしてください。";
+// 2017/02/20 大中 
+"MyGallery_LowerVersion_Upload" = "この作品をアップロードするにはver.%@以上が必要です。\nアプリをアップデートしてください。";
+// 2018/09/10 大中 
+"MyGallery_LowerVersion_Save" = "この作品の動画を作成するにはver.%@以上が必要です。\nアプリをアップデートしてください。";
+// 2017/02/20 大中 
+"MyGallery_OverMaxLayerNum" = "このデバイスまたは、このアプリのバージョンの最大レイヤー数を超えています (最大レイヤー数: %d)";
+// 2017/03/28 大中 
+"MyGallery_NeedRestoreVectorFile_OpenFailed" = "作品ファイル (ipv) の破損を検出しましたが、作品ファイル (ipv) をオープンできないため修復できませんでした。";
+// 2019/04/02 大中 
+"MyGallery_NeedRestoreVectorFile_FailedByCrash" = "作品ファイル (ipv) の破損を検出しましたが、修復でクラッシュが発生したため修復できませんでした。";
+// 2017/03/28 大中 
+"MyGallery_NeedRestoreVectorFile_OverMaxSize" = "作品ファイル (ipv) の破損を検出しましたが、%1$dx%2$dより大きい作品は修復できないため修復できませんでした。";
+// 2017/03/28 大中 
+"MyGallery_NeedRestoreVectorFile_LowerVersion" = "作品ファイル (ipv) の破損を検出しましたが、この作品を修復するにはver.%@以上が必要のため修復できませんでした。\nアプリをアップデートしてください。";
+// 2017/03/28 大中 
+"MyGallery_NeedRestoreVectorFile_OverMaxLayerNum" = "作品ファイル (ipv) の破損を検出しましたが、このデバイスまたはこのアプリのバージョンの最大レイヤー数を超えているため修復できませんでした (最大レイヤー数: %d)";
+// 2017/03/28 大中 丸山 
+"MyGallery_NeedRestoreVectorFile_StorageFull" = "作品ファイル (ipv) の破損を検出しましたが、ストレージの空き容量が足りないため修復できませんでした。";
+// 2017/03/28 大中 
+"MyGallery_NeedRestoreVectorFile_MemoryError" = "作品ファイル (ipv) の破損を検出しましたが、メモリ不足のため修復できませんでした。\n端末を再起動してください。";
+// 2018/03/16 丸山 
+"MyGallery_NeedRestoreVectorFile_StorageError" = "作品ファイル (ipv) の破損を検出しましたが、ストレージ不足のため修復できませんでした。";
+// 2017/02/20 大中 
+"MyGallery_NeedCheckArtThumbnail" = "作品のサムネイル画像が存在しません。\n再生成しますか？";
+// 2017/03/28 大中 
+"MyGallery_Cannot_Edit_NeedRestoreVectorFile" = "作品ファイル (ipv) の破損を検出したため、この作品を編集できません。\n再生して修復する必要があります。\n時間がかかりますか、実行しますか？";
+// 2019/04/02 大中 
+"MyGallery_Cannot_Edit_NeedRestoreVectorFile_Crash" = "作品ファイル (ipv) の破損を検出しましたが、修復でクラッシュが発生したため、この作品を編集できません。\n再生して修復する必要があります。\n時間がかかりますが、実行しますか？";
+// 2017/03/28 大中 
+"MyGallery_Cannot_Edit_NeedRestoreVectorFile_NoCache" = "作品ファイル (ipv) の破損を検出しましたが、編集キャッシュが存在せず修復できないため編集できません。\n再生して修復する必要があります。\n時間がかかりますか、実行しますか？";
+// 2017/03/28 大中 
+"MyGallery_Specification_Unavailable_Edit" = "デバイス情報を取得中です。しばらくお待ちください。\nしばらく経過してもこのエラーが表示される場合はアプリを再起動してください。";
+// 2017/03/28 大中 
+"MyGallery_Specification_Unavailable_Restore" = "デバイス情報を取得中です。しばらくお待ちください。\nしばらく経過してもこのエラーが表示される場合はアプリを再起動してください。";
+// 2017/03/28 大中 
+"MyGallery_Specification_Unavailable_Play" = "デバイス情報を取得中です。しばらくお待ちください。\nしばらく経過してもこのエラーが表示される場合はアプリを再起動してください。";
+// 2017/03/28 大中 
+"MyGallery_Specification_Unavailable_Upload" = "デバイス情報を取得中です。しばらくお待ちください。\nしばらく経過してもこのエラーが表示される場合はアプリを再起動してください。";
+// 2017/03/28 大中 丸山 
+"MyGallery_Cannot_Edit_StorageFull" = "ストレージ容量不足のため、編集を開始できません。";
+// 2015/12/18 井上
+"MyGallery_Convert_Time" = "動画の作成には数分から数十分の時間がかかります。\n作成しますか？";
+// 2016/10/7 松浦 
+"MyGallery_ReviewAlert_Title" = "ご利用ありがとうございます";
+// 2016/10/7 松浦 
+"MyGallery_ReviewAlert_Message" = "アイビスペイントはみなさんの★の応援を元に開発をしています！★が多いほど開発速度が上がります！開発チーム一同、これからもアイビスペイントを進化させていきたいと思っています。応援レビューのご協力をお願いします！";
+// 2016/10/7 松浦 
+"MyGallery_ReviewAlert_Review" = "★★★★★で評価する";
+// 2016/10/7 松浦 
+"MyGallery_ReviewAlert_Report" = "不満・要望報告";
+// 2017/03/31 武藤
+"MyGallery_ImportPhoto_ResolutionDialog_Title" = "キャンバスサイズ";
+// 2021/07/15 境 
+"MyGallery_ImportPhoto_ResolutionDialog_MessageBody" = "キャンバスサイズが大きいほど、画質が良くなりますが、アプリの動作は遅くなります。\n快適に絵を描きたい場合には、より小さいサイズを推奨します。";
+// 2017/03/31 武藤
+"MyGallery_ImportPhoto_ResolutionDialog_Selection_Original" = "%1$dx%2$d - オリジナル";
+// 2017/03/31 武藤
+"MyGallery_ImportPhoto_ResolutionDialog_Selection_HighQuality" = "%1$dx%2$d - 高画質";
+// 2017/03/31 武藤
+"MyGallery_ImportPhoto_ResolutionDialog_Selection_Recommended" = "%1$dx%2$d - 推奨";
+// 2021/07/14 境 
+"MyGallery_SelectLargeCanvasSize_Title" = "キャンバスサイズ";
+// 2021/07/19 境 
+"MyGallery_SelectLargeCanvasSize_Message" = "キャンバスサイズが大きいほど、画質がよくなりますが、アプリの動作は遅くなります。\n快適に絵を描きたい場合には、より小さいサイズを推奨します。\nこのサイズでキャンバスを作成しますか？";
+// 2018/11/16 大中
+"ArtList_ChangeStorage_ConfirmMessage" = "###FROM_TYPE_C### (変更元) 空き容量:\n###FROM_FREE### / ###FROM_TOTAL###\n###TO_TYPE_C### (変更先) 空き容量:\n###TO_FREE### / ###TO_TOTAL###\n必要ストレージ空き容量:\n###REQUIRED_SIZE###\n保存先を###TO_TYPE###に変更しますが、よろしいですか？";
+// 2018/11/16 大中
+"ArtList_ChangeStorage_FailMessage" = "保存先フォルダの変更に失敗しました。\n詳細:###DETAIL###";
+// 2018/11/16 大中
+"ArtList_ExternalStorage_UnavailableMessage" = "###EXTERNAL_TYPE###にアクセスできません。保存先を###INTERNAL_TYPE###に変更しますか？\n※以前使っていたSDカードを挿入する場合は[いいえ]を選択してください。";
+// 2018/11/19 大中
+"ArtList_SaveStorage_Message" = "###STORAGE_TYPE###のパス:\n###STORAGE_PATH###\n保存先フォルダのパス:\n###FOLDER_PATH###";
+// 2018/11/19 大中
+"ArtList_ImportPath_Message" = "###STORAGE_TYPE###のパス:\n###STORAGE_PATH###\n読み込みフォルダのパス:\n###FOLDER_PATH###";
+// 2019/04/11 大中 
+"ArtList_CreateDirectory_ErrorMessage" = "必要なフォルダを作成できませんでした。\n詳細: %ls";
+// 2019/06/18 西村 
+"ArtList_Reordering_Requires_Payment" = "作品並べ替え機能はプレミアム機能です。プレミアム会員になることで利用可能になります。商品説明をみますか？";
+// 2019/07/23 西村 
+"ArtList_Flick_Tutorial" = "上下フリックで一覧に戻ります。";
+// 2019/10/10 西村 
+"ArtList_SelectItems" = "作品の選択";
+// 2019/10/10 西村 
+"ArtList_SelectedItemsCount" = "%d作品";
+// 2019/11/25 西村 
+"ArtList_DeleteSelectedItems" = "選択した作品 (%d件) を削除しますか？";
+// 2020/09/10 稲垣 
+"ArtList_DeleteSelectedCloudItems" = "選択した作品 (%d件) をクラウドから削除しますか？";
+// 2020/02/07 丸山 
+"ArtList_MayNotWork_LackStorage" = "ストレージの空き容量が少ないため、アプリが正常に動作しない可能性があります。";
+
+// CLIP連携
+// 2016/04/07 井亦 
+"ClipUpload_Title" = "アップロード";
+// 2016/04/07 井亦 
+"ClipUpload_Select_Upload_User_Title" = "アップロード";
+// 2016/04/07 井亦 
+"ClipUpload_Storage_Upload_Title" = "アップロード";
+// 2016/04/07 井亦 
+"ClipUpload_Loading_Title" = "読み込み中...";
+// 2016/04/07 井亦 
+"ClipUpload_Upload_Button" = "アップロード";
+// 2016/04/07 井亦 
+"ClipUpload_Different_Account_Link" = "別のアカウントでログイン";
+// 2016/04/07 井亦 
+"ClipUpload_Complete_Title" = "アップロード完了";
+// 2016/04/07 井亦 
+"ClipUpload_Complete" = "CLIP STUDIOに作品データをアップロードしました。";
+// 2016/04/07 井亦 
+"ClipUpload_Connection_Error_Title" = "通信エラー";
+// 2016/04/07 井亦 
+"ClipUpload_Upload_Error_Title" = "アップロードエラー";
+// 2016/04/07 井亦 
+"ClipUpload_Timeout_Error" = "サーバに接続できませんでした。\n接続環境を確認してください。";
+// 2016/04/07 井亦 
+"ClipUpload_Client_Error" = "無効なリクエストです。\n最初からやり直してください。";
+// 2016/04/07 井亦 
+"ClipUpload_Forbidden_Error" = "アクセスが拒否されました。\n最初からやり直してください。";
+// 2016/04/07 井亦 
+"ClipUpload_Server_Error" = "サーバエラーが発生しました。\n最初からやり直してください。";
+// 2016/04/07 井亦 
+"ClipUpload_Unavailable_Error" = "サーバが応答しません。\nしばらく経ってから、再度お試しください。";
+// 2020/09/08 大中 
+"ClipUpload_OutOfStorage_Error" = "CLIPクラウドのストレージの空き容量が不足しています。\nクラウド上のファイルを整理してください。";
+// 2016/04/07 井亦 
+"ClipUpload_Other_Error" = "エラーが発生しました。\n最初からやり直してください。";
+// 2016/04/07 井亦 
+"ClipUpload_Uploading" = "アップロード中...";
+// 2016/04/07 井亦 
+"ClipUpload_Upload_Completed" = "アップロード完了";
+
+//コレクション
+// 2018/05/24 近藤
+"LocalGallery" = "コレクション (%zu)";
+// 2017/02/20 大中 
+"LocalGallery_NoArt" = "オンラインギャラリーで\nダウンロードした作品が表示されます。";
+// 2017/02/20 大中 
+"LocalGallery_DownloadSampleArts" = "サンプル作品をダウンロード";
+
+// サンプル作品ダウンロード
+// 2017/02/20 大中 
+"SampleArtDownload_Error" = "サンプル作品のダウンロードに失敗しました。\n詳細: %@";
+
+//キャンバス：全体
+"Canvas_AutoBackupBox" = "自動バックアップ...";
+"Canvas_ResetToDefault" = "初期値に戻す";
+"Canvas_Error" = "エラーが発生しました。\n作品一覧画面に戻ります。\n詳細: %ls";
+// 2012/06/08 大中
+"Canvas_IOThread_Error" = "エラーが発生しました。\n作品一覧画面に戻ります。\nタイプ: %1$d\n詳細: %2$ls";
+// 2017/03/31 大中
+"Canvas_Tool_Unavailable_TextLayer" = "文字レイヤーでは使えません。";
+// 2016/07/27 大中
+"Canvas_Tool_Unavailable_FrameLayer" = "枠レイヤーでは使えません。";
+// 2016/10/03 大中 
+"Canvas_Tool_Unavailable_VectorLayer" = "図形レイヤーでは使えません。";
+// 2020/05/01 丸山 
+"Canvas_Tool_Unavailable_Folder" = "フォルダでは使えません。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleDirect" = "作業レイヤーが非表示となっています。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleIndirect" = "作業フォルダ内に表示されているレイヤーがありません。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleCanvasIndirect" = "表示されているレイヤーが1つもありません。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleParent" = "作業レイヤーの親が非表示となっています。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleClippingDirect" = "作業レイヤーのクリッピング参照レイヤーが非表示となっています。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleClippingIndirect" = "作業レイヤーのクリッピング参照フォルダ内に表示されているレイヤーがありません。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleParentClippingDirect" = "作業レイヤーの親のクリッピング参照レイヤーが非表示となっています。";
+// 2020/06/29 中村 
+"Canvas_Tool_Unavailable_InvisibleParentClippingIndirect" = "作業レイヤーの親のクリッピング参照フォルダ内に表示されているレイヤーがありません。";
+// 2018/04/09 浅田 
+"Canvas_Tool_Unavailable_Change_Or_Add_Layer" = "他のレイヤーを作業レイヤーとするかレイヤーを追加してください。";
+// 2021/07/15 境 
+"Canvas_Layer_Swap_Occurrence_Alert" = "動作が遅くなっています。キャンバスサイズを小さくするかレイヤー数を減らしてください。";
+// 2021/11/29 清水 要翻訳
+"Canvas_Tool_Palm_Rejected" = "パームリジェクションがONになっているため、指で線を描くことができません。パームリジェクションは設定ウィンドウでオフにすることができます。";
+
+//キャンバス：ディレクティブチュートリアル
+// 2017/09/04 浅田
+"Canvas_TipsFlag_Stroke" = "ブラシツール選択中は、一本指ストロークで線が描画できます。";
+// 2017/09/05 浅田
+"Canvas_TipsFlag_Zoom" = "2本指のピンチイン・ピンチアウトで拡大縮小、2本指ドラッグで回転できます。";
+// 2017/09/05 浅田
+"Canvas_TipsFlag_QuickSlider" = "この2つのスライダーで、ブラシの太さとブラシの不透明度を変更します。";
+// 2017/09/06 浅田
+"Canvas_TipsFlag_Undo" = "このボタンで、直前の操作を取り消せます。";
+// 2017/09/07 浅田
+"Canvas_TipsFlag_BrushWindow" = "ブラシの種類を変更したい場合は、このボタンを押します。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_Stabilization" = "手ぶれ補正をオンにしたい場合は、このボタンを押して手ぶれ補正スライダーの値を大きくします。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_ColorWindow" = "色を変更したい場合は、このボタンを押します。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_BrushEraser" = "ブラシと消しゴムを交互に切り替えたい場合は、このボタンを押します。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_LayerWindow" = "このボタンを押すとレイヤーウィンドウが開きます。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_ToolSelection" = "他のツールに切り替えたい場合は、このボタンを押します。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_RulerWindow" = "直線定規、円定規、対称定規などの定規はこの中にあります。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_SelectionAreaWindow" = "選択範囲の解除やコピー＆貼り付けはこの中にあります。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_MaterialWindow" = "2,700点以上の豊富な素材がこの中にあります";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_QuickSpuit" = "キャンバスを長押しすると、クイックスポイトが起動しキャンバスの色を拾うことができます。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_Back" = "マイギャラリーに戻りたい場合は、このボタンを押します。";
+// 2017/09/11 浅田
+"Canvas_TipsFlag_AddLayer" = "レイヤーを追加するにはこのボタンを押します。";
+// 2017/09/13 浅田
+"Canvas_TipsFlag_ImportPicture" = "写真を読み込みたい場合は、このボタンを押します。紙に鉛筆でラフを描いて下書きとして読み込んだり、写真の加工に使います。";
+// 2017/09/19 浅田
+"Canvas_TipsFlag_BrushParameter" = "このボタンを押すとブラシパラメータを調整できます。";
+// 2017/09/19 浅田
+"Canvas_TipsFlag_ColorPalette" = "このボタンを押すとカラーパレットが表示されます。";
+// 2017/09/19 浅田
+"Canvas_TipsFlag_RegisterColor" = "このボタンを下にドラッグするとカラーパレットに色を保存することができます。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_AutoPaint" = "線画に対して自動的に色を塗る機能です。このボタンで色を指定し、「色塗り」ボタンを押すと指定した色を参考に再度AIが色を塗ります。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Translate" = "レイヤーを移動、拡大縮小、回転、パース変形、メッシュ変形するときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_MagicWand" = "似た色の範囲を選択するときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Lasso" = "丸くストロークして選択範囲を作るときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Filter" = "画像のコントラストや色相の調整など、画像加工をするときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Smudge" = "塗った色を延ばすときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Blur" = "絵をぼかすときは、このボタンを押します。";
+// 2020/08/27 中村
+"Canvas_TipsFlag_Special" = "特殊な効果を出せるペンを使うときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_FloodFill" = "線画の中を塗りつぶしたり、写真の似た色の部分を塗りつぶすときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Text" = "文字を入れるときは、このボタンを押します。ふちどりや縦書きも対応しています。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_FrameDivider" = "マンガのコマを作成するときは、このボタンを押します。タップで枠を作った後、スワイプで簡単にコマが割れます。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Spuit" = "キャンバスにある色を取得したいときは、このボタンを押します。クイックスポイトジェスチャーをオフにしているときに使うと便利です。";
+// 2021/08/02 北谷 
+"Canvas_Detail_DirectiveTutorial_Hide_Title" = "今後のチュートリアルの表示をスキップしますか？\n設定ウィンドウの「チュートリアルの再表示」から再度表示させることが可能です。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Canvas" = "画像解像度変更、トリミングなどをするときは、このボタンを押します。";
+// 2017/09/25 浅田
+"Canvas_TipsFlag_Settings" = "ジェスチャーのオンオフや見た目の設定などを行うときは、このボタンを押します。";
+// 2018/06/28 佐藤英斗
+"Canvas_UndoGestureTips.html" = "ジェスチャー: 取り消し";
+// 2018/06/28 佐藤英斗 丸山 
+"Canvas_Detail_UndoGestureTips.html" = "キャンバスを短く2本指タップで「取り消し」、短く3本指タップで「やり直し」です (設定ウィンドウでオフにできます)。";
+
+// キャンバス：ファイルメニュー
+// 2019/01/16 西村 
+"Canvas_FileMenu_Back" = "マイギャラリーに戻る";
+// 2019/01/16 西村 
+"Canvas_FileMenu_SaveOpaquePng" = "PNG保存";
+// 2019/01/16 西村 
+"Canvas_FileMenu_SaveTransparentPng" = "透過PNG保存";
+// 2020/06/25 中村 
+"Canvas_FileMenu_Settings" = "設定";
+
+//キャンバス：ブラシツール、消しゴムツール
+"Canvas_BrushTool" = "ブラシ";
+"Canvas_EraserTool" = "消しゴム";
+// 2015/03/12 井亦
+"Canvas_LassoTool" = "投げ縄ツール";
+// 2015/03/12 井亦
+"Canvas_Disable_Color_SelectionLayer" = "現在のレイヤーが選択レイヤーであるため、色の変更はできません。選択レイヤーはブラシや消しゴムで選択範囲を作るためのものです。レイヤーウインドウで他のレイヤーを選択してください。";
+// 2015/03/12 井亦
+"Canvas_BlurTool" = "ぼかしツール";
+// 2018/05/23 近藤
+"Canvas_SmudgeTool" = "指先ツール";
+"Canvas_Brush_GPen" = "Gペン";
+// 2018/05/24 近藤
+"Canvas_Brush_GPen_Soft" = "Gペン (ソフト)";
+// 2018/05/24 近藤
+"Canvas_Brush_GPen_Hard" = "Gペン (ハード)";
+// 2018/05/24 近藤
+"Canvas_Brush_GPen_Bleed" = "Gペン (にじみ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Pen1" = "ペン (ソフト)";
+// 2018/05/24 近藤
+"Canvas_Brush_Pen2" = "ペン (ハード)";
+// 2015/06/09 大中
+"Canvas_Brush_DigitalPen" = "デジタルペン";
+// 2018/05/24 近藤
+"Canvas_Brush_Air1" = "エアブラシ (標準)";
+// 2018/05/24 近藤
+"Canvas_Brush_Air2" = "エアブラシ (三角)";
+// 2018/05/24 近藤
+"Canvas_Brush_Air3" = "エアブラシ (台形20%)";
+// 2018/05/24 近藤
+"Canvas_Brush_Air4" = "エアブラシ (台形40%)";
+// 2018/05/24 近藤
+"Canvas_Brush_Air5" = "エアブラシ (台形60%)";
+// 2018/05/24 近藤
+"Canvas_Brush_Air_Particle" = "エアブラシ (粒子)";
+// 2018/05/24 近藤
+"Canvas_Brush_Air_Particle2" = "エアブラシ (粒子L)";
+// 2018/05/24 近藤
+"Canvas_Brush_Pencil_B" = "鉛筆 (B)";
+// 2018/05/24 近藤
+"Canvas_Brush_Pencil_HB" = "鉛筆 (HB)";
+// 2018/05/24 近藤
+"Canvas_Brush_Pencil_Graphite" = "鉛筆 (グラファイト)";
+// 2018/05/24 近藤
+"Canvas_Brush_Water_Real" = "水彩 (リアル)";
+// 2018/05/24 近藤
+"Canvas_Brush_Water_Point" = "水彩 (ポイント)";
+// 2018/05/24 近藤
+"Canvas_Brush_Water_Bleed" = "水彩 (にじみ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Oil_Rough" = "油彩 (ラフ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Oil_Hair" = "油彩 (髪の毛)";
+// 2018/05/24 近藤
+"Canvas_Brush_Oriental_Shan_Shui" = "和筆 (山水)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle1" = "丸筆 (ポイント)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle2" = "丸筆 (柄)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle3" = "丸筆 (カーブ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle4" = "丸筆 (アングル)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle5" = "丸筆 (ファン)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle_Real" = "丸筆 (リアル)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle_Rough" = "丸筆 (ざらつき)";
+// 2018/05/24 近藤
+"Canvas_Brush_Circle_Particle" = "丸筆 (粒子)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat1" = "平筆 (ポイント)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat2" = "平筆 (柄)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat3" = "平筆 (カーブ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat4" = "平筆 (アングル)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat5" = "平筆 (ファン)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat_Real" = "平筆 (リアル)";
+// 2018/05/24 近藤
+"Canvas_Brush_Flat_Line" = "平筆 (ライン)";
+// 2015/10/16 神谷
+"Canvas_Brush_Flat_Rect" = "マーカー";
+// 2016/01/14 中村
+"Canvas_Brush_Flat_Five_Lines" = "五線";
+// 2016/01/14 中村
+"Canvas_Brush_Chalk_Charcoal" = "木炭";
+// 2016/01/14 中村
+"Canvas_Brush_Chalk_Pastel_Soft" = "ソフトパステル";
+// 2016/01/14 中村
+"Canvas_Brush_Chalk_Pastel_Hard" = "ハードパステル";
+// 2016/01/14 中村
+"Canvas_Brush_Chalk_Crayon" = "クレヨン";
+// 2016/01/14 中村
+"Canvas_Brush_Chalk_Hard" = "チョーク";
+// 2015/06/09 大中
+"Canvas_Brush_Net1" = "カケアミ 1";
+// 2015/06/09 大中
+"Canvas_Brush_Net2" = "カケアミ 2";
+// 2016/01/14 中村 
+"Canvas_Brush_Net3" = "カケアミ 3";
+// 2016/01/14 中村 
+"Canvas_Brush_Net4" = "カケアミ 4";
+// 2016/01/14 中村
+"Canvas_Brush_Net_Rope" = "ナワアミ";
+// 2016/01/14 中村
+"Canvas_Brush_Net_Flash" = "ウニフラッシュ";
+// 2016/01/14 中村
+"Canvas_Brush_Net_Wedge" = "葉蘭フラッシュ";
+// 2016/01/15 中村
+"Canvas_Brush_Net_Pile" = "乱杭フラッシュ";
+// 2016/01/15 中村
+"Canvas_Brush_Net_Speed" = "スピード";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Splash" = "スプラッシュ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Circle" = "円 (半透明)";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Flare" = "フレア";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Kira4" = "キラキラ 4";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Kira6" = "キラキラ 6";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Kira8" = "キラキラ 8";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Heart" = "ハート";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Star" = "星";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Star_R" = "星 (丸)";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Poly3" = "三角形";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Poly3B" = "三角形 (ずれ)";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Poly5" = "五角形";
+// 2015/10/16 神谷
+"Canvas_Brush_Stamp_Poly6" = "六角形";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_PCir_I" = "ほわ円 (内)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_PCir_O" = "ほわ円 (外)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_PPoly5_I" = "ほわ五角形 (内)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_PPoly5_O" = "ほわ五角形 (外)";
+// 2016/01/21 中村
+"Canvas_Brush_Stamp_Eighth_Note" = "8分音符";
+// 2016/01/21 中村
+"Canvas_Brush_Stamp_Doublet_Note" = "連符";
+// 2016/01/21 中村
+"Canvas_Brush_Stamp_Snow1" = "雪の結晶 1";
+// 2016/01/21 中村
+"Canvas_Brush_Stamp_Snow2" = "雪の結晶 2";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower1" = "はなびら";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower1O" = "はなびら (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower2" = "さくら";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower2O" = "さくら (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower3" = "菊花";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower3O" = "菊花 (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower4" = "うめ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower4O" = "うめ (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower5" = "ききょう";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower5O" = "ききょう (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower6" = "あさがお";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower6O" = "あさがお (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower7" = "ぼたん";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower7O" = "ぼたん (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Flower8" = "バラ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Flower8O" = "バラ (線)";
+// 2016/01/25 中村
+"Canvas_Brush_Stamp_Leaf1" = "木の葉";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Leaf1O" = "木の葉 (線)";
+// 2016/01/25 中村
+"Canvas_Brush_Stamp_Leaf2" = "いちょう";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Leaf2O" = "いちょう (線)";
+// 2016/01/25 中村
+"Canvas_Brush_Stamp_Leaf3" = "もみじ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Leaf3O" = "もみじ (線)";
+// 2016/01/22 中村
+"Canvas_Brush_Stamp_Leaf4" = "かたばみ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Leaf4O" = "かたばみ (線)";
+// 2016/01/25 中村
+"Canvas_Brush_Stamp_Leaf5" = "クローバー";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Leaf5O" = "クローバー (線)";
+// 2018/05/24 近藤
+"Canvas_Brush_Pen_Fade" = "ペン (フェード)";
+// 2020/06/18 中村
+"Canvas_Brush_Net_Chain" = "チェーン 1";
+// 2016/04/11 中村
+"Canvas_Brush_Net_Lace" = "レース";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Feather" = "羽根";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Swallowtail" = "アゲハ";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Spider_Net" = "くものす";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Waterwheel" = "水車";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Waterwheel_O" = "水車 (線)";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Gear_Wheel01" = "歯車 1";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Gear_Wheel01O" = "歯車 1 (線)";
+// 2016/04/12 中村
+"Canvas_Brush_Stamp_Gear_Wheel02" = "歯車 2";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Gear_Wheel02O" = "歯車 2 (線)";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Pinwheel" = "かざぐるま";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Pinwheel_O" = "かざぐるま (線)";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Square" = "四角";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Pentagram1" = "五芒星 1";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Pentagram2" = "五芒星 2";
+// 2016/04/11 中村
+"Canvas_Brush_Stamp_Pentagram3" = "五芒星 3";
+// 2016/04/21 大中
+"Canvas_Brush_Stamp_Hexagram1" = "六芒星 1";
+// 2016/04/21 大中
+"Canvas_Brush_Stamp_Hexagram2" = "六芒星 2";
+// 2016/04/21 大中
+"Canvas_Brush_Stamp_Hexagram3" = "六芒星 3";
+// 2016/06/08 中村 
+"Canvas_Brush_Flat_Calligraphy" = "カリグラフィー";
+// 2016/06/08 中村 
+"Canvas_Brush_Stamp_Kira_Diamond" = "キラダイヤ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Kira_Diamond_O" = "キラダイヤ (線)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Diamond_Real_Top" = "ダイヤ (リアル上)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Diamond_Real_Side" = "ダイヤ (リアル横)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Diamond_Icon" = "ダイヤ (アイコン)";
+// 2016/06/08 中村 
+"Canvas_Brush_Stamp_Queen_Crown" = "クイーン王冠";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Queen_Crown_O" = "クイーン王冠 (線)";
+// 2016/06/08 中村 
+"Canvas_Brush_Stamp_King_Crown" = "キング王冠";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_King_Crown_O" = "キング王冠 (線)";
+// 2016/06/08 中村 
+"Canvas_Brush_Stamp_Drop" = "しずく";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Drop_O" = "しずく (線)";
+// 2016/06/08 中村 
+"Canvas_Brush_Stamp_Dragonfly" = "とんぼ";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Dragonfly_O" = "とんぼ (線)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass1" = "草 (シダ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass2" = "草 (エノコログサ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass3" = "草 (スゲ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass4" = "草 (ハマスゲ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass5" = "草 (オヒシバ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass6" = "草 (ナガハグサ)";
+// 2018/05/24 近藤
+"Canvas_Brush_Stamp_Grass7" = "草 (スズメノヤリ)";
+// 2018/07/27 中村 
+"Canvas_Brush_Water_Mix" = "水彩 (混色)";
+// 2018/07/30 中村 
+"Canvas_Brush_Water_Wetness" = "水彩 (水)";
+// 2018/07/30 中村 
+"Canvas_Brush_Water_Opaque" = "水彩 (不透明)";
+// 2018/07/30 中村  
+"Canvas_Brush_Pen_Outline" = "ふちどり";
+// 2018/07/31 中村 
+"Canvas_Brush_Light" = "発光ペン";
+// 2018/07/27 中村 
+"Canvas_Brush_Flat_Water_Mix" = "平筆水彩 (混色)";
+// 2018/07/30 中村 
+"Canvas_Brush_Flat_Water_Wetness" = "平筆水彩 (水)";
+// 2018/07/30 中村 
+"Canvas_Brush_Flat_Water_Opaque" = "平筆水彩 (不透明)";
+// 2018/08/03 中村 
+"Canvas_Brush_Color_One_Stroke_Dragon" = "一筆竜";
+// 2018/11/08 中村 
+"Canvas_Brush_Stamp_Cat_Footprint_One" = "猫の足跡";
+// 2018/11/08 中村 
+"Canvas_Brush_Stamp_Cat_Footprint_One_O" = "猫の足跡 (線)";
+// 2018/11/08 中村 
+"Canvas_Brush_Stamp_Cat_Footprints_Both" = "猫の両足";
+// 2018/11/08 中村 
+"Canvas_Brush_Stamp_Cat_Footprints_Both_O" = "猫の両足 (線)";
+// 2018/11/14 中村 
+"Canvas_Brush_Color_Pasta01" = "パスタ 1";
+// 2018/11/14 中村 
+"Canvas_Brush_Color_Pasta02" = "パスタ 2";
+// 2018/11/14 中村 
+"Canvas_Brush_Color_Pasta03" = "パスタ 3";
+// 2018/11/14 中村 
+"Canvas_Brush_Color_Pasta04" = "パスタ 4";
+// 2019/09/02 中村  
+"Canvas_Brush_Color_Beads_Normal" = "ビーズ (普通)";
+// 2019/09/02 中村  
+"Canvas_Brush_Color_Beads_Thickness" = "ビーズ (太さ)";
+// 2019/01/16 中村 
+"Canvas_Brush_Color_Hose_Shading" = "ホース";
+// 2018/11/22 中村 
+"Canvas_Brush_Color_Rainbow" = "虹";
+// 2018/11/22 中村 
+"Canvas_Brush_Sparkler" = "線香花火";
+// 2018/11/22 中村 
+"Canvas_Brush_Flower_Shower" = "桜吹雪";
+// 2018/11/22 中村 
+"Canvas_Brush_Leaf_Shower" = "茂み";
+// 2018/11/22 中村 
+"Canvas_Brush_Fur01" = "ファー 1";
+// 2018/11/22 中村 
+"Canvas_Brush_Fur02" = "ファー 2";
+// 2018/11/22 中村  
+"Canvas_Brush_Texture_Pencil" = "鉛筆 (ざらざら)";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Brush01" = "かすれ筆 1";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Brush02" = "かすれ筆 2";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Brush03" = "かすれ筆 3";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Brush04" = "かすれ筆 4";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Brush05" = "かすれ筆 5";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Marker01" = "かすれマーカー 1";
+// 2018/11/22 中村 
+"Canvas_Brush_Blurring_Marker02" = "かすれマーカー 2";
+// 2018/11/22 中村 
+"Canvas_Brush_Love_Pen" = "恋ペン";
+// 2018/11/22 中村 
+"Canvas_Brush_Ink_Pen" = "インク溜まり";
+// 2018/11/22 中村 
+"Canvas_Brush_Texture_Pen" = "紙質ペン";
+// 2018/11/22 中村 
+"Canvas_Brush_Hair" = "髪の毛";
+// 2019/09/04 中村
+"Canvas_Brush_Color_Glitter01" = "キラ 1";
+// 2019/09/04 中村 
+"Canvas_Brush_Color_Glitter02" = "キラ 2";
+// 2019/09/04 中村 
+"Canvas_Brush_Color_Glitter03" = "キラ 3";
+// 2019/09/04 中村 
+"Canvas_Brush_Color_Glitter04" = "キラ 4";
+// 2019/09/04 中村 
+"Canvas_Brush_Color_Glitter05" = "キラ 5";
+// 2019/09/04 中村 
+"Canvas_Brush_Color_Glitter06" = "キラ 6";
+// 2019/01/16 中村 
+"Canvas_Brush_Color_Bone" = "骨";
+// 2019/08/05 中村  
+"Canvas_Brush_Moire01" = "モワレ 1";
+// 2019/08/05 中村  
+"Canvas_Brush_Moire02" = "モワレ 2";
+// 2019/08/05 中村  
+"Canvas_Brush_Color_Net_Rope1" = "ナワアミ改 1";
+// 2019/08/05 中村  
+"Canvas_Brush_Color_Net_Rope2" = "ナワアミ改 2";
+// 2019/08/06 中村  
+"Canvas_Brush_Pencil_Mod_B" = "鉛筆改 (B)";
+// 2019/08/06 中村  
+"Canvas_Brush_Pencil_Mod_HB" = "鉛筆改 (HB)";
+// 2019/08/06 中村  
+"Canvas_Brush_Pencil_Mod_H" = "鉛筆改 (H)";
+// 2019/08/06 中村  
+"Canvas_Brush_Mechanical_Pencil_B" = "シャーペン (B)";
+// 2019/08/06 中村  
+"Canvas_Brush_Mechanical_Pencil_HB" = "シャーペン (HB)";
+// 2019/08/06 中村  
+"Canvas_Brush_Mechanical_Pencil_H" = "シャーペン (H)";
+// 2019/08/06 中村  
+"Canvas_Brush_Colored_Pencil" = "色鉛筆";
+// 2019/08/06 中村  
+"Canvas_Brush_Watercolor_Pencil" = "水彩鉛筆";
+// 2019/08/06 中村  
+"Canvas_Brush_Color_Ripple_Marks" = "砂紋";
+// 2019/08/07 中村  
+"Canvas_Brush_Dot" = "ドット";
+// 2019/08/07 中村  
+"Canvas_Brush_Grid_Dot" = "格子ドット";
+// 2019/08/07 中村  
+"Canvas_Brush_Edge_Dot" = "ふちドット";
+// 2019/08/07 中村  
+"Canvas_Brush_Round_Dot" = "丸ドット";
+// 2019/08/07 中村  
+"Canvas_Brush_Mapping_Pen_Soft" = "柔らか丸ペン (にじみ)";
+// 2019/08/07 中村  
+"Canvas_Brush_Mapping_Pen_Hard" = "硬め丸ペン (なめらか)";
+// 2019/08/07 中村  
+"Canvas_Brush_Turnip_Pen_Soft" = "柔らかカブラペン (にじみ)";
+// 2019/08/07 中村  
+"Canvas_Brush_Turnip_Pen_Hard" = "硬めカブラペン (なめらか)";
+// 2019/08/08 中村  
+"Canvas_Brush_School_Pen_Soft" = "柔らかスクールペン (にじみ)";
+// 2019/08/08 中村  
+"Canvas_Brush_School_Pen_Hard" = "硬めスクールペン (なめらか)";
+// 2019/08/08 中村  
+"Canvas_Brush_Dip_Pen_Mod_Soft" = "柔らかGペン改 (にじみ)";
+// 2019/08/08 中村  
+"Canvas_Brush_Dip_Pen_Mod_Hard" = "硬めGペン改 (なめらか)";
+// 2019/08/08 中村  
+"Canvas_Brush_Japanese_Pen_Soft" = "柔らか日本字ペン (にじみ)";
+// 2019/08/08 中村  
+"Canvas_Brush_Japanese_Pen_Hard" = "硬め日本字ペン (なめらか)";
+// 2019/08/08 中村  
+"Canvas_Brush_Falcon_Pen_Soft" = "柔らかファルコンペン (にじみ)";
+// 2019/08/08 中村  
+"Canvas_Brush_Falcon_Pen_Hard" = "硬めファルコンペン (なめらか)";
+// 2019/08/08 中村 
+"Canvas_Brush_TechnicalPen" = "製図ペン";
+// 2019/08/08 中村  
+"Canvas_Brush_Ruling_Pen" = "カラス口";
+// 2019/08/08 中村  
+"Canvas_Brush_Drawing_Pen" = "ミリペン";
+// 2019/08/08 中村  
+"Canvas_Brush_Ballpoint_Pen" = "ボールペン";
+// 2019/08/08 中村  
+"Canvas_Brush_Water_Based_Ballpoint_Pen" = "水性ボールペン";
+// 2019/08/08 中村  
+"Canvas_Brush_Fountain_Pen" = "万年筆";
+// 2019/08/08 中村  
+"Canvas_Brush_Glass_Pen" = "ガラスペン";
+// 2019/08/08 中村  
+"Canvas_Brush_Uniform_Eraser_Overlay" = "均一消しゴム (重ね)";
+// 2019/08/08 中村  
+"Canvas_Brush_Uniform_Eraser_Saturation" = "均一消しゴム (飽和)";
+// 2019/08/08 中村  
+"Canvas_Brush_Behind_Pen_Soft" = "柔らか背景ペン (にじみ)";
+// 2019/08/08 中村  
+"Canvas_Brush_Behind_Pen_Hard" = "硬め背景ペン (なめらか)";
+// 2019/08/08 中村  
+"Canvas_Brush_Outline_Fade" = "ふちどり (入り抜き)";
+// 2019/08/26 中村  
+"Canvas_Brush_Color_Outline_Thick" = "カラーふちどり (太)";
+// 2019/08/26 中村  
+"Canvas_Brush_Color_Outline_Middle" = "カラーふちどり (中)";
+// 2019/08/07 中村  
+"Canvas_Brush_Color_Outline_Thin" = "カラーふちどり (細)";
+// 2019/08/08 中村  
+"Canvas_Brush_Shadow_Text" = "影付き文字";
+// 2019/08/19 中村  
+"Canvas_Brush_Pointillism1" = "点描 1";
+// 2019/08/19 中村  
+"Canvas_Brush_Pointillism2" = "点描 2";
+// 2019/08/19 中村  
+"Canvas_Brush_Pointillism3" = "点描 3";
+// 2019/08/19 中村  
+"Canvas_Brush_Pointillism4" = "点描 4";
+// 2019/08/19 中村  
+"Canvas_Brush_Pointillism5" = "点描 5";
+// 2019/08/19 中村  
+"Canvas_Brush_Pointillism6" = "点描 6";
+// 2019/08/20 中村  
+"Canvas_Brush_Crayon_Mod" = "クレヨン改";
+// 2019/08/21 中村  
+"Canvas_Brush_Alcohol_Marker_Round" = "アルコールマーカー (丸)";
+// 2019/08/21 中村  
+"Canvas_Brush_Alcohol_Marker_Flat" = "アルコールマーカー (平)";
+// 2019/08/21 中村  
+"Canvas_Brush_Chalk_Pastel_Soft_Mod" = "ソフトパステル改";
+// 2019/08/21 中村  
+"Canvas_Brush_Chalk_Pastel_Hard_Mod" = "ハードパステル改";
+// 2019/08/21 中村  
+"Canvas_Brush_Chalk_Pastel_Oil" = "オイルパステル";
+// 2019/08/21 中村  
+"Canvas_Brush_Chalk_Pastel_Pan" = "パンパステル";
+// 2019/08/21 中村  
+"Canvas_Brush_Chalk_Charcoal_Mod" = "木炭改";
+// 2019/08/22 中村  
+"Canvas_Brush_Fade_Water_Mix" = "フェード水彩 (混色)";
+// 2019/08/22 中村  
+"Canvas_Brush_Fade_Water_Wetness" = "フェード水彩 (水)";
+// 2019/08/22 中村  
+"Canvas_Brush_Fade_Water_Opaque" = "フェード水彩 (不透明)";
+// 2019/08/23 中村  
+"Canvas_Brush_Color_Impressionism01" = "印象派 1";
+// 2019/08/23 中村  
+"Canvas_Brush_Color_Impressionism02" = "印象派 2";
+// 2019/08/23 中村  
+"Canvas_Brush_Oil_Soft" = "油彩 (ソフト)";
+// 2019/08/23 中村  
+"Canvas_Brush_Oil_Hard" = "油彩 (ハード)";
+// 2019/08/23 中村  
+"Canvas_Brush_Color_Knitting" = "編み物";
+// 2019/08/23 中村  
+"Canvas_Brush_Color_Knitting_Color_Change" = "編み物 (色変化)";
+// 2019/08/23 中村  
+"Canvas_Brush_Color_Knitting_Gradation" = "編み物 (グラデーション)";
+// 2019/08/23 中村  
+"Canvas_Brush_Color_Glitter_Heart" = "キラハート";
+// 2019/08/23 中村  
+"Canvas_Brush_Sputtering01" = "スパッタリング 1";
+// 2019/08/23 中村  
+"Canvas_Brush_Sputtering02" = "スパッタリング 2";
+// 2019/08/23 中村  
+"Canvas_Brush_Gauze01" = "ガーゼ";
+// 2019/08/26 中村  
+"Canvas_Brush_Color_Hair_Light" = "髪の毛 (明)";
+// 2019/08/26 中村  
+"Canvas_Brush_Color_Hair_Dark" = "髪の毛 (暗)";
+// 2019/08/26 中村  
+"Canvas_Brush_Outline_Blurring" = "破れふちどり";
+// 2018/08/26 中村  
+"Canvas_Brush_Light_Pale" = "発光ペン (淡)";
+// 2018/08/27 中村  
+"Canvas_Brush_With_Holes" = "穴あきペン";
+// 2018/08/27 中村  
+"Canvas_Brush_With_Holes_Outline" = "穴あきペン (ふちどり)";
+// 2018/08/27 中村  
+"Canvas_Brush_Vertical_Stripes" = "たてしまペン";
+// 2018/08/27 中村  
+"Canvas_Brush_Horizontal_Stripes" = "よこしまペン";
+// 2018/08/27 中村  
+"Canvas_Brush_Dot_Pen" = "ドットペン";
+// 2018/08/27 中村  
+"Canvas_Brush_Orthogonal_Cross" = "縦クロス";
+// 2018/08/27 中村  
+"Canvas_Brush_Diagonal_Cross" = "斜めクロス";
+// 2018/08/27 中村  
+"Canvas_Brush_Grid" = "格子";
+// 2018/08/27 中村  
+"Canvas_Brush_Houndstooth" = "千鳥格子";
+// 2018/08/27 中村  
+"Canvas_Brush_Square_Blurring" = "かすれ角文字ペン";
+// 2018/08/27 中村  
+"Canvas_Brush_Outline_Only_Part" = "ふちだけペン (ばら)";
+// 2018/08/27 中村  
+"Canvas_Brush_Outline_Only_Connect" = "ふちだけペン (つなぎ)";
+// 2018/08/27 中村  
+"Canvas_Brush_Tube_Pen" = "チューブペン";
+// 2018/08/27 中村  
+"Canvas_Brush_Diagonal_Shadow_Pen" = "斜め影ペン";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Braid_White" = "組み紐 (白)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Braid_Pale" = "組み紐 (淡)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Braid_Light" = "組み紐 (明)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Braid_Vivid" = "組み紐 (鮮)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Braid_Dark" = "組み紐 (暗)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Stitch_Thick" = "スティッチ (太)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Stitch_Middle" = "スティッチ (中)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Stitch_Thin" = "スティッチ (細)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Stitch_Frame" = "スティッチ (枠)";
+// 2019/08/27 中村  
+"Canvas_Brush_Color_Stitch_Line" = "スティッチ (線)";
+// 2019/08/28 中村  
+"Canvas_Brush_Clouds01" = "雲 (リアル)";
+// 2019/08/28 中村  
+"Canvas_Brush_Clouds02" = "雲 (わた)";
+// 2019/08/28 中村  
+"Canvas_Brush_Clouds03" = "雲 (うろこ)";
+// 2019/08/28 中村  
+"Canvas_Brush_Fluffy_Water_Mix" = "もこ水彩 (混色)";
+// 2019/08/28 中村  
+"Canvas_Brush_Fluffy_Water_Wetness" = "もこ水彩 (水)";
+// 2019/08/28 中村  
+"Canvas_Brush_Fluffy_Water_Opaque" = "もこ水彩 (不透明)";
+// 2019/08/28 中村  
+"Canvas_Brush_Transparent_Water_Mix" = "透明水彩 (混色)";
+// 2019/08/28 中村  
+"Canvas_Brush_Transparent_Water_Wetness" = "透明水彩 (水)";
+// 2019/08/28 中村  
+"Canvas_Brush_Transparent_Water_Opaque" = "透明水彩 (不透明)";
+// 2019/08/28 中村  
+"Canvas_Brush_Gouache_Mix" = "ガッシュ (混色)";
+// 2019/08/28 中村  
+"Canvas_Brush_Gouache_Wetness" = "ガッシュ (水)";
+// 2019/08/28 中村  
+"Canvas_Brush_Gouache_Opaque" = "ガッシュ (不透明)";
+// 2019/08/28 中村  
+"Canvas_Brush_Acrylic_Mix" = "アクリル (混色)";
+// 2019/08/28 中村  
+"Canvas_Brush_Acrylic_Wetness" = "アクリル (水)";
+// 2019/08/28 中村  
+"Canvas_Brush_Acrylic_Opaque" = "アクリル (不透明)";
+// 2019/08/28 中村  
+"Canvas_Brush_Dashed_Line" = "破線";
+// 2019/08/28 中村  
+"Canvas_Brush_Dotted_Line_Square" = "点線 (四角)";
+// 2019/08/28 中村  
+"Canvas_Brush_Dotted_Line_Round" = "点線 (丸)";
+// 2019/09/02 中村  
+"Canvas_Brush_Watercolor_Edge" = "水彩 (境界)";
+// 2019/09/03 中村  
+"Canvas_Brush_Neon_Pen01" = "ネオンペン 1";
+// 2019/09/03 中村  
+"Canvas_Brush_Neon_Pen02" = "ネオンペン 2";
+// 2019/09/03 中村  
+"Canvas_Brush_Color_Glitter_Dot" = "キラ丸";
+// 2019/09/04 中村  
+"Canvas_Brush_Color_Cube_Pen" = "立方体ペン";
+// 2019/09/04 中村  
+"Canvas_Brush_Color_Fastener" = "ファスナー";
+// 2019/10/18 中村
+"Canvas_Brush_Genius_Pen" = "天才ペン";
+// 2019/10/18 中村
+"Canvas_Brush_Stylish_Marker" = "オシャレマーカー";
+// 2019/11/19 中村 
+"Canvas_Brush_Rough_Layout_Pen_Blurring" = "ネームペン (かすれ)";
+// 2019/11/19 中村 
+"Canvas_Brush_Frizzily_Pen" = "チリチリぺん";
+// 2019/11/19 中村 
+"Canvas_Brush_Glitter_Pen" = "きらめきペン";
+// 2019/11/19 中村 
+"Canvas_Brush_Scribble_Brush" = "走り書き筆";
+// 2019/11/19 中村 
+"Canvas_Brush_Scribble_Pen" = "走り書きペン";
+// 2019/11/19 中村 
+"Canvas_Brush_Fashionable_Pen" = "オシャレペン";
+// 2019/11/19 中村 
+"Canvas_Brush_Stylish_Pen" = "スタイリッシュペン";
+// 2019/11/19 中村 
+"Canvas_Brush_Stylish_Brush" = "スタイリッシュ筆";
+// 2019/12/17 中村 
+"Canvas_Brush_Color_Prism_Ring" = "プリズム光輪";
+// 2019/12/17 中村 
+"Canvas_Brush_Color_Prism_Piece" = "プリズム欠片";
+// 2019/12/17 中村 
+"Canvas_Brush_Color_Prism_Flash" = "プリズムフラッシュ";
+// 2019/12/17 中村 
+"Canvas_Brush_Japanese_Calligraphy_Blurring" = "習字ペン (かすれ)";
+// 2019/12/17 中村 
+"Canvas_Brush_Japanese_Calligraphy" = "習字ペン";
+// 2020/02/03 中村  
+"Canvas_Brush_Lame_Pen" = "ラメペン";
+// 2020/02/14 中村  
+"Canvas_Brush_Lame_Pen_Hexagon" = "ラメペン (六角)";
+// 2020/02/14 中村  
+"Canvas_Brush_Lame_Pen_Star" = "ラメペン (星)";
+// 2020/02/14 中村  
+"Canvas_Brush_Lame_Pen_Heart" = "ラメペン (ハート)";
+// 2020/02/14 中村  
+"Canvas_Brush_Hair_Gloss_Pen1" = "ツヤベタペン 1";
+// 2020/02/14 中村  
+"Canvas_Brush_Hair_Gloss_Pen2" = "ツヤベタペン 2";
+// 2020/03/13 中村   
+"Canvas_Brush_Three_Strand_Braid" = "三つ編み";
+// 2020/03/13 中村   
+"Canvas_Brush_Three_Strand_Braid_O" = "三つ編み (線)";
+// 2020/03/13 中村   
+"Canvas_Brush_Four_Strand_Braid" = "四つ編み";
+// 2020/03/13 中村   
+"Canvas_Brush_Four_Strand_Braid_O" = "四つ編み (線)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass1" = "草 (シダ, カラー)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass2" = "草 (エノコログサ, カラー)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass3" = "草 (スゲ, カラー)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass4" = "草 (ハマスゲ, カラー)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass5" = "草 (オヒシバ, カラー)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass6" = "草 (ナガハグサ, カラー)";
+// 2020/06/10 中村
+"Canvas_Brush_Color_Grass7" = "草 (スズメノヤリ, カラー)";
+// 2020/06/12 中村 
+"Canvas_Brush_Stamp_Leaves1" = "葉群れ 1";
+// 2020/06/12 中村 
+"Canvas_Brush_Stamp_Leaves2" = "葉群れ 2";
+// 2020/06/12 中村
+"Canvas_Brush_Color_Leaf1" = "木の葉 (カラー)";
+// 2020/06/12 中村 
+"Canvas_Brush_Color_Tree1" = "木 1";
+// 2020/06/12 中村 
+"Canvas_Brush_Color_Tree2" = "木 2";
+// 2020/06/12 中村 
+"Canvas_Brush_Color_Trunk1" = "木の幹 1";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain02" = "チェーン 2 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain02O" = "チェーン 2 (線, カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain03" = "チェーン 3 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain03O" = "チェーン 3 (線, カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain04" = "チェーン 4 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain04O" = "チェーン 4 (線, カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain05" = "チェーン 5 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain05O" = "チェーン 5 (線, カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain06" = "チェーン 6 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain06O" = "チェーン 6 (線, カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain07" = "チェーン 7 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain07O" = "チェーン 7 (線, カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain08" = "チェーン 8 (カラー)";
+// 2020/06/18 中村
+"Canvas_Brush_Color_Chain08O" = "チェーン 8 (線, カラー)";
+// 2020/07/20 中村
+"Canvas_Brush_Hard_Edge" = "ハード (境界)";
+// 2020/07/20 中村
+"Canvas_Brush_Watercolor_Edge2" = "水彩 (境界 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Watercolor_Edge3" = "水彩 (境界 3)";
+// 2020/07/20 中村
+"Canvas_Brush_Water_Mix2" = "水彩 (混色 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Water_Opaque2" = "水彩 (不透明 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Flat_Water_Mix2" = "平筆水彩 (混色 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Flat_Water_Opaque2" = "平筆水彩 (不透明 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Fade_Water_Opaque2" = "フェード水彩 (不透明 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Fluffy_Water_Mix2" = "もこ水彩 (混色 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Fluffy_Water_Opaque2" = "もこ水彩 (不透明 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Transparent_Water_Mix2" = "透明水彩 (混色 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Transparent_Water_Opaque2" = "透明水彩 (不透明 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Gouache_Mix2" = "ガッシュ (混色 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Gouache_Opaque2" = "ガッシュ (不透明 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Acrylic_Mix2" = "アクリル (混色 2)";
+// 2020/07/20 中村
+"Canvas_Brush_Acrylic_Opaque2" = "アクリル (不透明 2)";
+// 2020/07/21 中村
+"Canvas_Brush_Fade_Water_Mix2" = "フェード水彩 (混色 2)";
+// 2020/11/10 中村 
+"Canvas_Brush_Color_Changing_Pen1" = "色変えペン 1";
+// 2020/11/10 中村 
+"Canvas_Brush_Color_Changing_Pen2" = "色変えペン 2";
+// 2021/06/23 中村  
+"Canvas_Brush_Pencil_Coarse" = "ガサガサえんぴつ";
+// 2021/07/07 中村  
+"Canvas_Brush_Pencil_Coarse_Light" = "ガサガサえんぴつ (淡)";
+// 2021/07/07 中村  
+"Canvas_Brush_Fluffy_Water_Bleed" = "にじみ水彩";
+// 2021/07/07 中村  
+"Canvas_Brush_Fluffy_Water_Bleed_Dark" = "にじみ水彩 (濃)";
+
+// adding_brushes_point
+
+// 2017/12/21 中村 
+"Canvas_Brush_Group_Basic" = "基本";
+// 2017/12/21 中村 
+"Canvas_Brush_Group_Custom" = "カスタム";
+// 2021/05/19 稲垣 
+"Canvas_Brush_Group_Online" = "オンライン";
+// 2017/12/21 中村 
+"Canvas_Brush_Group_History" = "履歴";
+// 2017/12/22 中村 丸山 
+"Canvas_Brush_Custom_Empty_Message" = "(+)をタップでカスタムに追加できます。";
+// 2019/08/05 大中 
+"Canvas_Brush_History_Empty_Message" = "最近使用したブラシが表示されます。";
+// 2017/12/22 中村 
+"Canvas_Brush_Custom_Delete" = "削除";
+// 2017/12/22 中村 
+"Canvas_Brush_Custom_Replace" = "並べ替え";
+// 2018/01/05 中村 
+"Canvas_Brush_Custom_Complete" = "完了";
+// 2018/01/09 中村 
+"Canvas_Brush_Custom_Brush" = "カスタムブラシ";
+// 2018/01/09 中村 
+"Canvas_Brush_Custom_NotifyRegister" = "カスタムブラシを追加しました。";
+// 2018/01/09 中村 
+"Canvas_Brush_Custom_ConfirmDelete" = "カスタムブラシを削除しますか？";
+// 2017/12/09 中村 
+"Canvas_Brush_Parameter_Group_Basic" = "基本";
+// 2017/12/09 中村 
+"Canvas_Brush_Parameter_Group_Fade" = "入り抜き";
+// 2017/12/09 中村 
+"Canvas_Brush_Parameter_Group_Shape" = "形状";
+// 2017/12/09 中村 
+"Canvas_Brush_Parameter_Group_Jitter" = "ランダム";
+// 2018/05/23 中村 
+"Canvas_Brush_Parameter_Group_Algorithm" = "タイプ";
+// 2018/10/18 中村 
+"Canvas_Brush_Parameter_Group_Texture" = "紙質";
+// 2017/12/09 中村 
+"Canvas_Brush_Parameter_Group_Dynamic" = "動的";
+// 2017/12/09 中村 
+"Canvas_Brush_Parameter_Group_Settings" = "設定";
+// 2016/06/09 中村
+"Canvas_Brush_ThicknessOfStart" = "入りの太さ";
+"Canvas_Brush_ThicknessOfEnd" = "抜きの太さ";
+"Canvas_Brush_EdgeOpacity" = "先端部の不透明度";
+"Canvas_Brush_InitialAngle" = "初期角度";
+"Canvas_Brush_Rotation" = "回転の追従";
+"Canvas_Brush_Thickness" = "太さ";
+"Canvas_Brush_Opacity" = "不透明度";
+// 2017/12/09 中村 
+"Canvas_Brush_OpacityOfStart" = "入りの不透明度";
+// 2017/12/09 中村 
+"Canvas_Brush_OpacityOfEnd" = "抜きの不透明度";
+// 2018/11/08 中村 
+"Canvas_Brush_Group_Blurring" = "かすれ";
+// 2018/11/08 中村 
+"Canvas_Brush_BlurringTexture" = "かすれ形状";
+// 2018/11/08 中村 
+"Canvas_Brush_BlurringTextureDegree" = "かすれの度合い";
+// 2018/11/07 中村 
+"Canvas_Brush_BlurringOfStart" = "入りのかすれ";
+// 2018/11/07 中村 
+"Canvas_Brush_BlurringOfMiddle" = "中間のかすれ";
+// 2018/11/07 中村 
+"Canvas_Brush_BlurringOfEnd" = "抜きのかすれ";
+// 2018/12/12 中村 
+"Canvas_Brush_Aspect" = "縦横比";
+// 2019/08/07 中村  
+"Canvas_Brush_Discrete_Ratio" = "ドット";
+// 2018/11/08 中村 
+"Canvas_Brush_JitterBlurring" = "かすれランダム";
+// 2017/12/09 中村 
+"Canvas_Brush_Spacing" = "間隔";
+// 2017/12/09 中村 
+"Canvas_Brush_PatternOpacity" = "パターン不透明度";
+// 2017/12/09 中村 
+"Canvas_Brush_OpacitySaturation" = "不透明度の飽和";
+// 2019/09/02 中村  
+"Canvas_Brush_DecreaseOpacity" = "不透明度を弱める";
+// 2017/12/09 中村 
+"Canvas_Brush_Antialiasing" = "アンチエイリアス";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterPosition" = "位置ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterThickness" = "太さランダム";
+// 2018/11/22 中村 
+"Canvas_Brush_JitterOpacity" = "不透明度ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterSpacing" = "間隔ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterAngle" = "回転ランダム";
+// 2018/11/05 中村 
+"Canvas_Brush_Group_JitterColor" = "色ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterColor" = "色ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterColorPerStroke" = "ストローク";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterColorPerEndpoint" = "終点";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterColorPerPattern" = "パターン";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterHue" = "色相ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterSaturation" = "彩度ランダム";
+// 2017/12/11 中村 
+"Canvas_Brush_JitterBrightness" = "明度ランダム";
+// 2019/12/17 中村
+"Canvas_Brush_JitterPositionRestrectedVertically" = "位置ランダムは上下に拘束";
+// 2018/11/05 中村 
+"Canvas_Brush_PerParticle" = "色ランダムは粒子ごと";
+// 2018/11/05 中村 
+"Canvas_Brush_Group_Scatter" = "散布";
+// 2018/10/30 中村 
+"Canvas_Brush_Scatter" = "散布";
+// 2018/11/05 中村 
+"Canvas_Brush_AbsoluteParticleSize" = "絶対粒子サイズ";
+// 2018/10/30 中村 
+"Canvas_Brush_ParticleSize" = "粒子サイズ";
+// 2018/10/30 中村 
+"Canvas_Brush_ParticleDensity" = "散布の濃さ";
+// 2018/10/30 中村 
+"Canvas_Brush_ParticleDeviation" = "偏り";
+// 2018/11/05 中村 
+"Canvas_Brush_AngleBasedCenter" = "角度は中心基準";
+// 2019/12/17 中村
+"Canvas_Brush_ThicknessPerParticle" = "太さランダムは粒子ごと";
+// 2017/12/13 中村 
+"Canvas_Brush_ColorMix" = "混色";
+// 2017/12/13 中村 
+"Canvas_Brush_Wetness" = "水分量";
+// 2017/12/13 中村 
+"Canvas_Brush_Dragging" = "色延び";
+// 2017/12/13 中村 
+"Canvas_Brush_SpeedThickness" = "速度:太さ";
+// 2017/12/13 中村 
+"Canvas_Brush_SpeedOpacity" = "速度:不透明度";
+// 2017/12/18 中村 
+"Canvas_Brush_SpeedBlurring" = "速度:かすれ";
+// 2017/12/13 中村 
+"Canvas_Brush_PressureThickness" = "筆圧:太さ";
+// 2017/12/13 中村 
+"Canvas_Brush_PressureOpacity" = "筆圧:不透明度";
+// 2017/12/18 中村 
+"Canvas_Brush_PressureBlurring" = "筆圧:かすれ";
+// 2018/05/23 中村 
+"Canvas_Brush_Group_Texture" = "紙質";
+// 2018/11/19 中村 
+"Canvas_Brush_AbsoluteTextureSize" = "絶対紙質サイズ";
+// 2017/12/13 中村 
+"Canvas_Brush_TextureScale" = "ズーム";
+// 2017/12/13 中村 
+"Canvas_Brush_TextureAngle" = "角度";
+// 2017/12/13 中村 
+"Canvas_Brush_TextureOpacity" = "濃さ";
+// 2019/08/20 中村  
+"Canvas_Brush_TextureLowerLimit" = "下限";
+// 2017/12/13 中村 
+"Canvas_Brush_TextureMoving" = "追従";
+// 2018/11/19 中村 
+"Canvas_Brush_TextureAntialiasing" = "紙質アンチエイリアス";
+// 2018/11/19 中村 
+"Canvas_Brush_TextureInvert" = "白黒反転";
+// 2017/12/13 中村 
+"Canvas_Brush_MinThickness" = "最小太さ";
+// 2017/12/13 中村 
+"Canvas_Brush_MaxThickness" = "最大太さ";
+// 2017/12/13 中村 
+"Canvas_Brush_BrushPattern" = "ブラシパターン";
+// 2017/12/13 中村 
+"Canvas_Brush_TexturePattern" = "紙質パターン";
+// 2017/12/13 中村 坂部 
+"Canvas_Brush_RenameBrushName" = "ブラシ名変更";
+// 2017/12/13 中村 
+"Canvas_Brush_BlendingMode" = "ブレンドモード";
+// 2017/12/13 中村 
+"Canvas_Brush_BrushAlgorithm" = "ブラシタイプ";
+// 2018/01/29 中村 
+"Canvas_Brush_BrushAlgorithmSingle" = "単色";
+// 2018/05/23 中村 
+"Canvas_Brush_BrushAlgorithmWater" = "水彩";
+// 2018/01/29 中村 
+"Canvas_Brush_BrushAlgorithmDouble" = "二色";
+// 2018/01/29 中村 
+"Canvas_Brush_BrushAlgorithmColor" = "カラー";
+// 2018/04/06 中村 西村  
+"Canvas_Brush_ComposeAtTouchUp" = "ストロークごとに区切る";
+// 2020/07/21 中村
+"Canvas_Brush_WatercolorCorrect" = "水彩明るめ";
+// 2018/12/18 中村 
+"Canvas_Brush_CommittedCurveTool" = "曲線ツールを確定しました。";
+// 2019/05/15 浅田 
+"Canvas_Brush_CommittedPolylineTool" = "折れ線ツールを確定しました。";
+// 2018/12/06 中村 
+"Canvas_Brush_SelectFrameShadowColor" = "ふち・影の色を指定";
+// 2018/01/29 中村 
+"Canvas_Brush_BodyColor" = "本体の色";
+// 2018/12/06 中村 
+"Canvas_Brush_FrameShadowColor" = "ふち・影の色";
+// 2018/01/29 中村  
+"Canvas_Brush_BodyAlpha" = "本体の不透明度";
+// 2018/12/06 中村  
+"Canvas_Brush_FrameShadowAlpha" = "ふち・影の不透明度";
+// 2018/12/04 中村 
+"Canvas_Brush_AbsoluteFrameSize" = "ふち・影は絶対サイズ";
+// 2019/08/27 中村  
+"Canvas_Brush_ApplyTextureFrameShadow" = "ふち・影に紙質適用";
+// 2018/01/29 中村 
+"Canvas_Brush_FrameShadowSize" = "ふち・影のサイズ";
+// 2018/12/04 中村 
+"Canvas_Brush_FrameShadowAngle" = "ふち・影の角度";
+// 2018/12/04 中村 
+"Canvas_Brush_FrameShadowDistance" = "ふち・影の距離";
+// 2017/12/19 中村 
+"Canvas_Brush_Group_Advanced" = "高度";
+// 2019/02/21 中村 
+"Canvas_Brush_ConstantOpacity" = "不透明度を一定";
+// 2017/12/19 中村 
+"Canvas_Brush_ThinSpacing" = "3px未満は間隔を上げる";
+// 2017/12/19 中村 
+"Canvas_Brush_MultisamplingAntialiasing" = "MSAA (縁の品質を良くする)";
+// 2017/12/19 中村 
+"Canvas_Brush_CentralBound" = "楕円定規のときは中心に向かう";
+// 2017/12/19 中村 
+"Canvas_Brush_Billboard" = "配列定規のときビルボード表示";
+// 2017/12/19 中村 
+"Canvas_Brush_BillboardPerspective" = "パースで配列";
+// 2017/12/25 中村 
+"Canvas_Brush_BillboardThickness" = "太さを固定";
+// 2017/12/19 中村 
+"Canvas_Brush_SpacingUpperLimit" = "30 pxの太さのときの間隔を上限";
+// 2019/10/01 中村 
+"Canvas_Brush_AddOpacity" = "不透明度を加算";
+// 2019/07/22 丸山 
+"Canvas_Brush_NewShapeFadeEnd" = "強制抜き";
+// 2019/09/12 西村  
+"Canvas_Brush_Reset_Confirm" = "ブラシのパラメータを初期値に戻しますか？";
+
+//キャンバス：塗りつぶしツール
+// 2017/03/31 大中 
+"Canvas_FloodFillTool" = "塗りつぶし";
+// 2017/03/31 大中
+"Canvas_MagicWandTool" = "自動選択";
+// 2018/11/05 神谷 
+"Canvas_FillMode_Eraser" = "透明塗りつぶし";
+// 2017/03/31 大中
+"Canvas_Edge" = "境界";
+"Canvas_EdgeColor_Opacity" = "不透明度";
+"Canvas_EdgeColor_Color" = "カラー";
+"Canvas_EdgeThreshold" = "しきい値";
+"Canvas_ReferenceLayerType" = "参照レイヤー";
+"Canvas_ReferenceLayerType_Current" = "作業レイヤー";
+// 2017/03/31 大中
+"Canvas_FloodFillTool_Easy_Settings" = "塗りつぶし簡単設定";
+// 2017/03/31 大中
+"Canvas_MagicWandTool_Easy_Settings" = "自動選択簡単設定";
+// 2015/04/08 中村
+"Canvas_Easy_Settings" = "簡単設定";
+// 2015/04/08 中村
+"Canvas_Threshold" = "強さ";
+// 2018/06/04 神谷 
+"Canvas_GapRecognition" = "すき間認識";
+// 2018/10/19 神谷 
+"Canvas_ContinuousFilling" = "スワイプで連続塗り";
+// 2015/04/08 中村
+"Canvas_Under_Line" = "線の下にもぐる";
+// 2019/07/10 神谷 
+"Canvas_UnpaintedRecognition" = "塗り残し認識";
+// 2015/04/08 中村
+"Canvas_Expansion" = "拡張";
+// 2011/08/22 大中
+"Canvas_ReferenceLayerType_Current_Short" = "作業レイヤー";
+"Canvas_ReferenceLayerType_Specific" = "指定レイヤー";
+// 2011/08/22 大中
+"Canvas_ReferenceLayerType_Specific_Short" = "指定レイヤー";
+"Canvas_ReferenceLayerType_Canvas" = "キャンバス";
+// 2017/12/01 丸山 
+"Canvas_FloodFillTool_Out_Of_Selection" = "選択範囲の外です";
+
+// キャンバス：マジックワンド
+// 2011/07/05 大中
+"Canvas_MagicWand_Set" = "セット";
+// 2011/07/05 大中
+"Canvas_MagicWand_Add" = "追加";
+// 2011/07/06 大中
+"Canvas_MagicWand_Del" = "除外";
+
+//キャンバス：カラーツール
+"Canvas_ColorTool" = "カラー";
+// 2015/07/27 神谷
+"Canvas_Color_Back" = "Previous";
+"Canvas_Color_Now" = "Now";
+"Canvas_Color_Slider_Hue_Prefix" = "H:";
+"Canvas_Color_Slider_Hue_Unit" = "°";
+"Canvas_Color_Slider_Saturation_Prefix" = "S:";
+"Canvas_Color_Slider_Saturation_Unit" = "%";
+"Canvas_Color_Slider_Brightness_Prefix" = "B:";
+"Canvas_Color_Slider_Brightness_Unit" = "%";
+// 2018/05/09 井亦 
+"Canvas_Color_Slider_Red_Prefix" = "R:";
+// 2018/05/09 井亦 
+"Canvas_Color_Slider_Green_Prefix" = "G:";
+// 2018/05/09 井亦 
+"Canvas_Color_Slider_Blue_Prefix" = "B:";
+"Canvas_Color_Slider_RGB_Unit" = " ";
+"Canvas_Color_Slider_Alpha_Unit" = "%";
+// 2017/03/31 大中 
+"Canvas_Color_Temporary_Spuit" = "クイック\nスポイト";
+// 2017/09/06 近藤
+"Canvas_Color_Palette_Entry" = "登録";
+// 2017/09/06 近藤
+"Canvas_Color_Palette_Delete" = "削除";
+// 2019/01/16 浅田 
+"Canvas_Color_Segment_Color_Palette" = "カラーパレット";
+// 2019/01/16 浅田 
+"Canvas_Color_Segment_Color_Wheel" = "色相環";
+// 2019/01/16 浅田 丸山
+"Canvas_Color_Segment_RGB_Slider" = "HSB/RGB";
+// 2021/04/09 境 
+"Canvas_Color_Color_Code" = "カラーコード";
+// 2021/04/12 境 
+"Canvas_Color_Change_Color_Code_Alert_Message" = "0から9までの数字およびAからFまでのアルファベットからなる6文字の文字列を入力してください。";
+// 2021/04/12 境 
+"Canvas_Color_Change_Color_Code_Alert_Message_With_Alpha" = "0から9までの数字およびAからFまでのアルファベットからなる6文字あるいは8文字の文字列を入力してください。";
+
+//キャンバス：レイヤーツール
+"Canvas_LayerTool" = "レイヤー";
+// 2020/04/28 丸山 
+"Canvas_Folder" = "フォルダ";
+// 2015/07/07 神谷
+"Canvas_Layer_Clipping" = "クリッピング";
+// 2016/05/06 岡本 
+"Canvas_Layer_Fixed_Alpha" = "不透明度ロック";
+// 2015/02/09 神谷
+"Canvas_Operator_Group_Darken" = "暗く";
+// 2015/02/09 神谷
+"Canvas_Operator_Group_Lighten" = "明るく";
+// 2015/02/09 神谷
+"Canvas_Operator_Group_Contrast" = "コントラスト";
+// 2015/02/09 神谷
+"Canvas_Operator_Group_Difference" = "差";
+// 2015/02/09 神谷
+"Canvas_Operator_Group_Color" = "カラー";
+"Canvas_Operator_Normal" = "普通";
+// 2019/08/08 中村  
+"Canvas_Operator_Group_Special" = "特殊";
+// 2019/08/08 中村  
+"Canvas_Operator_AlphaMax" = "不透明度";
+// 2019/08/08 中村  
+"Canvas_Operator_Eraser" = "消しゴム";
+// 2020/03/16 中村 
+"Canvas_Operator_Behind" = "ストローク背景";
+// 2020/03/16 中村   
+"Canvas_Operator_BehindPattern" = "パターン背景";
+// 2020/06/19 中村
+"Canvas_Operator_Chain" = "チェーン";
+// 2016/02/10 神谷 日本語のみSAIに合わせ発光を追加（他の言語には発光はつけなくてよい）
+"Canvas_Operator_Add" = "加算・発光";
+"Canvas_Operator_Subtract" = "減算";
+"Canvas_Operator_Multiply" = "乗算";
+// 2015/01/15 神谷
+"Canvas_Operator_Screen" = "スクリーン";
+// 2015/01/20 神谷
+"Canvas_Operator_Overlay" = "オーバーレイ";
+// 2018/03/01 近藤
+"Canvas_Operator_Darken" = "比較 (暗)";
+// 2015/02/03 神谷
+"Canvas_Operator_ColorBurn" = "焼き込みカラー";
+// 2015/02/03 神谷
+"Canvas_Operator_LinearBurn" = "焼き込みリニア";
+// 2018/03/01 近藤
+"Canvas_Operator_DarkerColor" = "カラー比較 (暗)";
+// 2018/03/01 近藤
+"Canvas_Operator_Lighten" = "比較 (明)";
+// 2015/02/03 神谷
+"Canvas_Operator_ColorDodge" = "覆い焼きカラー";
+// 2015/02/09 神谷
+"Canvas_Operator_LinearDodge" = "覆い焼きリニア";
+// 2018/03/01 近藤
+"Canvas_Operator_LighterColor" = "カラー比較 (明)";
+// 2015/02/03 神谷
+"Canvas_Operator_SoftLight" = "ソフトライト";
+// 2015/02/03 神谷
+"Canvas_Operator_HardLight" = "ハードライト";
+// 2015/02/03 神谷
+"Canvas_Operator_VividLight" = "ビビッドライト";
+// 2015/02/03 神谷
+"Canvas_Operator_LinearLight" = "リニアライト";
+// 2015/02/03 神谷
+"Canvas_Operator_PinLight" = "ピンライト";
+// 2015/02/03 神谷
+"Canvas_Operator_HardMix" = "ハードミックス";
+// 2018/01/07 神谷 
+"Canvas_Operator_Invert" = "反転";
+// 2015/02/03 神谷
+"Canvas_Operator_Difference" = "差の絶対値";
+// 2015/02/03 神谷
+"Canvas_Operator_Exclusion" = "除外";
+// 2015/02/03 神谷
+"Canvas_Operator_Divide" = "除算";
+// 2015/02/03 神谷
+"Canvas_Operator_Hue" = "色相";
+// 2015/02/03 神谷
+"Canvas_Operator_Saturation" = "彩度";
+// 2015/02/03 神谷
+"Canvas_Operator_Color" = "カラー";
+// 2015/02/03 神谷
+"Canvas_Operator_Luminosity" = "輝度";
+// 2015/03/09 神谷
+"Canvas_Operator_PatternDot" = "アミ点";
+// 2015/10/07 神谷
+"Canvas_Operator_PatternHori" = "水平";
+// 2015/10/07 神谷
+"Canvas_Operator_PatternVert" = "垂直";
+// 2018/03/01 近藤
+"Canvas_Operator_PatternSlashR" = "斜め (右)";
+// 2018/03/01 近藤
+"Canvas_Operator_PatternSlashL" = "斜め (左)";
+// 2015/10/07 神谷
+"Canvas_Operator_PatternCross" = "クロス";
+// 2018/03/01 近藤
+"Canvas_Operator_PatternCrossX" = "クロス (斜め)";
+// 2015/10/07 神谷
+"Canvas_Operator_PatternSquare" = "四角";
+// 2018/03/01 近藤
+"Canvas_Operator_PatternSquareX" = "四角 (斜め)";
+// 2015/10/07 神谷
+"Canvas_Operator_PatternNoise" = "ノイズ";
+// 2015/09/22 神谷
+"Canvas_Operator_BlendMode" = "ブレンドモード";
+// 2015/09/22 神谷
+"Canvas_Operator_ScreenTone" = "スクリーントーン";
+// 2016/07/25 大中
+"Canvas_Normal_Layer" = "レイヤー";
+// 2015/03/12 井亦
+"Canvas_Selection_Layer" = "選択レイヤー";
+// 2017/03/31 大中
+"Canvas_Text_Layer" = "文字レイヤー";
+// 2016/07/25 大中 
+"Canvas_Frame_Layer" = "枠レイヤー";
+// 2016/10/03 大中
+"Canvas_Vector_Layer" = "図形レイヤー";
+"Canvas_Selection" = "選択あり";
+"Canvas_NoSelection" = "選択なし";
+"Canvas_AddNewLayer" = "新規レイヤーの追加";
+// 2018/03/01 近藤
+"Canvas_DuplicateLayer" = "レイヤーの複製";
+// 2020/04/28 丸山 
+"Canvas_DuplicateFolder" = "フォルダの複製";
+// 2016/10/03 大中
+"Canvas_ImportLibrary" = "フォトライブラリから読み込み";
+// 2021/03/16 江野畑 
+"Canvas_ImportMaterial" = "素材読み込み";
+// 2017/07/24 近藤
+"Canvas_AddSpecialLayer" = "特殊レイヤー追加";
+// 2017/10/31 大中
+"Canvas_AddSpecialLayer_AddFromCanvas" = "全結合を追加";
+// 2020/04/28 丸山 
+"Canvas_AddSpecialLayer_AddFromFolder" = "フォルダの全結合を追加";
+// 2020/03/27 丸山 
+"Canvas_AddSpecialLayer_AddFolder" = "フォルダ追加";
+// 2015/09/29 寶木原
+"Canvas_ImportLibrary_Android" = "画像読み込み";
+"Canvas_MoveCanvas" = "キャンバスの移動";
+"Canvas_InvertCanvasHorizontal" = "キャンバスの左右反転";
+"Canvas_InvertCanvasVertical" = "キャンバスの上下反転";
+// 2011/07/20 大中
+"Canvas_ClearLayer_Normal" = "レイヤーのクリア";
+// 2020/04/30 丸山 
+"Canvas_ClearFolder_Normal" = "フォルダのクリア";
+// 2021/03/30 江野畑
+"Canvas_ClearFolder_Normal_Newline" = "フォルダの\nクリア";
+// 2016/04/26 竹内　
+"Canvas_Remove_Selection" = "選択解除";
+// 2011/07/20 大中
+"Canvas_InvertColor_Normal" = "レイヤーの色の反転";
+// 2011/07/20 大中
+"Canvas_InvertColor_Selection" = "選択範囲の反転";
+"Canvas_MoveLayer" = "レイヤーの移動";
+// 2021/06/15 中村  
+"Canvas_MoveFolder" = "フォルダの移動";
+// 2020/05/01 丸山 
+"Canvas_InvertColor_Folder" = "フォルダ内の色の反転";
+// 2016/08_05 井上 
+"Canvas_AddLayer_Max_Alert_Title" = "最大レイヤー数";
+// 2016/08_05 井上 
+"Canvas_AddLayer_Max_Alert_Message" = "最大レイヤー数に達しているためレイヤーを追加できません。レイヤーを結合するか、削除するか、キャンバスサイズを小さくしてください。キャンバスサイズが小さいほど最大レイヤー数は大きくなります。";
+"Canvas_InvertLayerHorizontal" = "レイヤーの左右反転";
+"Canvas_InvertLayerVertical" = "レイヤーの上下反転";
+// 2020/05/01 丸山 
+"Canvas_InvertFolderHorizontal" = "フォルダの左右反転";
+// 2020/05/01 丸山 
+"Canvas_InvertFolderVertical" = "フォルダの上下反転";
+// 2018/03/02 近藤
+"Canvas_CombineLayer" = "レイヤーの結合";
+// 2020/04/30 丸山 
+"Canvas_CombineFolder" = "フォルダの結合";
+// 2016/09/30 大中 
+"Canvas_CombineLayer_Vector_Confirm_Title" = "ラスタライズ";
+// 2016/09/30 大中 
+"Canvas_CombineLayer_Vector_Confirm_Message_Source" = "下のレイヤーがラスターレイヤーです。結合するとラスタライズされます。よろしいですか？";
+// 2016/09/30 大中 
+"Canvas_CombineLayer_Vector_Confirm_Message_Dest" = "下のレイヤーがベクターレイヤーです。結合するとラスタライズされます。よろしいですか？";
+// 2020/06/17 丸山
+"Canvas_CombineLayer_Vector_Confirm_Message_Folder" = "ベクターレイヤーとラスターレイヤーを含むフォルダを結合するとラスターレイヤーになります。よろしいですか？";
+// 2016/08/05 井上 
+"Canvas_CombineLayer_Alpha_Confirm_Title" = "不透明度ロック";
+// 2016/08_05 井上 
+"Canvas_CombineLayer_Alpha_Confirm_Message" = "下のレイヤーの不透明度ロックがオンです。オフにしてから結合しますか？";
+"Canvas_DeleteLayer" = "レイヤーの削除";
+// 2020/04/14 丸山 
+"Canvas_DeleteFolder" = "フォルダの削除";
+// 2018/05/24 近藤
+"Canvas_LayerCommand_ClearWhite" = "白を透過 (グレー)";
+// 2018/05/24 近藤
+"Canvas_LayerCommand_ClearWhite_Color" = "白を透過 (カラー)";
+// 2015/03/04 神谷
+"Canvas_LayerCommand_SelectOpacity" = "不透明度で選択";
+// 2018/03/01 近藤
+"Canvas_LayerCommand_SaveLayer" = "透過PNG保存 (レイヤー)";
+// 2020/04/30 丸山 
+"Canvas_LayerCommand_SaveFolder" = "透過PNG保存 (フォルダ)";
+// 2018/03/01 近藤 
+"Canvas_LayerCommand_SaveCanvas_Transparent" = "透過PNG保存 (キャンバス)";
+// 2018/03/01 近藤 
+"Canvas_LayerCommand_SaveCanvas_Opaque" = "PNG保存 (キャンバス)";
+// 2015/10/20 神谷
+"Canvas_LayerCommand_Rename" = "レイヤー名変更";
+// 2020/04/30 丸山 
+"Canvas_LayerCommand_RenameFolder" = "フォルダ名変更";
+// 2015/10/20 神谷
+"Canvas_Layer_RenameTitle" = "レイヤー名";
+// 2020/04/30 丸山 
+"Canvas_Layer_RenameTitle_Folder" = "フォルダ名";
+"Canvas_MoveMessage" = "1本指ドラッグで平行移動";
+// 2015/11/20 神谷
+"Canvas_Layer_BackgroundColor" = "背景";
+// 2016/06/06 岡本 
+"Canvas_TipsReorderLayer.html" = "ヒント: レイヤーの並べ替え";
+// 2020/05/22 丸山 
+"Canvas_Detail_TipsReorderLayer.html" = "レイヤー行の右端の%lsを上下にドラッグすると、レイヤーを並べ替える事ができます。";
+// 2020/05/25 丸山 
+"Canvas_OldUser_TipsReorderLayer.html" = "仕様変更";
+// 2020/05/25 丸山 
+"Canvas_Detail_OldUser_TipsReorderLayer.html" = "操作方法が変わりました。レイヤー行の右端の%lsを上下にドラッグするとレイヤーを並べ替えることができます。なお、設定ウィンドウで、以前のような左端のドラッグによる操作に変更することができます。";
+// 2017/07/04 近藤
+"Canvas_LayerCommand_Rasterize" = "ラスタライズ";
+// 2017/07/04 近藤
+"Canvas_LayerCommand_Rasterize_Confirm_Title" = "ラスタライズ";
+// 2017/07/04 近藤
+"Canvas_LayerCommand_Rasterize_Confirm_Message" = "ラスタライズするとブラシや消しゴムで修正したり、変形させたり、フィルターを適用したりできるようになります。ラスタライズしますか？";
+// 2020/06/17 丸山
+"Canvas_LayerCommand_Rasterize_Folder_Confirm_Message" = "このフォルダに含まれるベクターレイヤーはラスタライズされます。よろしいですか？";
+// 2020/09/17 境　
+"Canvas_LayerCommand_Rasterize_Confirm_For_Effect_Message" = "フィルターの実行にはラスタライズが必要です。ラスタライズしますか？";
+// 2020/09/23 境　
+"Canvas_LayerCommand_Rasterize_Confirm_For_Transform_Message" = "移動変形の実行にはラスタライズが必要です。ラスタライズしますか？";
+// 2021/01/08 中村
+"Canvas_LayerCommand_Rasterize_Confirm_For_Transform_Final_Message" = "文字・枠・図形レイヤーの移動変形の実行にはラスタライズが必要です。";
+// 2021/01/08 中村 
+"Canvas_LayerCommand_Rasterize_Confirm_For_Transform_Final_Yes" = "ラスタライズして変形";
+// 2021/01/08 中村 
+"Canvas_LayerCommand_Rasterize_Confirm_For_Transform_Final_No" = "文字・枠・図形レイヤーは変形しない";
+
+// キャンバス：手ぶれ補正
+// 2015/06/23 神谷
+"Canvas_Stabilization" = "手ぶれ補正";
+// 2015/06/23 神谷
+"Canvas_Stabilization_Force" = "強制入り抜き";
+// 2015/06/23 神谷
+"Canvas_Stabilization_LengthOfStart" = "入りの長さ";
+// 2015/06/23 神谷
+"Canvas_Stabilization_LengthOfEnd" = "抜きの長さ";
+// 2015/06/23 神谷
+"Canvas_Stabilization_Figure" = "入り抜きの形状";
+// 2015/06/23 神谷
+"Canvas_Stabilization_FigureSmooth" = "なめらか";
+// 2015/06/23 神谷
+"Canvas_Stabilization_FigureLinear" = "直線的";
+// 2017/07/05 神谷 
+"Canvas_Stabilization_Method" = "補正方法";
+// 2017/07/05 神谷 
+"Canvas_Stabilization_RealTime" = "事前補正";
+// 2017/07/05 神谷 
+"Canvas_Stabilization_After" = "事後補正";
+// 2015/07/27 神谷
+"Canvas_DrawingMode" = "描画ツール";
+// 2015/07/27 神谷
+"Canvas_DrawingMode_Off" = "オフ";
+// 2015/07/27 神谷
+"Canvas_DrawingMode_Line" = "直線";
+// 2019/01/15 浅田 
+"Canvas_DrawingMode_Rectangle" = "長方形";
+// 2019/01/15 浅田 
+"Canvas_DrawingMode_Circle" = "円";
+// 2019/01/15 浅田 
+"Canvas_DrawingMode_Ellipse" = "楕円";
+// 2019/01/15 浅田 
+"Canvas_DrawingMode_Regular_Polygon" = "正多角形";
+// 2019/01/15 浅田 
+"Canvas_DrawingMode_Bezier_Curve" = "ベジェ曲線";
+// 2019/05/15 浅田 
+"Canvas_DrawingMode_Polyline" = "折れ線";
+// 2018/06/27 浅田 
+"Canvas_DrawingMode_Polygon_Slider" = "角数";
+// 2019/05/31 浅田 
+"Canvas_Stabilization_Fill" = "塗りつぶし";
+// 2019/05/31 浅田
+"Canvas_Stabilization_Fill_Color" = "塗りつぶし色";
+// 2021/05/06 西村 
+"Canvas_Stabilization_Fill_Current_Color" = "現在の色を使う";
+// 2021/05/07 西村 
+"Canvas_Stabilization_Fill_Current_Opacity" = "現在の不透明度を使う";
+
+// キャンバス：定規メニュー
+// 2016/05/10 中村 
+"Canvas_Ruler" = "定規";
+// 2015/07/27 中村
+"Canvas_Ruler_Straight" = "直線定規";
+// 2015/07/27 中村
+"Canvas_Ruler_Circular" = "円定規";
+// 2017/03/31 大中 
+"Canvas_Ruler_Ellipse" = "楕円定規";
+// 2015/07/27 中村
+"Canvas_Ruler_Radial" = "集中線定規";
+// 2016/07/26 中村 
+"Canvas_Ruler_Straight_Add" = "直線定規追加";
+// 2016/07/26 中村 
+"Canvas_Ruler_Circular_Add" = "円定規追加";
+// 2017/03/31 大中 
+"Canvas_Ruler_Ellipse_Add" = "楕円定規追加";
+// 2016/07/26 中村 
+"Canvas_Ruler_Radial_Add" = "集中線定規追加";
+// 2016/07/26 中村 
+"Canvas_Ruler_Straight_Select" = "直線定規選択";
+// 2016/07/26 中村 
+"Canvas_Ruler_Circular_Select" = "円定規選択";
+// 2017/03/31 大中 
+"Canvas_Ruler_Ellipse_Select" = "楕円定規選択";
+// 2016/07/26 中村 
+"Canvas_Ruler_Radial_Select" = "集中線定規選択";
+// 2016/07/26 中村 
+"Canvas_Ruler_Straight_Delete" = "直線定規削除";
+// 2016/07/26 中村 
+"Canvas_Ruler_Circular_Delete" = "円定規削除";
+// 2017/03/31 大中 
+"Canvas_Ruler_Ellipse_Delete" = "楕円定規削除";
+// 2016/07/26 中村 
+"Canvas_Ruler_Radial_Delete" = "集中線定規削除";
+// 2016/05/10 中村 
+"Canvas_Ruler_Symmetry" = "対称定規";
+// 2016/05/10 中村 
+"Canvas_Ruler_Symmetry_Mirror" = "線対称定規";
+// 2016/05/10 中村 
+"Canvas_Ruler_Symmetry_Kaleidoscope" = "万華鏡定規";
+// 2016/05/10 中村 
+"Canvas_Ruler_Symmetry_Rotation" = "回転対称定規";
+// 2016/06/27 中村 
+"Canvas_Ruler_Symmetry_Array" = "配列定規";
+// 2016/07/12 中村 
+"Canvas_Ruler_Symmetry_Perspective_Array" = "パース配列定規";
+// 2016/07/04 大中 
+"Canvas_Ruler_Symmetry_Division" = "分割数";
+// 2016/05/10 中村 
+"Canvas_Ruler_Symmetry_Phase" = "位相";
+// 2016/06/27 中村 
+"Canvas_Ruler_Symmetry_Division_X" = "分割数X";
+// 2016/06/27 中村 
+"Canvas_Ruler_Symmetry_Division_Y" = "分割数Y";
+// 2016/07/25 中村 
+"Canvas_Ruler_Symmetry_Division_Z" = "分割数Z";
+// 2016/07/25 中村 
+"Canvas_Ruler_Symmetry_Eye_Level_Horizontal" = "アイレベル水平";
+// 2016/08/03 中村 
+"Canvas_Ruler_Symmetry_Initial_Position" = "初期配置";
+
+// キャンバス：エフェクト
+// 2018/05/24 近藤
+"Canvas_Effect_MenuTitle" = "フィルター (%d)";
+// 2016/01/27 神谷
+"Canvas_Effect_Group_Color" = "色調整";
+// 2016/01/05 神谷
+"Canvas_Effect_BrightnessContrast" = "明るさ・コントラスト";
+// 2019/05/27 丸山
+"Canvas_Effect_BrightnessContrast_Newline" = "明るさ・\nコントラスト";
+// 2019/05/27 丸山
+"Canvas_Effect_Hsl" = "色相・彩度・明度";
+// 2016/01/23 神谷
+"Canvas_Effect_ColorBalance" = "カラーバランス";
+// 2019/05/27 丸山 
+"Canvas_Effect_ColorBalance_Newline" = "カラー\nバランス";
+// 2019/05/27 丸山 
+"Canvas_Effect_ExtractDrawing" = "線画抽出";
+// 2016/01/21 神谷
+"Canvas_Effect_FillRgb" = "線画色変更";
+// 2016/01/21 神谷
+"Canvas_Effect_MonoColor" = "単色化";
+// 2016/01/21 神谷
+"Canvas_Effect_Grayscale" = "グレースケール";
+// 2019/05/27 丸山
+"Canvas_Effect_Grayscale_Newline" = "グレー\nスケール";
+// 2019/05/27 丸山
+"Canvas_Effect_BlackWhite" = "2値化";
+// 2016/01/21 神谷
+"Canvas_Effect_Posterize" = "階調化";
+// 2018/01/22 神谷 
+"Canvas_Effect_GradationMap" = "グラデーションマップ";
+// 2016/01/27 神谷
+"Canvas_Effect_Group_Blur" = "ぼかし";
+// 2016/01/23 神谷
+"Canvas_Effect_GaussianBlur" = "ガウスぼかし";
+// 2016/01/27 神谷
+"Canvas_Effect_ZoomingBlur" = "ズームぼかし";
+// 2016/01/27 神谷
+"Canvas_Effect_MovingBlur" = "移動ぼかし";
+// 2016/05/27 神谷
+"Canvas_Effect_Mosaic" = "モザイク";
+// 2019/03/07 境　
+"Canvas_Effect_UnsharpMask" = "アンシャープマスク";
+// 2019/05/27 丸山
+"Canvas_Effect_UnsharpMask_Newline" = "アンシャープ\nマスク";
+// 2019/05/14 境 丸山 
+"Canvas_Effect_FrostedGlass" = "すりガラス (普通)";
+// 2019/06/13 境　
+"Canvas_Effect_FrostedGlass_Newline" = "すりガラス\n (普通)";
+// 2019/05/14 境 丸山 
+"Canvas_Effect_FrostedGlassMoving" = "すりガラス (移動)";
+// 2019/06/13 境　
+"Canvas_Effect_FrostedGlassMoving_Newline" = "すりガラス\n (移動)";
+// 2019/06/06 境 丸山 
+"Canvas_Effect_FrostedGlassZooming" = "すりガラス (ズーム)";
+// 2019/06/13 境　
+"Canvas_Effect_FrostedGlassZooming_Newline" = "すりガラス\n (ズーム)";
+// 2016/01/27 神谷
+"Canvas_Effect_Group_Frame" = "フレーム";
+// 2016/01/27 神谷
+"Canvas_Effect_FrameBlur" = "ぼかしフレーム";
+// 2019/05/27 丸山
+"Canvas_Effect_FrameBlur_Newline" = "ぼかし\nフレーム";
+// 2017/03/28 大中
+"Canvas_Effect_Group_Refer_Lower_Layer" = "下のレイヤーを参照";
+// 2018/05/24 近藤
+"Canvas_Effect_Stroke_Both" = "ふちどり (両側)";
+// 2019/05/27 丸山
+"Canvas_Effect_Stroke_Both_Newline" = "ふちどり\n (両側)";
+// 2016/03/16 中村 
+"Canvas_Effect_Stained_Glass" = "ステンドグラス";
+// 2019/05/27 丸山
+"Canvas_Effect_Stained_Glass_Newline" = "ステンド\nグラス";
+// 2016/03/24 中村 
+"Canvas_Effect_Wet_Edge" = "水彩境界";
+// 2018/05/24 近藤
+"Canvas_Effect_Glow_Inner" = "光彩 (内側)";
+// 2021/06/02 北谷 
+"Canvas_Effect_Bevel_Inner" = "ベベル (内側)";
+// 2020/09/11 江野畑 
+"Canvas_Effect_Emboss" = "エンボス";
+// 2017/03/28 大中
+"Canvas_Effect_Group_Refer_Upper_Layer" = "上のレイヤーを参照";
+// 2018/05/24 近藤
+"Canvas_Effect_Stroke_Outer" = "ふちどり (外側)";
+// 2019/05/27 丸山
+"Canvas_Effect_Stroke_Outer_Newline" = "ふちどり\n (外側)";
+// 2018/05/24 近藤
+"Canvas_Effect_Glow_Outer" = "光彩 (外側)";
+// 2016/01/28 神谷
+"Canvas_Effect_Group_Draw" = "描画";
+// 2016/01/28 神谷
+"Canvas_Effect_GradationParallel" = "平行波グラデーション";
+// 2016/01/28 神谷
+"Canvas_Effect_GradationConcentric" = "同心円波グラデーション";
+// 2016/06/17 丸山 
+"Canvas_Effect_GradationRadialLine" = "放射状波グラデーション";
+// 2017/11/09 浅田 
+"Canvas_Effect_RadialLine" = "集中線";
+// 2018/01/12 浅田 
+"Canvas_Effect_SpeedLine" = "スピード線";
+// 2018/01/26 浅田 
+"Canvas_Effect_ToneCurve" = "トーンカーブ";
+// 2017/12/28 神谷 
+"Canvas_Effect_Clouds" = "雲模様";
+// 2020/08/19 坂部 
+"Canvas_Effect_Qr_Code" = "QRコード";
+// 2016/06/20 丸山
+"Canvas_Effect_Drop_Shadow" = "ドロップシャドウ";
+// 2019/05/27 丸山
+"Canvas_Effect_Drop_Shadow_Newline" = "ドロップ\nシャドウ";
+// 2016/10/17 丸山
+"Canvas_Effect_Sphere_Lens" = "球レンズ";
+// 2016/10/21 丸山  
+"Canvas_Effect_Group_Transform" = "変形";
+// 2017/01/04 中村 
+"Canvas_Effect_Group_Artistic" = "アート";
+// 2017/01/04 中村 
+"Canvas_Effect_AnimeBackground" = "アニメ調背景";
+// 2017/01/04 中村 
+"Canvas_Effect_ComicBackground" = "マンガ調背景";
+// 2018/05/24 近藤 丸山 
+"Canvas_Effect_ChannelShiftMoving" = "色収差 (移動)";
+// 2018/05/24 近藤 丸山 
+"Canvas_Effect_ChannelShiftZooming" = "色収差 (ズーム)";
+// 2019/05/27 丸山 
+"Canvas_Effect_ChannelShiftZooming_Newline" = "色収差\n (ズーム)";
+// 2019/03/22 境 
+"Canvas_Effect_Glitch" = "グリッチ";
+// 2019/03/14 境 
+"Canvas_Effect_Noise" = "ノイズ";
+// 2020/08/06 境
+"Canvas_Effect_Chrome" = "クロム";
+// 2019/06/19 境 
+"Canvas_Effect_Sheer_Cross" = "シアー (十字)";
+// 2019/06/26 境 
+"Canvas_Effect_Sheer_Line" = "シアー (線)";
+// 2019/06/26 境 
+"Canvas_Effect_Sheer_Circle" = "シアー (円)";
+// 2019/06/26 境 
+"Canvas_Effect_Sheer_Square" = "シアー (四角)";
+// 2019/06/26 境
+"Canvas_Effect_Sheer_Hex" = "シアー (六角)";
+// 2019/09/25 境　
+"Canvas_Effect_LensBlur" = "レンズぼかし";
+// 2019/10/10 境 丸山 
+"Canvas_Effect_HexagonalPixelate" = "六角ピクセレート";
+// 2019/10/10 丸山
+"Canvas_Effect_HexagonalPixelate_Newline" = "六角\nピクセレート";
+// 2019/10/16 境 
+"Canvas_Effect_SquarePixelate" = "正方ピクセレート";
+// 2019/10/16 境
+"Canvas_Effect_SquarePixelate_Newline" = "正方\nピクセレート";
+// 2019/10/16 境 
+"Canvas_Effect_TriangularPixelate" = "三角ピクセレート";
+// 2019/10/16 境
+"Canvas_Effect_TriangularPixelate_Newline" = "三角\nピクセレート";
+// 2019/10/17 境 
+"Canvas_Effect_PixelateCrystalize" = "ピクセレート水晶";
+// 2019/10/17 境
+"Canvas_Effect_PixelateCrystalize_Newline" = "ピクセレート\n水晶";
+// 2019/11/28 境 
+"Canvas_Effect_Pointillize" = "点描";
+// 2019/11/28 境 
+"Canvas_Effect_Dot_Hexagonal" = "ドット (六角)";
+// 2019/11/28 境 
+"Canvas_Effect_Dot_Square" = "ドット (正方)";
+// 2019/12/04 境
+"Canvas_Effect_Relief" = "レリーフ";
+// 2019/04/09 境
+"Canvas_Effect_Extrude_Parallel" = "立体化 (平行)";
+// 2019/04/09 境
+"Canvas_Effect_Extrude_Perspective" = "立体化 (パース)";
+// 2019/04/09 境
+"Canvas_Effect_Extrude_Perspective_Newline" = "立体化\n(パース)";
+// 2020/07/02 境 
+"Canvas_Effect_Waterdrop_Rounded" = "水滴 (丸)";
+// 2017/04/11 丸山
+"Canvas_Effect_Group_AI" = "人工知能";
+// 2017/04/11 丸山  
+"Canvas_Effect_AutoPainter" = "自動色塗り";
+// 2017/05/05 神谷 
+"Canvas_Effect_Table" = "表";
+// 2019/04/08 丸山 
+"Canvas_Effect_Table_Count" = "表 (数)";
+// 2019/04/08 丸山 
+"Canvas_Effect_Table_Size" = "表 (サイズ)";
+// 2017/10/04 神谷 
+"Canvas_Effect_Expansion" = "膨張";
+// 2019/07/17 坂部 
+"Canvas_Effect_Wave" = "波";
+// 2019/09/24 坂部 
+"Canvas_Effect_Ripple" = "波紋";
+// 2019/10/08 坂部 
+"Canvas_Effect_Twirl" = "渦巻き";
+// 2019/10/09 坂部 
+"Canvas_Effect_Fisheye_Lens" = "魚眼レンズ";
+// 2019/10/11 丸山 
+"Canvas_Effect_Group_Pixelate" = "ピクセレート";
+// 2019/10/17 坂部 
+"Canvas_Effect_Polar_Coordinates" = "極座標変換";
+// 2020/08/11 生津　
+"Canvas_Effect_FindEdges" = "輪郭検出";
+// 2020/09/30 生津　
+"Canvas_Effect_GodRays" = "ゴッドレイ";
+// 2021/03/16 東條　
+"Canvas_Effect_CrossFilter" = "クロスフィルター";
+// 2021/04/14 東條　
+"Canvas_Effect_Bloom" = "ブルーム";
+// 2021/05/27 東條　 確認中
+"Canvas_Effect_LevelsAdjustment" = "レベル補正";
+// 2021/05/17 清水　 
+"Canvas_Effect_FindEdgesHand" = "輪郭検出 (手描き風)";
+// 2021/06/10 清水　 
+"Canvas_Effect_FindEdgesHand_Newline" = "輪郭検出\n(手描き風)";
+// 2021/05/17 北谷　
+"Canvas_Effect_Bevel_Outer" = "ベベル (外側) ";
+// 2021/06/21 清水　 確認中
+"Canvas_Effect_Replace_Color" = "色置換";
+// 2019/03/11 丸山  
+"Canvas_Effect_None" = "なし";
+// 2019/05/31 丸山 
+"Canvas_Effect_Confirm_Reset_Parameter" = "%lsフィルターの状態を初期設定に戻しますか？";
+
+// キャンバス：エフェクトパラメータ
+// 2016/01/07 神谷
+"Canvas_Effect_Slider_Brightness" = "明るさ";
+// 2016/01/07 神谷
+"Canvas_Effect_Slider_Contrast" = "コントラスト";
+// 2016/01/16 神谷
+"Canvas_Effect_Slider_Hue" = "色相";
+// 2016/01/16 神谷
+"Canvas_Effect_Slider_Saturation" = "彩度";
+// 2016/01/16 神谷
+"Canvas_Effect_Slider_Lightness" = "明度";
+// 2016/01/23 神谷
+"Canvas_Effect_Slider_Red" = "赤";
+// 2016/01/23 神谷
+"Canvas_Effect_Slider_Green" = "緑";
+// 2016/01/23 神谷
+"Canvas_Effect_Slider_Blue" = "青";
+// 2016/01/20 神谷
+"Canvas_Effect_Slider_BlackSide" = "黒側";
+// 2017/03/31 大中
+"Canvas_Effect_Slider_WhiteSide" = "白側";
+// 2016/01/20 神谷
+"Canvas_Effect_Slider_Middle" = "中間値";
+// 2016/01/21 神谷
+"Canvas_Effect_Slider_Threshold" = "境界値";
+// 2016/01/21 神谷
+"Canvas_Effect_Slider_Count" = "数";
+// 2016/01/23 神谷
+"Canvas_Effect_Slider_Radius" = "半径";
+// 2016/01/27 神谷
+"Canvas_Effect_Slider_Direction" = "方向";
+// 2016/01/27 神谷
+"Canvas_Effect_Slider_Strength" = "強さ";
+// 2016/01/27 神谷
+"Canvas_Effect_Slider_CenterRadius" = "中心半径";
+// 2016/01/27 神谷 
+"Canvas_Effect_Slider_CenterX" = "中心位置X";
+// 2016/01/27 神谷 
+"Canvas_Effect_Slider_CenterY" = "中心位置Y";
+// 2016/01/28 神谷
+"Canvas_Effect_Slider_WaveLength" = "波長";
+// 2016/01/28 神谷
+"Canvas_Effect_Slider_Angle" = "角度";
+// 2016/01/28 神谷
+"Canvas_Effect_Slider_Phase" = "位相";
+// 2016/02/25 中村
+"Canvas_Effect_Slider_Width" = "幅";
+// 2016/03/02 中村
+"Canvas_Effect_Slider_Antialias" = "アンチエイリアス";
+// 2016/03/11 中村
+"Canvas_Effect_Slider_Outer_Width" = "外側の幅";
+// 2016/03/11 中村
+"Canvas_Effect_Slider_Inner_Width" = "内側の幅";
+// 2016/03/11 中村
+"Canvas_Effect_Slider_Opacity" = "不透明度";
+// 2016/03/24 中村
+"Canvas_Effect_Switch_Crystal_Glow" = "結晶光彩";
+// 2016/06/20 丸山 
+"Canvas_Effect_Slider_Distance" = "距離";
+// 2016/10/19 丸山
+"Canvas_Effect_Switch_Repeat" = "リピート";
+// 2016/10/17 丸山
+"Canvas_Effect_Slider_Height_Over_Diameter" = "高さ";
+// 2016/10/17 丸山
+"Canvas_Effect_Slider_Refraction_Index" = "屈折率";
+// 2016/10/17 丸山
+"Canvas_Effect_Slider_Reflection_Intensity" = "反射強度";
+// 2016/10/19 丸山
+"Canvas_Effect_Slider_Highlight_Size" = "ハイライトサイズ";
+// 2016/10/21 丸山
+"Canvas_Effect_Slider_Highlight_Direction" = "ハイライト方向";
+// 2016/10/21 丸山
+"Canvas_Effect_Slider_Highlight_Angle" = "ハイライト角度";
+// 2017/01/04 中村 
+"Canvas_Effect_Slider_EdgeDarkness" = "輪郭線の濃さ";
+// 2017/01/04 中村 
+"Canvas_Effect_Slider_ScreenToneSize" = "トーンの大きさ";
+// 2017/01/05 中村 
+"Canvas_Effect_Slider_DayNight" = "昼 - 夜";
+// 2017/01/23 中村 
+"Canvas_Effect_Slider_ColorOrder" = "色の順序";
+// 2017/04/10 丸山
+"Canvas_Effect_Button_Paint" = "色塗り";
+// 2017/05/05 神谷
+"Canvas_Effect_Segment_Specified" = "指定";
+// 2017/05/05 神谷
+"Canvas_Effect_Segment_Count" = "数";
+// 2017/05/05 神谷
+"Canvas_Effect_Segment_Size" = "サイズ";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_Columns" = "列数";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_Rows" = "行数";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_Height" = "高さ";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_Thickness" = "線の太さ";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_TopMargin" = "上余白";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_BottomMargin" = "下余白";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_LeftMargin" = "左余白";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_RightMargin" = "右余白";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_CellSpaceH" = "水平間隔";
+// 2017/05/05 神谷
+"Canvas_Effect_Slider_CellSpaceV" = "垂直間隔";
+// 2017/05/05 神谷
+"Canvas_Effect_Color_Line" = "線の色";
+// 2017/05/05 神谷
+"Canvas_Effect_Color_Fill" = "塗りつぶし色";
+// 2019/06/05 丸山
+"Canvas_Effect_Slider_Opacity_Line" = "線の不透明度";
+// 2019/06/05 丸山 
+"Canvas_Effect_Slider_Opacity_Fill" = "塗りつぶし不透明度";
+// 2017/10/04 神谷
+"Canvas_Effect_Slider_Expansion" = "膨張量";
+// 2017/10/05 神谷 清水  確認中
+"Canvas_Effect_Button_IgnitionPoint" = "発火点";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Inner_Radius" = "内側半径";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Outer_Radius" = "外側半径";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Line_Space" = "線の間隔";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Groups_Of_Lines" = "まとまりの数";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Jitter_Of_Inner_Radius" = "内側半径のゆらぎ";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Jitter_Of_Outer_Radius" = "外側半径のゆらぎ";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Jitter_Of_Thickness" = "線の太さのゆらぎ";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Jitter_Of_LineSpace" = "線の間隔のゆらぎ";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Jitter_Of_Groups" = "まとまりのゆらぎ";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Curve" = "カーブ";
+// 2017/11/06 浅田　
+"Canvas_Effect_Slider_Aspect_Ratio" = "縦横比";
+// 2017/11/14 浅田　
+"Canvas_Effect_Button_Color" = "線の色";
+// 2017/11/20 浅田　
+"Canvas_Effect_Segment_Fade" = "入り抜き";
+// 2019/01/16 浅田 
+"Canvas_Effect_Segment_Inward" = "内向き";
+// 2019/01/16 浅田 
+"Canvas_Effect_Segment_Outward" = "外向き";
+// 2019/01/16 浅田 
+"Canvas_Effect_Segment_Both_Sides" = "両向き";
+// 2019/01/16 浅田 
+"Canvas_Effect_Segment_Triangle" = "三角形";
+// 2019/01/16 浅田 
+"Canvas_Effect_Segment_Rectangle" = "長方形";
+// 2018/01/10 浅田
+"Canvas_Effect_Slider_Windings" = "波の数";
+// 2018/06/29 中村
+"Canvas_Effect_Slider_Number_Of_Curves" = "カーブの数";
+// 2018/06/29 中村
+"Canvas_Effect_Slider_Inner_Wave_Height" = "内側の波の大きさ";
+// 2018/06/29 中村
+"Canvas_Effect_Slider_Inner_Waves" = "内側の波の数";
+// 2018/01/16 浅田 
+"Canvas_Effect_Slider_Length" = "線の長さ";
+// 2017/01/16 浅田　
+"Canvas_Effect_Slider_Jitter_Of_Length" = "線の長さのゆらぎ";
+// 2017/12/28 神谷 
+"Canvas_Effect_Slider_Scale" = "拡大縮小";
+// 2017/12/28 神谷 
+"Canvas_Effect_Slider_Rough" = "ざらつき";
+// 2017/12/29 神谷 
+"Canvas_Effect_Segment_ColorType" = "色タイプ";
+// 2017/12/29 神谷 
+"Canvas_Effect_Segment_Rgb" = "RGB";
+// 2017/12/29 神谷 
+"Canvas_Effect_Segment_Alpha" = "不透明度";
+// 2017/12/29 神谷 
+"Canvas_Effect_Color" = "色";
+// 2018/01/30 浅田 
+"Canvas_Effect_Label_Channel" = "チャンネル";
+// 2018/01/30 浅田 
+"Canvas_Effect_Label_Rgb" = "RGB";
+// 2018/01/30 浅田 
+"Canvas_Effect_Label_R" = "赤";
+// 2018/01/30 浅田 
+"Canvas_Effect_Label_G" = "緑";
+// 2018/01/30 浅田 
+"Canvas_Effect_Label_B" = "青";
+// 2018/01/30 浅田 
+"Canvas_Effect_Label_Tone_Curve" = "トーンカーブ";
+// 2018/02/06 浅田
+"Canvas_Effect_Label_Input" = "入力";
+// 2018/02/06 浅田
+"Canvas_Effect_Label_Output" = "出力";
+// 2018/04/05 浅田　
+"Canvas_Effect_Gradation_Slider" = "グラデーション";
+// 2018/06/07 大中
+"Canvas_Effect_Alert_Explain_Payment_Item" = "%lsはプレミアム機能です。プレミアム会員になることで利用可能になります。商品説明をみますか？";
+// 2018/05/15 近藤　
+"Canvas_Effect_Alert_Transparent_LineDrawing" = "線画があるレイヤーを作業レイヤーにしてください。";
+// 2018/05/15 近藤　
+"Canvas_Effect_Alert_Transparent_CurrentLayer" = "作業レイヤーがすべて透明のため効果がありません。他のレイヤーを作業レイヤーにしてください。";
+// 2018/05/14 近藤　
+"Canvas_Effect_Alert_Transparent_UpperLayer" = "上のレイヤーがすべて透明のため効果がありません。他のレイヤーを作業レイヤーにしてください。";
+// 2018/05/14 近藤　
+"Canvas_Effect_Alert_Transparent_LowerLayer" = "下のレイヤーがすべて透明のため効果がありません。他のレイヤーを作業レイヤーにしてください。";
+// 2019/06/20 丸山 
+"Canvas_Effect_Alert_Transparent_NotSuitable" = "このフィルターは完全に透明なレイヤーには適していません。他のレイヤーを作業レイヤーにしてください。";
+// 2020/08/05 境 
+"Canvas_Effect_Alert_Transparent_Background" = "背景がすべて透明なため効果がありません。他のレイヤーを作業レイヤーにしてください。";
+// 2021/06/03 江野畑 
+"Canvas_Effect_Alert_Background_NotSuitable" = "このフィルターは、参照レイヤーの背景に絵がある状況に適しています。";
+// 2020/09/09 境 
+"Canvas_Effect_Alert_Encode_Error" = "QRコードのエンコードに失敗しました。";
+// 2018/05/22 浅田
+"Canvas_Effect_Switch_Transparent" = "透過";
+// 2019/03/14 境 
+"Canvas_Effect_Segment_Type" = "タイプ";
+// 2019/03/14 境 
+"Canvas_Effect_Segment_Color" = "カラー";
+// 2019/03/14 境 
+"Canvas_Effect_Segment_GrayScale" = "グレースケール";
+// 2019/03/22 境 
+"Canvas_Effect_Slider_Amount" = "量";
+// 2019/03/22 境 
+"Canvas_Effect_Slider_ColorShift" = "色ずれ";
+// 2019/04/03 丸山 
+"Canvas_Effect_Reference_Layer" = "参照";
+// 2019/04/03 丸山 
+"Canvas_Effect_Upper_Layer" = "上のレイヤー";
+// 2019/04/03 丸山 
+"Canvas_Effect_Lower_Layer" = "下のレイヤー";
+// 2020/07/21 境 
+"Canvas_Effect_Background" = "背景";
+// 2019/04/02 境 
+"Canvas_Effect_Button_Highlight" = "ハイライト";
+// 2019/04/02 境 
+"Canvas_Effect_Button_Environment_Color" = "環境光";
+// 2019/05/08 境 
+"Canvas_Effect_Slider_Smoothness" = "滑らかさ";
+// 2019/05/08 境 
+"Canvas_Effect_Slider_Variance" = "ばらつき";
+// 2019/06/19 境
+"Canvas_Effect_Slider_Size" = "大きさ";
+// 2019/07/17 坂部 
+"Canvas_Effect_Slider_Amplitude" = "振幅";
+// 2019/09/24 坂部 
+"Canvas_Effect_Slider_Distortion" = "ゆがみ";
+// 2019/10/08 坂部 
+"Canvas_Effect_Slider_Twist" = "ねじれ";
+// 2019/10/08 坂部 
+"Canvas_Effect_Slider_Tension" = "ひっぱり";
+// 2019/10/17 坂部 
+"Canvas_Effect_Segment_Convert_To" = "変換先";
+// 2019/10/17 坂部 
+"Canvas_Effect_Segment_Polar" = "極座標";
+// 2019/10/17 坂部 
+"Canvas_Effect_Segment_Rectangular" = "直交座標";
+// 2019/11/28 境 
+"Canvas_Effect_Slider_Density" = "密度";
+// 2019/12/12 境 
+"Canvas_Effect_Slider_Flatness" = "つぶし";
+// 2019/12/12 境 
+"Canvas_Effect_Slider_Roundness" = "丸み";
+// 2020/04/09 境
+"Canvas_Effect_Slider_Depth" = "奥行き";
+// 2020/05/21 境
+"Canvas_Effect_Switch_Shading" = "シェーディング";
+// 2020/08/12 生津 
+"Canvas_Effect_DropDown_Algorithm" = "アルゴリズム";
+// 2020/08/12 生津
+"Canvas_Effect_DropDown_Algorithm_Sobel_Gray" = "ソーベル (グレー)";
+// 2020/08/12 生津
+"Canvas_Effect_DropDown_Algorithm_Sobel_Color" = "ソーベル (カラー)";
+// 2020/08/12 生津 
+"Canvas_Effect_DropDown_Algorithm_Dilate_Difference_Gray" = "膨張差分 (グレー)";
+// 2020/08/12 生津 
+"Canvas_Effect_DropDown_Algorithm_Dilate_Difference_Color" = "膨張差分 (カラー)";
+// 2020/08/12 生津
+"Canvas_Effect_DropDown_Algorithm_Laplacian_Gray" = "ラプラシアン (グレー)";
+// 2020/08/12 生津
+"Canvas_Effect_DropDown_Algorithm_Laplacian_Color" = "ラプラシアン (カラー)";
+// 2020/07/29 境 
+"Canvas_Effect_Slider_Shadow" = "影";
+// 2020/08/06 境 
+"Canvas_Effect_Slider_Detail" = "ディティール";
+// 2020/08/19 坂部 
+"Canvas_Effect_EditBox_Text" = "テキスト";
+// 2020/11/11 境 
+"Canvas_Effect_Slider_Slope" = "傾き";
+// 2021/03/24 東條  
+"Canvas_Effect_Slider_Area" = "面積";
+// 2021/05/06 東條 
+"Canvas_Effect_Slider_Balanced" = "バランス";
+// 2021/05/20 東條  確認中
+"Canvas_Effect_Label_Histogram" = "ヒストグラム";
+// 2021/06/07 東條  確認中
+"Canvas_Effect_Button_Auto" = "自動補正";
+// 2021/06/29 東條  確認中
+"Canvas_Effect_Slider_Input_Levels" = "入力レベル";
+// 2021/06/29 東條  確認中
+"Canvas_Effect_Slider_Output_Levels" = "出力レベル";
+// 2021/07/05 北谷  
+"Canvas_Effect_Switch_Blur_Joint" = "つなぎ目をぼかす";
+// 2021/05/17 清水  
+"Canvas_Effect_Color_Outer" = "色 1";
+// 2021/05/17 清水  
+"Canvas_Effect_Color_Inner" = "色 2";
+// 2021/05/24 清水  
+"Canvas_Effect_Switch_Compose" = "作業レイヤーと合成";
+// 2021/06/03 清水  
+"Canvas_Effect_Slider_Sensitivity" = "感度";
+// 2021/06/09 清水  
+"Canvas_Effect_Slider_Amount_of_Lines" = "線の量";
+// 2021/06/11 清水  
+"Canvas_Effect_Slider_Opacity1" = "不透明度 1";
+// 2021/06/11 清水  
+"Canvas_Effect_Slider_Opacity2" = "不透明度 2";
+// 2021/06/23 清水  確認中
+"Canvas_Effect_Segment_Compose" = "合成方法";
+// 2021/06/23 清水  確認中
+"Canvas_Effect_Slider_Fuzziness" = "許容量";
+// 2021/06/23 清水  確認中
+"Canvas_Effect_Slider_Range" = "範囲";
+// 2021/06/23 清水  確認中
+"Canvas_Effect_Switch_Show_Selection" = "選択範囲を表示";
+// 2021/07/07 清水  確認中
+"Canvas_Effect_Segment_SelectionMode" = "合成方法";
+// 2021/09/17 清水  確認中
+"Canvas_Effect_Button_Reference_Point" = "参照点";
+
+// キャンバス：図形ツール
+// 2015/08/27 大中 
+"Canvas_Shape_ColorPicker_Palette" = "パレット";
+// 2015/08/27 大中 
+"Canvas_Shape_ColorPicker_Wheel" = "ホイール";
+// 2018/05/09 井亦 
+"Canvas_Shape_ColorPicker_Rgb" = "RGB";
+// 2015/08/27 大中
+"Canvas_Shape_Add_Error_MaxLayerNum_Title" = "最大レイヤー";
+// 2015/08/27 大中
+"Canvas_Shape_Add_Error_SelectionLayer_Title" = "%ls";
+// 2016/09/06 大中
+"Canvas_Shape_Setting_Style" = "スタイル";
+// 2016/09/06 大中 
+"Canvas_Shape_Setting_Style_Title" = "図形属性　スタイル";
+// 2016/07/14 大中 
+"Canvas_Shape_Setting_Border_Thickness" = "枠線の太さ";
+// 2016/07/14 大中 
+"Canvas_Shape_Setting_Border_Color" = "枠線の色";
+// 2016/07/14 大中 
+"Canvas_Shape_Setting_Fill_Color" = "塗りつぶしの色";
+// 2016/09/06 大中
+"Canvas_Shape_Setting_Order" = "並べ替え";
+// 2016/09/06 大中 
+"Canvas_Shape_Setting_Order_Title" = "図形属性　並べ替え";
+// 2016/09/06 大中 
+"Canvas_Shape_Setting_Order_None" = "このシェイプと重なっているシェイプはありません";
+// 2016/09/06 大中
+"Canvas_Shape_Setting_Delete" = "削除";
+// 2016/09/06 大中 
+"Canvas_Shape_Setting_Delete_Title" = "図形属性　削除";
+// 2016/09/06 大中 
+"Canvas_Shape_Setting_Delete_Label" = "このシェイプを削除します";
+// 2016/07/14 大中
+"Canvas_Shape_Setting_Delete_Button" = "削除する";
+
+// キャンバス：テキストツール
+// 2017/03/31 大中
+"Canvas_Shape_Text" = "文字入れ";
+// 2017/03/31 大中
+"Canvas_Shape_Text_Add" = "文字追加";
+// 2017/03/31 大中
+"Canvas_Shape_Text_Add_Error_MaxLayerNum_Message" = "最大レイヤー数に達しているため、文字レイヤーを追加できません。";
+// 2017/03/31 大中
+"Canvas_Shape_Text_Add_Error_SelectionLayer_Message" = "選択レイヤーに文字を追加できません。他のレイヤーを選択してください。";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Title" = "文字";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Font" = "フォント";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Alignment_Left" = "左寄せ";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Alignment_Center" = "中央";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Alignment_Right" = "右寄せ";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Direction_Horizontal" = "横書き";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Text_Direction_Vertical" = "縦書き";
+// 2017/03/31 大中 
+"Canvas_Shape_Text_Property_Text_Multiple" = "複数の文字を選択しているので、内容の変更はできません。";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_SizePosition_Title" = "サイズ";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_SizePosition_FontSize" = "フォントサイズ";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Style_Title" = "スタイル";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Style_TextColor" = "文字色";
+// 2016/03/23 大中
+"Canvas_Shape_Text_Property_Style_OutlineColor" = "ふちどり色";
+// 2016/03/23 大中
+"Canvas_Shape_Text_Property_Style_OutlineWidth" = "ふちどり幅";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Background_Title" = "背景";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Background_BackgroundColor" = "背景色";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Background_HorizontalPadding" = "余白幅";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Background_VerticalPadding" = "余白高さ";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Spacing_Title" = "文字間隔";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Spacing_CharacterSpacing" = "文字間隔";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Spacing_LineSpacing" = "行間";
+// 2015/10/16 大中
+"Canvas_Shape_Text_Property_Spacing_Sample" = "\nサンプル";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Order_Title" = "並べ替え";
+// 2017/03/31 大中
+"Canvas_Shape_Text_Property_Order_None" = "この文字と重なっている文字はありません";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Delete_Title" = "削除";
+// 2017/03/31 大中
+"Canvas_Shape_Text_Property_Delete_Label" = "この文字を削除します";
+// 2015/08/27 大中
+"Canvas_Shape_Text_Property_Delete_Button" = "削除する";
+// 2018/05/24 近藤
+"Canvas_Shape_Text_Font_Title" = "フォント (%s)";
+// 2015/12/14 大中
+"Canvas_Shape_Text_Font_All" = "すべて";
+// 2015/12/14 大中
+"Canvas_Shape_Text_Font_Favorite" = "お気に入り";
+// 2015/12/14 大中 
+"Canvas_Shape_Text_Font_Japanese" = "日本語";
+// 2018/03/01 近藤
+"Canvas_Shape_Text_Font_Traditional_Chinese" = "中国語 (繁体字)";
+// 2018/03/01 近藤
+"Canvas_Shape_Text_Font_Simplified_Chinese" = "中国語 (簡体字)";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Korean" = "韓国語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Thai" = "タイ語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Hindi" = "ヒンディー語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Arabic" = "アラビア語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Hebrew" = "ヘブライ語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Vietnamese" = "ベトナム語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Russian" = "ロシア語";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Greek" = "ギリシャ語";
+// 2015/12/14 大中
+"Canvas_Shape_Text_Font_Recently" = "最近";
+// 2015/12/14 大中 
+"Canvas_Shape_Text_Font_Other" = "その他";
+// 2016/03/30 大中
+"Canvas_Shape_Text_Font_Name_Suffix" = "サンプル";
+// 2015/12/14 大中
+"Canvas_Shape_Text_Font_Favorite_Confirm_Title" = "お気に入り";
+// 2015/12/14 大中
+"Canvas_Shape_Text_Font_Favorite_Confirm_Message" = "%lsをお気に入りから削除してよろしいですか？";
+// 2016/03/30 大中
+"Canvas_Shape_Text_Font_Favorite_Empty_Message" = "★をタップでお気に入り追加できます";
+// 2017/08/18 丸山
+"Canvas_Shape_Text_Font_Region" = "地域";
+// 2019/01/16 浅田 
+"Canvas_Shape_Text_Add_Font_Web" = "Webフォント追加";
+// 2017/08/18 丸山
+"Canvas_Shape_Text_Font_Additional" = "追加フォント";
+// 2017/08/18 丸山
+"Canvas_Shape_Text_Font_Web" = "Webフォント";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Preinstall" = "プリインストール";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Others" = "その他";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Connection_Failed" = "通信エラー: タップで再接続";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Connecting" = "通信中...";
+// 2017/08/24 丸山
+"Canvas_Shape_Text_Font_Show_License" = "ライセンス表示";
+// 2017/08/25 丸山
+"Canvas_Shape_Text_Font_Search_Site" = "http://www.google.co.jp/search?q=%s";
+// 2017/08/25 丸山
+"Canvas_Shape_Text_Font_Search_Keyword" = "フリーフォント";
+// 2017/08/25 丸山
+"Canvas_Shape_Text_Font_Download_Error_Title" = "エラー";
+// 2017/08/25 丸山
+"Canvas_Shape_Text_Font_Download_Error_Message" = "対応するフォントが %ls 内に見つかりませんでした。";
+// 2017/08/25 丸山
+"Canvas_Shape_Text_Font_Download_Complete_Title" = "インストールしました";
+// 2017/08/25 丸山
+"Canvas_Shape_Text_Font_Download_Complete_Message" = "%ls 内のフォントをインストールしました。";
+// 2017/08/31 丸山
+"Canvas_Shape_Text_Font_Uninstall_Message" = "%ls\nローカルのフォントファイルを削除します。後から再度ダウンロードすることが可能です。削除しますか？";
+// 2017/08/31 丸山
+"Canvas_Shape_Text_Font_Uninstall_Message_Web" = "%ls\nローカルのフォントファイルを削除します。削除しますか？";
+// 2017/09/08 丸山
+"Canvas_Shape_Text_Font_Installed_Font_Count" = "%d件のフォントをインストールしました。";
+// 2017/09/11 丸山
+"Canvas_Shape_Text_Font_Installed_Font_Count_Android" = "%1$d件のフォントをインストールしました。";
+// 2017/09/12 丸山 丸山 
+"Canvas_Shape_Text_Font_Storage_Error" = "ストレージ容量不足のため、フォントをインストールできません。";
+// 2019/04/10 浅田
+"Canvas_Shape_Text_Font_License_File_Not_Found_Error" = "ライセンスファイルが見つかりません。\n詳細: %ls";
+// 2021/08/23 境　
+"Canvas_Shape_Text_Font_Prime" = "プレミアムフォント";
+
+// WebViewWindow
+// 2017/09/01 丸山
+"Webview_Window_Confirm_Stop_Download" = "ダウンロード中のファイルがあります。中断してよろしいですか？";
+// 2017/09/13 丸山 丸山 
+"Webview_Window_Warn_Free_Storage" = "ストレージ容量不足のため、ダウンロードを中止しました。";
+// 2017/08/24 丸山
+"Webview_Window_Error_Title" = "通信エラー";
+// 2017/08/24 丸山
+"Webview_Window_Error_Content" = "インターネットに接続できませんでした。通信環境をご確認ください。";
+
+// キャンバス：コマ割りツール
+// 2016/07/12 大中 
+"Canvas_Shape_Frame" = "枠";
+// 2016/09/07 大中 
+"Canvas_Shape_Frame_Name" = "コマ%d";
+// 2016/07/27 大中 
+"Canvas_Shape_Frame_Add" = "枠追加";
+// 2016/07/27 大中 
+"Canvas_Shape_Frame_Add_Error_MaxLayerNum_Message" = "最大レイヤー数に達しているため、枠レイヤーを追加できません。";
+// 2016/07/27 大中 
+"Canvas_Shape_Frame_Add_Error_SelectionLayer_Message" = "選択レイヤーに枠を追加できません。他のレイヤーを選択してください。";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Add_Horizontal_Space" = "左右余白";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Add_Vertical_Space" = "上下余白";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Add_Frame_Thickness" = "枠太さ";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Divider" = "コマ割り";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Select" = "選択";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Divider_Setting" = "コマ割り設定";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Divider_Setting_Horizontal_Interval" = "左右の間隔";
+// 2016/07/14 大中 
+"Canvas_Shape_Frame_Divider_Setting_Vertical_Interval" = "上下の間隔";
+// 2016/07/27 大中 
+"Canvas_Shape_Frame_Setting_Delete_Label" = "この枠を削除する";
+
+// キャンバス：エラー系
+// 2017/02/20 大中 
+"Canvas_Vector_Open_Error" = "作品のオープンに失敗しました。\n詳細: %@";
+// 2011/07/20 大中
+"Canvas_Cache_Folder_Error" = "キャッシュフォルダの作成に失敗しました。\n詳細: %@";
+// 2014/09/05 大中
+"Canvas_Editing_Folder_Error" = "編集中フォルダの作成に失敗しました。\n詳細: %@";
+// 2011/07/20 大中
+"Canvas_Redo_File_Error" = "リドゥファイルのオープンに失敗しました。\n詳細: %@";
+// 2017/02/20 大中 
+"Canvas_Create_Canvas_Error" = "作品の作成に失敗しました。\n詳細: %@";
+// 2014/11/06 大中 丸山 
+"Storage_Full_Error" = "ストレージ容量不足のため、編集を継続できません。";
+// 2015/01/05 井亦 丸山 
+"Canvas_Save_Storage_Full_Error" = "ストレージ容量不足のため、作品を保存できません。";
+// 2013/02/25 大中
+"Canvas_Cache_Not_Exist_Error" = "キャッシュファイルが存在しないため、編集を継続できません。";
+// 2017/03/28 大中 
+"Canvas_Broken_Vector_Error" = "作品ファイル (ipv) の破損を検出したため、編集を継続できません。";
+// 2014/05/26 大中
+"Canvas_Import_Photo_Library_Unavailable" = "フォトライブラリを使用できません。";
+// 2019/11/01 丸山 
+"Canvas_Import_Cloud_Photo_Error" = "インターネット接続がオフラインのため、iCloudに保存されている写真のダウンロードに失敗しました。";
+// 2018/03/19 大中 
+"Canvas_Import_Photo_Library_NoApp_Android" = "画像選択アプリを起動できませんでした。ギャラリーアプリまたはファイル管理アプリをインストールしてください。";
+// 2014/11/11 大中
+"Canvas_Import_Photo_Library_Error" = "写真の読み込みに失敗しました。\n詳細: %@";
+// 2012/01/30 大中
+"Canvas_Import_Library_Memory_Error" = "メモリ不足のため、写真の読み込みに失敗しました。\n他のアプリを終了した上で再度実行してください。";
+// 2013/06/06 大中
+"Canvas_Memory_Lack_Error" = "メモリ不足のため、編集を継続できません。";
+// 2015/03/09 大中 丸山 
+"Canvas_Export_Layer_Photo_Library_Error" = "画像をフォトライブラリに保存できませんでした。\n詳細: %ls";
+// 2015/09/29 寶木原 丸山 
+"Canvas_Export_Layer_Photo_Library_Error_Android" = "画像をギャラリーに保存できませんでした。\n詳細: %ls";
+
+// 設定ウィンドウ
+// 2017/03/31 大中 
+"Canvas_Configuration" = "設定";
+// 2018/02/08 近藤　
+"Canvas_Configuration_Gesture" = "ジェスチャー";
+// 2018/02/08 近藤　
+"Canvas_Configuration_TwoFingersTapUndo" = "2本指タップで取り消し";
+// 2018/02/08 近藤　
+"Canvas_Configuration_ThreeFingersTapRedo" = "3本指タップでやり直し";
+// 2016/09/06 神谷
+"Canvas_Configuration_UserInterface" = "ユーザインターフェース";
+// 2017/03/31 大中 
+"Canvas_Configuration_QuickSpuit" = "クイックスポイト";
+// 2017/03/28 大中
+"Canvas_Configuration_CanvasZoomLinearFilter" = "ビュー拡大時の補間";
+// 2015/09/29 中村
+"Canvas_Configuration_CanvasRotation" = "ビューの回転";
+// 2016/10/21 神谷　
+"Canvas_Configuration_ColorTheme" = "ウィンドウ色";
+// 2016/10/21 神谷　
+"Canvas_Configuration_ColorTheme_Black" = "黒";
+// 2016/10/21 神谷　
+"Canvas_Configuration_ColorTheme_White" = "白";
+// 2017/03/28 大中
+"Canvas_Configuration_DrawingExtraction" = "画像読み込み後に線画抽出";
+// 2017/11/07 大中
+"Canvas_Configuration_ToolPosition" = "ツール選択の位置";
+// 2017/06/12 武藤
+"Canvas_Configuration_ToolPosition_Left" = "左";
+// 2017/06/12 武藤
+"Canvas_Configuration_ToolPosition_Right" = "右";
+// 2017/06/12 武藤
+"Canvas_Configuration_ToolPosition_Popup" = "ポップアップ";
+// 2017/03/24 武藤
+"Canvas_Configuration_ToolSelectionWindowHideLabel" = "ツール選択のボタン名表示";
+// 2018/11/12 西村 
+"Canvas_Configuration_Sound" = "サウンド";
+// 2019/02/04 西村 
+"Canvas_Configuration_LayerItemHeight" = "レイヤー行高さ";
+// 2019/10/01 丸山 
+"Canvas_Configuration_Undo_Message" = "取り消し時にメッセージ表示";
+// 2020/05/18 丸山 
+"Canvas_Configuration_LayerReorder" = "左端をドラッグしてレイヤーを並べ替え";
+// 2016/04/21 大中
+"Canvas_Configuration_UseFeedbackLoop" = "以前の合成処理を使用";
+// 2020/10/05 稲垣 
+"Canvas_Configuration_Cloud" = "クラウド";
+// 2020/10/05 稲垣 
+"Canvas_Configuration_CloudSynchronize" = "クラウド同期";
+// 2020/10/05 稲垣 稲垣
+"Canvas_Configuration_CloudSynchronizeOnMobile" = "モバイル通信でも自動で同期";
+// 2021/11/29 稲垣 要翻訳
+"Canvas_Configuration_NotSleepDuringCloudSynchronization" = "同期中にスリープしない";
+// 2020/10/21 稲垣 
+"Canvas_Configuration_CloudDeleteAction" = "同期ファイル削除時の動作";
+// 2020/10/21 稲垣 
+"Canvas_Configuration_CloudDeleteAction_NoDelete" = "ローカルファイルだけ削除";
+// 2020/10/21 稲垣 
+"Canvas_Configuration_CloudDeleteAction_Delete" = "クラウドのファイルも削除";
+// 2021/07/05 稲垣 
+"Canvas_Configuration_CloudUsedCapacity" = "使用済み容量";
+// 2021/07/05 稲垣 
+"Canvas_Configuration_CloudUsedCapacity_Getting" = "取得中...";
+// 2021/07/05 稲垣 
+"Canvas_Configuration_CloudUsedCapacity_FailedToGet" = "通信エラー";
+// 2021/07/06 稲垣 
+"Canvas_Configuration_CloudIncreaseCapacity" = "容量を増やす";
+// 2015/09/14 大中
+"Canvas_Configuration_PressureSensitivity" = "筆圧";
+// 2017/03/22 大中
+"Canvas_Configuration_PressureSensitivity_Use" = "筆圧感知";
+// 2017/03/28 大中
+"Canvas_Configuration_PressureSensitivity_Thickness_To_Pressure" = "筆圧対太さ";
+// 2017/03/28 大中
+"Canvas_Configuration_PressureSensitivity_Opacity_To_Pressure" = "筆圧対不透明度";
+// 2017/04/18 北澤
+"Canvas_Configuration_PressureSensitivity_Adjust" = "筆圧調整";
+// 2017/04/18 北澤
+"Canvas_Configuration_PressureSensitivity_Output_To_Pressure" = "出力";
+// 2017/02/28 北澤
+"Canvas_Configuration_PressureSensitivity_Test" = "試し書き";
+// 2017/03/01 北澤
+"Canvas_Configuration_TouchOffset_Adjust" = "タッチ位置調整";
+// 2017/11/07 中村 
+"Canvas_Configuration_PressureSensitivity_WeakSensitivity" = "弱設定";
+// 2012/02/02 大中
+"Canvas_Configuration_AddOn" = "アドオン";
+// 2018/03/15 浅田 
+"Canvas_Configuration_AddOn_Show_Description" = "広告を非表示にする";
+// 2018/05/25 大中 丸山 
+"Canvas_Configuration_AddOn_Show_ProductInfo" = "商品説明を見る";
+// 2012/02/02 大中
+"Canvas_Configuration_AddOn_Purchased" = "購入済";
+// 2012/02/01 大中
+"Canvas_Configuration_AddOn_Equivalent" = "有料版同等機能";
+// 2013/03/05 大中
+"Canvas_Configuration_AddOn_RemoveAds" = "広告除去アドオン";
+// 2018/03/15 浅田 
+"Canvas_Configuration_AddOn_Paid_Features" = "有料機能アドオン";
+// 2018/06/06 大中
+"Canvas_Configuration_AddOn_Prime" = "プレミアム会員";
+// 2021/01/19 江野畑 
+"Canvas_Configuration_AddOn_Prime_Monthly" = "プレミアム会員月額プラン";
+// 2021/01/19 江野畑 
+"Canvas_Configuration_AddOn_Prime_Yearly" = "プレミアム会員年額プラン";
+// 2021/01/19 江野畑 
+"Canvas_Configuration_AddOn_Monthly_Plan" = "月額プラン";
+// 2021/01/19 江野畑 
+"Canvas_Configuration_AddOn_Show_Yearly_Plan" = "年額プランの説明を見る";
+// 2021/01/19 江野畑 
+"Canvas_Configuration_AddOn_Change_Yearly_Plan" = "年額プランに変更するとお得です。";
+// 2018/06/18 井亦
+"Canvas_Configuration_AddOn_Restore" = "購入済み権利の復元";
+// 2012/01/04 大中 丸山 
+"Canvas_Configuration_Stylus" = "筆圧対応スタイラス";
+// 2018/11/27 丸山  
+"Canvas_Stylus_Settings" = "スタイラス設定";
+// 2012/01/04 大中
+"Canvas_Configuration_Stylus_iPen" = "iPen";
+// 2012/02/16 大中
+"Canvas_Configuration_Stylus_Review" = "レビュー";
+// 2015/01/08 井亦
+"Canvas_Configuration_Stylus_iPen_Whats" = "iPenとは？";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_NotConnected" = "iPenを接続してください";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_Connected" = "iPen接続中";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_BatteryState" = "iPenのバッテリー状態: %ls";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_BatteryState_Low" = "残りわずか";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_BatteryState_Good" = "問題なし";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_Calibration_Finish" = "キャリブレーションが完了しました。";
+// 2012/01/17 大中
+"Canvas_Configuration_IPen_Calibration_Failed" = "キャリブレーションに失敗しました。\nもう一度行ってください。";
+// 2017/03/31 大中 
+"Canvas_Tips_Need_IPen_Calibration" = "iPenの接続を検出しました。iPenの利用にはキャリブレーションが必要です。ツールバー左のツール選択ボタンから設定をタップし、iPenのキャリブレーションを行ってください。";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_DigitalStylus" = "デジタルスタイラス";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_Support" = "対応スタイラス";
+// 2013/08/28 大中
+"Canvas_Configuration_Stylus_Palm_Rejection" = "パームリジェクション";
+// 2021/06/28 境　 
+"Canvas_Configuration_Stylus_Display_Brush_Size" = "ホバーで太さマーク表示";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Thickness_To_Pressure" = "筆圧対太さ";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Opacity_To_Pressure" = "筆圧対不透明度";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Button1" = "ボタン1";
+// 2012/10/09 大中
+"Canvas_Configuration_Stylus_Button2" = "ボタン2";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_BrushEraser" = "ブラシ/消しゴム";
+// 2017/03/31 大中 
+"Canvas_Configuration_Stylus_Shortcut_Spuit" = "スポイト";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_FullScreen" = "フルスクリーン";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_ZoomFit" = "ズームフィット";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_Undo" = "取り消し";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_Redo" = "やり直し";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_BrushWindow" = "ブラシウインドウ";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_ColorPalette" = "カラーパレット";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Shortcut_LayerWindow" = "レイヤーウインドウ";
+// 2013/08/28 大中
+"Canvas_Configuration_Stylus_Shortcut_PalmRejection" = "パームリジェクション";
+// 2012/10/15 大中
+"Canvas_Configuration_Stylus_Name_NotSelection" = "選択なし";
+// 2012/10/04 大中
+"Canvas_Configuration_Stylus_Name_NotConnected" = "未接続";
+// 2012/10/15 大中
+"Canvas_Configuration_Stylus_Name_NotConnected_Complex" = "未接続: %ls";
+// 2013/08/28 大中
+"Canvas_Configuration_Stylus_Name_Connecting_Simple" = "接続中...";
+// 2013/08/28 大中
+"Canvas_Configuration_Stylus_Name_Connecting_Complex" = "接続中...: %ls";
+// 2018/05/11 大中 
+"Canvas_Configuration_Stylus_Name_Activating" = "有効化中...: %ls";
+// 2013/08/28 大中
+"Canvas_Configuration_Stylus_Name_Connected_Simple" = "接続済";
+// 2013/08/28 大中
+"Canvas_Configuration_Stylus_Name_Connected_Complex" = "接続済: %ls";
+// 2018/05/11 大中 
+"Canvas_Configuration_Stylus_Name_Available" = "利用可能: %ls";
+// 2018/05/11 大中 
+"Canvas_Configuration_Stylus_Name_Unavailable" = "利用不可: %ls";
+// 2013/08/01 大中
+"Canvas_Configuration_Stylus_Name_Wacom_Intuos_Creative_Stylus" = "Wacom Intuos Creative Stylus";
+// 2015/06/03 大中
+"Canvas_Configuration_Stylus_Name_Wacom_Stylus" = "Wacom Stylus";
+// 2015/10/27 大中
+"Canvas_Configuration_Stylus_Name_Apple_Pencil" = "Apple Pencil";
+// 2015/06/03 丸山
+"Canvas_Configuration_Stylus_Name_SonarPen" = "SonarPen";
+// 2018/04/18 近藤
+"Canvas_Configuration_Stylus_Name_S_Pen" = "S-Pen";
+// 2018/04/18 近藤
+"Canvas_Configuration_Stylus_Name_Yoga" = "Real Pen";
+// 2018/04/18 近藤
+"Canvas_Configuration_Stylus_Name_Shield" = "Direct Stylus 2";
+// 2018/05/14 大中
+"Canvas_Configuration_Stylus_Name_Challenge_Pen" = "専用ペン";
+// 2018/05/15 大中
+"Canvas_Configuration_Stylus_Name_ArrowsTab_Pen" = "arrows スマートスタイラスペン";
+// 2018/12/03 丸山
+"Canvas_Configuration_Stylus_Name_3d_Touch" = "3D Touch";
+// 2018/11/22 丸山  
+"Canvas_Configuration_Stylus_Name_Android_Stylus" = "Android標準スタイラス";
+// 2021/04/21 境
+"Canvas_Configuration_Stylus_Name_UgPen" = "XPPEN ペンタブレット";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_NotConnected" = "デジタルスタイラスを\n接続してください";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_Connected" = "接続中";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_Connected_IPen" = "接続中: iPen";
+// 2012/06/07 大中
+"Canvas_Configuration_Stylus_Calibration" = "キャリブレーション";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_Calibration_Finish" = "キャリブレーションが完了しました。";
+// 2012/05/30 大中
+"Canvas_Configuration_Stylus_Calibration_Failed" = "キャリブレーションに失敗しました。\nもう一度行ってください。";
+// 2012/06/07 大中
+"Canvas_Configuration_Stylus_Calibration_Select_Handedness" = "利き手を選択してください。";
+// 2012/06/07 大中
+"Canvas_Configuration_Stylus_Calibration_Left_Handed" = "左利き";
+// 2012/06/07 大中
+"Canvas_Configuration_Stylus_Calibration_Right_Handed" = "右利き";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Left_Hand" = "左手";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Right_Hand" = "右手";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position" = "手の位置";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position_Right" = "右";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position_Left" = "左";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position_Right_Upward" = "右上";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position_Right_Downward" = "右下";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position_Left_Upward" = "左上";
+// 2015/06/04 大中
+"Canvas_Configuration_Stylus_Hand_Position_Left_Downward" = "左下";
+// 2013/08/30 大中
+"Canvas_Configuration_Stylus_Not_Found" = "スタイラスの電源を入れてください。";
+// 2013/09/05 大中
+"Canvas_Configuration_Stylus_Connected_Message" = "%lsが接続されました";
+// 2015/11/18 大中
+"Canvas_Configuration_Stylus_Available_Message" = "%lsが利用可能です";
+// 2013/09/05 大中
+"Canvas_Configuration_Stylus_Disconnected_Message" = "%lsが切断されました";
+// 2018/05/11 大中 
+"Canvas_Configuration_Stylus_Unavailable_Message" = "%lsが利用できなくなりました";
+// 2018/11/22 丸山 
+"Canvas_Configuration_Stylus_Calibration_SonarPen_Direction" = "SonarPenを接続し、弱い筆圧での線と強い筆圧での線を描いて、OKボタンを押してください。";
+// 2018/12/05 丸山 
+"Canvas_Configuration_Stylus_SonarPen_Connection_Message" = "SonarPenを接続してください。";
+// 2018/12/05 丸山 
+"Canvas_Configuration_Stylus_SonarPen_Permission_Message" = "「設定」アプリ＞「プライバシー」＞「マイク」で、%lsのマイクへのアクセスが許可されていることを確認してください。";
+// 2018/12/05 丸山 
+"Canvas_Configuration_Stylus_SonarPen_Permission_Message_Android" = "「設定」アプリ＞「アプリケーション」＞「%1$ls」＞「許可」で、%2$lsのマイクへのアクセスが許可されていることを確認してください。";
+// 2018/12/05 丸山 
+"Canvas_Configuration_Stylus_3D_Touch_Disabled_Message" = "3D Touchがオフになっています。「設定」アプリ＞「一般」＞「アクセシビリティ」＞「3D Touch」で3D Touchをオンにしてください。";
+// 2021/06/22 境  
+"Canvas_Configuration_Stylus_UgPen_Connection_Message" = "XPPEN ペンタブレットを接続してください。";
+// 2021/06/22 境  
+"Canvas_Configuration_Stylus_UgPen_Permission_Message" = "「設定」アプリ＞「プライバシー」＞「Bluetooth」で、%lsのBluetoothへのアクセスが許可されていることを確認してください。";
+// 2016/12/05 神谷 
+"Canvas_Configuration_Professional" = "上級者向け";
+// 2017/03/31 大中 
+"Canvas_Configuration_SaveFloodFill" = "塗りつぶし設定の保持";
+// 2017/07/12 神谷
+"Canvas_Configuration_SaveStabilization" = "手ぶれ補正設定の保持";
+// 2018/06/29 佐藤　
+"Canvas_Configuration_SaveSelectionLayer" = "選択範囲の保持";
+// 2019/10/15 丸山 
+"Canvas_Configuration_SaveFilterParameter" = "フィルターパラメータの保持";
+// 2019/01/30 西村　
+"Canvas_Configuration_SelectAddedLayer" = "レイヤー追加時に作業レイヤーを変更";
+// 2019/09/20 中村 
+"Canvas_Configuration_BrushThicknessDependsOnCanvasSize" = "ブラシ太さはキャンバス依存";
+// 2019/01/09 大中 
+"Canvas_Configuration_Notification" = "プッシュ通知";
+// 2015/10/08 大中
+"Canvas_Configuration_Reset" = "リセット";
+// 2019/08/26 大中 
+"Canvas_Configuration_Reset_BasicBrush" = "基本ブラシのパラメータ初期化";
+// 2019/08/26 大中 
+"Canvas_Configuration_Reset_CustomBrush" = "カスタムブラシのパラメータ初期化";
+// 2015/10/08 大中
+"Canvas_Configuration_Reset_ColorPalette" = "カラーパレットのリセット";
+// 2019/08/26 大中 
+"Canvas_Configuration_Reset_BasicBrush_Confirm" = "基本ブラシのパラメータを初期値に戻しますか？";
+// 2019/08/26 大中 
+"Canvas_Configuration_Reset_CustomBrush_Confirm" = "カスタムブラシのパラメータを初期値に戻しますか？";
+// 2019/02/26 大中 
+"Canvas_Configuration_Reset_AllBrush_Error" = "ブラシパラメータのリセットが失敗しました。\n詳細: %ls";
+// 2015/10/08 大中
+"Canvas_Configuration_Reset_ColorPalette_Confirm" = "カラーパレットを初期値に戻しますか？";
+// 2017/10/31 大中 
+"Canvas_Configuration_Reset_TipsFlag" = "チュートリアルの再表示";
+// 2017/09/05 浅田
+"Canvas_Configuration_Reset_TipsFlag_Confirm" = "チュートリアルを再表示しますか？";
+// 2019/06/03 丸山 
+"Canvas_Configuration_Reset_EffectParameters" = "フィルターパラメータのリセット";
+// 2019/06/03 丸山 
+"Canvas_Configuration_Reset_EffectParameters_Confirm" = "全フィルターのパラメータを初期値に戻しますか？";
+// 2020/10/16 丸山 
+"Canvas_Configuration_Reset_StylusSettings" = "スタイラス設定のリセット";
+// 2020/10/16 丸山 
+"Canvas_Configuration_Reset_StylusSettings_Confirm" = "全筆圧対応スタイラスの設定を初期値に戻しますか？";
+// 2016/10/22 神谷
+"Canvas_Configuration_ThemeChanged" = "ウィンドウ色の変更はマイギャラリーへ戻る必要があります。よろしいですか？";
+// 2020/10/14 稲垣
+"Canvas_Configuration_ThemeChanged_ToTitle" = "ウィンドウ色の変更はタイトル画面へ戻る必要があります。よろしいですか？";
+// 2019/01/10 大中 
+"Canvas_Configuration_ThemeChanged_Normal" = "ウインドウ色の変更はアプリを終了する必要があります。よろしいですか？";
+// 2017/09/04 丸山
+"Canvas_Configuration_Uninstall_Fonts" = "フォントのアンインストール";
+// 2017/09/04 丸山
+"Canvas_Configuration_Uninstall_Fonts_Confirm" = "すべての追加フォントとWebフォントをアンインストールしますか？";
+// 2017/09/28 丸山
+"Canvas_Configuration_Uninstall_Fonts_Size" = "合計%lsのフォントファイルがインストールされています。";
+// 2019/02/26 大中 
+"Canvas_Configuration_Uninstall_Fonts_Size_Error" = "%1$ls\nフォントサイズの合計サイズを取得できませんでした。\n詳細: %2$ls";
+// 2019/02/26 大中 
+"Canvas_Configuration_Uninstall_Fonts_Error" = "フォントのアンインストールが失敗しました。\n詳細: %ls";
+// 2019/10/29 坂部 
+"Canvas_Configuration_Others" = "その他";
+// 2019/10/29 坂部 
+"Canvas_Configuration_Backup_Settings" = "設定のバックアップ";
+// 2021/11/26 清水 要翻訳
+"Canvas_Configuration_Information_Palm_Rejection" = "パームリジェクションをONにすると、ブラシツールや消しゴムツールはスタイラスにのみ反応するようになり、指での描画はできなくなります。";
+// 2017/03/31 大中 
+"Canvas_Tips_Need_Digital_Stylus_Calibration" = "デジタルスタイラスの接続を検出しました。デジタルスタイラスの利用にはキャリブレーションが必要です。ツールバー左のツール選択ボタンから設定をタップし、デジタルスタイラスのキャリブレーションを行ってください。";
+// 2012/10/15 大中
+"Canvas_Tips_Digital_Stylus_Detection" = "%@を検出しました。このデジタルスタイラスを使用しますか？";
+// 2016/05/30 中村 丸山 
+"Canvas_Timed_Reward_Use" = "無料で利用する";
+// 2016/05/30 中村 丸山 
+"Canvas_Timed_Reward_Message_Get_First" = "動画を見ると有料ブラシを一定期間、すべて無料で利用できます！";
+// 2018/03/15 浅田 丸山 
+"Canvas_Timed_Reward_Message_Get_Usual" = "動画を見ると有料ブラシを一定期間、すべて無料で利用できます！　または広告除去アドオンを購入することで、すべてのブラシが広告なしで利用できます。";
+// 2016/05/30 中村 丸山 
+"Canvas_Timed_Reward_Message_Result" = "すべての有料ブラシが18時間、無料で利用できます！18時間後はまた動画を見れば無料で利用できます！";
+// 2016/05/30 中村 
+"Canvas_Timed_Reward_Complete_Brush_Title" = "ブラシゲット！";
+// 2018/05/24 大中 丸山 
+"Canvas_Timed_Reward_Get_Purchase" = "商品説明を見る";
+// 2018/05/24 大中 丸山 
+"Canvas_Timed_Reward_Get_Free" = "無料で利用する";
+// 2015/06/12 大中 
+"Canvas_Reward_Get" = "動画を見て無料で入手";
+// 2018/03/15 浅田 
+"Canvas_Reward_Get_Message_Brush" = "動画を見て無料で追加ブラシを入手できます！または有料機能アドオンを購入することですべてのブラシが入手できます。";
+// 2017/07/14 神谷 丸山 
+"Canvas_Reward_Get_Purchase" = "商品説明を見る";
+// 2015/06/16 大中
+"Canvas_Reward_Get_Free" = "無料で入手!";
+// 2015/06/16 大中 丸山 
+"Canvas_Reward_Trial" = "今だけ利用";
+// 2015/06/16 大中 丸山 
+"Canvas_Reward_Trial_Message_Brush" = "有料の追加ブラシが、期間限定で広告を見なくても利用できます。今のうちに無料で利用しましょう。";
+// 2015/06/16 大中 丸山 
+"Canvas_Reward_Start_Trial" = "利用する";
+// 2015/06/17 大中
+"Canvas_Reward_Not_Available_Title" = "広告なし";
+// 2015/07/14 大中 丸山 
+"Canvas_Reward_Not_Available_Message" = "現在、広告の出稿がないため広告再生ができません。今だけ期間限定で利用できます。";
+// 2015/06/17 大中
+"Canvas_Reward_Connection_Error_Title" = "通信エラー";
+// 2015/06/17 大中
+"Canvas_Reward_Connection_Error_Message" = "インターネットに接続できませんでした。通信環境をご確認ください。";
+// 2015/06/18 大中
+"Canvas_Reward_Complete_Brush_Title" = "ブラシゲット！";
+// 2015/06/18 大中
+"Canvas_Reward_Complete_Brush_Message" = "新しいブラシ %ls をゲットしました！";
+
+// 2016/02/12 岡本 丸山 
+"Canvas_ImportPhoto_ExtractDrawing" = "アナログ線画を読み込んだ場合は、線画抽出をすると便利です。線画抽出を行いますか？";
+
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_Tag" = "タグ";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_Favorite" = "お気に入り";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_History" = "履歴";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_Connecting" = "通信中...";
+// 2016/07/01 大中 
+"Canvas_MaterialTool_ResponseError" = "通信エラー";
+// 2016/07/01 大中 
+"Canvas_MaterialTool_ResponseError_Message" = "サーバとの通信に失敗しました。\n詳細: %ls";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_DeleteFavorite" = "お気に入り解除";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_DeleteFavorite_Message" = "お気に入り解除しますか？";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_DeleteFile" = "確認";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_DeleteFile_Message" = "ローカルの%%NAME%%を削除します。\n後から再度ダウンロードすることが可能です。";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_Invalid_Material" = "素材データエラー";
+// 2016/02/26 岡本 2019/02/08 神谷
+"Canvas_MaterialTool_Invalid_Material_Message" = "無効な素材データです。再DLしますか。";
+// 2016/06/30 大中 2019/02/08 神谷
+"Canvas_MaterialTool_Invalid_Material_Message_Detail" = "無効な素材データです。\n詳細: %ls\n再DLしますか。";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_Timeout" = "接続タイムアウト";
+// 2016/02/26 岡本 
+"Canvas_MaterialTool_Timeout_Message" = "サーバに接続できませんでした。\n接続環境を確認してください。";
+// 2016/04/01 岡本 
+"Canvas_MaterialTool_Reading" = "読み込み中...";
+// 2016/04/01 岡本 
+"Canvas_MaterialTool_ReadingFailed" = "通信エラー";
+// 2016/04/05 岡本 
+"Canvas_MaterialTool_NoItems" = "データが存在しません";
+// 2016/04/05 岡本 
+"Canvas_MaterialTool_NoFavorite" = "★をタップでお気に入り追加できます";
+// 2016/04/05 岡本 
+"Canvas_MaterialTool_NoHistory" = "最近使用した素材が表示されます";
+// 2016/04/07 岡本 
+"Canvas_Material_MaxLayer" = "最大レイヤー数";
+// 2016/04/07 岡本 
+"Canvas_Material_MaxLayerAlert" = "最大レイヤー数に達しているため素材を追加することができません。\nレイヤーの結合等でレイヤー数を減らしてください。";
+// 2016/04/27 岡本 
+"Canvas_MaterialTool_TagTitle" = "素材";
+
+//　キャンバス：選択範囲ツール
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_RemoveArea" = "選択解除";
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_InvertArea" = "選択の反転";
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_Clear" = "レイヤーのクリア";
+// 2021/03/30 江野畑
+"Canvas_SelectionArea_Clear_Newline" = "レイヤーの\nクリア";
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_SelectOpacity" = "不透明度で選択";
+// 2021/03/30 江野畑
+"Canvas_SelectionArea_SelectOpacity_Newline" = "不透明度で\n選択";
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_CutArea" = "切り取り";
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_CopyArea" = "コピー";
+// 2016/04/12 竹内　
+"Canvas_SelectionArea_PasteArea" = "貼り付け";
+// 2016/04/20 竹内　
+"Canvas_SelectionArea_Copy_Success" = "クリップボードにコピーしました";
+// 2016/05/12 鈴木　
+"Canvas_SelectionArea_Move_Success" = "クリップボードに移動しました";
+// 2016/04/20 竹内　
+"Canvas_SelectionArea_Copy_Error" = "クリップボードへのコピーに失敗しました\n詳細: %ls";
+// 2016/04/25 竹内　
+"Canvas_SelectionArea_Paste_Error" = "クリップボードからの読み込みに失敗しました\n詳細: %ls";
+// 2016/05/12 鈴木　
+"Canvas_SelectionArea_OverMaxLayerNum_Error" = "最大レイヤー数に達しているため、貼り付けできません (最大レイヤー数: %d)";
+// 2021/07/01 清水  確認中
+"Canvas_SelectionArea_ColorRange" = "色域選択";
+
+// 2016/07/06 岡本　
+"Canvas_Tool_Title_Label" = "キャンバス";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Size" = "キャンバスサイズ";
+// 2021/03/30 江野畑
+"Canvas_Tool_Label_Size_Newline" = "キャンバス\nサイズ";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Trim" = "トリミング";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Resize" = "画像解像度変更";
+// 2021/03/30 江野畑
+"Canvas_Tool_Label_Resize_Newline" = "画像解像度\n変更";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Rotate_Left" = "左90度回転";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Rotate_Right" = "右90度回転";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Invert_Horizontal" = "左右反転";
+// 2016/07/06 岡本　
+"Canvas_Tool_Label_Invert_Vertical" = "上下反転";
+// 2016/07/11 岡本　
+"Canvas_Tool_Resize" = "画像解像度変更";
+// 2016/07/11 岡本　
+"Canvas_Tool_Keep_Aspect_Ratio" = "縦横比維持";
+// 2016/07/11 岡本　
+"Canvas_Tool_Is_Print" = "指定";
+// 2016/07/11 岡本　
+"Canvas_Tool_Pixel" = "画素";
+// 2016/07/11 岡本　
+"Canvas_Tool_Print" = "印刷";
+// 2018/05/24 近藤
+"Canvas_Tool_Width" = "幅 (px)";
+// 2018/05/24 近藤
+"Canvas_Tool_Height" = "高さ (px)";
+// 2016/07/11 岡本　
+"Canvas_Tool_Layer_Number" = "レイヤー数";
+// 2018/05/24 近藤
+"Canvas_Tool_DPI" = "解像度 (dpi)";
+// 2016/07/11 岡本　
+"Canvas_Tool_Dpi_Type" = "単位";
+// 2016/07/11 岡本　
+"Canvas_Tool_Dpi_Mm" = "mm";
+// 2016/07/11 岡本　
+"Canvas_Tool_Dpi_Inch" = "inch";
+// 2018/05/24 近藤
+"Canvas_Tool_Dpi_Width" = "幅 (%1$s)";
+// 2018/05/24 近藤
+"Canvas_Tool_Dpi_Height" = "高さ (%1$s)";
+// 2016/07/11 岡本　
+"Canvas_Tool_Reduce_Method" = "縮小計算式";
+// 2016/07/11 岡本　
+"Canvas_Tool_Enlarge_Method" = "拡大計算式";
+// 2016/07/11 岡本　
+"Canvas_Tool_Reduce_Method_NEAREST" = "サンプリング";
+// 2016/07/11 岡本　
+"Canvas_Tool_Reduce_Method_LINEAR" = "線形";
+// 2016/07/11 岡本　
+"Canvas_Tool_Reduce_Method_LINEAR_MIPMAP" = "トライリニア";
+// 2016/10/16 岡本　
+"Canvas_Tool_Enlarge_Method_NEAREST_Enlarge" = "近傍近似";
+// 2016/07/22 岡本　
+"Canvas_Tool_Origin" = "基準点";
+// 2016/09/06 岡本　
+"Canvas_Tool_Error_Size" = "%1$sは%2$dpxから%3$dpxである必要があります。";
+// 2016/10/04 岡本　
+"Canvas_Tool_Error_Dpi" = "%1$sは%2$dから%3$dである必要があります。";
+// 2018/05/23 近藤
+"Canvas_Tool_Error_Layer" = "レイヤー数%1$dが最大レイヤー数%2$dを超えています。";
+// 2018/04/03 丸山 
+"Canvas_Tool_Error_LargeLayerForRam" = "指定されたキャンバスサイズが大きすぎます。%1$dx%2$d以下のサイズを指定してください。";
+
+// キャンバス：変形ツール
+// 2016/06/27 丸山　
+"Canvas_TransformTool_Interpolation_Switch" = "補間";
+// 2016/06/27 丸山　
+"Canvas_TransformTool_Repeat_Switch" = "リピート";
+// 2021/01/15 中村 
+"Canvas_TransformTool_Repeat_Segment_Off" = "なし";
+// 2021/01/15 中村 
+"Canvas_TransformTool_Repeat_Segment_Inner" = "内側";
+// 2021/01/15 中村 
+"Canvas_TransformTool_Repeat_Segment_Horizon" = "地平線";
+// 2021/01/15 中村 
+"Canvas_TransformTool_Repeat_Segment_Full" = "全面";
+// 2016/06/27 丸山　
+"Canvas_TransformTool_Segment_Translate_Scale" = "移動拡大縮小";
+// 2016/08/19 丸山　
+"Canvas_TransformTool_Segment_Perspective_Form" = "パース変形";
+// 2016/06/27 丸山　
+"Canvas_TransformTool_Segment_Mesh_Form" = "メッシュ変形";
+// 2016/06/27 丸山　
+"Canvas_TransformTool_Operation_Button" = "操作";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Perspective_Switch" = "パース";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Repeat_Number_X" = "リピート数X";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Repeat_Number_Y" = "リピート数Y";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Repeat_Phase_X" = "位相X";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Repeat_Phase_Y" = "位相Y";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Division_X" = "分割数X";
+// 2016/06/29 丸山　
+"Canvas_TransformTool_Division_Y" = "分割数Y";
+// 2016/07/11 丸山　
+"Canvas_TransformTool_All_Operations_Are_Disabled" = "操作がすべてオフになっています";
+// 2016/08/17 丸山　
+"Canvas_TransformTool_Current_Layer_is_transparent" = "作業レイヤーが透明です";
+// 2016/09/12 丸山　
+"Canvas_TransformTool_Draw_Order" = "描画順";
+// 2016/10/05 丸山  
+"Canvas_TransformTool_Smoothness" = "滑らかさ";
+// 2020/11/06 中村 
+"Canvas_TransformTool_Method" = "補間法";
+// 2020/11/06 中村 
+"Canvas_TransformTool_Method_NearestNeighbor" = "最近傍 (ドット)";
+// 2020/11/09 中村 
+"Canvas_TransformTool_Method_AveragePixel" = "色の平均 (ドット)";
+// 2020/11/06 中村 
+"Canvas_TransformTool_Method_Bilinear" = "バイリニア (普通)";
+// 2020/11/06 中村 
+"Canvas_TransformTool_Method_Bicubic" = "バイキュービック (くっきり)";
+// 2020/11/09 中村 
+"Canvas_TransformTool_Method_Lanczos2" = "ランチョス 2 (くっきり)";
+// 2020/11/06 中村 
+"Canvas_TransformTool_Method_Lanczos3" = "ランチョス 3 (くっきり)";
+// 2021/06/16 中村  
+"Canvas_TransformTool_Target" = "対象";
+// 2021/09/21 石川   石川 確認中
+"Canvas_TransformTool_Translation_X" = "移動量X";
+// 2021/09/21 石川   石川 確認中
+"Canvas_TransformTool_Translation_Y" = "移動量Y";
+// 2021/09/21 石川   確認中
+"Canvas_TransformTool_Zoom" = "拡大率";
+
+//ツール選択ウィンドウ
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Transform" = "移動変形";
+// 2017/03/31 大中 
+"Canvas_ToolSelectionWindow_MagicWand" = "自動選択";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Lasso" = "投げ縄";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Effect" = "フィルター";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Brush" = "ブラシ";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Eraser" = "消しゴム";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Smudge" = "指先";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_Blur" = "ぼかし";
+// 2017/03/31 大中 
+"Canvas_ToolSelectionWindow_FloodFill" = "塗りつぶし";
+// 2017/03/31 大中 
+"Canvas_ToolSelectionWindow_Text" = "文字入れ";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_FrameDivider" = "コマ割り";
+// 2017/03/31 大中 
+"Canvas_ToolSelectionWindow_Spuit" = "スポイト";
+// 2017/03/24 武藤 
+"Canvas_ToolSelectionWindow_CanvasTool" = "キャンバス";
+// 2017/03/31 大中 
+"Canvas_ToolSelectionWindow_Configuration" = "設定";
+// 2019/10/25 中村 
+"Canvas_ToolSelectionWindow_Special" = "特殊ペン";
+// 2019/10/30 中村 
+"Canavs_Special_Lasso_Fill" = "投げ縄塗り";
+// 2019/10/30 中村 
+"Canavs_Special_Lasso_Eraser" = "投げ縄消し";
+// 2019/10/30 中村 
+"Canavs_Special_Surrounding_Fill" = "囲って塗る";
+// 2019/10/30 中村 
+"Canavs_Special_Surrounding_Eraser" = "囲って消す";
+// 2019/10/30 中村 
+"Canavs_Special_Mosaic" = "モザイク";
+// 2019/12/06 中村 
+"Canavs_Special_Liquify" = "ゆがみペン";
+// 2020/05/15 中村 
+"Canavs_Special_Copy_Relative" = "コピーペン (相対)";
+// 2020/05/15 中村 
+"Canavs_Special_Copy_Fixed" = "コピーペン (固定)";
+// 2020/05/15 中村 
+"Canavs_Special_Copy_Move" = "コピーペン (移動)";
+// 2019/11/01 中村 
+"Canavs_Special_Way_Of_Filling" = "塗り方";
+// 2019/11/01 中村 
+"Canavs_Special_Add" = "重ね";
+// 2019/11/01 中村 
+"Canavs_Special_Or" = "飽和";
+// 2019/11/01 中村 
+"Canavs_Special_Xor" = "排他";
+// 2019/11/27 中村 
+"Canvas_Special_Erase_All_Layers" = "レイヤー貫通";
+// 2019/12/06 中村 
+"Canvas_Special_Liquify_Type" = "ゆがみタイプ";
+// 2019/12/06 中村 
+"Canavs_Special_Drag" = "引きずり";
+// 2019/12/06 中村 
+"Canavs_Special_Shrink" = "縮小";
+// 2019/12/06 中村 
+"Canavs_Special_Expand" = "拡大";
+// 2020/01/17 中村 
+"Canavs_Special_Smoothen" = "ならす";
+// 2019/12/06 中村 
+"Canavs_Special_Revert" = "戻す";
+// 2020/10/21 中村 
+"Canvas_Special_PatternAngle" = "パターン角度";
+// 2020/05/26 中村 
+"Canvas_Special_CopyZoom" = "コピー拡大率";
+// 2020/05/26 中村 
+"Canvas_Special_CopyAngle" = "コピー角度";
+// 2020/05/26 中村 
+"Canvas_Special_JitterCopyAngle" = "コピー角度ランダム";
+
+// キャンバス：エディットツール
+// 2018/02/09 近藤　
+"Canvas_EditTool_Undo" = "取り消し: %ls";
+// 2018/02/09 近藤　
+"Canvas_EditTool_Redo" = "やり直し: %ls";
+
+//作品プロパティ
+// 2017/02/20 大中 
+"Property" = "作品情報";
+// 2015/02/24 神谷 サイズは、キャンバスサイズであり、1024x768などを表示する
+"Property_Size" = "サイズ:";
+// 2015/02/24 神谷 ストレージは使用ストレージであり、23.5MBなどを表示する
+"Property_Storage" = "ストレージ:";
+// 2019/06/27 西村 
+"Property_StartDate" = "作成日:";
+// 2019/06/27 西村 
+"Property_LastEditDate" = "更新日:";
+"Property_ArtName" = "作品名";
+"Property_NoArtName" = "無題あ";
+"Property_Artist" = "アーティスト";
+"Property_Artist_Description" = "外部では表示はされません";
+"Property_UnknownArtist" = "不明";
+"Property_Description" = "説明";
+"Property_DescriptionRestriction" = "%d文字まで";
+"Property_DescriptionRest" = "残り%d文字";
+// 2019/07/03 西村
+"Property_DescriptionHashtag" = "#ハッシュタグが使用できます。";
+"Property_Tag" = "タグ";
+"Property_TagDescription" = "複数タグはカンマ区切り";
+// 2011/12/08 大中
+"Property_MovieType" = "動画タイプ";
+// 2017/03/22 大中 
+"Property_MovieType_Normal" = "ウインドウあり";
+// 2017/03/22 大中 
+"Property_MovieType_NoWindow" = "ウインドウなし";
+// 2011/12/08 大中
+"Property_MovieType_FixView" = "ビュー固定";
+"Property_Rotation" = "タップで回転できます";
+"Property_Status" = "状態:";
+"Property_NotYetUpload" = "アップロード前";
+"Property_Uploading" = "アップロード中";
+"Property_Uploaded" = "アップロード済み:";
+"Property_UploadError" = "アップロードエラー:";
+// 2018/11/07 大中 
+"Property_Upload_Checking" = "確認中...";
+// 2018/11/07 大中 
+"Property_Upload_CheckError" = "不明 (通信エラー)";
+// 2011/08/08 竹内
+"Property_UploadErrorDetailPrivateVideo" = "YouTubeにアップロードができません。YouTubeにて同一の動画がアップロードされている可能性があります。少しで構いませんので画像に修正を加えることでアップロードが可能になります。";
+"Property_YouTube" = "YouTube:";
+// 2017/02/20 大中 
+"Property_CheckStatusError" = "作品の公開状態の取得に失敗しました。\n詳細: %@";
+"Property_OpenPage" = "ページを開く";
+"Property_OpenBySafari" = "Safariでページを開く";
+// 2018/10/19 大中
+"Property_OpenBySafari_Android" = "ブラウザでページを開く";
+// 2015/01/14 井亦
+"Property_OpenByYoutube" = "YouTubeアプリで開く";
+"Property_Tweet" = "Twitterでツイートする";
+"Property_ShareFacebook" = "Facebookでシェアする";
+// 2014/07/15 大中
+"Property_ShareSinaWeibo" = "Sina Weiboでシェアする";
+// 2014/07/15 大中
+"Property_ShareTencentWeibo" = "Tencent Weiboでシェアする";
+"Property_Copy" = "URLをコピーする";
+// 2015/01/07 井亦
+"Property_MovFile" = "movファイル:";
+// 2018/10/30 大中
+"Property_MovFile_Android" = "mp4ファイル:";
+// 2015/06/30 大中
+"Property_ExportMovie" = "動画を保存";
+// 2015/06/30 大中
+"Property_SaveMovFileToPhotoLibraryError" = "movファイルのフォトライブラリへの保存に失敗しました。\n詳細: %@";
+// 2015/01/21 井亦
+"Property_MovFileNotExist" = "movファイルが存在しません。";
+// 2018/10/30 大中
+"Property_MovFileNotExist_Android" = "mp4ファイルが存在しません。";
+// 2011/07/12 竹内
+"Property_MovFileNotSaveToPhotoLibrary" = "フォトライブラリへ保存できません。";
+// 2011/07/12 竹内
+"Property_DeleteMovFileError" = "movファイルの削除に失敗しました。\n詳細: %@";
+// 2018/10/30 大中
+"Property_DeleteMovFileError_Android" = "mp4ファイルの削除に失敗しました。\n詳細: %ls";
+// 2017/02/20 大中 
+"Property_AlreadyUploaded" = "すでにアップロードしています。別の作品としてアップロードしますか？";
+// 2017/02/20 大中 
+"Property_AlreadyUploaded2" = "すでにアップロードしています。前回のアップロードから変更がないためアップロードできません。";
+// 2017/02/20 大中 
+"Property_ReadError" = "作品情報の読み込みに失敗しました。\n詳細: %@";
+// 2017/02/20 大中 
+"Property_WriteError" = "作品情報の書き込みに失敗しました。\n詳細: %@";
+"Property_RenameError" = "作品名の変更に失敗しました。\nロールバックします。\n詳細: %@";
+// 2011/07/08 大中
+"Property_RenameError_Thumbnail" = "作品のサムネイル画像を移動できませんでした。\n%@";
+// 2017/03/28 大中 
+"Property_RenameError_VectorFile" = "作品ファイル (ipv) を移動できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_Movie" = "動画ファイルを移動できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_CreateCacheFolder" = "キャッシュフォルダを作成できませんでした。\n%@";
+// 2014/09/05 大中
+"Property_RenameError_CreateEditingFolder" = "編集中フォルダを作成できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_RedoFile" = "リドゥファイルを移動できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_UndoFile" = "アンドゥファイルを移動できませんでした。\n%@";
+// 2012/05/11 大中
+"Property_RenameError_LayerImageFile" = "レイヤー画像ファイルを移動できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_TemporaryMetaInfo" = "テンポラリメタ情報ファイルを移動できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_TemporaryMovie" = "テンポラリ動画ファイルを移動できませんでした。\n%@";
+// 2011/07/08 大中
+"Property_RenameError_RemoveCacheFolder" = "キャッシュフォルダを削除できませんでした。\n%@";
+// 2014/09/05 大中
+"Property_RenameError_RemoveEditingFolder" = "編集中フォルダを削除できませんでした。\n%@";
+// 2018/10/30 大中 
+"Property_RenameError_CacheDirectory" = "キャッシュフォルダを移動できませんでした。\n%ls";
+// 2018/10/30 大中 
+"Property_RenameError_EditingDirectory" = "編集中フォルダを移動できませんでした。\n%ls";
+// 2018/10/30 大中 
+"Property_RenameError_RemovePrevious" = "変更前のファイルを削除できませんでした。\n%ls";
+"Property_ValidationTitle" = "入力エラー";
+// 2016/07/26 大中 
+"Property_ValidationWhitespace_ArtName" = "空白のみの作品名は許可されていません。\n";
+// 2016/07/26 大中 
+"Property_ValidationWhitespace_Artist" = "空白のみのアーティストは許可されていません。\n";
+// 2016/07/26 大中 
+"Property_ValidationRequired_ArtName" = "作品名を入力してください。\n";
+// 2016/07/26 大中 
+"Property_ValidationRequired_Artist" = "アーティストを入力してください。\n";
+// 2016/07/26 大中 
+"Property_ValidationOverLength_ArtName" = "作品名は%zu文字までです。\n";
+// 2016/07/26 大中 
+"Property_ValidationOverLength_Artist" = "アーティストは%zu文字までです。\n";
+// 2016/07/26 大中 
+"Property_ValidationOverLength_Description" = "説明は%zu文字までです。\n";
+// 2016/07/26 大中 
+"Property_ValidationOverLength_Tags" = "タグは%zu文字までです。\n";
+// 2016/11/30 大中
+"Property_ValidationUnderLengthTag" = "1タグあたり%d文字以上必要です。\n";
+// 2016/11/30 大中
+"Property_ValidationOverLengthTag" = "1タグあたり%d文字までです。\n";
+// 2016/11/30 大中
+"Property_ValidationArtNameCharacter" = "「/ : * ? \" < > | \\ ¥」及びUTF-8で定義されていない文字とドットで始まる文字列は作品名として使用できません。\n";
+// 2016/07/26 大中 
+"Property_ValidationInvalidInYouTube_Description" = "説明には「< >」及びUTF-8で定義されていない文字は使用できません。\n";
+// 2016/07/26 大中 
+"Property_ValidationInvalidInYouTube_Tag" = "タグには「< >」及びUTF-8で定義されていない文字は使用できません。\n";
+// 2017/02/20 大中 
+"Property_ValidationArtNameCollision" = "「%@」は既に別の作品で使われています。別の名前を入力してください。\n";
+"Property_FailUpdateUploadState_Connection" = "サーバに接続できませんでした。";
+// 2015/01/14 井亦
+"Property_FailUpdateUploadState_Server" = "サーバからエラーが返されました。\n詳細: %@";
+"Property_TweetError" = "ツイートに失敗しました。\n詳細: %@";
+"Property_ShareFacebookError" = "シェアに失敗しました。\n詳細: %@";
+// 2017/02/20 大中 
+"Property_RestoreByPlayResult" = "再生結果から作品を修復";
+// 2017/02/21 大中 
+"Property_RestoreByPlayResult_Attention" = "この機能は作品を最後まで再生し、その再生結果から作品の絵を修復します。以下の注意事項をご確認ください。\n・作品を最後まで再生する必要があるため、相当の時間がかかります。\n・再生結果と元の絵が異なる場合がありますので、必ず元の絵を修復できるとは限りません。\n・絵が破損していない場合は使用しないでください。\n修復を開始しますか？";
+
+//Twitterツイートダイアログ
+"Twitter_Tweet_Account" = "ログインアカウント @";
+"Twitter_Tweet_Caution" = "Twitterに投稿されます。作品のURLと#ibisPaintは消さずにツイートしてください。";
+"Twitter_Tweet_Tweet" = "ツイート";
+"Twitter_Tweet_Message" = "%1$@で描いてみた %2$@ %3$@ #ibispaint";
+
+//Facebookシェアダイアログ
+"Facebook_Share_Message" = "%1$@で描いてみた %2$@ %3$@";
+"Facebook_Share_Name" = "ibisPaint";
+// 2012/01/27 大中
+//"Facebook_Share_Caption" = "ibispaint.com";
+"Facebook_Share_Description" = "絵を描く楽しさを共有しよう！〜「描いてみた」を共有するコミュニケーションサイト";
+
+// シェアダイアログ
+// 2014/07/15 大中
+"Property_Share_Error_Unavailable" = "このサービスは使用できません。";
+
+// 2011/09/16 竹内
+// テキスト制限入力画面
+"TextLimitInput_Ristriction" = "あと%d文字";
+
+//アカウント設定画面
+"Account_Title" = "%@アカウント設定";
+// 2015/09/29 寶木原
+"Account_Title_Android" = "###SERVICE###アカウント設定";
+"Account_ID" = "ID";
+"Account_Password" = "パスワード";
+// 2020/07/13 大中 xmlと二重管理 (configuration_apple_account)
+"Account_SignInWithApple" = "Appleでサインイン";
+// 2016/07/26 大中 
+"Account_Validation_ID" = "IDを入力してください。\n";
+// 2016/07/26 大中 
+"Account_Validation_Password" = "パスワードを入力してください。\n";
+"Account_AuthErrorTitle" = "認証エラー";
+"Account_AuthFinishMessage" = "アカウントの認証・登録が完了しました。";
+"Account_AuthErrorMessage" = "アカウントの認証・登録に失敗しました。\n詳細: %@";
+"Account_AuthErrorLoginInfo" = "ログイン情報の取得に失敗しました。";
+// 2015/06/24 大中
+"Account_AuthErrorInvalid" = "ユーザー名とパスワードが一致していません。";
+// 2017/02/28 大中 
+"Account_AuthErrorPermissionDenied" = "必要な権限が拒否されました。";
+// 2017/06/06 大中
+"Account_AuthErrorTwitterNoAccounts" = "Twitterアカウントが存在しません。";
+// 2017/06/06 大中
+"Account_AuthErrorTwitterReverseAuthFailed" = "リバース認証が失敗しました。";
+// 2017/06/06 大中
+"Account_AuthErrorTwitterCannotRefreshSession" = "セッションを更新できませんでした。";
+// 2017/06/06 大中
+"Account_AuthErrorTwitterSessionNotFound" = "セッションが存在しません。";
+// 2017/06/06 大中
+"Account_AuthErrorTwitterFailed" = "認証リクエストが失敗しました。";
+// 2017/06/06 大中 2019/02/08 神谷
+"Account_AuthErrorTwitterSystemAccountInvalid" = "システムに設定されているTwitterアカウント情報が無効です。設定アプリで再登録してください。";
+// 2017/06/07 大中
+"Account_AuthErrorTwitterNoApp" = "Twitterアプリがインストールされていません。App Storeアプリからインストールしてください。";
+// 2017/06/20 大中
+"Account_AuthErrorTwitterCannotContinue_Android" = "メモリ不足によりTwitterアカウント認証処理を継続できません。他のアプリを終了するか、端末を再起動してください。";
+// 2017/02/28 大中
+"Account_AuthErrorFacebookPasswordChanged" = "Facebookアカウントのパスワードが変更されました。再ログインしてください。";
+// 2017/02/28 大中
+"Account_AuthErrorFacebookUserCheckpointed" = "Facebookサイトにアクセスしてアカウントへのアクセスを回復してください。";
+// 2017/02/28 大中 
+"Account_AuthErrorFacebookUserMismatch" = "Facebookユーザが変更されたため、リクエストが失敗しました。再ログインしてください。";
+// 2017/02/28 大中 
+"Account_AuthErrorFacebookUnconfirmedUser" = "Facebookアカウントが未確認です。アカウントを確認してください。";
+// 2017/02/28 大中 
+"Account_AuthErrorFacebookSystemAccountDisabled" = "システムからFacebookアカウントを読み取れませんでした。設定アプリで許可してください。";
+// 2017/02/28 大中 
+"Account_AuthErrorFacebookSystemAccountUnavailable" = "システムのFacebookアカウントが利用できません。";
+// 2017/02/28 大中 2019/02/08 神谷
+"Account_AuthErrorFacebookBadChallenge" = "無効なログインリクエストです。";
+// 2017/03/01 大中
+"Account_AuthErrorNetworkOffline" = "インターネット接続がオフラインのようです。";
+// 2020/07/06 大中
+"Account_AuthErrorAppleInvalidResponse" = "認証リクエストで無効なレスポンスを受信しました。";
+// 2020/07/06 大中
+"Account_AuthErrorAppleNotHandled" = "認証リクエストが処理されませんでした。";
+// 2020/07/06 大中
+"Account_AuthErrorAppleFailed" = "認証リクエストが失敗しました。";
+// 2016/09/29 大中
+"Account_AuthErrorGoogleOAuth" = "YouTubeのチャンネルの認証に失敗しました。\n詳細: %d";
+// 2015/03/27 大中
+"Account_AuthErrorGoogleChannelList" = "YouTubeのチャンネルの取得に失敗しました。\n詳細: %d";
+// 2015/09/29 寶木原
+"Account_AuthErrorGoogleChannelList_Android" = "YouTubeのチャンネルの取得に失敗しました。\n詳細: ###DETAIL###";
+// 2015/03/27 大中
+"Account_AuthErrorGoogleNoChannel" = "このアカウントにはYouTubeのチャンネルが設定されていません。\nチャンネルが設定されているアカウントを選択してください。";
+// 2015/03/27 大中
+"Account_AuthErrorGoogleChannelInfo" = "YouTubeのチャンネルの情報の取得に失敗しました。";
+// 2015/03/27 大中
+"Account_AuthErrorGoogleChannelNoLink" = "このアカウントにはYouTubeのチャンネルが作成されていません。\nYouTubeサイトでチャンネルを作成してください。";
+// 2015/03/27 大中
+"Account_AuthErrorGoogleChannelNotPublic" = "YouTubeのチャンネルが公開設定ではありません。公開設定に変更してください。";
+// 2017/03/27 大中 
+"Account_AuthErrorGoogleNoBrowser_Android" = "YouTubeのチャンネルの登録にはChrome又はFirefoxアプリが必要です。Chrome又はFirefoxアプリをインストールして有効化してください。";
+// 2020/07/03 大中
+"Account_AuthErrorNonceExpired" = "アカウントの認証に必要な情報の有効期限が切れました。再度お試しください。";
+// 2020/07/07 大中
+"Account_AuthErrorParseResponse" = "サーバからのレスポンスを処理できませんでした。";
+// 2020/07/13 大中
+"Account_AuthErrorInvalidState" = "アカウント認証処理が無効です。";
+// 2020/07/15 大中
+"Account_AuthErrorSignInWithAppleAndroidTls" = "Appleアカウントを登録するにはAndroid 5.0以降の端末が必要です。";
+"Account_AuthErrorUnknown" = "不明なエラー";
+
+//設定画面
+// 2017/03/22 大中 
+"Settings" = "全体設定";
+"Configuration_Account" = "アカウント";
+"Configuration_Account_Description" = "%@でログインするのに使用する作者アカウントです。";
+"Configuration_TwitterAccount" = "Twitterアカウント";
+"Configuration_FacebookAccount" = "Facebookアカウント";
+// 2020/07/20 大中
+"Configuration_AppleAccount" = "Apple ID";
+// 2021/01/13 稲垣 
+"Configuration_SignInWith_Twitter" = "Twitterでログイン";
+// 2021/01/13 稲垣 
+"Configuration_SignInWith_Facebook" = "Facebookでログイン";
+// 2021/01/13 稲垣 
+"Configuration_SignInWith_Apple" = "Appleでサインイン";
+// 2014/07/18 大中
+"Configuration_Confirm_Change_Account" = "現在のアカウントはクリアされます。\nアカウントを変更しますか？";
+// 2015/04/03 大中
+"Configuration_GoogleAccount" = "YouTubeチャンネル";
+// 2013/10/29 大中
+"Configuration_Twitter_UserID_Placeholder" = "ユーザー名";
+// 2013/10/29 大中
+"Configuration_Google_UserID_Placeholder" = "メール";
+// 2015/04/03 大中
+"Configuration_YouTubeAccount_Description" = "動画はこのチャンネルでYouTubeに公開されます。";
+"Configuration_NotifyOnPublishedAtTwitter" = "作品が公開されたらTwitterで自分へ通知";
+"Configuration_NotifyOnPublished" = "作品が公開されたらプッシュで通知 (エラー時も通知)";
+// 2017/02/20 大中 
+"Configuration_NotifyOnArtLike" = "公開した作品に「いいね！」がついたらプッシュで通知";
+// 2017/02/20 大中 
+"Configuration_NotifyOnComment" = "公開した作品にコメントがあったらプッシュで通知";
+// 2017/02/20 大中 
+"Configuration_NotifyOnArtArtistComment" = "コメントした作品の作者がコメントしたらプッシュで通知";
+// 2012/06/27 大中
+"Configuration_NotifyOnSystemNews" = "お知らせをプッシュで通知";
+"Configuration_Agreement" = "利用規約";
+"Configuration_AgreeAgreement" = "利用規約に同意";
+// 2021/10/26 稲垣 確認中
+"Configuration_ConfirmAgreeAgreement" = "利用規約に同意しますか？";
+// 2021/10/26 稲垣 確認中
+"Configuration_DisplayAgreement" = "利用規約を表示";
+// 2021/11/01 稲垣 確認中
+"Configuration_AboutCloud" = "クラウドストレージについて";
+"Configuration_AboutUpload" = "アップロードについて";
+"Configuration_UploadButton" = "アップロード";
+"Configuration_ClearInfoTitle" = "アカウント情報のクリア";
+"Configuration_ClearInfoMessage" = "%@アカウントの認証情報をアプリからクリアします。";
+"Configuration_PushNotify_RegistError" = "プッシュ通知の登録に失敗しました。\n詳細: %@";
+"Configuration_PushNotify_SaveError" = "通知設定をサーバに保存できませんでした。\n詳細: %@";
+// 2017/03/31 大中 
+"Configuration_Error_Message" = "設定の読み込み又は保存でエラーが発生しました。\n詳細: %@";
+// 2011/07/05 齊藤
+"Configuration_Send_Crash_Report" = "クラッシュレポートを開発者に送信";
+// 2017/03/28 大中
+"Configuration_SelectYouTubeAccount" = "動画をYouTubeにアップロード";
+// 2016/07/29 大中 
+"Configuration_Token_Expired" = "アカウントの認証情報が有効期限切れです。\nアカウントを再設定してください。";
+// 2016/12/16 大中
+"Configuration_IntroOtherProducts" = "アイビスの他のアプリ";
+// 2011/09/01 大中
+"Configuration_ShowAppStore" = "AppStoreを開きますか？";
+
+// プッシュ
+// 2017/02/20 大中 
+"RemoteNotification_Publish" = "%@が公開されました。作品情報からURLをTwitterやFacebookでシェアしましょう。";
+// 2015/01/05 井亦
+"RemoteNotification_Publish_iOS6" = "作品が公開されました";
+// 2017/03/28 大中
+"RemoteNotification_Publish_Show_Website" = "サイト表示";
+// 2013/05/20 大中
+"RemoteNotification_Publish_Share_Twitter" = "Twitterでシェア";
+// 2013/05/20 大中
+"RemoteNotification_Publish_Share_Facebook" = "Facebookでシェア";
+// 2014/07/15 大中
+"RemoteNotification_Publish_Share_Sina_Weibo" = "Sina Weiboでシェア";
+// 2014/07/15 大中
+"RemoteNotification_Publish_Share_Tencent_Weibo" = "Tencent Weiboでシェア";
+// 2013/05/21 大中
+"RemoteNotification_Publish_Share_Text" = "%1$@＋%2$@で描きました「%3$@」";
+// 2913/05/21 大中
+"RemoteNotification_Publish_Shared_Error" = "%1$@でのシェアに失敗しました。\n詳細: %2$@";
+// 2013/03/26 大中
+"RemoteNotification_Publish_Error" = "%1$@の公開に失敗しました。%2$@";
+// 2011/09/15 竹内
+"RemoteNotification_Publish_Error_Detail_Common" = "お手数をお掛けしますが、一度弊社サポートまで問い合わせをお願いします。";
+// 2011/09/15 竹内
+"RemoteNotification_Publish_Error_Detail_Duplicate" = "YouTubeにて同一の動画が既にアップロードされている可能性があります。少しでも修正を加えることで再アップロードが可能です。";
+
+"RemoteNotification_Comment" = "%@にコメントがありました。";
+// 2012/06/28 大中
+"RemoteNotification_ArtLike" = "%1$@を%2$@が「いいね！」しました。";
+// 2012/06/28 大中
+"RemoteNotification_ArtArtistComment" = "%2$@の作者である%1$@がコメントを投稿しました。";
+// 2014/04/15 大中
+"RemoteNotification_SystemNews" = "%@";
+// 2019/01/07 丸山 
+"RemoteNotification_Channel_Name" = "メインチャンネル";
+// 2019/01/07 丸山 
+"RemoteNotification_Channel_Description" = "メインチャンネル";
+
+// アップロード
+"Upload" = "アップロード";
+// 2015/01/07 井亦
+"Upload_ValidationAccount" = "%@アカウントを設定してください。\n";
+// 2016/07/29 大中 
+"Upload_ValidationYouTubeChannel" = "YouTubeチャンネルを設定してください。または、「%@」をオフに設定してください。\n";
+"Upload_ValidationAgreement" = "利用規約に同意をONにしてください。\n";
+// 2017/02/20 大中 
+"Upload_ValidationOtherAccount" = "この作品は、既に%@アカウントでアップロードされています。同じアカウントでなければアップロードできません。";
+// 2016/07/29 大中 
+"Upload_ValidationAccountExpired" = "%@アカウントの認証情報が有効期限切れです。アカウントを再設定してください。\n";
+// 2016/07/29 大中 
+"Upload_ValidationYouTubeChannelExpired" = "YouTubeチャンネルの認証情報が有効期限切れです。再設定してください。\n";
+
+//アップロード中画面
+"Uploading_Step" = "Step %1$d/%2$d: ";
+"Uploading_State_Encoding" = "エンコード中...%d%%";
+"Uploading_State_Uploading" = "movファイルをアップロード中...%d%%";
+// 2017/02/27 大中
+"Uploading_State_Uploading_Android" = "mp4ファイルをアップロード中...%d%%";
+// 2017/03/28 大中 
+"Uploading_State_UploadingVector" = "作品ファイル (ipv) をアップロード中...%d%%";
+// 2012/06/29 大中
+"Uploading_DontPushHome" = "ホームボタンを押さずにお待ちください";
+"Uploading_CompleteTitle" = "アップロード完了";
+// 2017/02/20 大中 
+"Uploading_Complete" = "アップロードが完了しました (時間: %1$d:%2$02d)。\nサーバ側での変換処理が終わりましたら作品情報画面でURLが表示されます。";
+"Uploading_ErrorTitle" = "アップロードエラー";
+"Uploading_ErrorMessage" = "アップロードに失敗しました。\n詳細: %ls";
+// 2017/03/28 大中 
+"Uploading_ErrorMessage_Step1" = "作品ファイル (ipv) のエンコードに失敗しました。\n詳細: %ls";
+"Uploading_ErrorMessage_Step2" = "movファイルのアップロードに失敗しました。\n詳細: %ls";
+// 2017/02/27 大中
+"Uploading_ErrorMessage_Step2_Android" = "mp4ファイルのアップロードに失敗しました。\n詳細: %ls";
+// 2017/03/28 大中 
+"Uploading_ErrorMessage_Step3" = "作品ファイル (ipv) のアップロードに失敗しました。\n詳細: %ls";
+"Uploading_Login_ErrorMessage" = "ログインに失敗しました。\n詳細: %@";
+"Uploading_YouTube_ErrorMessage" = "アップロードに失敗しました。\n詳細: %@";
+// 2011/07/20 大中
+"Uploading_Save_Account_Error" = "アカウント情報を保存できませんでした。\n詳細: %ls";
+// 2015/09/29 寶木原
+"Uploading_Save_Account_Error_Android" = "アカウント情報を保存できませんでした。\n詳細: ###DETAIL###";
+// 2017/03/28 大中 
+"Uploading_NewFileVersion" = "この作品ファイル (ipv) のバージョンはver.%1$d.%2$d.%3$dで、アプリが対応しているバージョンより新しいためエンコードできません。\nアプリをアップデートしてください。";
+// 2017/07/27 大中
+"Uploading_SuspendedMessage_Step1" = "アプリが全画面で表示されていないか、処理開始時と画面の向きが異なるため、エンコードを継続できません。\n画面の向きを元に戻してください。\nSplit View又はSlide Overでアプリを表示している場合は解除してください。";
+// 2019/04/16 大中 
+"Uploading_SuspendedMessage_Step1_Android" = "処理開始時と画面の向きが異なるため、エンコードを継続できません。\n画面の向きを元に戻してください。\nマルチウインドウでアプリを表示している場合は解除してから再度実行してください。";
+// 2017/07/27 大中
+"Uploading_SuspendedMessage_Default" = "処理を中断しています...";
+// 2016/02/08 中村
+"Notify_Canvas_Rotation_Title" = "ビュー回転機能";
+// 2016/02/08 中村
+"Notify_Canvas_Rotation_Message" = "2本指によるビュー回転機能が追加されました！\nツール選択＞歯車ボタン＞ビューの回転でオフにすることもできます。";
+
+// 2011/09/05 竹内
+"Uploading_ErrorMessage_FileHash" = "時間を置いてから再度アップロードをお願いします。";
+// コンバータ
+// 2017/03/28 大中 
+"VectorConverter_Error_File_No_Complete_Image" = "作品ファイル (ipv) が破損しています。\n詳細: 合成画像が存在しません。";
+// 2017/03/28 大中 2019/02/08 神谷
+"VectorConverter_Error_File_Invalid_Complete_Image" = "作品ファイル (ipv) が破損しています。\n詳細: 合成画像が無効です。";
+
+"VectorConverter_Error_Movie_Failed_Initialize" = "エンコーダーの初期化に失敗しました。";
+"VectorConverter_Error_Movie_Failed_Create" = "動画の作成に失敗しました。";
+"VectorConverter_Error_Movie_No_Support_Format" = "未対応のフォーマットです。";
+// ibisPaint 認証トークン取得
+// 2011/07/11 竹内
+"IbisPaintTokenGetter_Error" = "アップロードに必要なibisPaintアカウントの取得に失敗しました。";
+// YouTubeアップロード
+"YouTubeUploader_Error_Initialize" = "動画アップローダの初期化に失敗しました。";
+"YouTubeUploader_Error_Start" = "動画のアップロードを開始できませんでした。";
+// 作品URL発行
+// 2017/02/20 大中 
+"ArtURLPublisher_Error" = "作品のURLを発行できませんでした。";
+// 作品ファイル(ipv)アップロード
+// 2017/03/28 大中 
+"VectorUploader_Error_Initialize" = "作品ファイル (ipv) アップローダの初期化に失敗しました。";
+// 2017/03/28 大中 
+"VectorUploader_Error_Start" = "作品ファイル (ipv) のアップロードを開始できませんでした。";
+"VectorUploader_Error_Connection" = "サーバへの接続に失敗しました。";
+// 2017/03/28 大中 2019/02/08 神谷
+"VectorUploader_Error_Invalid_Complete_Image" = "作品ファイル (ipv) が破損しています。\n詳細: 合成画像が無効です。";
+// 2017/03/28 大中 2019/02/08 神谷
+"VectorUploader_Error_Invalid_Layer_Image" = "作品ファイル (ipv) が破損しています。\n詳細: レイヤー画像が無効です。";
+// 作品ID発行
+"ArtIDPublisher_Error_Connection" = "サーバへの接続に失敗しました。";
+"ArtIDPublisher_Error_Server" = "サーバからエラーが返されました。\n詳細: %@";
+
+// チャンク
+// 2017/03/28 大中 
+"Chunk_Error_Read" = "作品ファイル (ipv) を読み込めません。";
+// 2017/03/28 大中 
+"Chunk_Error_Write" = "作品ファイル (ipv) に書き込めません。";
+
+// 再生画面
+// プレイヤー
+// 2017/03/28 大中 
+"Player_Error" = "作品ファイル (ipv) の再生に失敗しました。\n詳細: %ls";
+// 2017/03/28 大中 
+"VectorPlayer_Error_File_Damaged" = "作品ファイル (ipv) が破損しています。";
+// 2017/03/28 大中 2019/02/08 神谷
+"VectorPlayer_Error_File_Invalid_Format" = "無効なフォーマットの作品ファイル (ipv) です。";
+"VectorPlayer_Error_Chunk_Invalid_Value" = "無効な値が検出されました。";
+"VectorPlayer_Error_Chunk_Inconsistent" = "データの整合性が取れていません。";
+// 2017/03/28 大中 
+"VectorPlayer_NewFileVersion" = "この作品ファイル (ipv) のバージョンはver.%1$d.%2$d.%3$dで、アプリが対応しているバージョンより新しいため再生できません。\nアプリをアップデートしてください。";
+// 2017/02/20 大中 
+"VectorPlayer_Error_NotSupport_OverLayerNum" = "このデバイスまたは、このアプリのバージョンの最大レイヤー数を超えました (最大レイヤー数: %d)";
+
+// 復元画面
+"Restorer_DontHomeButton" = "破損ファイルを修復しています。ホームボタンを押さずにお待ちください。";
+// 2011/09/05 大中
+"Restorer_DontHomeButtonIPhone" = "破損ファイルを修復しています。\nホームボタンを押さずにお待ちください。";
+// 2017/03/28 大中 
+"Restorer_Error" = "作品ファイル (ipv) の修復に失敗しました。\n詳細: %ls";
+// 2017/03/28 大中 
+"Restorer_NewFileVersion" = "この作品ファイル (ipv) のバージョンはver.%1$d.%2$d.%3$dで、アプリが対応しているバージョンより新しいため復元できません。\nアプリをアップデートしてください。";
+// 2017/03/28 大中 
+"Restorer_Complete" = "作品ファイル (ipv) の修復に成功しました。";
+"Restorer_CompleteTitle" = "修復完了";
+"Restorer_ErrorTitle" = "修復失敗";
+
+//ブラウザ画面
+"Browser_Status" = "ダウンロード中...";
+"Browser_Progress" = "%1$@/%2$@";
+// 2017/07/11 丸山
+"Browser_Rest" = "残り: %d";
+"Browser_CompleteTitle" = "ダウンロード完了";
+"Browser_CompleteMessage" = "コレクションで閲覧することができます。";
+"Browser_ErrorTitle" = "ダウンロードエラー";
+"Browser_ErrorMessage" = "ダウンロードに失敗しました。\n";
+"Browser_OpenBySafari" = "Safariで開く";
+"Browser_Error_OpenPage" = "ページが開けませんでした。\n";
+// 2012/06/28 大中
+"Browser_Error_LoginService" = "サービスへのログインに失敗しました。\n詳細: %@";
+// 2012/06/28 大中
+"Browser_Logging_In" = "ログイン中...";
+// 2012/06/28 大中
+"Browser_Loading" = "読み込み中...";
+// 2015/05/25 大中
+"Browser_Error_Connection" = "通信エラー";
+// 2015/05/25 大中
+"Browser_Reload" = "再接続";
+// 2017/02/08 大中 
+"Browser_Authentication_Title" = "認証が必要です";
+// 2017/02/08 大中 
+"Browser_Authentication_Message" = "このページを見るには、 %1$@ にログインする必要があります。\nサイトからのメッセージ: %2$@";
+// 2017/02/08 大中 
+"Browser_Authentication_NotSecure" = "\nユーザ名とパスワードは暗号化されずに送信されます。";
+// 2021/11/05 中丸 確認中
+"Browser_Failed_Register_Device" = "端末の登録に失敗しました。\n詳細: %@";
+
+//作品ファイル(ipv)ダウンロード
+"Download_VectorDownloading" = "ダウンロード中のファイルがあります。\n中断して画面を開いてもよろしいですか。";
+// 2017/03/28 大中
+"Download_Error_File_Damaged" = "作品ファイル (ipv) が破損しています。";
+// 2017/08/10 大中
+"Download_Error_File_Damaged_Import" = "読み込みできませんでした。\n対応しているファイルはipv、zip、ttf、otf、ttcファイルです。";
+// 2017/03/28 大中
+"Download_Error_File_NotFound" = "ファイルのインポートで予期せぬエラーが発生しました。";
+// 2017/03/28 大中
+"Download_ImportError" = "ファイルのインポートに失敗しました。\n";
+// 2019/05/20 大中 
+"Download_ImportError_IpvFile" = "作品ファイル (ipv) の読み込み処理が失敗しました。\n";
+// 2017/09/22 丸山 丸山 
+"Download_ImportError_Storage" = "ストレージ容量不足のため、ファイルをインポートできません。";
+
+//クラッシュログ送信
+// 2017/02/20 大中 
+"CrashReporter_Message" = "前回の実行で異常終了しました。\n下記の情報を株式会社アイビスへ送信すると不具合を修正できる可能性が高まります。\nお手数ですが、送信をお願いいたします。\n";
+// 2011/06/23 齊藤
+"CrashReporter_Title" = "不具合報告 %1$@ %2$@";
+
+// アプリ内課金
+// 2011/07/22 大中
+"Purchase_GettingPrice" = "取得中...";
+// 2011/07/15 大中
+"Purchase_Finish_Title" = "購入完了";
+// 2011/07/15 大中
+"Purchase_Finish_Message" = "購入しました。";
+// 2018/06/06 大中
+"Purchase_Finish_Message_Prime_Monthly_With_Trial_1month" = "1ヶ月無料お試しのプレミアム会員になりました。無料期間の終了日の24時間以上前に自動更新の解除をしないと、自動更新により課金されます。解約方法は、解約方法ページに記載されています。";
+// 2018/06/06 大中
+"Purchase_Finish_Message_Prime_Monthly_With_Trial_30days" = "30日間無料お試しのプレミアム会員になりました。無料期間の終了日の24時間以上前に自動更新の解除をしないと、自動更新により課金されます。解約方法は、解約方法ページに記載されています。";
+// 2018/06/06 大中
+"Purchase_Finish_Message_Prime_Monthly_Without_Trial" = "プレミアム会員になりました。自動更新により課金されます。解約方法は、解約方法ページに記載されています。";
+// 2021/02/25 江野畑 
+"Purchase_Finish_Message_Reserve_Plan_Change" = "プレミアム会員のプラン変更を予約しました。次回のプレミアム会員の自動更新時にプラン変更されます。解約方法は、解約方法ページに記載されています。";
+// 2018/05/24 大中
+"Purchase_Finish_Message_Prime_HowToCancel" = "解約方法";
+// 2013/06/06 大中
+"Purchase_Already_Message" = "この課金アイテムは購入済みです。";
+// 2011/07/15 大中
+"Purchase_Error_Title" = "購入エラー";
+// 2015/01/15 井亦
+"Purchase_Error_Start" = "課金アイテムの購入を開始できませんでした。\n詳細: %ls";
+// 2015/01/15 井亦
+"Purchase_Error_Start_NS" = "課金アイテムの購入を開始できませんでした。\n詳細: %@";
+// 2011/07/15 大中
+"Purchase_Error_Purchase" = "課金アイテムの購入に失敗しました。\n詳細: %ls";
+// 2013/02/26 大中
+"Purchase_Error_Purchase_NS" = "課金アイテムの購入に失敗しました。\n詳細: %@";
+// 2013/02/27 大中
+"Purchase_Error_GetPrice" = "課金アイテムの価格を取得できませんでした。\n詳細: %ls";
+// 2013/02/27 大中
+"Purchase_Error_GetPrice_NS" = "課金アイテムの価格を取得できませんでした。\n詳細: %@";
+// 2021/04/12 江野畑 
+"Purchase_Error_FormatPrice" = "価格を取得できませんでした。";
+// 2011/07/15 大中
+"Purchase_Error_No_Permission" = "アプリ内課金が許可されていません。";
+// 2011/07/15 大中
+"Purchase_Error_No_Product_Id" = "課金アイテムが存在しません。";
+// 2016/06/13 大中 2019/02/08 神谷
+"Purchase_Error_Invalid_Product_Id" = "無効な課金アイテムです: \"%@\"";
+"Purchase_Error_Remote_Exception" = "アプリ内課金機能を初期化できません。";
+// 2018/06/19 大中
+"Purchase_Error_Fail_Request" = "リクエストが失敗しました。";
+"Purchase_Error_Bad_Response" = "無効なレスポンスを検出しました。";
+"Purchase_Error_Verification_Failed" = "課金情報の検証が失敗しました。";
+"Purchase_Error_Send_Intent_Failed" = "アプリ内課金機能を呼び出せません。";
+"Purchase_Error_User_Canceled" = "課金がキャンセルされました。";
+"Purchase_Error_Unknown_Purchase_Response" = "不明な課金レスポンスを受信しました。";
+"Purchase_Error_Missing_Token" = "課金情報を識別できません。";
+"Purchase_Error_Unknown_Error" = "不明なエラーが発生しました。";
+"Purchase_Error_Subscriptions_Not_Available" = "定期購読が許可されていません。";
+"Purchase_Error_Invalid_Consumption" = "無効な消費です。";
+"Purchase_Error_Canceled_Item" = "課金アイテムがキャンセルされています。";
+"Purchase_Error_Refunded_Item" = "課金アイテムが払い戻しされています。";
+// 2018/06/01 大中 2019/02/08 神谷
+"Purchase_Error_Bad_Purchases" = "無効な課金情報を検出しました。";
+// 2018/06/01 大中
+"Purchase_Error_Feature_Not_Supported" = "この機能はこの端末のストアアプリでサポートされていません。";
+// 2018/06/01 大中
+"Purchase_Error_Item_Not_Owned" = "この課金アイテムは保有していません。";
+// 2018/06/01 大中
+"Purchase_Error_Service_Disconnected" = "ストアサービスから切断されました。";
+// 2018/06/01 大中
+"Purchase_Error_Service_Unavailable" = "アプリ内課金機能を使用できません。";
+// 2018/06/26 大中
+"Purchase_Error_Item_Deferred" = "この課金アイテムは購入リクエストの承認待ちです。保護者が対応するまでお待ちください。";
+// 2021/02/22 江野畑 
+"Purchase_Error_Fail_Plan_Change" = "購入済のプレミアム会員の定期購入が一時停止中または保留中のため、プラン変更できません。一時停止中または保留中の定期購入を再開または解約してから再度お手続きを行ってください。";
+// 2011/07/15 大中
+"RestorePurchase_Finish_Title" = "復元完了";
+// 2011/07/15 大中
+"RestorePurchase_Finish_Message1" = "購入済み権利の復元が完了しました。";
+// 2011/07/25 大中
+"RestorePurchase_Finish_Message2" = "復元可能な購入済み権利はありません。";
+// 2011/07/15 大中
+"RestorePurchase_Error_Title" = "復元エラー";
+// 2011/07/15 大中
+"RestorePurchase_Error_Message" = "購入済み権利の復元に失敗しました。\n詳細: %ls";
+// 2013/02/26 大中
+"RestorePurchase_Error_Message_NS" = "購入済み権利の復元に失敗しました。\n詳細: %@";
+// 2012/04/03 大中
+"Purchase_AddOnAuthentication" = "アドオン認証";
+// 2012/04/04 大中
+"Purchase_CheckPurchasedAddOn" = "購入済みのアドオンがあるか確認をします。";
+// 2012/04/03 大中
+"Purchase_CheckPurchasedAddOn_Success" = "購入済みアドオンの確認が完了しました。";
+// 2012/04/03 大中
+"Purchase_CheckPurchasedAddOn_Error" = "購入済みアドオンの確認に失敗しました。\n詳細: %@";
+// 2018/06/01 大中
+"Purchase_ValidationReceipt_Error_Unavailable" = "購入情報を取得できませんでした。\n「購入済み権利の復元」から復元操作を行ってください。";
+
+// セッティングスファイルシェア
+// 2019/10/29 坂部 
+"Import_Settings_File_Label_Import_Settings" = "設定読み込み";
+// 2019/10/29 坂部 
+"Import_Settings_File_Switch_Basic_Brushes" = "基本ブラシ";
+// 2019/10/29 坂部 
+"Import_Settings_File_Switch_Custom_Brushes" = "カスタムブラシ";
+// 2020/09/02 中村 
+"Import_Settings_File_Switch_Special_Pens" = "特殊ペン";
+// 2019/10/29 坂部 
+"Import_Settings_File_Switch_Color_Palettes" = "カラーパレット";
+// 2019/10/29 坂部 
+"Import_Settings_File_Switch_Clear_Existing_Color_Palettes" = "現在のカラーパレットをクリア";
+// 2019/10/29 坂部 
+"Import_Settings_File_Switch_Other_Settings" = "その他の設定";
+// 2019/10/29 坂部 
+"Import_Settings_File_Overwrite_Confirm_Message" = "以下の設定が上書きされます。%@\nこの操作は取り消せません。よろしいですか？";
+// 2019/10/29 坂部 
+"Import_Settings_File_Overwrite_Confirm_Message_Basic_Brushes" = "\n・基本ブラシ";
+// 2020/09/02 中村 
+"Import_Settings_File_Overwrite_Confirm_Message_Special_Pens" = "\n・特殊ペン";
+// 2019/10/29 坂部 
+"Import_Settings_File_Overwrite_Confirm_Message_Color_Palettes" = "\n・カラーパレット";
+// 2019/10/29 坂部 
+"Import_Settings_File_Overwrite_Confirm_Message_Other_Settings" = "\n・その他の設定";
+// 2019/10/29 坂部 
+"Import_Settings_File_Invalid_File_Error_Message" = "無効な設定ファイルです。";
+// 2019/10/29 坂部 
+"Import_Settings_File_Future_Appversion_Error_Message" = "この設定ファイルは、バージョン%@以降のアプリでインポートすることができます。アプリをアップデートしてください。";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message" = "次の設定のインポートに失敗しました。";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message_Brush_Tool_Parameter" = "\n・ブラシツールのパラメータ";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message_Eraser_Tool_Parameter" = "\n・消しゴムツールのパラメータ";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message_Smudge_Tool_Parameter" = "\n・指先ツールのパラメータ";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message_Blur_Tool_Parameter" = "\n・ぼかしツールのパラメータ";
+// 2020/09/08 中村 
+"Import_Settings_File_Incomplete_Error_Message_Special_Tool_Parameter" = "\n・特殊ペンのパラメータ";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message_Color_Palettes" = "\n・カラーパレット";
+// 2019/10/29 坂部 
+"Import_Settings_File_Incomplete_Error_Message_Other_Settings" = "\n・その他の設定";
+// 2019/10/29 坂部 
+"Import_Settings_File_General_Error_Message" = "設定ファイルのインポートに失敗しました。";
+// 2019/12/17 坂部 
+"Import_Settings_File_Back_To_Title_Confirm_Message" = "設定を読み込むためにはタイトル画面に戻る必要があります。よろしいですか？";
+// 2019/12/19 坂部 
+"Import_Settings_File_Back_To_Title_No_Glape_Confirm_Message" = "設定を読み込むためにはタイトル画面に戻ってください。";
+// 2020/01/07 坂部 
+"Export_Settings_File_General_Error_Message" = "設定ファイルの共有に失敗しました。\n詳細: %@";
+// 2020/01/21 坂部 
+"Export_Settings_File_Create_Error_Message" = "設定ファイルの作成に失敗しました。";
+
+// バージョン情報
+// 2015/06/03 大中
+"VersionInformation_Title" = "バージョン情報";
+// 2016/12/16 大中
+"VersionInformation_Message" = "iPad/iPhone/iPod\U00A0touch版%1$@\nバージョン%2$@ (%3$@)\n©2011- ibis inc.\nUUID: %4$@";
+// 2016/12/16 大中
+"VersionInformation_Message_Android" = "Android版###APP_NAME###\nバージョン###APP_VERSION### (###APP_BUILD###)\n©2011- ibis inc.\nUUID: ###UUID###";
+// 2015/06/03 大中
+"VersionInformation_CopyUUID" = "UUIDをコピー";
+
+// グラデーションスライダーコントロール
+// GradationSlider_Preset_* は日本語と英語しか用意しないという方針。
+// 2018/01/19 神谷
+"GradationSlider_Basic" = "基本";
+// 2018/01/19 神谷 
+"GradationSlider_Favorite" = "お気に入り";
+// 2018/01/22 神谷 
+"GradationSlider_Bezier" = "ベジェ";
+// 2018/01/22 神谷 
+"GradationSlider_Linear" = "線形";
+// 2018/01/22 神谷 
+"GradationSlider_Step" = "階調";
+// 2018/01/24 神谷 
+"GradationSlider_Command_AddFavorite" = "お気に入りに追加";
+// 2018/02/09 神谷 
+"GradationSlider_Alert_AddFavorite_Title" = "お気に入りに追加";
+// 2018/02/09 神谷 
+"GradationSlider_Alert_AddFavorite_Message" = "「お気に入り」に現在のグラデーションを追加しました。▲ボタンから使うことができます。";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Grayscale" = "グレースケール";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Sepia" = "セピア";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Blue_Violet" = "青-紫";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Blue_Red" = "青-赤";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Blue_Green" = "青-緑";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Red_Green" = "赤-緑";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Rainbow" = "虹";
+// 2018/05/24 近藤
+"GradationSlider_Preset_Rainbow_Step" = "虹 (階調)";
+// 2018/02/16 浅田
+"GradationSlider_Preset_Transparent_Red" = "透明-赤";
+// 2018/02/19 浅田 
+"GradationSlider_Favorite_Empty_Message" = "お気に入りに追加するとここに表示されます";
+// 2018/02/26 浅田 
+"GradationSlider_Preset_Button_Sort" = "並べ替え";
+// 2018/03/08 浅田 
+"GradationSlider_Alert_Delete_Favorite_Message" = "お気に入りから#%dを削除しますか?";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Transparent_Blue" = "透明-青";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Transparent_Green" = "透明-緑";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Transparent_Violet" = "透明-紫";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Transparent_Yellow" = "透明-黄";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Transparent_Orange" = "透明-橙";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Simple_Orange" = "シンプル (橙)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Simple_Yellow" = "シンプル (黄)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Simple_Blue" = "シンプル (青)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Simple_Violet" = "シンプル (紫)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Simple_Red" = "シンプル (赤)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Simple_Green" = "シンプル (緑)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Violet" = "黄-紫";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Red" = "黄-赤";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Blue" = "黄-青";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Orange_Blue" = "橙-青";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Red_Green" = "橙-赤-緑";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Green_Blue" = "黄-緑-青";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Red_Blue_Yellow" = "赤-青-黄";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Red_Orange_Violet" = "黄-赤-橙-紫";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Yellow_Red_Orange_Green" = "黄-赤-橙-緑";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Orange_Blue_Red_Green" = "橙-青-赤-緑";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Yellow" = "メタル (黄)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Blue" = "メタル (青)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Orange" = "メタル (橙)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Green" = "メタル (緑)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Black" = "メタル (黒)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Red" = "メタル (赤)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Metal_Silver" = "メタル (シルバー)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Sepia_Blue" = "セピア (青)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Sepia_Red" = "セピア (赤)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Sepia_Antique" = "セピア (アンティーク)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Sepia_High_Light" = "セピア (ハイライト)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Pastel_Green_Red" = "パステル (緑-赤)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Pastel_Beige_Violet" = "パステル (ベージュ-紫)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Pastel_Blue_Violet" = "パステル (青-紫)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Pastel_Blue_Yellow_Red" = "パステル (青-黄-赤)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Pastel_Yellow_Green_Red" = "パステル (黄-緑-赤)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Pastel_Blue_Violet_Green" = "パステル (青-紫-緑)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Sunset_Bright" = "夕焼け (明るめ)";
+// 2018/03/07 浅田
+"GradationSlider_Preset_Sunset_Dark" = "夕焼け (暗め)";
+// 2018/03/08 浅田
+"GradationSlider_Preset_Sunset_Blue_Orange" = "夕焼け (青-橙)";
+// 2018/03/08 浅田
+"GradationSlider_Preset_Sunset_Blue_Yellow_Orange" = "夕焼け (青-黄-橙)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Green_Yellow" = "緑-黄";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Orange_Violet" = "橙-紫";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sepia_Light_Brown" = "セピア (うす茶)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Red" = "和色 (赤)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Orange" = "和色 (橙)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Yellow" = "和色 (黄)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Green" = "和色 (緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Blue" = "和色 (青)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Violet" = "和色 (紫)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Red_Blue" = "和色 (赤-青)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Red_Green" = "和色 (赤-緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Yellow_Green" = "和色 (黄-緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Orange_Blue" = "和色 (橙-青)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Red_Yellow_Green" = "和色 (赤-黄-緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Violet_Yellow_Green" = "和色 (紫-黄-緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Brown_Orange_Violet" = "和色 (茶-橙-紫)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Japanese_Red_Yellow_Green_Red" = "和色 (赤-黄-緑-赤)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Light_Tone_Red" = "淡色 (赤)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Light_Tone_Orange" = "淡色 (橙)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Light_Tone_Yellow" = "淡色 (黄)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Light_Tone_Green" = "淡色 (緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Light_Tone_Blue" = "淡色 (青)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Light_Tone_Violet" = "淡色 (紫)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Bright" = "ポップ (明るめ)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Dark" = "ポップ (暗め)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Violet_Blue_Yellow_White" = "ポップ (紫-青-黄-白)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Blue_Violet_Red_Yellow" = "ポップ (青-紫-赤-黄)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Red_Blue_Yellow" = "ポップ (赤-青-黄)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Violet" = "ポップ (紫)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Blue" = "ポップ (青)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Colorful_Tone_Blue_Violet" = "ポップ (青-紫)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sunrise_Dark" = "朝焼け (暗め)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sunrise_Red" = "朝焼け (赤)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sunrise_Violet" = "朝焼け (紫)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sunrise_Bright" = "朝焼け (明るめ)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Blue_Sky_Bright" = "青空 (明るめ)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Blue_Sky_Dark" = "青空 (暗め)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Dark" = "写真調 (暗め)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Bright" = "写真調 (明るめ)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sepia_Warm" = "セピア (暖色)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Red" = "写真調 (赤)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Green" = "写真調 (緑)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Blue" = "写真調 (青)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Blue_Green_Red_Beige" = "写真調 (青-緑-赤-ベージュ)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Photo_Blue_Green_Beige" = "写真調 (青-緑-ベージュ)";
+// 2018/03/09 浅田
+"GradationSlider_Preset_Sepia_Faded" = "セピア (色褪せ)";
+// 2018/05/17 浅田
+"GradationSlider_Preset_Photo_Violet" = "写真調 (紫)";
+// 2018/05/17 浅田
+"GradationSlider_Preset_Sepia_Violet" = "セピア (紫)";
+// 2018/05/17 浅田
+"GradationSlider_Preset_Photo_Blue_Beige" = "写真調 (青-ベージュ)";
+
+// Glapeコマンド
+// 2021/03/10 大中 
+"Glape_Command_Exit" = "アプリを終了";
+// 2021/03/10 大中 
+"Glape_Command_Back_WebView" = "前のページに戻る";
+// 2021/03/10 大中 
+"Glape_Command_Leave_Focus" = "現在のフォーカスを解除";
+// 2021/03/10 大中 
+"Glape_Command_Move_Focus_Next" = "次のコントロールにフォーカスを移動";
+// 2021/03/10 大中 
+"Glape_Command_Move_Focus_Previous" = "前のコントロールにフォーカスを移動";
+// 2021/03/10 大中 
+"Glape_Command_Edit_End_Done" = "入力を完了";
+// 2021/03/10 大中 
+"Glape_Command_Edit_End_Next" = "入力を完了して進む";
+
+// Glapeエラー文字列 2019/02/08 神谷
+"Glape_Error_General_Invalid_Parameter" = "無効なパラメータです。";
+// 2015/01/05 井亦 2019/02/08 神谷
+"Glape_Error_General_Invalid_State" = "無効な状態です。";
+// 2016/11/18 大中 
+"Glape_Error_General_Invalid_Memory" = "メモリ不足です。端末を再起動してください。";
+// 2018/04/25 浅田 丸山 
+"Glape_Error_Canvas_Invalid_Memory" = "メモリ不足です。端末を再起動してください。また、キャンバスサイズを小さくするか、レイヤーの結合または削除をお試しください。";
+// 2016/11/18 大中
+"Glape_Error_General_Failed_Initialize" = "初期化に失敗しました。";
+// 2019/05/27 大中 
+"Glape_Error_General_Canceled" = "処理がキャンセルされました。";
+"Glape_Error_File_Open" = "ファイルをオープンできません。";
+"Glape_Error_File_No_Open" = "ファイルがオープンされていません。";
+"Glape_Error_File_Flush" = "ファイルをフラッシュできません。";
+"Glape_Error_File_EOF" = "ファイルの終端を検出しました。";
+"Glape_Error_File_Write" = "ファイルにデータを書き込めません。";
+"Glape_Error_File_Read" = "ファイルからデータを読み込めません。";
+"Glape_Error_File_Skip" = "ファイルをスキップできません。";
+// 2014/07/30 大中
+"Glape_Error_File_Delete" = "ファイルを削除できません。";
+"Glape_Error_File_Get_Info" = "ファイルの情報を取得できません。";
+// 2017/03/28 大中
+"Glape_Error_File_Create_Directory" = "フォルダを作成できません。";
+"Glape_Error_File_Move" = "ファイルを移動できません。";
+// 2018/11/13 大中 
+"Glape_Error_File_Copy" = "ファイルをコピーできません。";
+// 2017/03/19 丸山
+"Glape_Error_File_Not_Found" = "ファイルが見つかりませんでした。";
+// 2017/03/16 丸山 
+"Glape_Error_File_Write_NoSpace" = "空きストレージが不足しています。";
+// 2018/09/06 大中 
+"Glape_Error_File_Delete_Directory" = "フォルダを削除できません。";
+// 2019/11/26 丸山 
+"Glape_Error_File_Truncate" = "ファイルの切り詰めに失敗しました。";
+// 2017/03/28 大中 2019/02/08 神谷
+"Glape_Error_Data_Unicode" = "無効なUnicode文字[0x%X]です。";
+"Glape_Error_Data_Utf8" = "無効なUTF-8文字[0x%X]です。";
+"Glape_Error_Data_Image" = "無効な画像です。";
+"Glape_Error_File_System_Get_Attr" = "ファイルシステムの情報を取得できません。";
+// 2016/04/25 竹内　
+"Glape_Error_Not_Image_Clipboard" = "クリップボードに画像がありません。";
+// 2016/04/25 竹内　
+"Glape_Error_Broken_Image_Clipboard" = "画像データが破損しています。";
+
+// フォント
+// 2015/12/18 大中
+"Font_Family_Default" = "Default";
+// 2015/12/18 大中
+"Font_Family_Monospace" = "Monospace";
+// 2015/12/18 大中
+"Font_Family_SansSerif" = "Sans-Serif";
+// 2015/12/18 大中
+"Font_Family_Serif" = "Serif";
+// 2015/12/18 大中
+"Font_Style_Normal" = "%ls";
+// 2015/12/18 大中
+"Font_Style_Bold" = "%ls (Bold)";
+// 2015/12/18 大中
+"Font_Style_Italic" = "%ls (Italic)";
+// 2015/12/18 大中
+"Font_Style_Bold_Italic" = "%ls (Bold/Italic)";
+
+// チャンクコマンド名
+/* Manage Layer チャンク */
+// 2018/02/14 近藤　
+"Chunk_ManageLayer_OrderLayer" = "レイヤー並べ替え";
+// 2018/02/14 近藤　
+"Chunk_ManageLayer_AutoAddLayer" = "レイヤー自動追加";
+// 2018/02/14 近藤　 
+"Chunk_ManageLayer_AutoImportImage" = "画像読み込みからレイヤー追加";
+
+/* Change Layer チャンク */
+// 2018/02/19 近藤　
+"Chunk_ChangeLayer_ChangeCurrentLayer" = "作業レイヤー変更";
+// 2018/02/16 近藤　
+"Chunk_ChangeLayer_ChangeShowLayer" = "レイヤー表示変更";
+// 2020/04/30 丸山 
+"Chunk_ChangeLayer_ChangeShowFolder" = "フォルダ表示変更";
+// 2018/02/16 近藤　
+"Chunk_ChangeLayer_ChangeLayerOpacity" = "レイヤー不透明度変更";
+// 2020/04/30 丸山 
+"Chunk_ChangeLayer_ChangeFolderOpacity" = "フォルダ不透明度変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeLayer_ChangeBackgroundColor" = "背景色変更";
+// 2021/10/15 石川 確認中
+"Canvas_ChangeLayer_ChangePaperType" = "紙質変更";
+
+/* Manage Shape チャンク */
+// 2018/02/14 近藤　
+"Chunk_ManageShape_DeleteText" = "文字削除";
+// 2018/02/14 近藤　
+"Chunk_ManageShape_DeleteFrame" = "枠削除";
+// 2018/02/19 近藤　
+"Chunk_ManageShape_ShapeAdd" = "図形追加";
+// 2018/02/19 近藤　
+"Chunk_ManageShape_DeleteShape" = "図形削除";
+// 2018/02/19 近藤　
+"Chunk_ManageShape_OrderText" = "文字並べ替え";
+// 2018/02/19 近藤　
+"Chunk_ManageShape_OrderFrame" = "枠並べ替え";
+// 2018/02/19 近藤　
+"Chunk_ManageShape_OrderShape" = "図形並べ替え";
+
+/* Change Shape チャンク */
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_ChangeTextAttribute" = "文字属性変更";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_RotationText" = "文字回転";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_ChangeLineLength" = "文字行長変更";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_TranslateText" = "文字移動";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_ChangeFrameAttribute" = "枠属性変更";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_RotationFrame" = "枠回転";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_FrameTransform" = "枠変形";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_TranslateFrame" = "枠移動";
+// 2018/02/19 近藤　
+"Chunk_ChangeShape_ChangeShapeAttribute" = "図形属性変更";
+// 2018/02/19 近藤　
+"Chunk_ChangeShape_RotationShape" = "図形回転";
+// 2018/02/19 近藤　
+"Chunk_ChangeShape_ShapeTransform" = "図形変形";
+// 2018/02/16 近藤　
+"Chunk_ChangeShape_TranslateShape" = "図形移動";
+
+/* Manage Ruler チャンク */
+// 2018/02/23 近藤　
+"Chunk_ManageRuler_Off" = "定規オフ";
+// 2018/02/21 近藤　
+"Chunk_ManageRuler_TranslateStraight" = "直線定規移動";
+// 2018/02/23 近藤　
+"Chunk_ManageRuler_RotationStraight" = "直線定規角度変更";
+// 2018/03/02 近藤　
+"Chunk_ManageRuler_ChangeStraightLength" = "直線定規長変更";
+// 2018/02/21 近藤　
+"Chunk_ManageRuler_TranslateCircular" = "円定規移動";
+// 2018/03/02 近藤　
+"Chunk_ManageRuler_ChangeCircularRadius" = "円定規半径変更";
+// 2018/02/21 近藤　
+"Chunk_ManageRuler_TranslateEllipse" = "楕円定規移動";
+// 2018/03/02 近藤　
+"Chunk_ManageRuler_ChangeEllipseHorizontalRadius" = "楕円定規水平半径変更";
+// 2018/03/02 近藤　
+"Chunk_ManageRuler_ChangeEllipseVerticalRadius" = "楕円定規垂直半径変更";
+// 2018/02/23 近藤　
+"Chunk_ManageRuler_RotationEllipse" = "楕円定規角度変更";
+// 2018/02/21 近藤　
+"Chunk_ManageRuler_TranslateRadial" = "集中線定規移動";
+
+/* Change Symmetry Rulerチャンク */
+// 2018/02/23 近藤　
+"Chunk_ChangeSymmetryRuler_MirrorAdd" = "線対称定規追加";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_TranslateMirror" = "線対称定規移動";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeMirrorPhase" = "線対称定規位相変更";
+
+// 2018/02/23 近藤　
+"Chunk_ChangeSymmetryRuler_KaleidoscopeAdd" = "万華鏡定規追加";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_TranslateKaleidoscope" = "万華鏡定規移動";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeKaleidoscopeDivision" = "万華鏡定規分割数変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeKaleidoscopePhase" = "万華鏡定規位相変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeKaleidoscopeAttribute" = "万華鏡定規属性変更";
+
+// 2018/02/23 近藤　
+"Chunk_ChangeSymmetryRuler_RotationAdd" = "回転対称定規追加";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_TranslateRotation" = "回転対称定規移動";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeRotationDivision" = "回転対称定規分割数変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeRotationPhase" = "回転対称定規位相変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeRotationAttribute" = "回転対称定規属性変更";
+
+// 2018/02/23 近藤　
+"Chunk_ChangeSymmetryRuler_ArrayAdd" = "配列定規追加";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_TranslateArray" = "配列定規移動";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_ArrayTransform" = "配列定規変形";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeArrayDivision" = "配列定規分割数変更";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_LockArray" = "配列定規移動ロック変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_TranslateArrayCurrentCell" = "配列定規作業セル移動";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangeArrayAttribute" = "配列定規属性変更";
+
+// 2018/02/23 近藤　
+"Chunk_ChangeSymmetryRuler_PerspectiveArrayAdd" = "パース配列定規追加";
+// 2018/02/22 近藤　
+"Chunk_ChangeSymmetryRuler_TranslatePerspectiveArray" = "パース配列定規移動";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_PerspectiveArrayTransform" = "パース配列定規変形";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangePerspectiveArrayPlane" = "パース配列定規作業面変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangePerspectiveArrayGrid" = "パース配列定規格子変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangePerspectiveArrayDivision" = "パース配列定規分割数変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangePerspectiveArrayPhase" = "パース配列定規位相変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_TranslatePerspectiveArrayCurrentCell" = "パース配列定規作業セル移動";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_LockPerspectiveArray" = "パース配列定規移動ロック変更";
+// 2018/03/02 近藤　
+"Chunk_ChangeSymmetryRuler_ChangePerspectiveArrayAttribute" = "パース配列定規属性変更";
+
+/* Draw チャンク */
+// 2018/02/22 近藤　
+"Canvas_DrawChunk_BrushStroke" = "ブラシストローク";
+// 2018/02/22 近藤　
+"Canvas_DrawChunk_EraserStroke" = "消しゴムストローク";
+// 2018/02/22 近藤　
+"Canvas_DrawChunk_SmudgeStroke" = "指先ストローク";
+// 2018/02/22 近藤　
+"Canvas_DrawChunk_BlurStroke" = "ぼかしストローク";
+
+// メモリーコマンド名
+/* MultithumbCommand */
+// 2018/09/25 浅田　
+"MultithumbCommand_Add_Passing_Point" = "通過点追加";
+// 2018/09/25 浅田　
+"MultithumbCommand_Remove_Passing_Point" = "通過点削除";
+// 2018/09/25 浅田　
+"MultithumbCommand_Move_Passing_Point" = "通過点移動";
+
+/* CurveThumbCommand */
+// 2019/08/02 丸山 
+"CurveThumbCommand_Loop" = "ループ";
+
+// ブラシパターン名
+// 2019/07/30 丸山
+"brush_pen01.png" = "ペン (ハード)";
+// 2019/07/30 丸山 
+"brush_pen02.png" = "ペン (デジタル)";
+// 2019/07/30 丸山 
+"brush_air01.png" = "エア (標準)";
+// 2019/07/30 丸山 
+"brush_air02.png" = "エア (三角)";
+// 2019/07/30 丸山 
+"brush_air03.png" = "エア (台形20%)";
+// 2019/07/30 丸山 
+"brush_air04.png" = "エア (台形40%)";
+// 2019/07/30 丸山 
+"brush_air05.png" = "エア (台形60%)";
+// 2019/07/30 丸山 
+"brush_air06.png" = "エア (台形80%)";
+// 2019/07/30 丸山
+"brush_circle01.png" = "丸筆 (ポイント)";
+// 2019/07/30 丸山
+"brush_circle02.png" = "丸筆 (柄)";
+// 2019/07/30 丸山
+"brush_circle03.png" = "丸筆 (カーブ)";
+// 2019/07/30 丸山
+"brush_circle04.png" = "丸筆 (アングル)";
+// 2019/07/30 丸山
+"brush_circle05.png" = "丸筆 (ファン)";
+// 2019/07/30 丸山
+"brush_flat01.png" = "平筆 (ポイント)";
+// 2019/07/30 丸山
+"brush_flat02.png" = "平筆 (柄)";
+// 2019/07/30 丸山
+"brush_flat03.png" = "平筆 (カーブ)";
+// 2019/07/30 丸山
+"brush_flat04.png" = "平筆 (アングル)";
+// 2019/07/30 丸山
+"brush_flat05.png" = "平筆 (ファン)";
+// 2019/07/30 丸山 
+"brush_pen_bleed.png" = "ペン (にじみ)";
+// 2019/07/30 丸山 
+"brush_air_particle.png" = "エア (粒子)";
+// 2019/07/30 丸山
+"brush_water_bleed.png" = "水彩 (にじみ)";
+// 2019/07/30 丸山
+"brush_water_point.png" = "水彩 (ポイント)";
+// 2019/07/30 丸山
+"brush_water_real.png" = "水彩 (リアル)";
+// 2019/07/30 丸山
+"brush_circle_particle.png" = "丸筆 (粒子)";
+// 2019/07/30 丸山
+"brush_circle_real.png" = "丸筆 (リアル)";
+// 2019/07/30 丸山
+"brush_circle_rough.png" = "丸筆 (ざらつき)";
+// 2019/07/30 丸山
+"brush_flat_line.png" = "平筆 (ライン)";
+// 2019/07/30 丸山
+"brush_flat_real.png" = "平筆 (リアル)";
+// 2019/07/30 丸山
+"brush_net1.png" = "カケアミ 1";
+// 2019/07/30 丸山
+"brush_net2.png" = "カケアミ 2";
+// 2019/07/30 丸山 
+"brush_air_particle2.png" = "エア (粒子L)";
+// 2019/07/30 丸山
+"brush_flat_rect.png" = "マーカー";
+// 2019/07/30 丸山
+"brush_stamp_splash.png" = "スプラッシュ";
+// 2019/07/30 丸山
+"brush_stamp_circle.png" = "円 (半透明)";
+// 2019/07/30 丸山
+"brush_stamp_flare.png" = "フレア";
+// 2019/07/30 丸山
+"brush_stamp_kira4.png" = "キラキラ 4";
+// 2019/07/30 丸山
+"brush_stamp_kira6.png" = "キラキラ 6";
+// 2019/07/30 丸山
+"brush_stamp_kira8.png" = "キラキラ 8";
+// 2019/07/30 丸山
+"brush_stamp_heart.png" = "ハート";
+// 2019/07/30 丸山
+"brush_stamp_star.png" = "星";
+// 2019/07/30 丸山
+"brush_stamp_star_r.png" = "星 (丸)";
+// 2019/07/30 丸山
+"brush_stamp_poly3.png" = "三角形";
+// 2019/07/30 丸山
+"brush_stamp_poly3b.png" = "三角形 (ずれ)";
+// 2019/07/30 丸山
+"brush_stamp_poly5.png" = "五角形";
+// 2019/07/30 丸山
+"brush_stamp_poly6.png" = "六角形";
+// 2019/07/30 丸山
+"brush_stamp_pcir_i.png" = "ほわ円 (内)";
+// 2019/07/30 丸山
+"brush_stamp_pcir_o.png" = "ほわ円 (外)";
+// 2019/07/30 丸山
+"brush_stamp_ppoly5_i.png" = "ほわ五角形 (内)";
+// 2019/07/30 丸山
+"brush_stamp_ppoly5_o.png" = "ほわ五角形 (外)";
+// 2019/07/30 丸山 
+"brush_pencil_charcoal.png" = "鉛筆";
+// 2019/07/30 丸山
+"brush_pencil_graphite.png" = "鉛筆 (グラファイト)";
+// 2019/07/30 丸山
+"brush_oil_rough.png" = "油彩 (ラフ)";
+// 2019/07/30 丸山
+"brush_oil_hair.png" = "髪の毛";
+// 2019/07/30 丸山
+"brush_oriental_shan_shui.png" = "和筆 (山水)";
+// 2019/07/30 丸山
+"brush_flat_five_lines.png" = "五線";
+// 2019/07/30 丸山
+"brush_chalk_charcoal.png" = "木炭";
+// 2019/07/30 丸山
+"brush_chalk_pastel_soft.png" = "ソフトパステル";
+// 2019/07/30 丸山
+"brush_chalk_pastel_hard.png" = "ハードパステル";
+// 2019/07/30 丸山
+"brush_chalk_crayon.png" = "クレヨン";
+// 2019/07/30 丸山
+"brush_chalk_hard.png" = "チョーク";
+// 2019/07/30 丸山
+"brush_net3.png" = "カケアミ 3";
+// 2019/07/30 丸山
+"brush_net4.png" = "カケアミ 4";
+// 2019/07/30 丸山
+"brush_net_rope.png" = "ナワアミ";
+// 2019/07/30 丸山
+"brush_net_flash.png" = "フラッシュ";
+// 2019/07/30 丸山
+"brush_net_wedge.png" = "葉蘭フラッシュ";
+// 2019/07/30 丸山
+"brush_net_pile.png" = "乱杭フラッシュ";
+// 2019/07/30 丸山
+"brush_net_speed.png" = "スピード";
+// 2019/07/30 丸山
+"brush_stamp_eighth_note.png" = "8分音符";
+// 2019/07/30 丸山
+"brush_stamp_doublet_note.png" = "連符";
+// 2019/07/30 丸山
+"brush_stamp_snow1.png" = "雪の結晶 1";
+// 2019/07/30 丸山
+"brush_stamp_snow2.png" = "雪の結晶 2";
+// 2019/07/30 丸山
+"brush_stamp_flower1.png" = "はなびら";
+// 2019/07/30 丸山
+"brush_stamp_flower1o.png" = "はなびら (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower2.png" = "さくら";
+// 2019/07/30 丸山
+"brush_stamp_flower2o.png" = "さくら (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower3.png" = "菊花";
+// 2019/07/30 丸山
+"brush_stamp_flower3o.png" = "菊花 (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower4.png" = "うめ";
+// 2019/07/30 丸山
+"brush_stamp_flower4o.png" = "うめ (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower5.png" = "ききょう";
+// 2019/07/30 丸山
+"brush_stamp_flower5o.png" = "ききょう (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower6.png" = "あさがお";
+// 2019/07/30 丸山
+"brush_stamp_flower6o.png" = "あさがお (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower7.png" = "ぼたん";
+// 2019/07/30 丸山
+"brush_stamp_flower7o.png" = "ぼたん (線)";
+// 2019/07/30 丸山
+"brush_stamp_flower8.png" = "バラ";
+// 2019/07/30 丸山
+"brush_stamp_flower8o.png" = "バラ (線)";
+// 2019/07/30 丸山
+"brush_stamp_leaf1.png" = "木の葉";
+// 2019/07/30 丸山
+"brush_stamp_leaf1o.png" = "木の葉 (線)";
+// 2019/07/30 丸山
+"brush_stamp_leaf2.png" = "いちょう";
+// 2019/07/30 丸山
+"brush_stamp_leaf2o.png" = "いちょう (線)";
+// 2019/07/30 丸山
+"brush_stamp_leaf3.png" = "もみじ";
+// 2019/07/30 丸山
+"brush_stamp_leaf3o.png" = "もみじ (線)";
+// 2019/07/30 丸山
+"brush_stamp_leaf4.png" = "かたばみ";
+// 2019/07/30 丸山
+"brush_stamp_leaf4o.png" = "かたばみ (線)";
+// 2019/07/30 丸山
+"brush_stamp_leaf5.png" = "クローバー";
+// 2019/07/30 丸山
+"brush_stamp_leaf5o.png" = "クローバー (線)";
+// 2019/07/30 丸山
+"brush_pen_fade.png" = "ペン (フェード)";
+// 2020/06/18 中村
+"brush_net_chain.png" = "チェーン 1";
+// 2019/07/30 丸山
+"brush_net_lace.png" = "レース";
+// 2019/07/30 丸山
+"brush_stamp_feather.png" = "羽根";
+// 2019/07/30 丸山
+"brush_stamp_swallowtail.png" = "アゲハ";
+// 2019/07/30 丸山
+"brush_stamp_spider_net.png" = "くものす";
+// 2019/07/30 丸山
+"brush_stamp_waterwheel.png" = "水車";
+// 2019/07/30 丸山
+"brush_stamp_waterwheel_o.png" = "水車 (線)";
+// 2019/07/30 丸山
+"brush_stamp_gear_wheel01.png" = "歯車 1";
+// 2019/07/30 丸山
+"brush_stamp_gear_wheel01o.png" = "歯車 1 (線)";
+// 2019/07/30 丸山
+"brush_stamp_gear_wheel02.png" = "歯車 2";
+// 2019/07/30 丸山
+"brush_stamp_gear_wheel02o.png" = "歯車 2 (線)";
+// 2019/07/30 丸山
+"brush_stamp_pinwheel.png" = "かざぐるま";
+// 2019/07/30 丸山
+"brush_stamp_pinwheel_o.png" = "かざぐるま (線)";
+// 2019/07/30 丸山
+"brush_stamp_square.png" = "四角";
+// 2019/07/30 丸山
+"brush_stamp_pentagram1.png" = "五芒星 1";
+// 2019/07/30 丸山
+"brush_stamp_pentagram2.png" = "五芒星 2";
+// 2019/07/30 丸山
+"brush_stamp_pentagram3.png" = "五芒星 3";
+// 2019/07/30 丸山
+"brush_stamp_hexagram1.png" = "六芒星 1";
+// 2019/07/30 丸山
+"brush_stamp_hexagram2.png" = "六芒星 2";
+// 2019/07/30 丸山
+"brush_stamp_hexagram3.png" = "六芒星 3";
+// 2019/07/30 丸山
+"brush_flat_calligraphy.png" = "カリグラフィー";
+// 2019/07/30 丸山
+"brush_stamp_kira_diamond.png" = "キラダイヤ";
+// 2019/07/30 丸山
+"brush_stamp_kira_diamond_o.png" = "キラダイヤ (線)";
+// 2019/07/30 丸山
+"brush_stamp_diamond_real_top.png" = "ダイヤ (リアル上)";
+// 2019/07/30 丸山
+"brush_stamp_diamond_real_side.png" = "ダイヤ (リアル横)";
+// 2019/07/30 丸山
+"brush_stamp_diamond_icon.png" = "ダイヤ (アイコン)";
+// 2019/07/30 丸山
+"brush_stamp_queen_crown.png" = "クイーン王冠";
+// 2019/07/30 丸山
+"brush_stamp_queen_crown_o.png" = "クイーン王冠 (線)";
+// 2019/07/30 丸山
+"brush_stamp_king_crown.png" = "キング王冠";
+// 2019/07/30 丸山
+"brush_stamp_king_crown_o.png" = "キング王冠 (線)";
+// 2019/07/30 丸山
+"brush_stamp_drop.png" = "しずく";
+// 2019/07/30 丸山
+"brush_stamp_drop_o.png" = "しずく (線)";
+// 2019/07/30 丸山
+"brush_stamp_dragonfly.png" = "とんぼ";
+// 2019/07/30 丸山
+"brush_stamp_dragonfly_o.png" = "とんぼ (線)";
+// 2019/07/30 丸山
+"brush_stamp_grass1.png" = "草 (シダ)";
+// 2019/07/30 丸山
+"brush_stamp_grass2.png" = "草 (エノコログサ)";
+// 2019/07/30 丸山
+"brush_stamp_grass3.png" = "草 (スゲ)";
+// 2019/07/30 丸山
+"brush_stamp_grass4.png" = "草 (ハマスゲ)";
+// 2019/07/30 丸山
+"brush_stamp_grass5.png" = "草 (オヒシバ)";
+// 2019/07/30 丸山
+"brush_stamp_grass6.png" = "草 (ナガハグサ)";
+// 2019/07/30 丸山
+"brush_stamp_grass7.png" = "草 (スズメノヤリ)";
+// 2019/07/30 丸山
+"brush_color_one_stroke_dragon.dat" = "一筆竜";
+// 2019/07/30 丸山
+"brush_stamp_cat_footprint_one.png" = "猫の足跡";
+// 2019/07/30 丸山
+"brush_stamp_cat_footprint_one_o.png" = "猫の足跡 (線)";
+// 2019/07/30 丸山
+"brush_stamp_cat_footprints_both.png" = "猫の両足";
+// 2019/07/30 丸山
+"brush_stamp_cat_footprints_both_o.png" = "猫の両足 (線)";
+// 2019/07/30 丸山
+"brush_color_pasta01.dat" = "パスタ 1";
+// 2019/07/30 丸山
+"brush_color_pasta02.dat" = "パスタ 2";
+// 2019/07/30 丸山
+"brush_color_pasta03.dat" = "パスタ 3";
+// 2019/07/30 丸山
+"brush_color_pasta04.dat" = "パスタ 4";
+// 2019/07/30 丸山 
+"brush_color_beads.dat" = "ビーズ";
+// 2019/07/30 丸山
+"brush_color_hose_shading.dat" = "ホース";
+// 2019/07/30 丸山
+"brush_color_rainbow.dat" = "虹";
+// 2019/09/04 中村
+"brush_color_glitter01.dat" = "キラ 1";
+// 2019/09/04 中村
+"brush_color_glitter02.dat" = "キラ 2";
+// 2019/09/04 中村
+"brush_color_glitter03.dat" = "キラ 3";
+// 2019/09/04 中村
+"brush_color_glitter04.dat" = "キラ 4";
+// 2019/09/04 中村
+"brush_color_glitter05.dat" = "キラ 5";
+// 2019/09/04 中村
+"brush_color_glitter06.dat" = "キラ 6";
+// 2019/07/30 丸山
+"brush_color_bone.dat" = "骨";
+// 2019/08/05 中村 
+"brush_color_net_rope1.dat" = "ナワアミ改 1";
+// 2019/08/05 中村 
+"brush_color_net_rope2.dat" = "ナワアミ改 2";
+// 2019/08/05 中村 
+"brush_color_ripple_marks.dat" = "砂紋";
+// 2019/08/07 中村 
+"one_dot.png" = "ドット";
+// 2019/08/08 中村  
+"brush_color_outline01.dat" = "ふちどり 1";
+// 2019/08/26 中村  
+"brush_color_outline02.dat" = "ふちどり 2";
+// 2019/08/26 中村  
+"brush_color_outline03.dat" = "ふちどり 3";
+// 2019/08/26 中村  
+"brush_color_stitch01.dat" = "スティッチ (太)";
+// 2019/08/26 中村  
+"brush_color_stitch02.dat" = "スティッチ (中)";
+// 2019/08/26 中村  
+"brush_color_stitch03.dat" = "スティッチ (細)";
+// 2019/08/26 中村  
+"brush_color_stitch04.dat" = "スティッチ (枠)";
+// 2019/08/26 中村  
+"brush_color_stitch05.dat" = "スティッチ (線)";
+// 2019/08/09 中村  
+"brush_fur01.png" = "ファー";
+// 2019/08/19 中村  
+"brush_points01.png" = "点 1";
+// 2019/08/19 中村  
+"brush_points02.png" = "点 2";
+// 2019/08/19 中村  
+"brush_points03.png" = "点 3";
+// 2019/08/19 中村  
+"brush_points04.png" = "点 4";
+// 2019/08/20 中村  
+"brush_chalk01.png" = "チョーク (密)";
+// 2019/08/20 中村  
+"brush_chalk02.png" = "チョーク (粗)";
+// 2019/08/23 中村  
+"brush_color_impressionism01.dat" = "印象派 1";
+// 2019/08/23 中村  
+"brush_color_impressionism02.dat" = "印象派 2";
+// 2019/08/23 中村  
+"brush_oil_line_soft.png" = "油彩 (ソフト)";
+// 2019/08/23 中村  
+"brush_oil_line_hard.png" = "油彩 (ハード)";
+// 2019/08/23 中村  
+"brush_color_knitting01.dat" = "編み物";
+// 2019/08/23 中村
+"brush_color_glitter_heart.dat" = "キラハート";
+// 2019/08/23 中村  
+"brush_sputtering01.png" = "スパッタリング 1";
+// 2019/08/23 中村  
+"brush_sputtering02.png" = "スパッタリング 2";
+// 2019/08/23 中村  
+"brush_gauze01.png" = "ガーゼ";
+// 2019/08/23 中村  
+"brush_color_light01.dat" = "ネオン 1";
+// 2019/08/26 中村  
+"brush_light02.png" = "ネオン 2";
+// 2019/08/26 中村  
+"brush_color_hair_light.dat" = "髪の毛 (明)";
+// 2019/08/26 中村  
+"brush_color_hair_dark.dat" = "髪の毛 (暗)";
+// 2019/08/27 中村  
+"brush_pierced.png" = "穴あき";
+// 2019/08/27 中村  
+"brush_color_braid_white.dat" = "組み紐 (白)";
+// 2019/08/27 中村  
+"brush_color_braid_pale.dat" = "組み紐 (淡)";
+// 2019/08/27 中村  
+"brush_color_braid_light.dat" = "組み紐 (明)";
+// 2019/08/27 中村  
+"brush_color_braid_vivid.dat" = "組み紐 (鮮)";
+// 2019/08/27 中村  
+"brush_color_braid_dark.dat" = "組み紐 (暗)";
+// 2019/08/28 中村  
+"brush_clouds01.png" = "雲 (リアル)";
+// 2019/08/28 中村  
+"brush_clouds02.png" = "雲 (わた)";
+// 2019/08/28 中村  
+"brush_clouds03.png" = "雲 (うろこ)";
+// 2019/09/04 中村  
+"brush_color_cube.dat" = "立方体";
+// 2019/09/04 中村  
+"brush_color_fastener.dat" = "ファスナー";
+// 2019/12/17 中村 
+"brush_color_prism.dat" = "プリズム";
+// 2020/03/13 中村   
+"brush_color_three_strand_braid.dat" = "三つ編み";
+// 2020/03/13 中村   
+"brush_color_three_strand_braid_o.dat" = "三つ編み (線)";
+// 2020/03/13 中村   
+"brush_color_four_strand_braid.dat" = "四つ編み";
+// 2020/03/13 中村   
+"brush_color_four_strand_braid_o.dat" = "四つ編み (線)";
+// 2020/06/10 中村
+"brush_color_grass1.dat" = "草 (シダ, カラー)";
+// 2020/06/10 中村
+"brush_color_grass2.dat" = "草 (エノコログサ, カラー)";
+// 2020/06/10 中村
+"brush_color_grass3.dat" = "草 (スゲ, カラー)";
+// 2020/06/10 中村
+"brush_color_grass4.dat" = "草 (ハマスゲ, カラー)";
+// 2020/06/10 中村
+"brush_color_grass5.dat" = "草 (オヒシバ, カラー)";
+// 2020/06/10 中村
+"brush_color_grass6.dat" = "草 (ナガハグサ, カラー)";
+// 2020/06/10 中村
+"brush_color_grass7.dat" = "草 (スズメノヤリ, カラー)";
+// 2020/06/12 中村 
+"brush_stamp_leaves1.png" = "葉群れ 1";
+// 2020/06/12 中村 
+"brush_stamp_leaves2.png" = "葉群れ 2";
+// 2020/06/12 中村
+"brush_color_leaf1.dat" = "木の葉 (カラー)";
+// 2020/06/12 中村 
+"brush_color_tree1.dat" = "木 1";
+// 2020/06/12 中村 
+"brush_color_tree2.dat" = "木 2";
+// 2020/06/12 中村 
+"brush_color_trunk1.dat" = "木の幹 1";
+// 2020/06/18 中村
+"brush_color_chain02.dat" = "チェーン 2 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain02o.dat" = "チェーン 2 (線, カラー)";
+// 2020/06/18 中村
+"brush_color_chain03.dat" = "チェーン 3 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain03o.dat" = "チェーン 3 (線, カラー)";
+// 2020/06/18 中村
+"brush_color_chain04.dat" = "チェーン 4 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain04o.dat" = "チェーン 4 (線, カラー)";
+// 2020/06/18 中村
+"brush_color_chain05.dat" = "チェーン 5 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain05o.dat" = "チェーン 5 (線, カラー)";
+// 2020/06/18 中村
+"brush_color_chain06.dat" = "チェーン 6 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain06o.dat" = "チェーン 6 (線, カラー)";
+// 2020/06/18 中村
+"brush_color_chain07.dat" = "チェーン 7 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain07o.dat" = "チェーン 7 (線, カラー)";
+// 2020/06/18 中村
+"brush_color_chain08.dat" = "チェーン 8 (カラー)";
+// 2020/06/18 中村
+"brush_color_chain08o.dat" = "チェーン 8 (線, カラー)";
+
+// adding_brushes_point
+
+// 紙質パターン名
+// 2019/07/30 丸山 
+"paper_one_dot.png" = "なし";
+// 2019/07/30 丸山 
+"paper_texture_01.png" = "画用紙 (標準 1)";
+// 2019/07/30 丸山 
+"paper_texture_02.png" = "画用紙 (粗目 1)";
+// 2019/07/30 丸山 
+"paper_texture_03.png" = "画用紙 (すじ 1)";
+// 2019/07/30 丸山 
+"paper_texture_04.png" = "キャンバス";
+// 2019/07/30 丸山 
+"paper_texture_05.png" = "布";
+// 2019/07/30 丸山 
+"paper_texture_06.png" = "鉄板";
+// 2019/08/09 中村  
+"paper_texture_07.png" = "絨毯";
+// 2019/08/29 中村  
+"paper_texture_08.png" = "画用紙 (粗目 2)";
+// 2019/08/29 中村  
+"paper_texture_09.png" = "画用紙 (マット 1)";
+// 2019/08/29 中村  
+"paper_texture_10.png" = "画用紙 (水彩 1)";
+// 2019/08/29 中村  
+"paper_texture_11.png" = "画用紙 (標準 2)";
+// 2019/08/29 中村  
+"paper_texture_12.png" = "画用紙 (マット 2)";
+// 2019/08/29 中村  
+"paper_texture_13.png" = "画用紙 (標準 3)";
+// 2019/08/29 中村  
+"paper_texture_14.png" = "画用紙 (もみしぼ 1)";
+// 2019/08/29 中村  
+"paper_texture_15.png" = "画用紙 (粗目 3)";
+// 2019/08/29 中村  
+"paper_texture_16.png" = "画用紙 (水彩 2)";
+// 2019/08/29 中村  
+"paper_texture_17.png" = "画用紙 (マット 3)";
+// 2019/08/29 中村  
+"paper_texture_18.png" = "画用紙 (粗目 4)";
+// 2019/08/29 中村  
+"paper_texture_19.png" = "画用紙 (マット 4)";
+// 2019/08/29 中村 
+"paper_texture_20.png" = "画用紙 (すじ 2)";
+// 2019/08/29 中村  
+"paper_texture_21.png" = "画用紙 (もみしぼ 2)";
+// 2019/07/30 丸山
+"paper_digital_04_01.png" = "ドット絵 縦1";
+// 2019/07/30 丸山 
+"paper_digital_04_02.png" = "ドット絵 縦2";
+// 2019/07/30 丸山 
+"paper_digital_04_03.png" = "ドット絵 横1";
+// 2019/07/30 丸山 
+"paper_digital_04_04.png" = "ドット絵 横2";
+// 2019/07/30 丸山 
+"paper_digital_04_05.png" = "ドット絵 縦3";
+// 2019/07/30 丸山 
+"paper_digital_04_06.png" = "ドット絵 縦4";
+// 2019/07/30 丸山 
+"paper_digital_04_07.png" = "ドット絵 横3";
+// 2019/07/30 丸山 
+"paper_digital_04_08.png" = "ドット絵 横4";
+// 2019/07/30 丸山 
+"paper_digital_04_09.png" = "ドット絵 斜め右1";
+// 2019/07/30 丸山 
+"paper_digital_04_10.png" = "ドット絵 斜め右2";
+// 2019/07/30 丸山 
+"paper_digital_04_11.png" = "ドット絵 斜め右3";
+// 2019/07/30 丸山 
+"paper_digital_04_12.png" = "ドット絵 斜め右4";
+// 2019/07/30 丸山 
+"paper_digital_04_13.png" = "ドット絵 斜め左1";
+// 2019/07/30 丸山 
+"paper_digital_04_14.png" = "ドット絵 斜め左2";
+// 2019/07/30 丸山 
+"paper_digital_04_15.png" = "ドット絵 斜め左3";
+// 2019/07/30 丸山 
+"paper_digital_04_16.png" = "ドット絵 斜め左4";
+// 2019/07/30 丸山 
+"paper_digital_04_17.png" = "ドット絵 4点1";
+// 2019/07/30 丸山 
+"paper_digital_04_18.png" = "ドット絵 4点2";
+// 2019/07/30 丸山 
+"paper_digital_04_19.png" = "ドット絵 4点3";
+// 2019/07/30 丸山 
+"paper_digital_04_20.png" = "ドット絵 4点4";
+// 2019/07/30 丸山 
+"paper_digital_04_21.png" = "ドット絵 四角1";
+// 2019/07/30 丸山 
+"paper_digital_05_01.png" = "ドット絵 点1";
+// 2019/07/30 丸山 
+"paper_digital_06_01.png" = "ドット絵 グリッドA1";
+// 2019/07/30 丸山 
+"paper_digital_06_02.png" = "ドット絵 グリッドA2";
+// 2019/07/30 丸山 
+"paper_digital_06_03.png" = "ドット絵 グリッドA3";
+// 2019/07/30 丸山 
+"paper_digital_06_04.png" = "ドット絵 グリッドA4";
+// 2019/07/30 丸山 
+"paper_digital_06_05.png" = "ドット絵 グリッドA5";
+// 2019/07/30 丸山 
+"paper_digital_06_06.png" = "ドット絵 グリッドA6";
+// 2019/07/30 丸山 
+"paper_digital_06_07.png" = "ドット絵 グリッドA7";
+// 2019/07/30 丸山 
+"paper_digital_06_08.png" = "ドット絵 グリッドA8";
+// 2019/07/30 丸山 
+"paper_digital_06_09.png" = "ドット絵 斜め左A1";
+// 2019/07/30 丸山 
+"paper_digital_06_10.png" = "ドット絵 斜め右A1";
+// 2019/07/30 丸山 
+"paper_digital_06_11.png" = "ドット絵 斜め右A2";
+// 2019/07/30 丸山 
+"paper_digital_06_12.png" = "ドット絵 斜め左A2";
+// 2019/07/30 丸山 
+"paper_digital_06_13.png" = "ドット絵 斜め左B1";
+// 2019/07/30 丸山 
+"paper_digital_06_14.png" = "ドット絵 斜め右B1";
+// 2019/07/30 丸山 
+"paper_digital_07_01.png" = "ドット絵 グリッド1";
+// 2019/07/30 丸山 
+"paper_digital_08_01.png" = "ドット絵 縦A1";
+// 2019/07/30 丸山 
+"paper_digital_08_02.png" = "ドット絵 横A1";
+// 2019/07/30 丸山 
+"paper_digital_08_03.png" = "ドット絵 縦A2";
+// 2019/07/30 丸山 
+"paper_digital_08_04.png" = "ドット絵 横A2";
+// 2019/07/30 丸山 
+"paper_digital_08_05.png" = "ドット絵 縦B1";
+// 2019/07/30 丸山 
+"paper_digital_08_06.png" = "ドット絵 横B1";
+// 2019/07/30 丸山 
+"paper_digital_08_07.png" = "ドット絵 グリッドB1";
+// 2019/07/30 丸山 
+"paper_digital_08_08.png" = "ドット絵 グリッドB2";
+// 2019/07/30 丸山 
+"paper_digital_08_09.png" = "ドット絵 グリッドB3";
+// 2019/07/30 丸山 
+"paper_digital_08_10.png" = "ドット絵 グリッドB4";
+// 2019/07/30 丸山 
+"paper_digital_08_11.png" = "ドット絵 市松A1";
+// 2019/07/30 丸山 
+"paper_digital_08_12.png" = "ドット絵 グリッドC1";
+// 2019/07/30 丸山 
+"paper_digital_08_13.png" = "ドット絵 グリッドC2";
+// 2019/07/30 丸山 
+"paper_digital_08_14.png" = "ドット絵 市松B1";
+// 2019/07/30 丸山 
+"paper_digital_08_15.png" = "ドット絵 市松B2";
+// 2019/07/30 丸山 
+"paper_digital_08_16.png" = "ドット絵 グリッドD1";
+// 2019/07/30 丸山 
+"paper_digital_08_17.png" = "ドット絵 グリッドD2";
+// 2019/07/30 丸山 
+"paper_digital_08_18.png" = "ドット絵 グリッドD3";
+// 2019/07/30 丸山 
+"paper_digital_08_19.png" = "ドット絵 グリッドD4";
+// 2019/07/30 丸山 
+"paper_digital_08_20.png" = "ドット絵 市松1";
+// 2019/07/30 丸山 
+"paper_digital_special_01.png" = "ドット絵 柄1";
+// 2019/07/30 丸山 
+"paper_digital_special_02.png" = "ドット絵 市松2";
+// 2021/11/1 石川 確認中
+"paper_texture_22.png" = "ガーゼ";
+// 2021/11/1 石川 確認中
+"paper_texture_23.png" = "ガラス";
+// 2021/11/1 石川 確認中
+"paper_texture_24.png" = "布地";
+// 2021/11/1 石川 確認中
+"paper_texture_25.png" = "和紙";
+
+// adding_papers_point
+
+// 2019/08/21 中村  
+"blurring_one_dot.png" = "なし";
+// 2019/08/21 中村  
+"blurring_brush_01.png" = "毛筆 01";
+// 2019/08/21 中村  
+"blurring_brush_02.png" = "毛筆 02";
+// 2019/08/21 中村  
+"blurring_brush_03.png" = "毛筆 03";
+// 2019/08/21 中村  
+"blurring_brush_04.png" = "毛筆 04";
+// 2019/08/21 中村  
+"blurring_brush_05.png" = "毛筆 05";
+// 2019/08/21 中村  
+"blurring_brush_06.png" = "毛筆 06";
+// 2019/08/21 中村  
+"blurring_brush_07.png" = "毛筆 07";
+// 2019/08/21 中村  
+"blurring_brush_08.png" = "毛筆 08";
+// 2019/08/21 中村  
+"blurring_brush_09.png" = "毛筆 09";
+// 2019/08/21 中村  
+"blurring_brush_10.png" = "毛筆 10";
+// 2019/08/21 中村  
+"blurring_brush_11.png" = "毛筆 11";
+// 2019/08/21 中村  
+"blurring_brush_12.png" = "毛筆 12";
+// 2019/08/21 中村  
+"blurring_brush_13.png" = "毛筆 13";
+// 2019/08/21 中村  
+"blurring_brush_14.png" = "毛筆 14";
+// 2019/08/21 中村  
+"blurring_brush_15.png" = "毛筆 15";
+// 2019/08/21 中村  
+"blurring_brush_16.png" = "毛筆 16";
+// 2019/08/21 中村  
+"blurring_brush_17.png" = "毛筆 17";
+// 2019/08/21 中村  
+"blurring_brush_18.png" = "毛筆 18";
+// 2019/08/21 中村  
+"blurring_circle_01.png" = "円 1";
+// 2019/08/21 中村  
+"blurring_circle_02.png" = "円 2";
+// 2019/08/21 中村  
+"blurring_circle_03.png" = "円 3";
+// 2019/08/21 中村  
+"blurring_circle_04.png" = "円 4";
+// 2019/08/21 中村  
+"blurring_circle_05.png" = "円 5";
+// 2019/08/21 中村  
+"blurring_wave_01.png" = "波 1";
+// 2019/08/21 中村  
+"blurring_wave_02.png" = "波 2";
+// 2019/08/21 中村  
+"blurring_wave_03.png" = "波 3";
+// 2019/08/21 中村  
+"blurring_cross_01.png" = "クロス 1";
+// 2019/08/21 中村  
+"blurring_cross_02.png" = "クロス 2";
+// 2019/08/21 中村  
+"blurring_radial_01.png" = "放射 1";
+// 2019/08/21 中村  
+"blurring_radial_02.png" = "放射 2";
+// 2019/08/21 中村  
+"blurring_radial_03.png" = "放射 3";
+
+// adding_blurring_point
+
+// 個人情報保護
+// 2020/02/03 坂部 
+"Privacy_Policy_Button" = "同意して始める";
+// 2020/06/16 西村
+"Privacy_Policy_Age_Question" = "個人情報の取り扱いについて、確認と同意が必要です。\nあなたの年齢はいくつですか?";
+// 2020/02/03 坂部 
+"Privacy_Policy_Age_16OrOver" = "16 歳以上";
+// 2020/06/15 西村
+"Privacy_Policy_Age_Under16" = "13 〜 15 歳";
+// 2020/06/15 西村
+"Privacy_Policy_Age_Under13" = "0 〜 12 歳";
+// 2020/06/16 西村
+"Privacy_Policy_Confirm_Parent" = "%1$d歳未満の方は、次の画面で保護者の確認と同意が必要です。\nおとうさんかおかあさんにかわってください。";
+// 2020/06/15 西村
+"Privacy_Policy_Im_Parent" = "私は保護者です";
+// 2020/06/15 西村
+"Privacy_Policy_Exit" = "終了する";
+// 2020/06/26 西村 丸山 
+"Privacy_Policy_Alert_Message" = "当アプリは、プライバシーポリシーに掲げる通り、ユーザの個人情報を適切に管理します。";
+// 2020/06/26 西村
+"Privacy_Policy_Open" = "プライバシーポリシーはこちら";
+// 2021/10/20 稲垣  確認中
+"Push_Notification_Alert_Message" = "%lsはお知らせを通知します。よろしいですか？\n※プッシュ通知の設定は設定ウィンドウからいつでも変更できます。";
+
+// 2020/07/01 坂部 
+"Import_Brush_QR_Code" = "ブラシQRコード読み込み";
+// 2020/07/01 坂部 
+"Export_Brush_QR_Code" = "ブラシQRコード書き出し";
+// 2020/07/01 坂部 
+"Export_Brush_Confirm" = "%lsのQRコードをフォトライブラリに保存しました。";
+// 2020/07/01 坂部 
+"Export_Brush_Confirm_Android" = "%lsのQRコードをギャラリーに保存しました。";
+// 2020/07/01 坂部 
+"Export_Brush_QR_Code_Photo_Library_Error" = "QRコードをフォトライブラリに保存できませんでした。\n詳細: %ls";
+// 2020/07/01 坂部 
+"Export_Brush_QR_Code_Photo_Library_Error_Android" = "QRコードをギャラリーに保存できませんでした。\n詳細: %ls";
+// 2020/07/01 坂部 
+"Export_Brush_QR_Code_Error_Failed_To_Create_QR_Code" = "QRコードの作成に失敗しました。";
+// 2020/07/01 坂部 
+"Import_Brush_Complete" = "読み込みました";
+// 2020/07/01 坂部 
+"Import_Brush_Complete_Detail" = "以下のブラシを読み込みました。";
+// 2020/07/01 坂部 
+"Import_Brush_Error_No_QR_Code" = "選択された画像にQRコードが含まれていません。ブラシQRコードが含まれた画像を選択してください。";
+// 2020/07/01 坂部 
+"Import_Brush_Error_Invalid_QR_Code" = "無効なQRコードです。";
+// 2020/10/06 大中 
+"Import_Brush_Error_Not_Brush_QR_Code" = "選択された画像のQRコードはブラシQRコードではありません。ブラシQRコードが含まれた画像を選択してください。";
+// 2020/07/01 坂部 
+"Import_Brush_Error_Lower_Version" = "このブラシはバージョン%ls以降のアプリで利用することができます。アプリをアップデートしてください。";
+// 2020/07/01 坂部 
+"Import_Brush_Error_Failed_To_Import" = "ブラシの読み込みに失敗しました。";
+// 2020/07/01 坂部
+"Brush_QR_Code_Label_With_Icon" = "ibisPaint";
+// 2020/07/01 坂部
+"Brush_QR_Code_Tag" = "#ibispen";
+
+// クラウドストレージ
+// 2021/02/01 稲垣 
+"Cloud_Error_PleaseLogin" = "ログインしてください。";
+// 2021/08/30 稲垣 
+"Cloud_Error_AlreadyDeleted" = "この作品はクラウド上で既に削除されています。";
+// 2020/10/05 稲垣 
+"Cloud_Synchronize" = "クラウド同期";
+// 2020/10/05 稲垣 
+"Cloud_Message_Synchronizing" = "同期中...";
+// 2021/11/29 稲垣
+"Cloud_Message_Synchronizing_With_Count" = "同期中...(%d)";
+// 2020/10/05 稲垣 
+"Cloud_Message_Finish" = "同期済み：タップで更新";
+// 2020/10/05 稲垣 
+"Cloud_Message_Network_Error" = "通信エラー：タップで再接続";
+// 2021/10/08 稲垣  確認中
+"Cloud_Message_Connection_Error" = "ネットワークに接続してください";
+// 2020/10/05 稲垣 
+"Cloud_Message_Storage_Full" = "同期エラー：クラウドストレージがいっぱいです";
+// 2020/10/05 稲垣 
+"Cloud_Message_Stop_On_Mobile" = "同期中断：Wi-Fi接続すると再開します";
+// 2020/12/22 稲垣 
+"Cloud_Message_Stop_On_Need_Login" = "同期中断：ログインしてください";
+// 2020/10/14 稲垣 
+"Cloud_Message_Button_Increase" = "容量を増やす";
+// 2020/10/14 稲垣 
+"Cloud_Message_Button_Description" = "説明";
+// 2020/10/15 稲垣 
+"Cloud_DescriptionDialog_MessageBody" = "プレミアム会員のクラウドストレージサイズは%lsです。作品ファイルを削除して容量を空けてください。";
+// 2021/03/08 稲垣 
+"Cloud_IncreaseCapacity_Requires_Payment" = "プレミアム会員になることでストレージの容量を追加できます。商品説明を見ますか？";
+// 2020/10/28 稲垣 
+"Cloud_ToolTip_Linked" = "クラウドのみの作品";
+// 2020/10/28 稲垣 
+"Cloud_ToolTip_PreSync" = "クラウド同期予定";
+// 2020/10/28 稲垣 
+"Cloud_ToolTip_Synced" = "クラウド同期済み";
+// 2020/10/28 稲垣 
+"Cloud_ToolTip_Stop" = "クラウド同期停止中";
+// 2020/10/28 稲垣 
+"Cloud_ToolTip_CapacityOver" = "クラウドストレージの容量オーバー";
+// 2021/01/18 稲垣 
+"Cloud_ToolTip_Damaged" = "破損ファイル";
+// 2021/01/25 稲垣 
+"Cloud_UploadArt_Failed" = "作品のアップロードが失敗しました。\n詳細: %ls";
+// 2021/02/01 稲垣 
+"Cloud_DownloadArt_Failed" = "作品のダウンロードが失敗しました。";
+// 2020/12/17 稲垣 
+"Cloud_DownloadArt_FailedFor" = "作品のダウンロードが失敗しました。\n詳細: %ls";
+// 2020/12/17 稲垣 
+"Cloud_DownloadArt_NotUploaded" = "作品はまだ同期されていません。先に作品を作成した端末で同期してください。";
+// 2020/12/18 稲垣 
+"Cloud_Delete_LeaveOnCloud" = "(クラウド上には作品が残ります。)";
+// 2020/12/18 稲垣 
+"Cloud_Delete_DeleteFromCloud" = "(クラウド上の作品も削除されます。)";
+// 2021/01/05 稲垣 
+"Cloud_Download_Alert_Message" = "クラウドに新しいファイルがあります。ダウンロードしますか？";
+// 2021/01/05 稲垣 
+"Cloud_Download_Alert_Use_Local" = "ローカルを使用";
+// 2021/01/08 稲垣 
+"Cloud_ChangeAccount_Alert_Message" = "アカウントを変更すると、クラウド上の作品が意図せず複製、移動される可能性があります。変更しますか？";
+// 2021/10/22 稲垣  確認中
+"Cloud_ClearAccount_Alert_Message" = "アカウントを変更すると、クラウド上の作品が意図せず複製、移動される可能性があります。%@アカウントの認証情報をアプリからクリアしますか？";
+// 2021/01/08 稲垣 
+"Cloud_TurnOffSynchronize_Alert_Message" = "同期をオフにすると、ローカルの作品とクラウドの作品の関連付けが失われるため、再度オンにした際に作品が意図せず複製、移動される可能性があります。オフにしますか？";

@@ -1,0 +1,67 @@
+package com.facebook.ads.redexgen.p039X;
+
+import android.content.ContentResolver;
+import android.database.Cursor;
+import android.net.Uri;
+import java.util.Arrays;
+
+/* JADX INFO: renamed from: com.facebook.ads.redexgen.X.5u */
+/* JADX INFO: loaded from: assets/audience_network.dex */
+public final class C15725u {
+    public static byte[] A00;
+    public static String[] A01 = {"BBXCQ1c8lWMx5iTCFSjBAsNmZ8", "uWpSMDe8Dl1QwAjraNXmi3HjN39WCwvV", "Nl77HN8SOPKSqciG8lmOC8DFY50qabgT", "qKAuPB5zte0w", "tHnAlNrx5zeOSNOAYBdYTMmeA", "muO01a58leOoeMmtxXp9cvgd3", "skgH0VF5dzwRL9wPv5", "Mbe4svBdXamA1BIwkYK5rcxDOVieSFVl"};
+
+    public static String A01(int i9, int i10, int i11) {
+        byte[] bArrCopyOfRange = Arrays.copyOfRange(A00, i9, i9 + i10);
+        int i12 = 0;
+        while (true) {
+            int length = bArrCopyOfRange.length;
+            if (A01[2].charAt(14) != 'i') {
+                throw new RuntimeException();
+            }
+            String[] strArr = A01;
+            strArr[3] = "5u7aTW8yax3G";
+            strArr[6] = "UvSwr6xgQWJsIweShl";
+            if (i12 >= length) {
+                return new String(bArrCopyOfRange);
+            }
+            bArrCopyOfRange[i12] = (byte) ((bArrCopyOfRange[i12] ^ i11) ^ 109);
+            i12++;
+        }
+    }
+
+    public static void A02() {
+        A00 = new byte[]{118, 126, 115, 115, 124, 118, 96, 125, 123, 118, 123, 118, 40, 36, 37, 63, 46, 37, 63, 113, 100, 100, 40, 36, 38, 101, 45, 42, 40, 46, 41, 36, 36, 32, 101, 32, 42, 63, 42, 37, 42, 101, 59, 57, 36, 61, 34, 47, 46, 57, 101, 10, 63, 63, 57, 34, 41, 62, 63, 34, 36, 37, 2, 47, 27, 57, 36, 61, 34, 47, 46, 57, 37, 32, 36, 32, 61, 22, 61, 59, 40, 42, 34, 32, 39, 46};
+    }
+
+    static {
+        A02();
+    }
+
+    public static C15715t A00(ContentResolver contentResolver) {
+        String strA01 = A01(72, 14, 36);
+        String strA02 = A01(3, 9, 127);
+        String strA03 = A01(0, 3, 122);
+        Cursor cursor = null;
+        try {
+            Cursor cursorQuery = contentResolver.query(Uri.parse(A01(12, 60, 38)), new String[]{strA03, strA02, strA01}, null, null, null);
+            if (cursorQuery == null || !cursorQuery.moveToFirst()) {
+                C15715t c15715t = new C15715t(null, null, false);
+                if (cursorQuery != null) {
+                    cursorQuery.close();
+                }
+                return c15715t;
+            }
+            String string = cursorQuery.getString(cursorQuery.getColumnIndex(strA03));
+            String advertisingId = cursorQuery.getString(cursorQuery.getColumnIndex(strA02));
+            C15715t c15715t2 = new C15715t(string, advertisingId, Boolean.valueOf(cursorQuery.getString(cursorQuery.getColumnIndex(strA01))).booleanValue());
+            cursorQuery.close();
+            return c15715t2;
+        } catch (Throwable th) {
+            if (0 != 0) {
+                cursor.close();
+            }
+            throw th;
+        }
+    }
+}

@@ -1,0 +1,20 @@
+package org.chromium.support_lib_boundary;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface ServiceWorkerWebSettingsBoundaryInterface {
+    boolean getAllowContentAccess();
+
+    boolean getAllowFileAccess();
+
+    boolean getBlockNetworkLoads();
+
+    int getCacheMode();
+
+    void setAllowContentAccess(boolean z8);
+
+    void setAllowFileAccess(boolean z8);
+
+    void setBlockNetworkLoads(boolean z8);
+
+    void setCacheMode(int i9);
+}

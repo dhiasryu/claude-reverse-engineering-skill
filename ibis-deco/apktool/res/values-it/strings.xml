@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Browser_Error_Connection">Errore di connessione</string>
+    <string name="Browser_Error_Connection_Offline">La connessione a Internet sembra non essere disponibile.</string>
+    <string name="Browser_Reload">Ricarica</string>
+    <string name="abc_action_bar_home_description">Portami a casa</string>
+    <string name="abc_action_bar_up_description">Torna indietro</string>
+    <string name="abc_action_menu_overflow_description">Altre opzioni</string>
+    <string name="abc_action_mode_done">Fine</string>
+    <string name="abc_activity_chooser_view_see_all">Mostra tutto</string>
+    <string name="abc_activitychooserview_choose_application">"Scelta di un'app"</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">ALT +</string>
+    <string name="abc_menu_ctrl_shortcut_label">CTRL +</string>
+    <string name="abc_menu_delete_shortcut_label">CANC</string>
+    <string name="abc_menu_enter_shortcut_label">INVIO</string>
+    <string name="abc_menu_function_shortcut_label">FUNZIONE +</string>
+    <string name="abc_menu_meta_shortcut_label">META +</string>
+    <string name="abc_menu_shift_shortcut_label">MAIUSC +</string>
+    <string name="abc_menu_space_shortcut_label">SPAZIO</string>
+    <string name="abc_menu_sym_shortcut_label">SYM +</string>
+    <string name="abc_prepend_shortcut_label">MENU +</string>
+    <string name="abc_search_hint">Cerca…</string>
+    <string name="abc_searchview_description_clear">Cancella query</string>
+    <string name="abc_searchview_description_query">Query di ricerca</string>
+    <string name="abc_searchview_description_search">Cerca</string>
+    <string name="abc_searchview_description_submit">Invia query</string>
+    <string name="abc_searchview_description_voice">Ricerca vocale</string>
+    <string name="abc_shareactionprovider_share_with">Condividi con</string>
+    <string name="abc_shareactionprovider_share_with_application">Condividi tramite %s</string>
+    <string name="abc_toolbar_collapse_description">Comprimi</string>
+    <string name="action">Azione</string>
+    <string name="app_name">ibisPaint X</string>
+    <string name="app_version_prefix">ver.</string>
+    <string name="back">Indietro</string>
+    <string name="background">Sfondo</string>
+    <string name="browser_download_progress">###NOW###/###ALL###</string>
+    <string name="browser_download_rest">Riposo: ###NUM###</string>
+    <string name="browser_download_status">Download in corso...</string>
+    <string name="browser_error_detail">Dettaglio:###DETAIL###</string>
+    <string name="browser_error_login_service">"Impossibile accedere al servizio 
+ Dettaglio: ###DETAIL###"</string>
+    <string name="browser_loading">Caricamento...</string>
+    <string name="browser_logging_in">Accesso in corso...</string>
+    <string name="browser_open_by_browser">Aprire con the browser</string>
+    <string name="browser_show_url">Mostra URL</string>
+    <string name="browser_title">Browser</string>
+    <string name="cancel">Cancellare</string>
+    <string name="canvas">Tela</string>
+    <string name="canvas_configuration_addon">Add-on</string>
+    <string name="close">Chiudi</string>
+    <string name="collection">Galleria Locale</string>
+    <string name="com.crashlytics.CrashSubmissionAlwaysSendTitle">Invia sempre</string>
+    <string name="com.crashlytics.CrashSubmissionCancelTitle">Non inviare</string>
+    <string name="com.crashlytics.CrashSubmissionPromptMessage">"L'app si è interrotta in modo anomalo ed è stato trovato un rapporto di crash.
+Questo rapporto è utile per risolvere il problema.
+Vuoi inviarlo alla ibis inc.?"</string>
+    <string name="com.crashlytics.CrashSubmissionPromptTitle">Rapporto sul blocco</string>
+    <string name="com.crashlytics.CrashSubmissionSendTitle">Invia</string>
+    <string name="com_facebook_device_auth_instructions">Visita &lt;b>facebook.com/device&lt;/b> e inserisci il codice mostrato qui sotto.</string>
+    <string name="com_facebook_image_download_unknown_error">"Errore imprevisto durante il download dell'immagine."</string>
+    <string name="com_facebook_internet_permission_error_message">"L'accesso alla visualizzazione Web richiede le autorizzazioni Internet"</string>
+    <string name="com_facebook_internet_permission_error_title">Errore AndroidManifest</string>
+    <string name="com_facebook_like_button_liked">Ti piace</string>
+    <string name="com_facebook_like_button_not_liked">Mi piace</string>
+    <string name="com_facebook_loading">Caricamento in corso…</string>
+    <string name="com_facebook_loginview_cancel_action">Annulla</string>
+    <string name="com_facebook_loginview_log_in_button">Accedi</string>
+    <string name="com_facebook_loginview_log_in_button_continue">Continua con Facebook</string>
+    <string name="com_facebook_loginview_log_in_button_long">Accedi con Facebook</string>
+    <string name="com_facebook_loginview_log_out_action">Esci</string>
+    <string name="com_facebook_loginview_log_out_button">Esci</string>
+    <string name="com_facebook_loginview_logged_in_as">Accesso effettuato come %1$s</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">Accesso effettuato tramite Facebook</string>
+    <string name="com_facebook_send_button_text">Invia</string>
+    <string name="com_facebook_share_button_text">Condividi</string>
+    <string name="com_facebook_smart_device_instructions">"Per connettere il tuo account, apri l'app Facebook dal tuo dispositivo mobile e controlla le notifiche."</string>
+    <string name="com_facebook_smart_device_instructions_or">- oppure -</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">Non sei tu?</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">Continua come %1$s</string>
+    <string name="com_facebook_smart_login_confirmation_title">Conferma accesso</string>
+    <string name="com_facebook_tooltip_default">Il controllo è nelle tue mani: scegli quali informazioni condividere con le app.</string>
+    <string name="common_google_play_services_enable_button">Attiva</string>
+    <string name="common_google_play_services_enable_text">%1$s non funzionerà se non attivi Google Play Services.</string>
+    <string name="common_google_play_services_enable_title">Attiva Google Play Services</string>
+    <string name="common_google_play_services_install_button">Installa</string>
+    <string name="common_google_play_services_install_text">"L'app %1$s non funzionerà senza Google Play Services, non presente sul tuo dispositivo."</string>
+    <string name="common_google_play_services_install_title">Installa Google Play Services</string>
+    <string name="common_google_play_services_notification_channel_name">Disponibilità di Google Play Services</string>
+    <string name="common_google_play_services_notification_ticker">Errore Google Play Services</string>
+    <string name="common_google_play_services_unknown_issue">%1$s sta riscontrando problemi con Google Play Services. Riprova.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s non funzionerà senza Google Play Services, non supportati dal tuo dispositivo.</string>
+    <string name="common_google_play_services_update_button">Aggiorna</string>
+    <string name="common_google_play_services_update_text">%1$s non funzionerà se non aggiorni Google Play Services.</string>
+    <string name="common_google_play_services_update_title">Aggiorna Google Play Services</string>
+    <string name="common_google_play_services_updating_text">%1$s non funzionerà senza Google Play Services, attualmente in fase di aggiornamento.</string>
+    <string name="common_google_play_services_wear_update_text">"È richiesta una nuova versione di Google Play Services. L'aggiornamento automatico verrà eseguito a breve."</string>
+    <string name="common_open_on_phone">Apri sul telefono</string>
+    <string name="common_signin_button_text">Accedi</string>
+    <string name="common_signin_button_text_long">Accedi con Google</string>
+    <string name="configuration">Configurazione</string>
+    <string name="configuration_apple_account">Accedi con Apple</string>
+    <string name="configuration_google_account">Canali YouTube</string>
+    <string name="configurations">Configurazioni</string>
+    <string name="copy_toast_msg">Link copiato negli appunti</string>
+    <string name="create">Creare</string>
+    <string name="delete">Elimina</string>
+    <string name="detail">Dettaglio</string>
+    <string name="done">Fatto</string>
+    <string name="download_complete_message">Puoi visualizzarlo nella Galleria Locale.</string>
+    <string name="download_complete_title">Trasferimento completato</string>
+    <string name="download_error_file_not_found">Un file grafico non è stato trovato.</string>
+    <string name="download_error_message">"Impossibile scaricare. 
+"</string>
+    <string name="download_error_title">Errore durante il download</string>
+    <string name="edit">Modifica</string>
+    <string name="edit_small">Modifica</string>
+    <string name="exo_controls_fastforward_description">Avanti veloce</string>
+    <string name="exo_controls_fullscreen_description">Modalità a schermo intero</string>
+    <string name="exo_controls_next_description">Traccia successiva</string>
+    <string name="exo_controls_pause_description">Pausa</string>
+    <string name="exo_controls_play_description">Riproduci</string>
+    <string name="exo_controls_previous_description">Traccia precedente</string>
+    <string name="exo_controls_repeat_all_description">Ripeti tutto</string>
+    <string name="exo_controls_repeat_off_description">Non ripetere nulla</string>
+    <string name="exo_controls_repeat_one_description">Ripeti uno</string>
+    <string name="exo_controls_rewind_description">Riavvolgi</string>
+    <string name="exo_controls_shuffle_description">Riproduzione casuale</string>
+    <string name="exo_controls_stop_description">Interrompi</string>
+    <string name="exo_download_completed">Download completato</string>
+    <string name="exo_download_description">Scarica</string>
+    <string name="exo_download_downloading">Download…</string>
+    <string name="exo_download_failed">Download non riuscito</string>
+    <string name="exo_download_notification_channel_name">Download</string>
+    <string name="exo_download_removing">Rimozione dei download…</string>
+    <string name="exo_item_list">%1$s, %2$s</string>
+    <string name="exo_track_bitrate">%1$.2f Mbps</string>
+    <string name="exo_track_mono">Mono</string>
+    <string name="exo_track_resolution">%1$d × %2$d</string>
+    <string name="exo_track_selection_auto">Auto</string>
+    <string name="exo_track_selection_none">Nessuno</string>
+    <string name="exo_track_selection_title_audio">Audio</string>
+    <string name="exo_track_selection_title_text">Testo</string>
+    <string name="exo_track_selection_title_video">Video</string>
+    <string name="exo_track_stereo">Stereo</string>
+    <string name="exo_track_surround">Audio surround</string>
+    <string name="exo_track_surround_5_point_1">Audio surround 5.1</string>
+    <string name="exo_track_surround_7_point_1">Audio surround 7.1</string>
+    <string name="exo_track_unknown">Sconosciuta</string>
+    <string name="facebook">Facebook</string>
+    <string name="fallback_menu_item_copy_link">Copia link</string>
+    <string name="fallback_menu_item_open_in_browser">Apri nel browser</string>
+    <string name="fallback_menu_item_share_link">Condividi link</string>
+    <string name="fcm_fallback_notification_channel_label">Varie</string>
+    <string name="google">Google</string>
+    <string name="help">Aiuto</string>
+    <string name="language">it</string>
+    <string name="log_in">Accesso</string>
+    <string name="movie">Film</string>
+    <string name="my_gallery">La mia galleria</string>
+    <string name="next">Successivo</string>
+    <string name="offline_notification_text">"Tocca per aprire l'annuncio"</string>
+    <string name="offline_notification_title">"Visualizza l'annuncio salvato quando eri offline"</string>
+    <string name="offline_opt_in_confirm">OK</string>
+    <string name="offline_opt_in_confirmation">Riceverai una notifica con il link quando sarai di nuovo online</string>
+    <string name="offline_opt_in_decline">No, grazie</string>
+    <string name="offline_opt_in_message">"Ti invieremo una notifica con un link che rimanda al sito dell'inserzionista."</string>
+    <string name="offline_opt_in_title">"Apri l'annuncio quando sarai di nuovo online."</string>
+    <string name="ok">OK</string>
+    <string name="online_gallery">Galleria Online</string>
+    <string name="play">Riproduci</string>
+    <string name="play_small">Riproduci</string>
+    <string name="property">"Informazioni dell'opera grafica"</string>
+    <string name="reload">Ricarica</string>
+    <string name="remote_notification_art_artist_comment_title">###USER_NAME### che è un artista autore di ###ART_NAME### ha postato un commento.</string>
+    <string name="remote_notification_art_like_title">###ART_NAME### è stata voluto da ###USER_NAME###.</string>
+    <string name="remote_notification_comment_title">Un commento è stato pubblicato su ###ART_NAME###.</string>
+    <string name="remote_notification_general_text">Apri il sito web ibisPaint se tocchi qui.</string>
+    <string name="remote_notification_publish_error_text_common">Si prega di contattare ibisPaint per ricevere assistenza.</string>
+    <string name="remote_notification_publish_error_text_duplicate">"Lo stesso video è già stato caricato su YouTube. Alcune modifiche dell'immagine consentono di caricare il filmato su YouTube."</string>
+    <string name="remote_notification_publish_error_title">Impossibile pubblicare ###ART_NAME###.</string>
+    <string name="remote_notification_publish_open_website">Apri Sito</string>
+    <string name="remote_notification_publish_share_error">"Impossibile condividere su ###SERVICE### 
+ Dettaglio: ###DETAIL###"</string>
+    <string name="remote_notification_publish_share_facebook">Condividi su Facebook</string>
+    <string name="remote_notification_publish_share_text">"Disegno con ###DEVICE### e ###APP_NAME###: '###ART_NAME###'"</string>
+    <string name="remote_notification_publish_share_twitter">Condividi su Twitter</string>
+    <string name="remote_notification_publish_text">"Puoi condividere l'URL della tua opera grafica se tocchi qui."</string>
+    <string name="remote_notification_publish_title">###ART_NAME### è stato pubblicato.</string>
+    <string name="remote_notification_system_news">###TITLE###</string>
+    <string name="remote_notification_system_news_text">Visualizza una notizia se tocchi qui.</string>
+    <string name="restore">Ripristina</string>
+    <string name="restore_small">Ripristino</string>
+    <string name="s1">Salva immagine</string>
+    <string name="s2">"Consentire ad AdMob di memorizzare l'immagine nella galleria Immagini?"</string>
+    <string name="s3">Accetto</string>
+    <string name="s4">Rifiuto</string>
+    <string name="s5">Crea evento di calendario</string>
+    <string name="s6">Consentire ad AdMob di creare un evento di calendario?</string>
+    <string name="s7">Annuncio di testo</string>
+    <string name="save">Salva</string>
+    <string name="search_menu_title">Cerca</string>
+    <string name="setting">Impostazione</string>
+    <string name="settings">Preferenze</string>
+    <string name="share">Condividi</string>
+    <string name="sign_in">Entra</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="storage_error_read_only">Impossibile scrivere ###TYPE###.</string>
+    <string name="storage_error_unavailable">Non è possibile accedere a ###TYPE###.</string>
+    <string name="storage_type_external">Archiviazione esterna</string>
+    <string name="storage_type_external_capitalize">La memorizzazione esterna</string>
+    <string name="storage_type_internal">memoria interna</string>
+    <string name="storage_type_internal1">"l'archiviazione interna N.1"</string>
+    <string name="storage_type_internal1_capitalize">Il no.1 della memorizzazione interna</string>
+    <string name="storage_type_internal2">"l'archiviazione interna N.2"</string>
+    <string name="storage_type_internal2_capitalize">Il no.2 della memorizzazione interna</string>
+    <string name="storage_type_internal_capitalize">Il della memorizzazione interna</string>
+    <string name="title">Titolo</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="tw__composer_hint">"Cosa c'è di nuovo?"</string>
+    <string name="tw__like_tweet">Metti Mi Piace al Tweet</string>
+    <string name="tw__liked_tweet">Non mi piace più</string>
+    <string name="tw__loading_tweet">Caricamento del Tweet in corso</string>
+    <string name="tw__login_btn_txt">Accedi con Twitter</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__pause">pausa</string>
+    <string name="tw__play">riproduci</string>
+    <string name="tw__post_tweet">Twitta</string>
+    <string name="tw__relative_date_format_long">d/M/y</string>
+    <string name="tw__relative_date_format_short">d MMM</string>
+    <string name="tw__replay">replay</string>
+    <string name="tw__retweeted_by_format">Ritwittato da %1$s</string>
+    <string name="tw__share_content_format">"Dai un'occhiata al Tweet di @%1$s: https://twitter.com/%1$s/status/%2$s"</string>
+    <string name="tw__share_subject_format">Tweet da %1$s (@%2$s)</string>
+    <string name="tw__share_tweet">Condividi Tweet</string>
+    <string name="tw__tweet_content_description">%1$s. %2$s. %3$s.</string>
+    <string name="tw__tweet_media">Contenuti dei Tweet</string>
+    <string name="twitter">Twitter</string>
+    <string name="unknown">Sconosciuto</string>
+    <string name="upload">Carica</string>
+    <string name="upload_small">Carica</string>
+    <string name="view">Visualizza</string>
+    <string name="webview_error_authentication">"Autenticazione utente non riuscita sul server. 
+"</string>
+    <string name="webview_error_bad_url">"URL valido. 
+"</string>
+    <string name="webview_error_connect">"Impossibile connettersi al server. 
+"</string>
+    <string name="webview_error_failed_ssl_handshake">"Impossibile eseguire l'handshake SSL. 
+"</string>
+    <string name="webview_error_file">"Errore di file. 
+"</string>
+    <string name="webview_error_file_not_found">"file non trovato. 
+"</string>
+    <string name="webview_error_host_lookup">"Ricerca del hostname del server o del proxy non riuscito. 
+"</string>
+    <string name="webview_error_io">"Impossibile leggere o scrivere sul server. 
+"</string>
+    <string name="webview_error_proxy_authentication">"Autenticazione utente non riuscita su proxy. 
+"</string>
+    <string name="webview_error_redirect_loop">"Troppi re-indirizzamenti. 
+"</string>
+    <string name="webview_error_timeout">"Timeout di connessione. 
+"</string>
+    <string name="webview_error_too_many_requests">"Troppe richieste durante questo caricamento. 
+"</string>
+    <string name="webview_error_unknown">"Errore sconosciuto. 
+"</string>
+    <string name="webview_error_unsupported_auth_scheme">"Schema di autenticazione non supportato. 
+"</string>
+    <string name="webview_error_unsupported_scheme">"Schema URI non supportato. 
+"</string>
+    <string name="webview_ssl_error_date_invalid">"La data del certificato non è valida. 
+"</string>
+    <string name="webview_ssl_error_expired">"Il certificato è scaduto. 
+"</string>
+    <string name="webview_ssl_error_id_mismatch">"Hostname non corrispondente. 
+"</string>
+    <string name="webview_ssl_error_invalid">"Si è verificato un errore. 
+"</string>
+    <string name="webview_ssl_error_not_yet_valid">"Il certificato non è ancora valido. 
+"</string>
+    <string name="webview_ssl_error_untrusted">"L'autorità di certificazione non è attendibile. 
+"</string>
+    <string name="youtube">YouTube</string>
+</resources>

@@ -1,0 +1,100 @@
+/* =========================================================================================
+  TIPS(UNDO & REDO) STYLE
+  LATEST UPDATE : 2020/01/07
+  AUTHER : TAKAYUKI MIYAGAWA
+========================================================================================= */
+body {
+  color: #333333;
+  font-family: sans-serif;
+  font-size: 14px;
+	text-align: center;
+  background-color: #FFFFFF;
+  word-break: normal;
+  word-spacing: 0.1em;
+
+  -webkit-text-size-adjust: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+a,
+input[type="text"],
+input[type="password"],
+input[type="button"],
+input[type="submit"],
+input[type="checkbox"],
+input[type="radio"] {
+  -webkit-tap-highlight-color: none;
+  -webkit-tap-highlight-color: rgba(0,0,0,0);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body, div, p, nav, ul, li, a, span,
+header, section, footer, h1, h2, h3, textarea,
+input, label, dl, dt, dd {
+    -webkit-box-sizing: border-box;
+       -moz-box-sizing: border-box;
+        -ms-box-sizing: border-box;
+         -o-box-sizing: border-box;
+            box-sizing: border-box;
+}
+
+.title {
+	width: 100%;
+	height: auto;
+	margin: 0 auto;
+}
+
+.title h1 {
+	font-size: 18px;
+	line-height: 1.0em;
+	font-weight: bold;
+	width: 100%;
+	height: auto;
+	padding: 4px 8px;
+}
+
+.title p {
+	line-height: 1.5em;
+	width: 100%;
+	height: auto;
+	padding: 4px 8px 8px;
+}
+
+.swiper-container {
+  text-align: center;
+  width: 300px;
+  height: auto;
+  margin: 0 auto;
+  padding: 0px;
+}
+
+.swiper-button-prev.swiper-button-original,
+.swiper-container-rtl .swiper-button-next.swiper-button-original {
+	width: 56px;
+	height: 56px;
+	background-image: url(prev_btn.png);
+	background-size: 56px 56px;
+
+	user-select: none;
+	-moz-user-select: none;
+	-webkit-user-select: none;
+	-ms-user-select: none;
+}
+
+.swiper-button-next.swiper-button-original,
+.swiper-container-rtl .swiper-button-prev.swiper-button-original {
+	width: 56px;
+	height: 56px;
+	background-image: url(next_btn.png);
+	background-size: 56px 56px;
+
+	user-select: none;
+	-moz-user-select: none;
+	-webkit-user-select: none;
+	-ms-user-select: none;
+}
+
+.swiper-button-prev.swiper-button-disabled,
+.swiper-button-next.swiper-button-disabled {
+	opacity: 0;
+}

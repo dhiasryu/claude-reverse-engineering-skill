@@ -1,0 +1,18 @@
+package com.google.android.gms.ads.mediation.customevent;
+
+import android.content.Context;
+import android.os.Bundle;
+import androidx.annotation.Nullable;
+import androidx.annotation.RecentlyNonNull;
+import com.google.android.gms.ads.mediation.NativeMediationAdRequest;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface CustomEventNative extends CustomEvent {
+    /* synthetic */ void onDestroy();
+
+    /* synthetic */ void onPause();
+
+    /* synthetic */ void onResume();
+
+    void requestNativeAd(@RecentlyNonNull Context context, @RecentlyNonNull CustomEventNativeListener customEventNativeListener, @Nullable String str, @RecentlyNonNull NativeMediationAdRequest nativeMediationAdRequest, @Nullable Bundle bundle);
+}

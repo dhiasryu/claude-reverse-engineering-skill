@@ -1,0 +1,141 @@
+== search anatomy / anatomy3d / 3D model across decompiled app ==
+(count:)
+0
+
+== ASCII/UTF32 strings in libibispaint.so ==
+anatomy ascii: 0 [] utf32: 0 []
+anatomi ascii: 0 [] utf32: 0 []
+3d model ascii: 0 [] utf32: 0 []
+model3d ascii: 0 [] utf32: 0 []
+3dmodel ascii: 0 [] utf32: 0 []
+mannequin ascii: 0 [] utf32: 0 []
+skeleton ascii: 0 [] utf32: 0 []
+gltf ascii: 0 [] utf32: 0 []
+glb ascii: 28 ['_ZN5glape10BlendScopeC1ENS_15GLBlendEquationENS_11GLBlendFuncES2_', '_ZN5glape10BlendScopeC1ENS_15GLBlendEquationENS_11GLBlendFuncES2_S2_S2_', '_ZN5glape18BlendConfigurationC1ENS_15GLBlendEquationENS_11GLBlendFuncES2_', '_ZN5glape18BlendConfigurationC1ENS_15GLBlendEquationENS_11GLBlendFuncES2_S2_S2_', '_ZN5glape18BlendConfiguration3setENS_15GLBlendEquationENS_11GLBlendFuncES2_', '_ZN5glape18BlendConfiguration3setENS_15GLBlendEquationENS_11GLBlendFuncES2_S2_S2_', '_ZN5glape18BlendConfigurationC1ENS_15GLBlendEquationES1_NS_11GLBlendFuncES2_S2_S2_', '_ZN5glape18BlendConfiguration3setENS_15GLBlendEquationES1_NS_11GLBlendFuncES2_S2_S2_'] utf32: 0 []
+fbx ascii: 1 ['HFBX'] utf32: 0 []
+.obj ascii: 0 [] utf32: 0 []
+pose ascii: 331 ['_ZN9ibispaint14AppHttpRequest14disposeRequestEv', '_ZN9ibispaint21ServiceAccountManager35disposeRegisterAccountRequestSafelyEv', '_ZN5glape11HttpRequest7disposeEv', '_ZN9ibispaint16ClipUploadWindow20disposeHtmlResourcesEv', '_ZN9ibispaint20ArtInformationWindow40disposeCheckArtUploadStatusRequestSafelyEv', '_ZN9ibispaint18ExportArtImageTask22composeBackgroundColorEPN5glape10PlainImageENS1_5ColorE', '_ZN9ibispaint15IbisPaintEngine39disposeRegisterDeviceTokenRequestSafelyEv', '_ZN9ibispaint12LayerManager20composeCanvasDefaultEN5glape16ComposeBlendTypeENS_22ClippingsInComposeTypeEb'] utf32: 14 ['_compose', 'Canvas_Brush_ComposeAtTouchUp', 'ComposeAtTouchUp', 'ComposeLiquify', 'redoSpecialComposeAfterImageRestoration', 'Compose layer image to last image: ', 'Canvas_Effect_Switch_Compose', 'Compose layer image to last image with Clipping: ']
+
+== utf32 strings showing 3d ==
+0x7faf20 '_compose'
+0x8092c4 '}, elements3d={'
+0x80cc18 'Canvas_Brush_ComposeAtTouchUp'
+0x80e358 'ComposeAtTouchUp'
+0x81d0d0 'ComposeLiquify'
+0x82b4f4 'redoSpecialComposeAfterImageRestoration'
+0x8311f4 'Compose layer image to last image: '
+0x834850 ', size3d='
+0x838864 'Canvas_Configuration_Stylus_3D_Touch_Disabled_Message'
+0x83d898 'Canvas_Effect_Switch_Compose'
+0x840248 'Compose layer image to last image with Clipping: '
+0x843d10 'ComposeDrawing'
+0x8452f4 'Compose layer image to last image with clipping: '
+0x853cd8 'composeCanvas'
+0x857a88 'Canvas_Configuration_Stylus_Name_3d_Touch'
+0x859c50 'Compose to last image: '
+0x866d68 '%3d%%'
+0x868eec '[UCF::compactMain] compose loop (0)'
+0x87be94 '%1$04d/%2$02d/%3$02d %4$02d:%5$02d:%6$02d.%7$03d'
+0x88dbd8 'undoSpecialComposeAfterImageRestoration'
+
+== relevant native symbols ==
+000000000163dbb8 T ABGRToUVRow_Any_NEON
+00000000016373dc T ARGBInterpolate
+000000000163d180 T ARGBSetRow_Any_NEON
+000000000163d320 T ARGBToUV444Row_Any_NEON
+000000000163d8c0 T ARGBToUVJRow_Any_NEON
+000000000163d744 T ARGBToUVRow_Any_NEON
+00000000016f2290 T ASN1_OBJECT_create
+00000000016f2198 T ASN1_OBJECT_free
+0000000001a6a708 D ASN1_OBJECT_it
+00000000016f223c T ASN1_OBJECT_new
+000000000171c3dc T ASN1_PCTX_free
+00000000016f5b0c T ASN1_get_object
+00000000016f5de8 T ASN1_object_size
+00000000016f5ce8 T ASN1_put_object
+000000000163da3c T BGRAToUVRow_Any_NEON
+0000000001733d90 T BN_GF2m_mod_sqrt
+0000000001703dd0 T BN_copy
+0000000001703d60 T BN_dup
+0000000001713db4 T CT_POLICY_EVAL_CTX_get0_cert
+0000000001713dbc T CT_POLICY_EVAL_CTX_get0_issuer
+0000000001713dc4 T CT_POLICY_EVAL_CTX_get0_log_store
+0000000001713dcc T CT_POLICY_EVAL_CTX_get_time
+0000000001713d3c T CT_POLICY_EVAL_CTX_set1_cert
+0000000001713d70 T CT_POLICY_EVAL_CTX_set1_issuer
+0000000001713dac T CT_POLICY_EVAL_CTX_set_time
+0000000001763d18 T DH_new_by_nid
+000000000177a728 T ERR_load_OBJ_strings
+00000000018023d4 T FT_Outline_Render
+0000000001633dac T I400ToI400
+00000000016313d0 T I420ToRGBAMatrix
+0000000000b93dcc T Java_jp_ne_ibis_ibispaintx_app_art_ArtTool_enumerateLayerImageFileNative__JLjava_lang_String_2Ljava_lang_String_2IZZ
+0000000001193d68 T Java_jp_ne_ibis_ibispaintx_app_configuration_ConfigurationChunk_setNoticePublishNative
+00000000015e53d4 T Java_jp_ne_ibis_ibispaintx_app_glwtk_GlapeView_onPauseNative
+00000000015c15b4 T Java_jp_ne_ibis_ibispaintx_app_glwtk_downloader_Downloader_setJavaObjectNative
+0000000000d13dc4 T Java_jp_ne_ibis_ibispaintx_app_util_SystemUtil_onActivityWindowSizeChangedNative
+0000000001778db0 T OBJ_NAME_add
+00000000017791c4 T OBJ_NAME_cleanup
+0000000001778ff4 T OBJ_NAME_do_all
+0000000001779074 T OBJ_NAME_do_all_sorted
+0000000001778cb0 T OBJ_NAME_get
+0000000001778a20 T OBJ_NAME_init
+0000000001778ac8 T OBJ_NAME_new_index
+0000000001778ee4 T OBJ_NAME_remove
+0000000001779498 T OBJ_add_object
+000000000177aa1c T OBJ_add_sigid
+000000000177a134 T OBJ_bsearch_
+000000000177a1cc T OBJ_bsearch_ex_
+000000000177a874 T OBJ_cmp
+000000000177a470 T OBJ_create
+000000000177a2f8 T OBJ_create_objects
+000000000177a764 T OBJ_dup
+000000000177a898 T OBJ_find_sigid_algs
+000000000177a958 T OBJ_find_sigid_by_algs
+000000000177a560 T OBJ_get0_data
+000000000177a554 T OBJ_length
+0000000001779ca8 T OBJ_ln2nid
+0000000001779480 T OBJ_new_nid
+0000000001779850 T OBJ_nid2ln
+0000000001779668 T OBJ_nid2obj
+0000000001779758 T OBJ_nid2sn
+0000000001779944 T OBJ_obj2nid
+0000000001779db8 T OBJ_obj2txt
+000000000177ab68 T OBJ_sigid_free
+0000000001779b98 T OBJ_sn2nid
+000000000177a0fc T OBJ_txt2nid
+0000000001779a44 T OBJ_txt2obj
+000000000177be2c T OCSP_BASICRESP_get_ext_by_OBJ
+0000000001a853d8 D OCSP_CERTID_it
+000000000177bdcc T OCSP_ONEREQ_get_ext_by_OBJ
+000000000177bd6c T OCSP_REQUEST_get_ext_by_OBJ
+000000000177be8c T OCSP_SINGLERESP_get_ext_by_OBJ
+000000000177b3dc T OCSP_resp_find_status
+0000000001783d98 T PKCS12_item_pack_safebag
+0000000001723d54 T PKCS5_pbkdf2_set
+00000000017883d8 T PKCS7_set_content
+000000000163deb0 T RGB24ToUVRow_Any_NEON
+000000000163dd34 T RGBAToUVRow_Any_NEON
+0000000001713dd4 T SCT_new
+000000000164f3d0 T ScaleARGBRowDownEvenBox_Any_NEON
+0000000001653dcc T ScaleRowDown4Box_C
+000000000163d0d8 T SetRow_Any_NEON
+000000000163d620 T SplitRGBRow_Any_NEON
+000000000163d228 T SplitUVRow_Any_NEON
+00000000017ab3d0 T UI_create_method
+000000000163d51c T UYVYToUV422Row_Any_NEON
+000000000164d3d4 T UYVYToUVRow_NEON
+00000000016b63dc T WPACKET_sub_reserve_bytes__
+000000000163d418 T YUY2ToUV422Row_Any_NEON
+0000000000b8b910 T Java_jp_ne_ibis_ibispaintx_app_art_ArtTool_getIpcfgFileExtension(_JNIEnv*, _jobject*)
+00000000015c29e8 T glape::Downloader::addDownload(_JNIEnv*, _jstring*, _jstring*, _jstring*, _jstring*, _jobjectArray*, int)
+00000000015c1674 T glape::Downloader::setJavaObject(_JNIEnv*, _jobject*)
+00000000015c1764 T glape::Downloader::registerListener(_JNIEnv*, _jobject*)
+00000000014cf310 T glape::MeshDrawer::setHasMargin(bool)
+00000000014cf6c0 T glape::MeshDrawer::setScreenPoints(glape::Vector, glape::Vector, glape::Vector, glape::Vector)
+00000000014cf31c T glape::MeshDrawer::setTexturePoints(glape::Vector, glape::Vector, glape::Vector, glape::Vector)
+00000000014d06f8 T glape::MeshDrawer::calculateDrawingAreaTriangleStrip(glape::Vector const*, int, unsigned long, std::__ndk1::vector<glape::VertexPositionRange, std::__ndk1::allocator<glape::VertexPositionRange> >*)
+00000000014cf26c T glape::MeshDrawer::MeshDrawer()
+00000000014cf30c T glape::MeshDrawer::~MeshDrawer()
+00000000014cf298 T glape::MeshDrawer::~MeshDrawer()
+00000000014cf298 T glape::MeshDrawer::~MeshDrawer()
