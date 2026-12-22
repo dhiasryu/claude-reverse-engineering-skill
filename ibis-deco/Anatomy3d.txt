@@ -77,8 +77,22 @@ Referensi publik (bukan dari APK):
   47.921 simbol dinamis diekspor -> daftar lengkap:
     ibis-deco/native/libibispaint_symbols.txt
     ibis-deco/native/libibispaint_symbols_demangled.txt
-  Decompilasi Ghidra (headless) atas fungsi-fungsi kunci ada di:
-    ibis-deco/native/decompiled/  (lihat _index.tsv)
+  Decompilasi Ghidra 12.2 (headless) atas 322 fungsi kunci ada di:
+    ibis-deco/native/decompiled/  (lihat _index.tsv; semuanya status ok)
+    Cakupan: EffectCommandAnimeBackground, EffectAnimeBackgroundShader,
+    AesCipher, XorInput/XorOutput, Texture::loadFromFile,
+    TextureManager::registerImage, TextureUtil::getResourceBinary,
+    TextureLoader::loadTextures, decodeXor/encodeXor, ShapeModel,
+    GridCalculator, PerspectiveCalculator, Brush3dShader, Vertex3dPCTShader,
+    GlState::drawArrays3d, PurchaseUtil serialize/deserialize,
+    is3dTouchAvailable, BrowserTool::createLogInAccountData,
+    ApplicationUtil::initializeCommon.
+  Metode: import ELF + tabel simbol tanpa auto-analysis penuh, lalu decompile
+  per fungsi target. Auto-analysis penuh 47.921 simbol tidak selesai dalam
+  batas waktu (berhenti di DecompilerCallConventionAnalyzer). Karena itu
+  panggilan fungsi impor/PLT tampil sebagai func_0x01xxxxxx; alamatnya bisa
+  dicari di daftar simbol setelah dikurangi 0x100000. Detail: native/README.md.
+  Ghidra address = ELF vaddr + 0x100000.
   Catatan: string C++ di .rodata sering disimpan sebagai UTF-32LE (char32_t),
   bukan ASCII. Pencarian ASCII biasa akan melewatkan string tersebut; semua
   pencarian di laporan ini sudah mencakup ASCII + UTF-32LE.
