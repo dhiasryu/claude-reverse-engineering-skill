@@ -1,0 +1,179 @@
+BUKTI, PERINTAH, VERIFIKASI, DAN CATATAN RETRY
+================================================================================
+
+1. SUMBER & HASH
+--------------------------------------------------------------------------------
+APK rilis (diunduh dari release GitHub "editing/ibisPaint.X.apk"):
+  ibisPaint.X.apk
+  size   64,965,274 bytes
+  sha256 1a2c6c44ea21f58546013b656474ce2766aabccde1fff783a0b07db38d19f65f
+  package jp.ne.ibis.ibispaintx.app, versionName 14.1.8, versionCode 1401080089
+
+Pemeriksaan base:
+  - AndroidManifest: com.android.vending.splits.required=true
+  - Tidak ada folder lib/ di APK base (hanya base split Play/App Bundle).
+  - System.loadLibrary("ibispaint") ada di smali_classes3/va1.smali.
+
+Split resmi pendamping (dari bundel APKS 14.1.8):
+  - Base di dalam bundel punya SHA-256 sama persis dengan ibisPaint.X.apk.
+  - config.arm64_v8a.apk  size 23,266,729  sha256 a7c17230606e668cacb13e25da1b725fa2b2e2c610882c7ad1d733a7c6448543
+  - config.en.apk         size 57,554       sha256 a13b326f31c1f0de1be987ec0c03c16d63ad5d9d36f2d3b585d1f2a78354d2a2
+  - config.xxhdpi.apk     size 185,384      sha256 1c62c62046b7ba565f91603611d8a6ac8e32f954f4b422465ff2cefb5805f7cd
+  - bundel zip            size 88,475,499   sha256 72d446c304fdd9a1ad597edbec1b3337d2a05ee2cc027eb77830e45437c90060
+
+Native utama:
+  libibispaint.so
+  size   57,423,728 bytes
+  sha256 aa8fe8fb95d337737da7c12e9b8dd5a1edead1bec3941b10790f91f05ba0b660
+  ELF64 AArch64 DYN, stripped, buildid 0aee6e2381f111370cc230e14c7413cd316b3da7
+  Split arm64 berisi 16 file .so (daftar + hash di APK_INFO.txt).
+
+2. DEKOMPILASI APK / RESOURCE / JAVA
+--------------------------------------------------------------------------------
+Alat:
+  - apktool 3.0.3
+  - jadx (versi dev) + fallback mode
+  - Python 3 (dekripsi anime + verifikasi PNG)
+  - nm/c++filt/readelf (simbol ELF)
+  - Ghidra 12.2 PUBLIC (headless, -noanalysis, script ExportTargets.java)
+  - capstone 5.0.7 (resolver PLT -> simbol)
+
+apktool:
+  - apktool/                : base decode, 276 MB, 25.459 file .smali
+  - apktool-split-arm64/    : decode config.arm64_v8a.apk, 65 MB, 16 .so
+  - apktool-split-en/       : decode config.en.apk
+  - apktool-split-xxhdpi/   : decode config.xxhdpi.apk
+
+jadx:
+  - Jumlah file .java di jadx/ : 19.495
+  - Jumlah file yang memuat "JADX ERROR" : 57
+  - Jadx melaporkan "finished with errors, count: 97" (sebagian error bukan
+    file .java; yang rusak dan berisi JADX ERROR ada 57 file).
+  - Semua 57 file di atas didekompilasi ulang dengan jadx fallback
+    (-m fallback) ke jadx-fallback/.
+  - Verifikasi: jumlah file jadx-fallback/ = 57;
+    `grep -rl "JADX ERROR" jadx-fallback --include='*.java' | wc -l` = 0.
+
+3. DEKRIPSI FILE TERENKRIPSI
+--------------------------------------------------------------------------------
+File terenkripsi yang ditemukan di APK: hanya 3 file di res/raw/.
+  anime_day.dat      -> decrypted/res/raw/anime_day.png
+  anime_evening.dat  -> decrypted/res/raw/anime_evening.png
+  anime_night.dat    -> decrypted/res/raw/anime_night.png
+
+Verifikasi hasil (dibaca dengan parser PNG/header, tanpa PIL):
+  anime_day.png     : PNG valid, 8x64, bit depth 8, color type 6 (RGBA),
+                      size 1806, sha256 5d90a928e677d34c581f349fcda6d8cdb0e38816e24dfe5d1993495298d731fa
+  anime_evening.png : PNG valid, 8x64, bit depth 8, color type 6 (RGBA),
+                      size 1706, sha256 85a53de30f23c593968e416b8898e8b7df89afcc329ad4252b1bb445f62619d8
+  anime_night.png   : PNG valid, 8x64, bit depth 8, color type 6 (RGBA),
+                      size 1465, sha256 7406958562fe366ca1f86498b175ca29db86fe8360694343f1a90bda4e178325
+
+Ciphertext asli:
+  anime_day.dat     sha256 81dc69ebb5ced9f6920f5b53d268662923312ec1eeb0ad68c44517a14c09b00e
+  anime_evening.dat sha256 662c27d862127d809648086289832c57dff616018e9b1bf4ea4ef04b76e84425
+  anime_night.dat   sha256 6f86585621e8d04d250e2f68c432deb3e379d0833bcb4b94227c0c4b567ef9eb
+
+Pemindaian file lain:
+  - Baseline profile (baseline.prof/.profm) dan voronoi_vector*.dat adalah file
+    biner normal, bukan ciphertext.
+  - Split config.en dan config.xxhdpi hanya berisi resource XML/gambar; tidak
+    ada file .dat terenkripsi di dalamnya.
+  - Detail algoritma dan kunci: DECRYPTED_FILES.txt.
+
+4. ANALISIS NATIVE / SIMBOL / STRING / SHADER
+--------------------------------------------------------------------------------
+Symbol table:
+  libibispaint_symbols.txt           : 84.366 baris
+  libibispaint_symbols_demangled.txt : 84.366 baris; 75.809 fungsi
+  3d_symbols.txt                     : 4.688 baris
+  3d_methods_by_class.txt            : 2.465 baris
+
+Ekstraksi string & shader:
+  3d_strings.txt  : 614 string ASCII + 328 string UTF-32 (total 1.345 baris)
+  shaders_3d.txt  : 53 entri kode GLSL, 14.255 byte
+
+Temuan kunci yang diverifikasi:
+  - `Object3d::createSceneDocumentFromMaterialFile` (ELF 0x01ADCD30, Ghidra
+    0x01BDCD30) memanggil (via PLT yang di-resolve):
+      func_0x034cd410 = glape::XorInputStream::XorInputStream(InputStream&, long, bool)
+      func_0x034cd420 = glape::InflaterInputStream::InflaterInputStream(InputStream&, bool)
+      func_0x034cd430 = glape::InflaterInputStream::read(uchar*, int, int)
+      func_0x034cd460 = glape::ByteArrayOutputStream::moveOutBuffer()
+      func_0x034cd470 = glape::SceneDocument::SceneDocument(Buffer, SceneFormatType)
+      func_0x034cd480 = glape::SceneDocument::computeMeshHeight()
+    dengan key = materialID * 0x2DBB1E15 + 0x2003A337.
+  - `MaterialTool::loadBonePoseFile` (ELF 0x021BB710) memakai XorInputStream
+    + InflaterInputStream + BonePoseFile::load; file pose juga ter-XOR+zlib.
+  - `BonePoseFile::loadFromStream` (ELF 0x02C72E30) memeriksa magic 6 byte
+    "IBPOSE" (int 0x4F504249 + short 0x4553), version harus 1, header extra
+    size < 0x10001, poseCount < 0x401, record extra size < 0x10001.
+  - `TwoBoneIkSolver::solve` (ELF 0x02C21494) berisi law of cosines dan clamp
+    jarak target; helper computeMiddleRotation/computeRootRotation/
+    applyPoleVectorTwist/computeFallbackBendAxis ada di file decompiled.
+  - Shader 3D disimpan sebagai string di .so: skinning 4-bone (`a_boneIds`,
+    `a_weights`, `u_boneMat[]`), highlight (`u_selectedBoneId`), coloring
+    (`u_boneColorEven`/`u_boneColorOdd`), PBR (`microfacetDistribution`,
+    `geometricOcclusion`, `specularReflection`, `diffuse`, `prefilteredDFG`,
+    `evaluateIrradianceSH`, `evaluateSpecularLD`, `pbrNeutralToneMapping`),
+    shadow PCF (`computeShadowCoefficient`, `u_shadowMap`), sky/ground.
+  - Endpoint material (string di native):
+    material/getMaterialTags.jsp, material/getMaterialsByTagID.jsp?tagID=,
+    material/getMaterialsByIDList.jsp?materialIDList=,
+    material/searchMaterialsByName.jsp?q=
+  - Endpoint 3D Motion: https://gpu.ibispaint.com/getImage.py dan
+    https://gpu.ibispaint.com/uploadImage.py
+
+5. DECOMPILE NATIVE (GHIDRA) — TERMASUK RETRY
+--------------------------------------------------------------------------------
+Alat & konfigurasi:
+  - Ghidra 12.2 PUBLIC headless, `-noanalysis`, script ExportTargets.java.
+  - Alamat Ghidra = alamat ELF + 0x100000.
+  - Pola fungsi: kelas 3D/material/pose/bone/IK/camera/shader/scene + method
+    tertentu (Layer3dTool, Layer3dGestureControl, Layer3dToolModalBar,
+    Material3dDownloadCoordinator, MaterialTools, dst.).
+  - Output: native/decompiled/ (1.394 file .c + _index.tsv, 13 MB).
+
+Riwayat eksekusi & perbaikan:
+  1) Run pertama (PID 3479): berhenti karena nama file output melebihi batas
+     panjang path (FileNotFoundException pada method dengan nama sangat
+     panjang, Layer3dToolModalBar::displayMaterialWindow). Sudah diperbaiki
+     dengan menyingkat nama file (maks 120 karakter + hash) di script v2.
+  2) Run kedua (PID 4305/4417): resume-safe; hasil akhir
+     matched=1287, ok=1286, fail=1 (TextureLoader::loadTextures).
+  3) Run ketiga (PID 6422/6530): menambah kelas MaterialTagsRequest,
+     MaterialDownloader, MaterialTool, ApplicationUtil path, dan MaterialTagInfo.
+     Hasil akhir:
+         matched = 1395
+         ok      = 1394
+         reused  = 1286 (file run sebelumnya)
+         fresh   = 108
+         fail    = 1
+     File .c yang dihasilkan: 1394; _index.tsv: 1.396 baris (header + 1395).
+  4) Retry fungsi gagal:
+     TextureLoader::loadTextures(bool,bool) gagal pada timeout 120 detik;
+     dicoba ulang dengan timeout 600 detik dan tetap tidak selesai (timeout).
+     Status tercatat `fail` di native/decompiled/_index.tsv. Fungsi ini adalah
+     texture loader umum aplikasi (bukan inti fitur 3D). Semua fungsi lain
+     yang cocok berhasil didekompilasi (status `ok`).
+
+Verifikasi index:
+  awk -F'\t' 'NR>1 && $4 !~ /^ok/ {print}' native/decompiled/_index.tsv
+  -> hanya satu baris:
+     01d6afb0 _ZN9ibispaint13TextureLoader12loadTexturesEbb 1 fail
+
+Peta PLT:
+  native/plt_thunk_map.tsv dibuat dari semua panggilan `func_0x...` di
+  decompiled/: 2.494 alamat unik, 2.314 berhasil di-resolve ke simbol;
+  sisanya adalah alamat non-PLT/tak bernama yang tidak dapat dipetakan.
+
+6. HAL YANG TIDAK DIVERIFIKASI
+--------------------------------------------------------------------------------
+  - Tidak ada emulator/uji runtime; tidak ada eksekusi aplikasi.
+  - Tidak ada request HTTP ke server material atau gpu.ibispaint.com.
+  - Model/material anatomy tidak tersedia di APK (diunduh runtime), sehingga
+    tidak ada file model/pose lokal yang bisa didekripsi selain 3 anime_*.dat.
+  - Pseudo-code Ghidra memakai -noanalysis sehingga sebagian tipe/nama string
+    global tidak tampil; kesimpulan diverifikasi lewat simbol, string, shader,
+    dan peta PLT.
+================================================================================

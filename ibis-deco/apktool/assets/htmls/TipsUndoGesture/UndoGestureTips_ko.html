@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>동작: 실행 취소</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="tips-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<div class="title">
+		<h1>동작: 실행 취소</h1>
+		<p>두 손가락 탭으로 실행 취소, 세 손가락 탭으로 다시 실행을 하실 수 있습니다. (설정 윈도우에서 해당 기능을 비활성화하실 수 있습니다.)</p>
+	</div>
+
+	<!-- CAROUSEL PANEL -->
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide"><img src="undo.png" width="300" height="300" alt="Undo"></div>
+			<div class="swiper-slide"><img src="redo.png" width="300" height="300" alt="Redo"></div>
+		</div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

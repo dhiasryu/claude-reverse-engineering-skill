@@ -1,0 +1,93 @@
+package com.google.firebase.crashlytics.internal.metadata;
+
+import p000.fe1;
+import p000.sx1;
+
+/* JADX INFO: loaded from: classes3.dex */
+final class AutoValue_RolloutAssignment extends RolloutAssignment {
+    private final String parameterKey;
+    private final String parameterValue;
+    private final String rolloutId;
+    private final long templateVersion;
+    private final String variantId;
+
+    public AutoValue_RolloutAssignment(String str, String str2, String str3, String str4, long j) {
+        if (str == null) {
+            sx1.m32221r("Null rolloutId");
+            throw null;
+        }
+        this.rolloutId = str;
+        if (str2 == null) {
+            sx1.m32221r("Null parameterKey");
+            throw null;
+        }
+        this.parameterKey = str2;
+        if (str3 == null) {
+            sx1.m32221r("Null parameterValue");
+            throw null;
+        }
+        this.parameterValue = str3;
+        if (str4 == null) {
+            sx1.m32221r("Null variantId");
+            throw null;
+        }
+        this.variantId = str4;
+        this.templateVersion = j;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof RolloutAssignment) {
+            RolloutAssignment rolloutAssignment = (RolloutAssignment) obj;
+            if (this.rolloutId.equals(rolloutAssignment.getRolloutId()) && this.parameterKey.equals(rolloutAssignment.getParameterKey()) && this.parameterValue.equals(rolloutAssignment.getParameterValue()) && this.variantId.equals(rolloutAssignment.getVariantId()) && this.templateVersion == rolloutAssignment.getTemplateVersion()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.metadata.RolloutAssignment
+    public String getParameterKey() {
+        return this.parameterKey;
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.metadata.RolloutAssignment
+    public String getParameterValue() {
+        return this.parameterValue;
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.metadata.RolloutAssignment
+    public String getRolloutId() {
+        return this.rolloutId;
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.metadata.RolloutAssignment
+    public long getTemplateVersion() {
+        return this.templateVersion;
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.metadata.RolloutAssignment
+    public String getVariantId() {
+        return this.variantId;
+    }
+
+    public int hashCode() {
+        long j = this.templateVersion;
+        return ((int) (j ^ (j >>> 32))) ^ ((((((((this.rolloutId.hashCode() ^ 1000003) * 1000003) ^ this.parameterKey.hashCode()) * 1000003) ^ this.parameterValue.hashCode()) * 1000003) ^ this.variantId.hashCode()) * 1000003);
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("RolloutAssignment{rolloutId=");
+        sb.append(this.rolloutId);
+        sb.append(", parameterKey=");
+        sb.append(this.parameterKey);
+        sb.append(", parameterValue=");
+        sb.append(this.parameterValue);
+        sb.append(", variantId=");
+        sb.append(this.variantId);
+        sb.append(", templateVersion=");
+        return fe1.m26151m(this.templateVersion, "}", sb);
+    }
+}

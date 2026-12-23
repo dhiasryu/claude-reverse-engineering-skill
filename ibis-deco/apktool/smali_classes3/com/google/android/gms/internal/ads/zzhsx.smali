@@ -1,0 +1,14 @@
+.class public abstract Lcom/google/android/gms/internal/ads/zzhsx;
+.super Lcom/google/android/gms/internal/ads/zzhgc;
+.source "SourceFile"
+
+
+# virtual methods
+.method public bridge synthetic a()Lcom/google/android/gms/internal/ads/zzhgt;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    throw p0
+.end method

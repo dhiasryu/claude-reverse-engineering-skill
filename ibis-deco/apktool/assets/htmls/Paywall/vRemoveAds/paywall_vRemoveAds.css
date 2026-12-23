@@ -1,0 +1,456 @@
+html{
+	min-height: 100vh;
+	/* 引っ張ったときに背景の帯が露出しないようにする */
+	overscroll-behavior: none;
+	font-family:'Lucida Grande', 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN', Meiryo, メイリオ, sans-serif;
+	background-color: #fff;
+	margin: auto;
+}
+
+html:lang(ru) {
+	font-family: 'Arial', 'Helvetica', sans-serif;
+}
+
+html:lang(ar),html:lang(he){
+	direction: rtl;
+}
+
+:root{
+	--add-on-base-color: #bff7fa;
+	--add-on-main-color: #80d9e3;
+	--add-on-accent-color: #36769f;
+	--App-prime-color: #f9ac16;
+}
+
+
+a{
+	color: #9E9E9E;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+p{
+	font-size: 1rem;
+	font-weight: normal;
+}
+
+
+body, div, p, nav, ul, li, a, span,
+header, section, footer, h1, h2, h3, textarea,
+input, label, dl, dt, dd {
+	-webkit-box-sizing: border-box;
+	   -moz-box-sizing: border-box;
+		-ms-box-sizing: border-box;
+		 -o-box-sizing: border-box;
+			box-sizing: border-box;
+}
+
+.no-wrap{
+	display: inline-block;
+	white-space: nowrap;
+}
+
+strong{
+	display: inline;
+	font-size: 1.2em;
+	font-weight:600;
+}
+
+/* =========================================================================================
+スマホ用 0px(280px)-540px
+/* =========================================================================================*/
+@media screen and (min-width: 0px) {
+html {
+	font-size: 12px;
+}
+
+body{
+	-webkit-text-size-adjust: 100%;
+	width: 100%;
+	min-height: 100vh;
+	min-width: 280px;
+	text-align: center;
+	overflow-wrap: break-word;
+	overflow-x: auto;
+	position: relative;
+	background-color: #fff;
+	margin: auto;
+}
+body::before,
+body::after {
+    content: "";
+    display: block;
+    width: 100%;
+    position: fixed;
+    left: 0;
+    z-index: -10;
+}
+body::before {
+    top: 0;
+    height: 20%;
+    background-color: var(--add-on-base-color);
+}
+body::after {
+    bottom: 0;
+    height: 20%;
+    background-color: white;
+}
+
+#header-container, .splide__track{
+	min-width: 280px;
+	max-width: 500px;
+	height: 100%;
+	margin: 0 auto;
+}
+
+/* バツボタン */
+#ibispaintui-has-close #back-button{
+	display: block;
+	/* ヘッダーは流れの中に置き、閉じるボタンだけを画面に固定する */
+	position: fixed;
+	right: 0px;
+	top: 0px;
+	margin: 10px;
+	z-index: 20;
+}
+
+#ibispaintui-has-close  .round-btn {
+	display: block;
+	position: relative;
+	width: 30px;
+	height: 30px;
+	border: 3px solid #fff; /* 枠の調整 */
+	border-radius: 50%;  /* 丸みの度合い */
+	background: var(--add-on-main-color); /* ボタンの背景色 */
+	}
+	
+#ibispaintui-has-close .round-btn::before, .round-btn::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 3px; /* 棒の幅（太さ） */
+	height: 15px; /* 棒の高さ */
+	background: #fff; /* バツ印の色 */
+	border-radius: 10px;
+}
+	
+#ibispaintui-has-close  .round-btn::before {
+	transform: translate(-50%,-50%) rotate(45deg);
+}
+	
+#ibispaintui-has-close  .round-btn::after {
+	transform: translate(-50%,-50%) rotate(-45deg);
+}
+
+/* -----/header----- */
+header {
+	width: 100%;
+	height: 100px;
+	background-color: var(--add-on-base-color);
+	padding-bottom: 10px;
+}
+
+header #header-txtbox {
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	height: 100%;
+	background-color: var(--add-on-base-color);
+}
+
+header #header-txtbox h1 {
+	font-size: 1.75rem;
+	font-weight: bold;
+	color: var(--add-on-accent-color);
+	padding: 10px 40px 0 40px;
+	margin: auto;
+}
+
+header #header-txtbox h1 span.font-small {
+	display: inline-block;
+	font-size: 1.6rem;
+	line-height: 1;
+}
+
+header ul#sub-tittle {
+	display: flex;
+	flex-wrap: nowrap;
+	justify-content: space-around;
+	width: 80%;
+	min-width: 250px;
+	max-width: 400px;
+	margin: 14px auto 0;
+	display: none;
+}
+header ul#sub-tittle:lang(en) {
+	width: 300px;
+}
+
+header ul#sub-tittle li {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	justify-content: center;
+	width: 33%;
+}
+
+header ul#sub-tittle li:lang(en) {
+	width: 80px;
+}
+
+header ul#sub-tittle li img {
+	width: 70px;
+	height: 42px;
+	padding-bottom: 7px;
+}
+
+header ul#sub-tittle li p {
+	width: 100%;
+	font-size: 1rem;
+	font-weight: bold;
+	text-align: center;
+	color: var(--add-on-accent-color);
+}
+/* -----/header----- */
+
+/* -----main----- */
+main {
+	display: flex;
+	flex-direction:column;
+	overflow-x: hidden;
+	width: 100%;
+	/* 高さは内容に任せ、スクロールはページ全体で行う */
+	height: auto;
+	margin: 0;
+	background-color: white;
+}
+.bg-base {
+    background-color: var(--add-on-base-color);
+}
+.bg-white {
+    background-color: white;
+}
+
+/* section splide */
+section.splide {
+	background-color: var(--add-on-base-color);
+	margin: 0;
+}
+
+/* section no-ads-desc */
+section#no-ads-desc {
+	width: 100%;
+	/* 高さは内容に任せる。固定すると文言の長い言語で下にはみ出す */
+	height: auto;
+	background-color : white;
+}
+
+#no-ads-desc-container {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: auto;
+	padding: 0 15px;
+}
+
+.no-ads-desc-content {
+	width: 20rem;
+	min-width: 250px;
+	margin: 0 auto;
+	padding-top: 1rem;
+	padding-bottom: 0.5rem;
+}
+.no-ads-desc-content ul{
+	width: 100%;
+	margin: auto;
+}
+.no-ads-desc-content ul li {
+	display:flex;
+	flex-direction: row; /* 横方向に並べる */
+  	align-items: flex-start; /* 子要素を上端に揃える */
+	flex-wrap: nowrap;
+	font-size: 1rem;
+	margin-bottom: 0.5rem;/*リスト下の余白*/
+}
+
+
+.no-ads-desc-content ul li img {
+	width: 13px;
+	height: 13px;
+}
+.no-ads-desc-content ul li p {
+	font-size: 1rem;
+	text-align: start;
+	padding-left: 10px;
+	line-height: 1.2;
+}
+.no-ads-desc-content ul li p:lang(ar),
+.no-ads-desc-content ul li p:lang(he) {
+	padding-left: 0;
+	padding-right: 10px;
+}
+
+/* no-ads-desc-plan */
+.no-ads-desc-plan-content {
+	padding-bottom: 2rem;
+}
+
+#no-ads-btn-link {
+	margin-bottom: 0.5rem;
+}
+
+#no-ads-btn{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	width: auto;
+	max-width: 500px;
+	min-width: 250px;
+	height: fit-content;
+	color: #fff;
+	border-radius: 10px;
+	background-color: var(--add-on-main-color);
+	box-shadow: 0 7px 0 #6bb9c2;
+	padding: 7px 20px 5px;
+	margin: 0 auto 2rem auto;
+}
+
+#no-ads-btn:hover{
+box-shadow: 0 3px 0 #6bb9c2;
+transform: translateY(4px);
+transition: 0.2s;
+}
+.no-ads-btntxt{
+font-weight: bold;
+line-height: 2em;
+text-align: center;
+padding-top: 3px;
+padding-bottom: 5px;
+margin: auto;
+}
+.no-ads-btntxt h2{
+	font-size: 1.5rem;
+	line-height: 1;
+}
+.no-ads-btntxt h2:lang(es),
+.no-ads-btntxt h2:lang(fr),
+.no-ads-btntxt h2:lang(ru),
+.no-ads-btntxt h2:lang(vi){
+	font-size: 1.5rem;
+}
+.no-ads-btntxt p{
+	font-size: 1.3rem;
+	font-weight: bold;
+}
+#no-ads-desc-plan-value{
+	font-size: 1.5rem;
+	color: var(--add-on-main-color);
+}
+#no-ads-desc-plan-value .font-small {
+	font-size: 0.8em;
+}
+#no-ads-desc-plan-error{
+	font-size: 1.0rem;
+	margin: 4px auto 2px;
+	color: var(--add-on-main-color);
+}
+/* no-ads-desc-prime */
+#no-ads-desc-prime {
+	width: auto;
+	min-width: 270px;
+	padding: 0 20px;
+	margin: 0 auto;
+}
+#no-ads-desc-prime p {
+	font-size: 1rem;
+	margin: auto;
+	margin-bottom: 0.5rem;
+}
+#no-ads-desc-prime p span.prime-color {
+	color: var(--App-prime-color);
+}
+#no-ads-desc-prime a p {
+	font-size: 1.5rem;
+	line-height: 1.2em;
+	color: var(--App-prime-color);
+	text-decoration: underline;
+	text-decoration-color: var(--App-prime-color);
+	text-underline-offset: 0.3ex;
+}
+
+#restore-purchased {
+	font-size: 1rem;
+	text-decoration: underline;
+	text-decoration-color: #9E9E9E;
+	text-underline-offset: 0.3ex;
+}
+
+/* 法的表示のリンク */
+.legal-links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	/* リンクどうしの間隔 */
+	gap: 8px 16px;
+	line-height: 1.5;
+	/* 操作系リンクと法的リンクを段として分ける */
+	margin-top: 12px;
+	margin-bottom: 2rem;
+	/* 狭い幅でもリンクが画面の端に接しないようにする */
+	padding: 0 16px;
+}
+
+.legal-links a {
+	/* 操作系リンクと同じ大きさにして、行の見た目を揃える */
+	font-size: 1rem;
+	text-decoration: underline;
+	text-decoration-color: #9E9E9E;
+	text-underline-offset: 0.3ex;
+}
+
+.legal-links div {
+	white-space: nowrap;
+}
+#no-ads-desc-plan,
+#no-ads-desc-prime,
+#no-ads-desc-supplementary-links {
+	line-height: 1.5;
+	/* 文章とリンクの羅列を分ける */
+	margin-top: 8px;
+	/* 狭い幅でもリンクが画面の端に接しないようにする */
+	padding: 0 16px;
+}
+}
+
+@media screen and (min-height:400px) and (min-height: 800px){
+html{
+	font-size: 14px;
+}
+
+.no-ads-desc-content ul li img {
+	width: 16px;
+	height: auto;
+	margin-top: 2px;
+}
+
+}
+@media screen and (min-width:481px) and (min-height: 1000px){
+html{
+	font-size: 16px;
+}
+
+.no-ads-desc-content ul li img {
+	width: 18px;
+	height: auto;
+	margin-top: 3px;
+}
+
+}
+
+@media screen and (min-width:400px) {
+	#no-ads-btn{
+		width: 70%;
+	}
+}

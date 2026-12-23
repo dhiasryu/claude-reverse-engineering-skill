@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>手势: 撤销</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="tips-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<div class="title">
+		<h1>手势: 撤销</h1>
+		<p>您可以用两根手指轻点撤销，用三根手指轻点重做。(您可以在设置窗口中禁用此功能。)</p>
+	</div>
+
+	<!-- CAROUSEL PANEL -->
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide"><img src="undo.png" width="300" height="300" alt="Undo"></div>
+			<div class="swiper-slide"><img src="redo.png" width="300" height="300" alt="Redo"></div>
+		</div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

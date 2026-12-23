@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Publicité lors de l'utilisation du pinceau verrouillé</title>
+  <!-- css -->
+   <link rel="stylesheet" href="UnlockBrushAd.css">
+  </head>
+
+  <body>
+  <!-- 背景 -->
+   <div class="main_container">
+	  <div class="header-bg">
+		  <a href="ibispaintui://close" id="ibispaintui-has-close">
+			<img src="UnlockBrushAd_button.svg" class="button-bg" alt="とじる">
+		  </a>
+		 <img src="UnlockBrushAd_phone.png" class="image-bg" alt="背景画像" onerror="this.style.display='none';">
+		 <img src="UnlockBrushAd_tablet.png" class="image-bg" alt="背景画像" onerror="this.style.display='none';">
+		 <header class="header">
+		  <h1>Dessinez librement, <br>sans aucune limite de pinceaux</h1>
+		 </header>
+	  </div>
+   
+  <!-- プレミアム会員 -->
+	<div class="prime_box">
+	  <div class="prime01">
+		<img src="UnlockBrushAd_icon.svg" alt="アイコン">
+		<p class="center-text">Toutes les fonctionnalités sont disponibles avec l’<span>Abonnement Premium</span> !</p>
+	  </div>
+	  <p><a href="ibispainttransit://purchase/premium">
+		  Voir les détails
+	  </a></p>
+	</div>
+
+  <!-- 広告除去アップグレード -->
+	<div class="Addon_box">
+	  <p class="center-text">La Mise à niveau de suppression des publicités permet d’utiliser les pinceaux sans publicité, en illimité.</p>
+	  <p><a href="ibispainttransit://purchase/removead">
+		  À propos de la Mise à niveau de suppression des publicités
+	  </a></p>
+	</div>
+
+  <!-- 無料で利用する -->
+	<div class="free_box">
+	 <p><a href="ibispaintvideoreward://video">Utiliser gratuitement</a></p>
+	 <p class="free-text center-text">Après avoir regardé la publicité vidéo, tous les pinceaux sont disponibles pendant 4 heures.</p>
+	</div>
+  </div>
+   <script src="UnlockBrushAd_centering.js">
+	</script>
+  </body>
+</html>

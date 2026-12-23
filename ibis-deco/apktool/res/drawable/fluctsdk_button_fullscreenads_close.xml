@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/fluctsdk_button_background" android:left="0.0dp" android:top="0.0dp" android:right="0.0dp" android:bottom="0.0dp" />
+    <item android:gravity="center" android:drawable="@null" android:left="8.699982dp" android:top="8.699982dp" android:right="8.699982dp" android:bottom="8.699982dp" />
+</layer-list>

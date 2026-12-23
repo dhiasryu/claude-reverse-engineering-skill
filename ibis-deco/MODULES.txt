@@ -1,0 +1,84 @@
+INVENTARIS MODUL & FOLDER ibis-deco
+================================================================================
+
+1. DOKUMEN ANALISIS
+  Anatomy3d.txt          Laporan analisis penuh 3D Layer / anatomy 3D
+  README.md              Ringkasan isi folder & cara verifikasi
+  APK_INFO.txt           Hash/ukuran APK, split, libibispaint.so, 16 .so
+  DECRYPTED_FILES.txt    Detail dekripsi anime_*.dat + skema XOR material 3D
+  EVIDENCE.txt           Perintah, jumlah file, verifikasi, catatan retry
+  MODULES.txt            File ini
+
+2. HASIL DEKOMPILASI JAVA / RESOURCE
+  apktool/               Decode base APK dengan apktool 3.0.3 (276 MB)
+    AndroidManifest.xml  Manifest base (splits.required=true, tanpa lib)
+    apktool.yml          minSdk 32, targetSdk 36, versionCode 1401080089,
+                         versionName 14.1.8
+    smali/ smali_classes2..4 (25.459 file .smali)
+    res/ assets/ original/ unknown/
+    Tidak ada lib/ di base (split-only)
+  apktool-split-arm64/   Decode config.arm64_v8a.apk (65 MB)
+    lib/arm64-v8a/*.so   16 file native (termasuk libibispaint.so)
+  apktool-split-en/      Decode config.en.apk (resource bahasa Inggris)
+  apktool-split-xxhdpi/  Decode config.xxhdpi.apk (resource xxhdpi)
+  jadx/                  Dekompilasi Java base APK (19.495 file .java)
+  jadx-fallback/         Hasil ulang 57 kelas yang gagal di jadx utama
+                         (mode fallback, 0 "JADX ERROR")
+
+3. HASIL DEKRIPSI
+  decrypted/res/raw/anime_day.png
+  decrypted/res/raw/anime_evening.png
+  decrypted/res/raw/anime_night.png
+  (Penjelasan lengkap di DECRYPTED_FILES.txt)
+
+4. NATIVE ENGINE & ANALISISNYA
+  native/libibispaint.so
+  native/libibispaint_symbols.txt
+  native/libibispaint_symbols_demangled.txt
+  native/3d_symbols.txt
+  native/3d_methods_by_class.txt
+  native/3d_strings.txt
+  native/shaders_3d.txt
+  native/plt_thunk_map.tsv
+  native/decompiled/ (C pseudo-code Ghidra + _index.tsv)
+  native/README.md
+
+5. MODUL FUNGSIONAL YANG TERIDENTIFIKASI DI NATIVE
+  - Layer 3D / canvas: Layer3d, Layer3dGestureControl, Layer3dInfoChunk,
+    Layer3dSettingsSubChunk, Layer3dStateInfo, Layer3dUtil, Layer3dClipboardPayload
+  - Objek 3D: Object3d, Object3dModel, Object3dSubChunk, Object3dStateSubChunk,
+    ManageObject3dChunk, UndoObject3dSubChunk
+  - Pose/skeleton: BonePoseFile, BonePoseData, BoneTransform, PoseSubChunk,
+    UndoLayer3dSettingsSubChunk, FootIkPostProcess, MotionRetargetingUtil
+  - IK/manipulator: BoneIkEditor, TwoBoneIkSolver, Manipulator,
+    TranslateManipulator, RotateManipulator, ScaleManipulator,
+    BoneRotateManipulator, BoneIkManipulator, LightDirectionManipulator
+  - Editor/UI: Layer3dTool, Layer3dToolModalBar, Layer3dSettingsWindow,
+    EnvironmentGestureControl, ManipulatorModalBar
+  - Material 3D: MaterialInfo, MaterialTagInfo, TaggedMaterialManager,
+    Material3dDownloadCoordinator, MaterialDownloader, MaterialTagsRequest,
+    MaterialTool, MaterialTableHolder, MaterialTableItem,
+    FavoriteMaterialTableHolder, MaterialHistoryTableHolder
+  - Renderer: SceneDocument, SceneDrawer, MeshAnimationDrawer,
+    SkinnedMeshShader, SkinnedMeshBoneHighlightShader,
+    SkinnedMeshBoneColoringShader, SkinnedMeshShadowMappingShader,
+    MonoColorMeshShader, MeshPbrMaterial, PbrMaterialData, Camera,
+    CameraFollowController, Line3D, MeshThumb, MeshDrawer, TextureLoader
+  - Importer: Assimp (FBX/glTF/format umum) di dalam libibispaint.so,
+    dipanggil dari SceneDocument::createImporter
+  - Kripto/IO: XorInputStream, XorOutputStream, InflaterInputStream,
+    StringUtil::decodeXorString/encodeXorString, FileInputStream, Buffer,
+    ImageIO, OpenSSL/curl (jaringan)
+  - Efek 3D Motion: EffectCommand3DMotion, EffectProcessor3DMotion,
+    MaterialSelectionListener, request ke gpu.ibispaint.com
+  - Java app: jp/p149ne/ibis/ibispaintx/app (ApplicationUtil, dll.),
+    assets/lang/*.txt (key UI 3D/material/pose), va1.smali (System.loadLibrary
+    "ibispaint")
+
+6. FILE SEMENTARA / SUMBER DI LUAR ibis-deco (tidak ikut di folder hasil)
+  ibisPaint.X.apk        APK base yang diunduh dari release GitHub
+  splits_ibis/           bundel split resmi (config.arm64_v8a/en/xxhdpi + zip)
+  Alasan: folder ibis-deco difokuskan pada hasil decode/decompile/analisis;
+  hashes dan metadata sumber dicatat di APK_INFO.txt.
+  Catatan: source split resmi diambil karena APK base release hanya base split
+  tanpa lib/arm64-v8a/libibispaint.so; base SHA-256 split = base SHA-256 APK.

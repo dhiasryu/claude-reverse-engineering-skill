@@ -1,0 +1,973 @@
+/* =========================================================================================
+  greeting STYLE
+  LATEST UPDATE : 2025/02/27
+  
+========================================================================================= */
+/*
+[mobile first responsive]
+* min-width: 0px-
+* font-size: 10px-16px
+[INDEX]
+* COMMON
+* main
+* - main_container
+* - - progress_bar_container
+* - - greeting_container
+* footer
+* - nextbutton_container
+*/
+:root{
+    --white: #fdfdfd;
+    --bg-color: #f7f7f7;
+    --black: #333333;
+    --sub01: #747474;
+	--sub02: #9e9e9e;
+    --gry01: #eeeeee;
+    --gry02: #bbbbbb;
+    --blue: #55a3df;
+    --pro-color: #3c91c5;
+    --ama-color: #21b463;
+    --prime-color: #fbd22f;
+    --button-color: #6086b7;
+}
+
+.highlight {
+    color: #6cbbf9;
+}
+@media screen and (min-width: 0px) {
+/* COMMON */
+
+html{
+    font-size: 14px;
+    direction: ltr;
+    text-align: start;
+}
+
+html:lang(ar),html:lang(he){
+	direction: rtl;
+    text-align: right;
+}
+
+body {
+    overflow: hidden;
+    width: 100%;
+    min-width: 375px;
+    height: 100%;
+    max-height: 1000px;
+    padding: 0;
+    margin: 0;
+    color: var(--black);
+    background-color: var(--bg-color);
+    font-family: 'Arial', sans-serif;
+    line-height: 1.5;
+    word-break: normal;
+    overflow-wrap: anywhere;
+}
+
+/********** main **********/
+.main_container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    padding-bottom: 120px;
+}
+/* progress_bar_container */
+#progress_bar_container{
+    width: 100%;
+    padding-top: 8px;
+    padding-bottom: 14px;
+}
+
+.progress_bar {
+    display: none;
+    z-index: 10;
+    justify-content: space-between;
+    width: 150px;
+    margin: auto;
+}
+.progress_segment {
+    width: 40px; /* 100% / 6セグメント = 16.66% */
+    height: 7px;
+    border-radius: 50px;
+    background-color: var(--gry01);
+    margin: 0 2px;
+    transition: transform 0.5s ease;
+}
+
+/* greeting_container */
+#greeting_container {
+    display: block;
+    position: relative;
+    width: 100%; 
+    max-width: 800px;
+    height: 100%;
+    overflow: visible;
+    overflow-x: hidden;
+    margin: auto;
+    opacity: 0;
+    animation-name: fadeIn-anime;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+
+
+/* page_container */
+#page_container {
+    display: flex;
+    direction: ltr;
+    flex-direction: column;
+    height: auto;
+    max-height: 100%;
+    padding-bottom: 1rem;
+}
+
+html:lang(ar) #page_container, html:lang(he) #page_container {
+    direction: rtl;
+}
+
+
+/***** page_wrap *****/
+#page_wrap {
+    width: 100%;
+    height: fit-content;
+    padding-bottom: 120px; /* footer height */
+}
+
+.page_box {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: start;
+    width: 100%;/* ページ */
+    height: auto;
+    transition: transform 1s ease;
+}
+
+.page{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding-bottom: 1rem;
+    flex-shrink: 0;
+}
+
+.page_main_contents {
+    display: flex;
+    flex-direction: column;
+}
+
+.image_box {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    overflow: visible;
+    width: 375px;
+    height: 375px;
+    margin: auto;
+}
+
+.image_box > img {
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+.page_txt {
+    width: auto;
+    margin: auto;
+    padding: 0.8rem 1rem 0 1rem;
+    font-weight: bold;
+}
+
+/* page02 */
+#page02pro p,
+#page02ama p {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.pro_txt,
+.ama_txt {
+    display: inline-block;
+    padding: 0 0.5em;
+    text-align: center;
+    font-weight: bold;
+    color: var(--pro-color);
+}
+
+.ama_txt {
+    color: var(--ama-color);
+}
+
+.pro_txt > img,
+.ama_txt > img {
+    position: relative;
+    bottom: -2px;
+    width: auto;
+    height: 15px;
+}
+
+/* page03 */
+.page03 .phone-screen_box {
+    height: auto;
+}
+
+.page03 .function_txt {
+    height: fit-content;
+    width: 100%;
+    text-align: center;
+    margin: auto;
+    padding-top: 1rem;
+}
+
+.page03 .function_name {
+    width: 100%;
+    height: auto;
+    font-weight: bold;
+    padding-right: 1em;
+}
+
+html:lang(ar) .page03 .function_name, html:lang(he) .page03 .function_name {
+    padding-right: 0;
+    padding-left: 1em;
+}
+
+#page03pro .function_name {
+    text-align: center;
+    color: var(--pro-color);
+}
+
+#page03ama .function_name {
+    color: var(--ama-color);
+}
+
+.function_name > img.function_icon {
+    height: 1.5em;
+    width: auto;
+    padding-bottom: 1px;
+    padding-right: 0.2em;
+}
+
+html:lang(ar) .function_name > img.function_icon, html:lang(he) .function_name > img.function_icon {
+    padding-right: 0;
+    padding-left: 0.2em;
+}
+
+.function_desc {
+    display: inline-block;
+    width: fit-content;
+    height: auto;
+    padding: 0 5% 8px;
+    margin: auto;
+    margin-top: 0.5rem;
+    color: var(--black);
+    font-size: 12px;
+    font-weight: bold;
+    text-align: start;
+}
+
+.function_desc:lang(ar), .function_desc:lang(he) {
+    text-align: right;
+}
+
+/* スライダ固有のcss */
+.splide__track {
+    height: auto;
+}
+
+.splide__track li.splide__slide {
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+}
+
+.splide.is-active .splide__pagination {
+    display: flex;
+}
+
+.image-carousel{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.splide__slide img {
+    height: 100%;
+}
+
+/* 矢印 */
+.splide__arrows{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    margin: auto;
+}
+
+.splide__arrow {
+    position: absolute;
+    top: 50%;
+    background-color: var(--white);
+    opacity: 1;
+}
+
+#page03pro .splide__arrow svg {
+    fill: var(--pro-color);
+}
+
+#page03ama .splide__arrow svg {
+    fill: var(--ama-color);
+}
+
+.splide__pagination{
+    position: relative;
+    bottom: auto;
+    z-index: 100;
+}
+
+.splide__pagination__page {
+    width: 8px;
+    height: 8px;
+    margin: 6px;
+    background: var(--gry01);
+  }
+  
+/*  ドット */
+#page03pro .splide__pagination__page.is-active {
+    transform: none;
+    background: var(--pro-color);
+}
+
+#page03ama .splide__pagination__page.is-active {
+    transform: none;
+    background: var(--ama-color);
+}
+
+.splide__pagination {
+    width: 100%;
+    padding: 0;
+}
+
+/* page04 */
+#page04 .page_main_contents {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-evenly;
+    width: 90%;
+    height: 100%;
+    margin: auto;
+}
+
+.page04_txt {
+    width: auto;
+    text-align: center;
+    margin: auto;
+}
+
+#page04 .page_main_contents .prime {
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    height: 1.2em;
+    margin: 0;
+    color: var(--prime-color);
+    font-weight: bold;
+}
+
+
+#page04 .page_main_contents .prime img {
+    position: relative;
+    top: 1px;
+    padding-right: 0.2em;
+}
+
+html:lang(ar) #page04 .page_main_contents .prime img,
+html:lang(he) #page04 .page_main_contents .prime img {
+    padding-right: 0;
+    padding-left: 0.2em;
+}
+
+/* he は前置詞「ל」が後続語に直結し語間スペースが無いため、行頭側にも余白を付ける */
+html:lang(he) #page04 .page_main_contents .prime img {
+    padding-right: 0.2em;
+}
+
+.page04_txt03 {
+    width: 100%;
+    margin: 0;
+    padding: 0.5rem 1rem 0 1rem;
+}
+
+.page04_txt03 > img {
+    max-width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+#page04 .page_main_contents ul {
+    padding: 10px 10px 10px 30px;
+    border: solid 3px var(--prime-color);
+    border-radius: 7px;
+    list-style: url(img/check_icon.png);
+}
+
+.page04_txt03 > p {
+    width: 100%;
+    text-align: end;
+}
+
+.page04_txt05 {
+    font-size: 1rem;
+}
+
+.button_prime_box {
+    width: 80%;
+    max-width: 250px;
+    margin: auto;
+    padding-top: 8px;
+    padding-bottom: 12px;
+}
+
+/* page05 */
+#page05 {
+    flex-direction: column;
+}
+
+#page05 .page_main_contents {
+    justify-content: space-between;
+}
+
+.page05_txt {
+    display: flex;
+    justify-content: center;
+    width: auto;
+    margin: auto;
+    padding-top: 12px;
+    text-align: center;
+    font-size: 1em;
+    font-weight: bold;
+    color: var(--black)
+}
+
+.page05_txt p {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* .txt_box */
+.txt_box{
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    width: 90%;
+    height: auto;
+    margin: auto;
+    padding-top: 1rem;
+    text-align: center;
+}  
+
+.txt_box p {
+    width: fit-content;
+    max-width: 80%;
+    margin: auto;
+    color: var(--sub01);
+    text-align: start
+ }
+
+ .txt_box p:lang(ar), .txt_box p:lang(he) {
+    text-align: right;
+ }
+ 
+
+/* txt_box02 */
+.txt_box02 .main_message p {
+    display: flex;
+    justify-content: center;
+}
+
+/* txt_box03 */
+.txt_box03 {
+    padding-top: 1rem;
+}
+
+/* txt_box04 */
+.txt_box04_contests {
+    text-align: center;
+}
+
+.txt_box04_contests p {
+    text-align: center;
+}
+
+.buttons_box04{
+    align-items: center;
+}
+/* txt05 */
+.txt_box05 {
+    bottom: 20px;
+}
+
+.note,
+.txt_box p.note {
+    font-size: 0.8em;
+    color: var(--gry02);
+    text-align: start
+}
+
+.note:lang(ar), .note:lang(he),
+.txt_box p.note:lang(ar), .txt_box p.note:lang(he) {
+    text-align: right;
+}
+
+.community_txt {
+    position: relative;
+    bottom: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    color: var(--blue);
+    margin: 0 0.5rem;
+}
+
+.community_txt > img {
+    width: 15px;
+    height: auto;
+    padding-right: 0.2em;
+}
+
+html:lang(ar) .community_txt > img, html:lang(he) .community_txt > img {
+    padding-right: 0;
+    padding-left: 0.2em;
+}
+
+/* message */
+.welcome_message {
+    width: auto;
+    height: auto;
+    margin: auto;
+    padding: 1rem 1rem 0 1rem;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.main_message {
+    width: 100%;
+    color: var(--sub01);
+    text-align: center;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.sub_message {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: normal;
+    color: var(--sub02);
+    padding-top: 1em;
+}
+
+/********** footer **********/
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    z-index: 10;
+    width: 100%;
+    height: 120px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+/* nextbutton_container */
+#nextbutton_container {
+    display: flex;
+    align-items: center;
+}
+
+/* button */
+.buttons_box {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: end;
+    gap: 8px;
+    width: 100%;
+    height: auto;
+    padding-top: 8px;
+    padding-bottom: 12px;
+}
+
+.buttons {
+    display: flex;
+    width: fit-content;
+    max-width: 90%;
+    flex-flow: column;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
+}
+
+.button {
+    width: 100%;
+    min-width: 130px;
+    padding: 10px 2em 8px;
+    font-family: inherit;
+    font-size: 1em;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.button:hover {
+    transition: all 1s ease;
+}
+
+.button_used {
+    background-color: var(--pro-color);
+    color: var(--white);
+}
+
+.button_used:hover {
+    background-color: var(--pro-color);
+    opacity: 0.7;
+}
+
+.button_used > .icon_button,
+.button_new > .icon_button  {
+    display: flex;
+    justify-content: start;
+}
+
+.button_used > p > img,
+.button_new > p > img {
+    position: relative;
+    top: -1px;
+    width: 20px;
+    height: 20px;
+    padding-right: 7px;
+}
+
+html:lang(ar) .button_used > p > img, html:lang(ar) .button_new > p > img,
+html:lang(he) .button_used > p > img, html:lang(he) .button_new > p > img {
+    padding-right: 0;
+    padding-left: 7px;
+}
+
+.button_new {
+    background-color: var(--ama-color);
+    color: var(--white);
+}
+
+.button_new:hover {
+    background-color: var(--ama-color);
+    opacity: 0.7;
+}
+
+.buttons_box01{
+    opacity: 0;
+    pointer-events: none;
+    animation-name: fadeIn-anime_01button;
+    animation-duration: 6s;
+    animation-fill-mode: forwards;
+}
+
+.button_page02 {
+    background-color: var(--button-color);
+    color: var(--white);
+}
+
+.button_page02:hover {
+    background-color: var(--button-color);
+    opacity: 0.7;
+}
+
+
+.button.button.button_prime {
+    background-color: var(--prime-color);
+    display: block;
+    position: relative;
+    padding: 8px 24px 8px 24px;
+    border: solid 3px var(--prime-color);
+    border-radius: 30px;
+    overflow: hidden;
+    font-weight: bold;
+    transition: all 0.3s ease 0s;
+}
+
+.button.button.button_prime:hover {
+    color: var(--prime-color);
+    background-color: var(--white);
+}
+
+.button.button.button_prime > span {
+	color: var(--black);
+}
+
+.button.button.button_prime:hover > span {
+	color: inherit;
+}
+
+.buttons_box_txt {
+    width: 80%;
+    margin: auto;
+    color: var(--gry02);
+    text-align: center;
+}
+
+.buttons_box05 {
+    align-items: center;
+    height: auto;
+}
+
+.buttons_box05 > .buttons {
+    margin-bottom: 0;
+}
+
+/* きらりと輝く */
+.button_prime::before {
+    position: absolute;
+    content: '';
+    display: inline-block;
+    top: -100px;
+    left: -50px;
+    width: 40px;
+    height: 200px;
+    background-color: #fcffeb;
+    transition: 300ms;
+    animation: shinyshiny 5s ease-in-out infinite;
+}
+
+@-webkit-keyframes shinyshiny {
+    0% { -webkit-transform: translateX(0) rotate(45deg); opacity: 0; }
+    80% { -webkit-transform: rotate(45deg); opacity: 0.5; }
+    81% { -webkit-transform: rotate(45deg); opacity: 1; }
+    100% { -webkit-transform:  translateX(300px) rotate(45deg); opacity: 0; }
+}
+
+.txt_box04 > .buttons_box {
+    bottom: auto;
+}
+.button_page03 {
+    background-color: var(--button-color);
+    color: var(--white);
+}
+.button_page03:hover {
+    background-color: var(--button-color);
+    opacity: 0.7;
+}
+
+.button_page04 {
+    background-color: var(--button-color);
+    color: var(--white);
+}
+
+.button_page04:hover {
+    background-color: var(--button-color);
+    opacity: 0.7;
+}
+
+.button_pagefin:hover {
+    background-color: var(--button-color);
+    opacity: 0.7;
+}
+
+.button_pagefin {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-size: 16px;
+    background-color: var(--button-color);
+    color: var(--white);
+}
+
+.ibisPaint_txt {
+    display: flex;
+    align-items: center;
+    color: var(--white);
+}
+
+.ibisPaint_txt > span {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    padding: 0 0.5em;
+}
+
+.ibisPaint_txt > span > img {
+    width: 15px;
+    height: auto;
+    padding-right: 0.2em;
+    padding-bottom: 7px;
+}
+
+html:lang(ar) .ibisPaint_txt > span > img, html:lang(he) .ibisPaint_txt > span > img {
+    padding-right: 0;
+    padding-left: 0.2em;
+}
+
+/* animation */
+.fade {
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+.fade-out {
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.opacity0 {
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.fade-in {
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+
+.fade-in02 {
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.visible {
+    opacity: 1; /* 要素を不透明にする */
+    visibility: visible; /* 要素を可視状態にする */
+}
+
+.hidden {
+    opacity: 0; /* 要素を透明にする */
+    visibility: hidden; /* 要素を非表示にする */
+}
+
+/* フェードインアニメーション */
+@keyframes fadeIn-anime {
+    0% {
+    }
+    30% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+@keyframes fadeIn-anime_01button {
+    0% {
+    }
+    50% {
+    }
+    80%{
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0);
+        pointer-events: auto;
+    }
+}
+}
+
+/* 高さが低い際に一部コンテンツを横並びにする */
+@media screen and (max-height: 800px), screen and (max-width: 280px) {
+    .image_box {
+        width: 300px;
+        height: 300px;
+    }
+
+    .image_box > img {
+        width: 100%;
+        height: auto;
+        margin: auto;
+    }
+    }
+
+@media screen and (max-height: 600px) {
+    .page_main_contents {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .page03 .function_txt {
+        width: auto;
+    }
+
+    .page04_txt03 {
+        max-height: 200px;
+    }
+
+    #page05 .page_main_contents {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .splide__track li.splide__slide {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .splide__arrows {
+        display: none;
+    }
+
+    .image_box {
+        width: 50%;
+        height: 200px;
+        margin: 0;
+    }
+
+    #page05 .image_box {
+        width: auto;
+        height: auto;
+        margin: auto;
+    }
+
+    .image_box > img {
+        width: 200px;
+        height: 200px;
+        margin-left: auto;
+        margin-right: 0;
+        padding: 0 10px;
+    }
+
+    html:lang(ar) .image_box > img, html:lang(he) .image_box > img {
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    #page05 .image_box > img {
+        width: 200px;
+        height: 200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media screen and (max-height: 375px) {
+    .image_box {
+        height: 150px;
+    }
+
+    .image_box > img {
+        width: 150px;
+        height: 150px;
+    }
+}

@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html id="greeting_free" lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=no">
+    <style>
+        /* html5-doctor-reset-stylesheet */
+        html,body,div,span,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,abbr,address,cite,code,del,dfn,em,img,ins,kbd,q,samp,small,strong,sub,sup,var,b,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,figcaption,figure,footer,header,hgroup,menu,nav,section,summary,time,mark,audio,video{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent} body{line-height:1} article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block} nav ul{list-style:none} blockquote,q{quotes:none} blockquote:before,blockquote:after,q:before,q:after{content:none} a{margin:0;padding:0;font-size:100%;vertical-align:baseline;background:transparent} ins{background-color:#ff9;color:#000;text-decoration:none} mark{background-color:#ff9;color:#000;font-style:italic;font-weight:bold} del{text-decoration:line-through} abbr[title],dfn[title]{border-bottom:1px dotted;cursor:help} table{border-collapse:collapse;border-spacing:0} hr{display:block;height:1px;border:0;border-top:1px solid #ccc;margin:1em 0;padding:0} input,select{vertical-align:middle}
+        /* CLEARFIX */
+        .clearfix:after {
+        content: "";
+        clear: both;
+        display: block;
+        }
+        /* 共通css */
+        body, div, p, nav, ul, li, a, span,
+        header, section, footer, h1, h2, h3, textarea,
+        input, label, dl, dt, dd {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+                -ms-box-sizing: border-box;
+                -o-box-sizing: border-box;
+                    box-sizing: border-box;
+            -webkit-tap-highlight-color:rgba(0,0,0,0);
+            -webkit-user-drag: none;
+            user-select: none; /* CSS3 */
+            -moz-user-select: none; /* Firefox */
+            -webkit-user-select: none; /* Safari、Chromeなど */
+            -ms-user-select: none; /* IE10 */
+        }
+    </style>
+    <link rel="stylesheet" href="greeting_splide.min.css">
+    <link rel="stylesheet" type="text/css" href="greeting_free.css" /> 
+    <title>ibisPaint</title>
+    <!-- write your code here -->
+    <script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+</head>
+<body>
+    <main>
+        <div class="main_container">
+            <div id="progress_bar_container">
+                <div class="progress_bar">
+                    <div class="progress_segment" id="segment1"></div>
+                    <div class="progress_segment" id="segment2"></div>
+                    <div class="progress_segment" id="segment3"></div>
+                    <div class="progress_segment" id="segment4"></div>
+                </div>
+            </div>
+            <div id="greeting_container">
+                <div id="page_container">
+                    <div id="page_wrap">
+                        <div class="page_box">
+                            <div class="page" id="page01">
+                                <div class="page_main_contents">
+                                    <div class="image_box">
+                                            <img loading="lazy" src="image01.png" alt="ibisPaint image">
+                                    </div>
+                                    <div class="welcome_message">欢迎使用 ibisPaint</div>
+                                </div>
+                                <div class="txt_box txt_box01 fade">
+                                    <div class="main_message">这是您第一次使用绘图类 App 吗？</div>
+                                </div>
+                            </div>
+                            <!-- / #page01 -->
+                            <div class="page" id="page02pro" style="display: none;">
+                                <div class="page_main_contents">
+                                    <div class="image_box">
+                                        <img loading="lazy" src="image02pro.png" alt="ibisPaint image">
+                                    </div>
+                                    <p class="page_txt">对于使用过绘图类 App <span class="pro_txt"><img loading="eager" src="pro_icon_color.png">的用户</span></p>
+                                </div>
+                                <div class="txt_box txt_box02 txt_box02pro fade" style="display: none;">
+                                    <p>我们将为曾经使用过绘图类 App 的用户介绍推荐的功能。</p>
+                                </div>
+                                <!-- / .txt_box02pro -->
+                            </div>
+                            <!-- / #page02pro -->
+                            <div class="page" id="page02ama">
+                                <div class="page_main_contents">
+                                    <div class="image_box">
+                                        <img loading="lazy" src="image02ama.png" alt="ibisPaint image">
+                                    </div>
+                                    <p class="page_txt">对于<span class="ama_txt"><img loading="eager" src="ama_icon_color.png">初次使用的用户</span></p>
+                                </div>
+                                <div class="txt_box txt_box02 txt_box02ama fade" style="display: none;">
+                                    <p>我们为第一次使用绘图类 App 的用户推荐以下功能。</p>
+                                </div>
+                            </div>
+                            <!-- / #page02ama -->
+                            <div class="page page03" id="page03pro" style="display: none;">
+                                <div class="page_main_contents">
+                                    <div class="image-carousel splide page03pro_splide" aria-label="pro_best_function">
+                                        <div class="splide__track">
+                                            <div class="splide__arrows"></div>
+                                            <ul class="splide__list">
+                                                <li class="splide__slide slider slider01" >
+                                                    <div class="image_box">
+                                                        <img loading="lazy" src="slide_pro_layer_en.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt01">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="layer_pro_icon.png">图层功能</p>
+                                                        <p class="function_desc">除了可调整混合模式的基本图层和文件夹功能外，ibisPaint 还包括调整图层和矢量图层！</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider02" >
+                                                    <div class="image_box">   
+                                                        <img loading="lazy" src="slide_pro_comic_en.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt02">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="comic_icon.png">漫画功能</p>
+                                                        <p class="function_desc">爱笔思画提供字体功能、对话框素材、网点图层及分格工具，让您轻松创作漫画！</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider03" >
+                                                    <div class="image_box">
+                                                        <img loading="lazy" src="slide_pro_filter.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt03">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="FX_icon.png">滤镜</p>
+                                                        <p class="function_desc">除了受欢迎的工具，如 色调曲线滤镜 和 渐变图滤镜，ibisPaint 还提供独特的滤镜，比如 复古游戏滤镜 和动态 雨滤镜 ！</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider04" >
+                                                    <div class="image_box">   
+                                                        <img loading="lazy" src="slide_pro_anime.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt04">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="animation_icon.png">动画功能</p>
+                                                        <p class="function_desc">您还可以像绘制插画一样轻松制作动画！</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider05" >
+                                                    <div class="image_box"> 
+                                                        <img loading="lazy" src="slide_pro_AI.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt05">
+                                                        <p class="function_name">AI 超分辨率 x2&nbsp;<img loading="eager" class="function_icon" src="Cloud_icon.png">云端存储</p>
+                                                        <p class="function_desc">高级功能包括高质量插画创作、艺术作品备份等。</p>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="txt_box txt_box03 txt_box03pro fade" style="display: none;">
+                                    <p>ibisPaint 具有许多功能。<br>让我们为您介绍其中的一些。</p>
+                                </div>
+                            </div>
+                            <!-- / #page03pro -->
+                            <div class="page page03" id="page03ama" style="display: none;">
+                                <div class="page_main_contents">
+                                    <div class="image-carousel splide page03ama_splide" aria-label="pro_best_function">
+                                        <div class="splide__track">
+                                            <div class="splide__arrows"></div>
+                                            <ul class="splide__list">
+                                                <li class="splide__slide slider slider01" >
+                                                    <div class="image_box">   
+                                                        <img loading="lazy" src="slide_ama_canvas_en.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt01">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="canvas_icon.png">画布</p>
+                                                        <p class="function_desc">您可以轻松从模板创建画布！漫画尺寸和社交媒体头图尺寸也可以选择。</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider02" >
+                                                    <div class="image_box"> 
+                                                        <img loading="lazy" src="slide_ama_brush_en.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt02">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="brush_icon.png">笔刷</p>
+                                                        <p class="function_desc">ibisPaint 提供超过 47,000 种笔刷类型，包括基础的蘸水笔和喷枪，以及用于形状和植物的印章风格笔刷，您可以自由调整笔刷的大小和透明度，创作出平滑流畅的笔触。</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider03" >
+                                                    <div class="image_box">   
+                                                        <img loading="lazy" src="slide_ama_layer_en.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt03">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="layer_ama_icon.png">图层功能</p>
+                                                        <p class="function_desc">您可以将角色、背景、线条和颜色分别绘制在不同的图层上，轻松进行逐部分的调整。还包括如“叠加”和“滤色”这样的混合模式。</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider04" >
+                                                    <div class="image_box"> 
+                                                        <img loading="lazy" src="slide_ama_stabilizer_en.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt04">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="stabilizer_icon.png">稳定器</p>
+                                                        <p class="function_desc">使用稳定器，您可以用手指或触控笔画出干净的线条！</p>
+                                                    </div>
+                                                </li>
+                                                <li class="splide__slide slider slider05" >
+                                                    <div class="image_box"> 
+                                                        <img loading="lazy" src="slide_ama_timelapse.png" alt="ibisPaint image">
+                                                    </div>
+                                                    <div class="function_txt function_txt05">
+                                                        <p class="function_name"><img loading="eager" class="function_icon" src="timelapse_icon.png">延时视频</p>
+                                                        <p class="function_desc">您可以多次回顾完成作品的过程！将您的创作过程分享到 ibisPaint 的在线画廊或社交媒体上。</p>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="txt_box txt_box03 txt_box03ama fade" style="display: none;">
+                                    <p>ibisPaint 具有许多功能。<br>让我们为您介绍其中的一些。</p>
+                                </div>
+                            </div>
+                            <!-- / #page03ama -->
+                            <div class="page" id="page04" style="display: none;">
+                                <div class="page_main_contents">
+                                    <div class="page04_txt_flex">
+                                        <div class="page_txt page04_txt page04_txt01">想要尽情体验 ibisPaint 的全部功能，我们推荐您加入<span class="prime"><img loading="lazy" src="greeting_prime_icon.png">高级会员</span>。</div>
+                                        <div class="page_txt page04_txt page04_txt02">
+                                            <p>成为高级会员后，即可使用特别功能，并享有更大的云存储容量。 </p>
+                                        </div>
+                                        <div class="page04_txt page04_txt03">
+                                            <img loading="lazy" src="image04_03.png" />
+                                        </div>
+                                        <div class="page04_txt page04_txt04 highlight">
+                                            <p class="page_txt">仅限首次可<span style="display:inline-block; font-size: 1.5em; font-weight: bold;">免费</span>试用高级会员。</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="txt_box txt_box04 fade" style="display: none;">
+                                    <div class="txt_box04_contests">
+                                        <div class="button_prime_box">
+                                            <a href="ibispainttransit://purchase/overlaypremium" id="ibispaintui-has-close" style="text-decoration: none;">
+                                                <button class="button button_prime" ><span>查看高级会员</span></button>
+                                            </a>
+                                        </div>
+                                        <p>如果您不想订阅高级会员，推荐购买<a href="ibispainttransit://purchase/overlayremovead" id="ibispaintui-has-close" style="display: inline-block; padding: 0 4px; color: #7a85b6; text-decoration-line: underline;">广告移除升级</a>，即可移除广告。</p>
+                                        <p class="note">※ 广告移除升级可随时购买。</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- / #page04 -->
+                            <div class="page" id="page05" style="display: none;">
+                                <div class="page_main_contents">
+                                    <div class="image_box"> 
+                                        <img loading="lazy" src="image05.png" alt="ibisPaint image">
+                                    </div>
+                                    <div class="page05_txt">
+                                        <p class="page_txt">我们还有一个<span class="community_txt"><img loading="lazy" src="community_icon.png">社区</span>，您可以在那里发布您用 ibisPaint 创作的作品。</p>
+                                    </div>
+                                    <div class="txt_box txt_box05 fade" style="display: none;">
+                                        <div class="sub_message">
+                                            <p>您不仅可以查看来自世界各地艺术爱好者的作品，还可以发表评论、下载已发布的艺术作品数据，并学习插画技巧。</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- / #page05 -->
+                        </div>
+                        <!-- / .page_box -->
+                    </div>
+                </div>
+                <!-- / #main_container  -->
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div id="nextbutton_container">
+            <div class="buttons_box buttons_box01" >
+                <div class="buttons">
+                    <button class="button button_page01 button_used" onclick="nextPage('page02pro')">
+                        <p class="icon_button"><img loading="lazy" src="pro_icon.png"><span>我以前用过</span></p></button>
+                    <button class="button button_page01 button_new" onclick="nextPage('page02ama')">
+                        <p class="icon_button"><img loading="lazy" src="ama_icon.png"><span>这是我第一次使用</span></p></button>
+                </div>
+            </div>
+            <div class="buttons_box buttons_box02 buttons_box02pro" style="display: none;">
+                <p class="buttons_box_txt buttons_box02_txt">探索 ibisPaint 的功能</p>
+                <div class="buttons">
+                    <button class="button button_page02" onclick="nextPage('page03pro')">查看功能</button>
+                </div>
+            </div>
+            <div class="buttons_box buttons_box02 buttons_box02ama fade" style="display: none;">
+                <p class="buttons_box_txt buttons_box02_txt">探索 ibisPaint 的功能</p>
+                <div class="buttons">
+                    <button class="button button_page02" onclick="nextPage('page03ama')">查看功能</button>
+                </div>
+            </div>
+            <div class="buttons_box buttons_box03 buttons_box03pro fade" style="display: none;">
+                <div class="buttons">
+                    <button class="button button_page03" onclick="nextPage('page04')">下一步</button>
+                </div>
+            </div>
+            <div class="buttons_box buttons_box03 buttons_box03ama fade" style="display: none;">
+                <div class="buttons">
+                    <button class="button button_page03" onclick="nextPage('page04')">下一步</button>
+                </div>
+            </div>
+            <div class="buttons_box buttons_box04 fade" style="display: none;">
+                <div class="buttons">
+                    <button class="button button_page04" onclick="nextPage('page05')">下一步</button>
+                </div>
+                <p class="buttons_box_txt note">※ 您可以随时订阅或取消高级会员。</p>
+            </div>
+            <div class="buttons_box buttons_box05 fade" style="display: none;">
+                <p class="buttons_box_txt buttons_box05_txt">试用 ibisPaint</p>
+                <div class="buttons">
+                    <a href="ibispainttransit://purchase/premium" id="ibispaintui-has-close" style="text-decoration: none;">
+                        <button class="button button_pagefin">
+                            <p class="ibisPaint_txt">开始使用 <span><img loading="lazy" src="ibisPaint_icon.png">ibisPaint</span></p>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- / #nextbutton_container -->
+    </footer>
+    <script>
+        /**
+         * フェードイン・フェードアウト処理の関数
+         * @param {Element[]} elementsOut - フェードアウトする要素のリスト
+         * @param {Element} elementIn - フェードインする要素
+         * @param {Function} callback - フェードイン完了後に実行するコールバック関数
+         */
+        function fadeOutIn(elementsOut, elementIn, callback) {
+            // フェードアウトのために 'fade-out' クラスを追加
+            elementsOut.forEach(elementOut => {
+                elementOut.classList.add('fade-out');
+            });
+            // フェードアウトアニメーションの完了を待つためにタイマーを設定 (1000ms)
+            setTimeout(() => {
+                // フェードアウトが完了したら、要素を非表示にする
+                elementsOut.forEach(elementOut => {
+                    elementOut.style.display = 'none';
+                    elementOut.classList.remove('fade-out');
+                });
+
+                // 透明クラスを追加
+                elementIn.classList.add('opacity0');
+                // 次に表示する要素を表示にする
+                elementIn.style.display = 'block';
+
+                // フェードイン前にボタンを無効化
+                const buttonIn = elementIn.querySelector('.button');
+                if (buttonIn) {
+                    buttonIn.setAttribute('disabled', true);
+                    buttonIn.style.pointerEvents = 'none'; // クリック無効化
+                }
+
+                // ページ移動の完了後にフェードインを開始するためにタイマーを設定 
+                setTimeout(() => {
+                    // フェードインのために 'fade-in' クラスを追加
+                    elementIn.classList.add('fade-in');
+                    // フェードインアニメーションの完了を待つためにタイマーを設定 (1000ms)
+                    setTimeout(() => {
+                        // フェードインが完了したら、透明クラスを削除
+                        elementIn.classList.remove('opacity0');
+                        // フェードインが完了したら、フェードインクラスを削除
+                        elementIn.classList.remove('fade-in');
+                        // コールバック関数を呼び出す
+                        if (callback) callback();
+                    }, 500); // フェードインアニメーションの時間 (ms)
+                }, 500); // フェードインの遅延時間 (ms)
+            }, 200); // フェードアウトアニメーションの時間 (ms)
+        }
+
+        /**
+         * ボタンのフェードイン処理を行う関数
+         * @param {Element} buttonElement - フェードインさせるボタンの要素
+         */
+        function buttonInElement(buttonElement) {
+            buttonElement.style.pointerEvents = 'none'; // クリック無効化
+            // 透明クラスを追加してボタンを透明にする
+            buttonElement.classList.add('opacity0');
+            // フェードインを開始
+            setTimeout(() => {
+                // 表示形式を 'flex' に変更してボタンを表示させる準備
+                buttonElement.style.display = 'flex';
+                // フェードインのために 'fade-in' クラスを追加
+                requestAnimationFrame(() => {
+                    buttonElement.classList.add('fade-in02');
+                });
+                // フェードインアニメーションの完了後に次の処理を実行
+                setTimeout(() => {
+                    // 透明クラスとフェードインクラスを削除してボタンを完全に表示
+                    buttonElement.classList.remove('opacity0');
+                    buttonElement.classList.remove('fade-in02');
+                        buttonElement.style.pointerEvents = 'auto'; // クリック有効化
+                }, 500); // フェードインアニメーションの時間 (ms)
+                }, 500); // フェードインの遅延時間 (ms)
+        }
+
+        /**
+         * ページを切り替える関数
+         * onclick属性で実行する
+         * @param {string} pageId - 次に表示するページのID
+         */
+         function nextPage(pageId) {
+            // オンボーディングコンテナを取得
+            const pagebox = document.querySelector('.page_box');
+            const progressBar = document.querySelector('.progress_bar');
+            const buttons_box = document.querySelector('.buttons_box');
+            const buttons = document.querySelector('.buttons');
+            // pageIdが各ページに対応する場合
+            switch (pageId) {
+                case 'page02pro': // page01 -> page02pro
+                    document.getElementById('page02pro').style.display = 'flex';
+                    document.getElementById('page02ama').style.display = 'none'; // 選択してない側のページを非表示に
+                    document.getElementById('page03pro').style.display = 'flex';
+                    document.getElementById('page03ama').style.display = 'none'; // 選択してない側のページを非表示に
+                    document.querySelector('.page03ama_splide').style.display = 'none'; // 選択してない側のページを非表示に
+                    let remove_element03pro = document.querySelector(".page03ama_splide");
+                    remove_element03pro.remove();
+                    // ページの移動
+                    pagebox.style.transform = 'translateX(-100%)';
+                    // プログレスバーの表示
+                    progressBar.style.display = 'flex';
+                    updateProgressBar(1);
+                    const txtIn02pro = document.querySelector('.txt_box02pro');
+                    const buttonOut02pro = document.querySelector('.buttons_box01');
+                    // ボタンのフェードイン処理
+                    buttonInElement(document.querySelector('.buttons_box02pro'));
+                    // フェードアウト・フェードインの処理を追加
+                    fadeOutIn([buttonOut02pro, buttons], txtIn02pro);
+                    break;
+                case 'page02ama': // page01 -> page02ama
+                    document.getElementById('page02pro').style.display = 'none'; // 選択してない側のページを非表示に
+                    document.getElementById('page02ama').style.display = 'flex';
+                    document.getElementById('page03pro').style.display = 'none'; // 選択してない側のページを非表示に
+                    document.getElementById('page03ama').style.display = 'flex';
+                    let remove_element03ama = document.querySelector(".page03pro_splide");
+                    remove_element03ama.remove();
+                    // ページの移動
+                    pagebox.style.transform = 'translateX(-100%)';
+                    // プログレスバーの表示
+                    progressBar.style.display = 'flex';
+                    updateProgressBar(1);
+                    const txtIn02ama = document.querySelector('.txt_box02ama');
+                    const buttonOut02ama = document.querySelector('.buttons_box01');
+                    // ボタンのフェードイン処理
+                    buttonInElement(document.querySelector('.buttons_box02ama'));
+                    // フェードアウト・フェードインの処理を追加
+                    fadeOutIn([buttonOut02ama, buttons], txtIn02ama);
+                    break;
+                case 'page03pro': // page02pro -> page03pro
+                    // ページの移動
+                    pagebox.style.transform = 'translateX(-200%)';
+                    updateProgressBar(2);
+                    const txtIn03pro = document.querySelector('.txt_box03pro');
+                    const buttonOut03pro = document.querySelector('.buttons_box02pro');
+                        // ボタンのフェードイン処理
+                        const buttonBox = document.querySelector('.buttons_box03pro');
+                        if (buttonBox) {
+                            buttonInElement(buttonBox);
+                        } else {
+                            console.error('.buttons_box03pro not found');
+                        }
+                        buttonInElement(buttonBox);
+                    // フェードアウト・フェードインの処理を追加
+                    fadeOutIn([buttonOut03pro, buttons], txtIn03pro);
+                    break;
+                case 'page03ama': // page02ama -> page03ama
+                    // ページの移動
+                    pagebox.style.transform = 'translateX(-200%)';
+                    updateProgressBar(2);
+                    const txtIn03ama = document.querySelector('.txt_box03ama');
+                    const buttonOut03ama = document.querySelector('.buttons_box02ama');
+                    // ボタンのフェードイン処理
+                    buttonInElement(document.querySelector('.buttons_box03ama'));
+                    // フェードアウト・フェードインの処理を追加
+                    fadeOutIn([buttonOut03ama, buttons], txtIn03ama);
+                    break;
+                case 'page04': // page03(pro,ama) -> page04
+                    document.getElementById('page04').style.display = 'flex';
+                    // ページの移動
+                    pagebox.style.transform = 'translateX(-300%)';
+                    updateProgressBar(3);
+                    const txtIn04 = document.querySelector('.txt_box04');
+                    const buttonOut04pro = document.querySelector('.buttons_box03pro');
+                    const buttonOut04ama = document.querySelector('.buttons_box03ama');
+                    // ボタンのフェードイン処理
+                    buttonInElement(document.querySelector('.buttons_box04'));
+                    // フェードアウト・フェードインの処理を追加
+                    fadeOutIn([buttonOut04pro, buttonOut04ama, buttons], txtIn04);
+                    break;
+                case 'page05': // page04 -> page05
+                    document.getElementById('page05').style.display = 'flex';
+                    // ページの移動
+                    pagebox.style.transform = 'translateX(-400%)';
+                    updateProgressBar(4);
+                    const txtIn05 = document.querySelector('.txt_box05');
+                    const buttonOut05 = document.querySelector('.buttons_box04');
+                    // ボタンのフェードイン処理
+                    buttonInElement(document.querySelector('.buttons_box05'));
+                    // フェードアウト・フェードインの処理を追加
+                    fadeOutIn([buttonOut05, buttons], txtIn05);
+                    break;
+            }
+        }
+    
+        /**
+         * プログレスバーの進行状況を更新する関数
+         * @param {number} step - 現在のステップ
+         */
+        function updateProgressBar(step) {
+            const colors = ['#6086b7', '#6086b7', '#6086b7', '#6086b7']; // ステップごとの色
+            const segments = document.querySelectorAll('.progress_segment');
+            segments.forEach((segment, index) => {
+                if (index < step) {
+                    segment.style.backgroundColor = colors[index];
+                } else {
+                    segment.style.backgroundColor = '#d8d8d8';
+                }
+            });
+        }
+    </script>
+    
+    <script src="greeting_splide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+        // **共通のオプション**
+        const splideOptions = {
+            type: "slide",
+            autoplay: true,
+            perMove: 1,
+            interval: 10000,
+            speed: 1000,
+            rewind: true,
+            rewindSpeed: 1000,
+            rewindByDrag: true,
+            pauseOnHover: true,
+            lazyLoad: "nearby",
+            pagination: true,
+            snap: true,
+        };
+
+        // **各スライダーを初期化**
+        const proSplide = new Splide(".page03pro_splide", splideOptions).mount();
+        const amaSplide = new Splide(".page03ama_splide", splideOptions).mount();
+
+        console.log("スライダオプション初期化:", proSplide.options, amaSplide.options);
+        });
+    </script>
+</body>
+</html>

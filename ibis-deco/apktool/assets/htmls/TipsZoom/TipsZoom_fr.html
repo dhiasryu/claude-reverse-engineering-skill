@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Réalisez un panoramique de la toile</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>Réalisez un panoramique de la toile</h1>
+				<p id="pan">Faites glisser votre stylo tout en appuyant sur la touche Espace. Si vous utilisez une souris, faites-la glisser tout en appuyant sur le bouton gauche de la souris.</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Effectuez un zoom avant/arrière sur la toile</h1>
+				<p id="zoom">Faites glisser votre stylo tout en appuyant sur les touches Alt et Espace. Si vous utilisez une souris, faites défiler la molette de la souris vers le haut ou vers le bas.</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Faites pivoter la toile</h1>
+				<p id="rotate">Faites glisser votre stylo tout en appuyant sur les touches Shift (touche majuscule) et Espace. Si vous utilisez une souris, faites défiler la molette de la souris vers le haut ou le bas tout en appuyant sur la touche Shift.</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

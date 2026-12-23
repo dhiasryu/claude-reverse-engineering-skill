@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="hi">
+	<head>
+		<title>ibisPaint</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=280, initial-scale=1, user-scalable=no">
+		<meta name="format-detection" content="telephone=no">
+		<style>
+			/* html5-doctor-reset-stylesheet */
+			html,body,div,span,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,abbr,address,cite,code,del,dfn,em,img,ins,kbd,q,samp,small,strong,sub,sup,var,b,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,figcaption,figure,footer,header,hgroup,menu,nav,section,summary,time,mark,audio,video{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}
+			body{line-height:1}
+			article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}
+			nav ul{list-style:none}
+			blockquote,q{quotes:none}
+			blockquote:before,blockquote:after,q:before,q:after{content:none}
+			a{margin:0;padding:0;font-size:100%;vertical-align:baseline;background:transparent}
+			ins{background-color:#ff9;color:#000;text-decoration:none}
+			mark{background-color:#ff9;color:#000;font-style:italic;font-weight:bold}
+			del{text-decoration:line-through}
+			abbr[title],dfn[title]{border-bottom:1px dotted;cursor:help}
+			table{border-collapse:collapse;border-spacing:0}
+			hr{display:block;height:1px;border:0;border-top:1px solid #ccc;margin:1em 0;padding:0}
+			input,select{vertical-align:middle}
+
+			/* CLEARFIX */
+			.clearfix:after {
+			content: "";
+			clear: both;
+			display: block;
+			}
+			/* 共通css */
+			body, div, p, nav, ul, li, a, span,
+			header, section, footer, h1, h2, h3, textarea,
+			input, label, dl, dt, dd {
+				-webkit-box-sizing: border-box;
+				-moz-box-sizing: border-box;
+					-ms-box-sizing: border-box;
+					-o-box-sizing: border-box;
+						box-sizing: border-box;
+			}
+	
+			html {
+				font-family:'Lucida Grande', 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN', Meiryo, メイリオ, sans-serif, Arial, Calibri;
+				font-size: clamp(10px,10px,13px);/* clamp(最小値, 推奨値, 最大値); */
+				font-weight: normal;
+				width: 100%;
+				height: auto;
+				margin: auto;
+			}
+
+	
+			body {
+				-webkit-text-size-adjust: 100%;
+				display: block;
+				width: 100%;
+				margin: 0;
+				padding: 0;
+				text-align: center;
+				overflow-wrap: anywhere; /* 文字列が要素からはみ出てしまう場合に改行をさせる */
+				overflow: scroll;
+			}
+
+			header {
+				width: 100%;
+				height: 80px;
+				background-color: #10598C;
+				background-size:  cover;
+				position: fixed;
+				z-index: 100;
+				overflow: hidden;
+			}
+	
+			main {
+				overflow: hidden;
+				width: 100%;
+				margin: 0;
+				padding: 80px 0 0 0;
+			}
+	
+			a {
+				color: #9E9E9E;
+				text-decoration: none;
+			}
+
+			.no-wrap {
+				display: inline-block;
+			}
+	
+			.orange {
+				color:#F9AC17;
+			}
+	
+			h1 {
+				font-size: 1.2rem;
+				font-weight: 800;
+				line-height: 1.5rem;
+			}
+	
+			h2 {
+				font-size: 1rem;
+				font-weight: 600;
+				line-height: 1.5rem;
+			}
+			h3 {
+				font-size: 1rem;
+				font-weight: 600;
+				line-height: 1.3rem;
+			}
+	
+			h4 {
+				font-size: 1rem;
+				font-weight: 400;
+			}
+	
+			strong {
+				display: inline;
+				font-size: 1.2rem;
+				font-weight:600;
+			}
+	
+			
+			ul li {
+				list-style : none;
+			}
+
+			/* header */
+			header p {
+				line-height: 1rem;
+				opacity: 0.8;
+				color: #FFFFFF
+			}
+
+			header h1#premium-member {
+				overflow: hidden;
+				color: #FFFFFF;
+				font-size: 1.5em;
+				font-weight: bold;
+				line-height: 1.6rem;
+				white-space: normal;
+				vertical-align: middle;
+			}
+
+			header #prime_icon {
+				width: 22px;
+				vertical-align: middle;
+			}
+
+			/* バツボタン */
+			#back-button {
+				display: block;
+				position: absolute;
+				left: 0px;
+				top: 0px;
+				padding: 10px;/* ボタンが押しやすいようにpadding */
+			}
+
+			#back-button .round_btn {
+				display: block;
+				position: relative;
+				width: 30px;
+				height: 30px;
+				border: 2px solid #10598C; /* 枠の調整 */
+				border-radius: 50%;  /* 丸みの度合い */
+				background: #fff; /* ボタンの背景色 */
+			}
+			
+			#back-button .round_btn::before, #back-button .round_btn::after {
+				content: "";
+				position: absolute;
+				top: 50%;
+				left: 50%;
+				width: 3px; /* 棒の幅（太さ） */
+				height: 18px; /* 棒の高さ */
+				background: #10598C; /* バツ印の色 */
+				border-radius: 10px;
+			}
+			
+			#back-button .round_btn::before {
+				transform: translate(-50%,-50%) rotate(45deg);
+			}
+			
+			#back-button .round_btn::after {
+				transform: translate(-50%,-50%) rotate(-45deg);
+			}
+
+			/* スライド */
+			.splide__list {
+				display: flex;
+			}
+
+			.slide-box {
+				width: 300px;
+			}
+
+			.slide-txt img {
+				width: 100%;
+			}
+
+			.splide__pagination {
+				display: flex;
+				justify-content: center;
+			}
+
+			.splide__pagination__page {
+				display:inline-block;
+				position:relative;
+				width: 0.7rem;
+				height: 0.7rem;
+				border: solid 0;
+				border-radius: 50%;
+				margin: 0 0.4rem;
+				padding: 0;
+			}
+
+			.splide__pagination__page.is-active {
+				background: #10598C;
+			}
+
+			/* 課金ボタン */
+			#plan-section #NENGAKU, #plan-section #GETSUGAKU {
+				position: relative;
+				width: fit-content;
+				margin: auto;
+			}
+
+			#plan-section #GETSUGAKU {
+				margin: 0.5rem auto 0;
+			}
+
+			#plan-section .GAKU_txt_box {
+				position: relative;
+				width: 240px;
+				height: auto;
+				border:2px solid #F9AC17;
+				border-radius: 10px;
+				text-align: center;
+			}
+
+			#plan-section .GAKU_flex_box {
+				display: flex;
+				flex-wrap: nowrap;
+				justify-content:center;
+				width: 100%;
+				height: auto;
+				align-items: center;
+			}
+
+			#plan-section #NENGAKU_txt_box {
+				margin: auto;
+				background: #F9AC17;
+				color: #FFFFFF;
+			}
+
+			#plan-section #GETSUGAKU_txt_box {
+				margin: 0;
+				border:2px solid #F9AC17;
+				background: #FFFFFF;
+				color: #F9AC17;
+				text-align: center;
+			}
+		</style>
+		<!-- Splide-css -->
+		<link rel="stylesheet" href="splide.min.css">
+		<!-- CSS -->
+		<link href="paywall_v4.css" rel="stylesheet">
+		<link href="paywall_slide.css" rel="stylesheet">
+	</head>
+<body>
+<header>
+	<!-- 閉じるボタン -->
+	<a href="ibispaintui://close" id="ibispaintui-has-close">
+		<div id="back-button">
+			<span class="round_btn"></span>
+		</div>
+	</a>
+	<!-- /閉じるボタン -->
+	<div id="header-txt_box">
+		<h1 id="premium-member"><img src="prime_icon.png" id="prime_icon" width="30px" alt="ibisPaint_Prime-icon"><span>प्रीमियम मेंबरशिप</span></h1>
+		<div id="sub-tittle">
+			<p>
+				<span>ibisPaint के साथ अपने ड्रॉइंग </span><br>
+				<span>के अनुभव को और आरामदेह बनाएँ </span>
+			</p>
+		</div>
+	</div>
+</header>
+<main>
+<!-- title -->
+<div id="main-topic">
+	<div id="premium-topic">
+		<h2>प्रीमियम फीचर्स</h2>
+	</div>
+		<!------------ slide ------------>
+		<!---- Splide ---->
+		<section class="splide" aria-label="Splideの基本的なHTML">
+			<div class="splide__track">
+				<ul class="splide__list">
+					<!---- /Splide ---->
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_01">
+									<img src="Paywall_Slide_Cloud.jpg" alt="20GB Cloud Storage">
+										<div class="slide-intxt">
+											<h3>क्लाउड स्टोरेज <wbr> क्षमता में वृद्धि</h3>
+											<p>मन की शांति के लिए <wbr> ऑटोमैटिक बैकअप के साथ <wbr> बड़ी क्षमता</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_17">
+									<img src="Paywall_Slide_3Dmaterials.jpg" alt="3D Materials">
+										<div class="slide-intxt">
+											<h3>3D मैटेरियल्स</h3>
+											<p>कैरेक्टर और प्रॉप्स के 3D मॉडल का इस्तेमाल करके कुशलता से बेहतरीन, हाई-क्वालिटी इलस्ट्रेशन बनाएं!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_18">
+									<img src="Paywall_Slide_AnimationAudio.jpg" alt="Adding Audio to Animation Artworks">
+										<div class="slide-intxt">
+											<h3>एनिमेशन आर्टवर्क में ऑडियो जोड़ना</h3>
+											<p>बैकग्राउंड म्यूज़िक, आवाज़ और साउंड इफेक्ट्स जोड़कर अपने एनिमेशन आर्टवर्क को पूरा करें!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_02">
+									<img src="Paywall_Slide_OriginalBrushPattern.jpg" alt="PatternBrush">
+										<div class="slide-intxt">
+											<h3>ओरिजिनल ब्रश पैटर्न का अनलिमिटेड इंपोर्ट​</h3>
+											<p>
+											<span class="no-wrap">कई सारे यूजर की तरफ से सभी ओरिजिनल ब्रश पैटर्न इस्तेमाल रें!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_11">
+									<img src="Paywall_Slide_Surrounding.jpg" alt="PatternBrush">
+										<div class="slide-intxt">
+											<h3>सराउंडिंग फिल / सराउंडिंग इरेज़र​</h3>
+											<p>
+											<span class="no-wrap">सिर्फ लाइन के अंदर के हिस्से को चारों ओर से भर दें! पेंट किए जाने वाली जगह को चारों ओर से घेरकर अतिरिक्त पेंट हटा दें!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_13">
+									<img src="Paywall_Slide_ColorPalettes.jpg" alt="Creating multiple Color Palettes">
+										<div class="slide-intxt">
+											<h3>कई रंग पैलेट बनाना​</h3>
+											<p>
+											<span class="no-wrap">कई कलर पैलेट बनाना और सेव करना संभव है!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_14">
+									<img src="Paywall_Slide_CMYK.jpg" alt="CMYK output">
+										<div class="slide-intxt">
+											<h3>CMYK निर्यात​</h3>
+											<p>
+											<span class="no-wrap">CMYK फ़ॉर्मैट में इमेज एक्सपोर्ट करें—प्रिंट शॉप में सबमिट करने के लिए सुविधाजनक!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_03">
+									<img src="Paywall_Slide_VectorTool_en.jpg" alt="No restrictions on the use of the Vector tool">
+										<div class="slide-intxt">
+											<h3>वेक्टर टूल के <wbr> उपयोग पर कोई प्रतिबंध <wbr> नहीं</h3>
+											<p>अब प्रतिदिन एक घंटे की <wbr> सीमा नहीं, आप कभी भी <wbr> वेक्टर टूल का उपयोग कर <wbr> सकते हैं!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_12">
+									<img src="Paywall_Slide_AdvancedVectorFeatures.jpg" alt="Advanced Vector Features">
+										<div class="slide-intxt">
+											<h3>वेक्टर की उन्नत सुविधाएँ​</h3>
+											<p>
+											<span class="no-wrap">वेक्टर इरेज़र और शेप हैंडल एडिट/सरलीकरण फीचर से लाइन आर्ट को मनचाहे ढंग से समायोजित करें!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_04">
+									<img src="Paywall_Slide_PrimeFilter.jpg" alt="Prime filters">
+										<div class="slide-intxt">
+											<h3>प्रीमियम फ़िल्टर</h3>
+											<p>ग्रेडेशन मैप और टोन कर्व <wbr> जैसे लोकप्रिय फ़िल्टर का <wbr> असीमित उपयोग!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_05-01">
+									<img src="Paywall_Slide_PrimeMaterials.jpg" alt="Prime materials & Prime fonts & Prime Canvas papers" width="320px">
+										<div class="slide-intxt">
+											<h3>प्रीमियम मटेरियल & प्रीमियम फ़ोंट & प्रीमियम कैनवास पेपर्स</h3>
+											<p>अपने चित्रों की गुणवत्ता <wbr> में सुधार करने के लिए टूल <wbr> का असीमित उपयोग</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_06">
+									<img src="Paywall_Slide_MyGallery.jpg" alt="Reordering artworks & Creating artwork folders ">
+										<div class="slide-intxt">
+											<h3>माय गैलरी में आर्टवर्क्स को फिर से आर्डर में लगाना &<wbr>आर्टवर्क फ़ोल्डर्स बनाना</h3>
+											<p>अपनी गैलरी सुव्यवस्थित <wbr> करें!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_20">
+									<img src="Paywall_Slide_TrashBox.jpg" alt="Temporary Storage for Deleted Artworks">
+										<div class="slide-intxt">
+											<h3>हटाए गए आर्टवर्क के लिए अस्थायी संग्रहण</h3>
+											<p>गलती से कोई आर्टवर्क डिलीट हो गया? आप उसे 30 दिनों के भीतर "हाल ही में डिलीट किए गए आर्टवर्क" फ़ोल्डर से वापस पा सकते हैं!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_07">
+									<img src="Paywall_Slide_NoAds.jpg" alt="No Ads & Unlimited us all brushes">
+										<div class="slide-intxt">
+											<h3>विज्ञापन नहीं & सभी ब्रशों का पूरा इस्तेमाल</h3>
+											<p>अब कोई कष्टप्रद विज्ञापन <wbr> नहीं, और ब्रश टूल का <wbr> उपयोग करते समय अब <wbr> विज्ञापन देखने की <wbr> आवश्यकता नहीं!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_19">
+									<img src="Paywall_Slide_SmartFeature.jpg" alt="Smart Features">
+										<div class="slide-intxt">
+											<h3>स्मार्ट फीचर्स</h3>
+											<p>स्मार्ट क्रेडिट का इस्तेमाल करें — जो हर महीने एक निश्चित संख्या में पॉइंट तक अपने आप चार्ज हो जाते हैं — और वॉटरकलर फ़िल्टर जैसे एडवांस्ड फीचर्स का लाभ उठाएं!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_08">
+									<img src="Paywall_Slide_AIDisturbance.jpg" alt="AI Disturbance">
+										<div class="slide-intxt">
+											<h3>AI डिस्टर्बेंस​</h3>
+											<p>ऐसी प्रोसेसिंग लागू करना <wbr> संभव है जो AI लर्निंग को <wbr> बाधित करती है.</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_09">
+									<img src="Paywall_Slide_AnimationSize.jpg" alt="Creating Animation artworks of any size">
+										<div class="slide-intxt">
+											<h3>किसी भी आकार के एनीमेशन कार्य बनाना</h3>
+											<p>16:9 अनुपात में या अपनी <wbr> पसंद के किसी भी आकार में <wbr> एनिमेशन बनाएँ!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_15">
+									<img src="Paywall_Slide_ShapeTool.jpg" alt="Post-creation shape adjustments">
+										<div class="slide-intxt">
+											<h3>आकृति बनाने के बाद पुनः समायोजन​</h3>
+											<p>
+											<span class="no-wrap">शेप बनाने के बाद भी पोज़िशन, साइज़, एंगल, कलर आदि को मनचाहे तरीके से बदलें!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_16">
+									<img src="Paywall_Slide_KeyboardShortcuts.jpg" alt="Customizing Keyboard Shortcuts">
+										<div class="slide-intxt">
+											<h3>कीबोर्ड शॉर्टकट्स को अनुकूलित करना​</h3>
+											<p>
+											<span class="no-wrap">टूल्स और विकल्पों पर अपनी पसंद की कीज़ सेट करके काम को अधिक कुशल बनाएं!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_10">
+									<img src="Paywall_Slide_OtherFeatures_en.jpg" alt="Daily Ranking Selection & Customizing background color of Canvas screen & Hiding Watermarks on videos">
+										<div class="slide-intxt">
+											<h3>अन्य सुविधाएँ जो <wbr> ibisPaint को और भी <wbr> सुविधाजनक बनाती हैं</h3>
+											<p>डेली रैंकिंग चयन फ़ंक्शन & कैनवस स्क्रीन की पृष्ठभूमि (बैकग्राउंड) के रंग को कस्टमाइज करना &<wbr>वीडियो पर वॉटरमार्क छिपाना</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+				</ul>
+			</div><!-- /.splide__track -->
+		</section><!-- /.splide -->
+		<!------------ /slide ------------>
+	<section id="plan-section">
+		<span class="need-format-list" style="display: none;">
+			<span id="platform_type">$$platform-type$$</span>
+			<span id="prime_member_state">$$prime-member-state$$</span>
+			<span id="getting">कीमत पता की जा रही है...</span>
+			<span id="discount_format">%%PRICE%% महीने बचाएं</span>
+			<!-- 年額の一括支払い表示 -->
+			<span id="yearly_format_1">ट्रायल पीरियड खत्म होने के बाद %%PRICE%%हर साल</span>
+			<span id="yearly_format_2">(%%PRICE%%महीने के)</span><!-- 年額の月割り金額 -->
+			<span id="need_format_0"></span>
+			<span id="monthly_format">ट्रायल पीरियड खत्म होने के बाद %%PRICE%%महीने के</span>
+			<span id="free_trial_day">1 दिन के लिए फ्री ट्राई करें !</span>
+			<span id="free_trial_days">%%PERIOD%% दिनों के लिए फ्री ट्राई करें!</span>
+			<span id="free_trial_month">एक महीने के लिए फ्री में इस्तेमाल करें!</span>
+			<span id="free_trial_months">%%PERIOD%% महीनों के लिए फ्री ट्राई करें!</span>
+			<span id="change_plan_txt">वार्षिक प्लान में बदलें</span>
+			<!-- 月額加入時 -->
+			<span id="change_plan_price_format">%%PRICE%%हर साल</span>
+			<span id="subscribed_monthly">वर्तमान में, आप मासिक प्लान की सदस्यता लिए हुए हैं</span>
+			<span id="subscribed_yearly">वर्तमान में, आप वार्षिक प्लान की सदस्यता लिए हुए हैं</span>
+		</span>
+		<div id="agree_checkbox" class="hms">
+			<!-- 同意のチェックボックス -->
+			<input type="checkbox" id="agree">
+			<label for="agree">
+			<span>सेवा की शर्तों से सहमत हैं</span><a id="terms" href="https://ibispaint.com/agreement.jsp?external">सेवा की शर्तें</a>
+			</label>
+			<!-- /同意のチェックボックス -->
+		</div>
+		<div id="NENGAKU">
+			<!-- 年額ボタン -->
+			<div class="thin Discount_txt01">
+				<p id="discount_txt"></p>
+			</div>
+			<a id="install_link_1" href="ibispaintpurchase://prime.yearly" class="disabled">
+				<div class="GAKU_txt_box" id="NENGAKU_txt_box">
+					<div class="GAKU_flex_box">
+						<div class="flex-item01">
+							<p id="NENGAKU_txt" class="GAKU_txt">वार्षिक प्लान</p>
+						</div>
+						<div class="flex-item02">
+							<p class="value-txt" id="NENGAKU_value-txt">
+							<span id="NENGAKU_free_trial_txt" class="number-default">फ्री ट्रायल एवलेबल है!</span>
+							</p>
+						</div>
+					</div>
+					<!-- /.GAKU_flex_box -->
+					<div class="per">
+						<div id="yearly_price" class="per_txt">
+							<span id="yearly_txt1_price"></span><span id="yearly_txt2_price"></span></div>
+					</div>
+					<!-- エラーメッセージ -->
+					<div id="error_message_1" class="flex-item03"></div>
+				</div>
+			</a>
+			<!-- /年額ボタン -->
+		</div>
+		<p id="subscribed"></p>
+		<div id="GETSUGAKU">
+			<!-- 月額ボタン -->
+			<div class="not_allowed_box disabled">
+			<a id="install_link_2" href="ibispaintpurchase://prime.monthly" class="disabled">
+				<div class="GAKU_txt_box" id="GETSUGAKU_txt_box">
+					<div class="GAKU_flex_box">
+						<div class="flex-item01">
+							<p class="GAKU_txt">मासिक प्लान</p>
+						</div>
+						<div class="flex-item02">
+							<p class="value-txt">
+							<span id="GETSUGAKU_free_trial_txt" class="number-default">फ्री ट्रायल एवलेबल है!</span>
+							</p>
+						</div>
+					</div>
+					<!-- /.GAKU_flex_box -->
+					<div class="per">
+						<p id="monthly_price" class="per_txt orange">
+						ट्रायल पीरियड खत्म होने के बाद कीमत पता की जा रही है...महीने के
+						</p>
+					</div>
+					<!-- エラーメッセージ -->
+					<div id="error_message_2" class="flex-item03"></div>
+				</div>
+			</a>
+			</div>
+			<!-- /月額ボタン -->
+		</div>
+		<div class="Plan_txt_box">
+			<ul class="Plan_notes">
+				<li class="Plan_txt01">आप किसी भी समय अपनी प्रीमियम मेंबरशिप रद्द कर सकते हैं.</li>
+				<li class="Plan_txt02">फ़्री ट्रायल सिर्फ़ आपकी पहली ख़रीदारी पर ही दिया जाता है. कृपया प्लैन चुनने के बाद स्क्रीन पर देखें कि फ़्री ट्रायल असल में लागू होगा या नहीं.</li>
+				<li class="Plan_txt04 non-gms">आपकी प्रीमियम मेंबरशिप फ्री ट्रायल या सदस्यता अवधि समाप्त होने से 24 घंटे पहले ऑटोमैटिक नवीनीकृत हो जाएगी, और आपसे ऊपर दिखाया गया चार्ज लिया जाएगा.</li>
+				<li class="Plan_txt05 gms">जब तक आप फ्री ट्रायल पीरियड समाप्त होने से कम से कम 24 घंटे पहले प्रीमियम मेंबरशिप रद्द नहीं करते, आपकी मेंबरशिप स्वचालित रूप से रेगुलर पेमेंट वाली सदस्यता में बदल जाएगी, और आपसे ऊपर दी गई फ़ीस ली जाएगी. अपनी सदस्यता रद्द करने के लिए, Play Store में "पेमेंट और सदस्यताएं" पर जाएं.</li>
+			</ul>
+		</div>
+	</section>
+	<!------------ /plan-section ------------>
+	<!-- 補足のリンク -->
+	<div class="supplementary-links">
+		<!-- 購入済み権利の復元 -->
+		<div id="restore-purchased">
+			<a href="ibispaintpurchase://restore">
+				खरीदे गए अधिकारों को पुनर्स्थापित करें
+			</a>
+		</div>
+		<!-- /購入済み権利の復元 -->
+		<!-- 解約方法 -->
+		<div id="how-to-cancel">
+			<a id="cancel-link" href="https://ibispaint.com/lecture/index.jsp?external&no=26">
+				कैंसलेशन प्रोसीजर
+			</a>
+		</div>
+		<!-- /解約方法 -->
+	</div>
+	<!-- /補足のリンク -->
+	<!-- 法的表示のリンク -->
+	<div class="legal-links">
+		<!-- 利用規約 -->
+		<div id="terms-of-service">
+			<a id="rule-link" href="https://ibispaint.com/agreement.jsp?external">
+				सेवा की शर्तें
+			</a>
+		</div>
+		<!-- /利用規約 -->
+		<!-- プライバシーポリシー -->
+		<div id="privacy-policy">
+			<a id="privacy-link" href="https://ibispaint.com/privacy.jsp?external">
+				प्राइवेसी पॉलिसी
+			</a>
+		</div>
+		<!-- /プライバシーポリシー -->
+	</div>
+	<!-- /法的表示のリンク -->
+	
+</div><!-- /main-topic -->
+</main>
+<script src="paywall_v4.js"></script>
+
+
+<!-- Slide-Script -->
+<script src="splide.min.js"></script>
+<!-- https://ja.splidejs.com/ -->
+<script>
+	new Splide( '.splide', {
+	start  : 0,
+	type : 'loop',
+	autoplay: true,/*自動再生 true or false*/
+	interval: number = 4000,/*自動再生の間隔をミリ秒*/
+	pauseOnHover: true,/*マウスオーバー時に止まるか*/
+	speed: 900, /*移動時間をミリ秒単位で指定*/
+	resetProgress: true,
+	perPage: 1,/*1ページの表示スライド数*/
+	rewind: true,/*ドラッグまたはスワイプ操作*/
+	snap   : true,
+	focus : 'center',
+	gap: '1',
+	arrows: boolean = false,/*矢印ボタンの有無*/
+	}).mount();
+</script>
+<!-- /SCRIPT -->
+</body>
+</html>

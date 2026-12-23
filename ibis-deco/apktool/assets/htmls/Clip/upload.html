@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+		<!-- 1.画面タイトル -->
+		<title>@@TITLE@@</title>
+		<style type="text/css">
+			body {
+				color: #333333;
+				font-size: 14px;
+				font-family: 'Lucida Grande', 'Hiragino Kaku Gothic ProN W3', 'ヒラギノ角ゴ ProN W3', Meiryo, メイリオ, sans-serif;
+				background-color: #FFFFFF;
+				word-break: normal;
+				-webkit-text-size-adjust: none;
+				-webkit-font-smoothing: antialiased;
+				user-select:none;
+				-webkit-user-select:none;
+				-moz-user-select:none;
+				margin: 0;
+			}
+			a {
+				color: #2377BA;
+				text-decoration: none;
+			}
+			a,
+			input[type="button"],
+			input[type="submit"] {
+				-webkit-tap-highlight-color: none;
+ 				-webkit-tap-highlight-color: rgba(0,0,0,0);
+				-webkit-tap-highlight-color: transparent;
+			}
+			body, div, p, nav, ul, li, a, span,
+			header, section, footer, h1, h2, h3, textarea,
+			input, label, dl, dt, dd {
+				-webkit-box-sizing: border-box;
+				-moz-box-sizing: border-box;
+				-ms-box-sizing: border-box;
+				-o-box-sizing: border-box;
+				box-sizing: border-box;
+			}
+			#wrapper {
+				width: 100%;
+				height: 100%;
+			}
+			#artwork-area-inner {
+				text-align: center;
+				width:100%;
+				height:300px;
+				padding: 8px;
+				margin: 8px 8px 0 8px;
+				display: table;
+				background-color: #EDEFF2;
+				border: none;
+				-webkit-appearance: none;
+				-webkit-border-radius: 6px;
+				-moz-border-radius: 6px;
+				-ms-border-radius: 6px;
+				-o-border-radius: 6px;
+				border-radius: 6px;
+			}
+			#artwork-area-inner-p {
+				position:absolute;
+				top:0;
+				left:0;
+				margin:0;
+				padding:0;
+				vertical-align: middle;
+				display: table-cell;
+				height:10px;
+ 				/* 2.作品画像URL */
+				background-image: url('@@IMAGE_URL@@');
+				background-repeat: no-repeat;
+				background-position: center;
+				background-size: contain;
+				display: inline-block;
+			}
+			#artwork-image {
+				width: auto;
+				height: auto;
+				margin: auto;
+				display: block;
+			}
+			#artwork-name {
+				text-align: center;
+				line-height: 1.0;
+				font-weight: bold;
+				width: 100%;
+				height: auto;
+				margin: 12px auto 8px;
+				font-size: 20px;
+				word-wrap: break-word;
+			}
+			#handle-name {
+				text-align: center;
+				line-height: 1.0;
+				font-weight: bold;
+				width: 100%;
+				height: auto;
+				padding: 0 8px;
+				margin: 0 auto 8px;
+				font-size: 16px;
+			}
+			#handle-name-span {
+				text-align: center;
+				width: auto;
+				height: auto;
+				padding: 0 0 0 20px;
+				/* 3.クリップアイコンURL */
+				background-image: url('@@CLIP_ICON_URL@@');
+				background-repeat: no-repeat;
+				background-position: 0 0;
+				background-size: 16px 16px;
+				display: inline-block;
+				word-wrap: break-word;
+			}
+			#btn-area {
+				width: 100%;
+				height: auto;
+				padding: 0;
+				padding-bottom: 16px;
+				display: none;
+			}
+			#upload-btn-input {
+				color: #FFFFFF;
+				font-size: 20px;
+				font-weight: bold;
+				text-align: center;
+				width: 80%;
+				height: 48px;
+				padding: 8px;
+				margin: 0 auto 6px;
+				background-color: #2377BA;
+				border: none;
+				-webkit-appearance: none;
+				-webkit-border-radius: 6px;
+				-moz-border-radius: 6px;
+				-ms-border-radius: 6px;
+				-o-border-radius: 6px;
+				border-radius: 6px;
+			}
+			#change-other-account {
+				text-align: center;
+				width: 100%;
+				margin: 0 auto;
+			}
+		</style>
+		<script type="text/javascript">
+			// 4.アップロードユーザ選択画面であるかどうか
+			var isSelectUploadUserPage = @@USER_SELECT_FLAG@@;
+			// 5.画像の回転角度
+			var imgRotate = @@IMAGE_ROTATE@@;
+			// 6.STORAGEアップロードスキーマ
+			// 7.STORAGEアップロードスキーマパス
+			var uploadFileStorageSchema = '@@UPLOAD_SCHEMA@@@@UPLOAD_PATH@@';
+			// 8.STORAGEアップロードを実行するかどうか
+			var isExecuteUpload = @@EXECUTE_UPLOAD_FLAG@@;
+			// レイアウト調整
+            function adjustLayout() {
+				var winWidth = window.innerWidth;
+				var winHeight = window.innerHeight;
+				var paddingV = 8;
+				var infoHeight = 180;
+				var artworkAreaMarginH = Math.floor((winWidth > winHeight) ? (winWidth * 2 / 20) : 8);
+				var artworkAreaInnerWidth = winWidth - artworkAreaMarginH * 2;
+				var artworkAreaInnerHeight = (winHeight - infoHeight - paddingV);
+				var artworkAreaImgHeight = artworkAreaInnerHeight - paddingV * 2;
+                var artworkAreaInnerElement = document.getElementById("artwork-area-inner");
+                var artworkAreaImgElement = document.getElementById("artwork-area-inner-p");
+				artworkAreaInnerElement.style.width = artworkAreaInnerWidth + 'px';
+				artworkAreaInnerElement.style.height = artworkAreaInnerHeight + 'px';
+				artworkAreaInnerElement.style.marginLeft = artworkAreaMarginH + 'px';
+				artworkAreaInnerElement.style.marginRight = artworkAreaMarginH + 'px';
+				if (imgRotate == 0 || imgRotate == 180) {
+					artworkAreaImgElement.style.height = artworkAreaImgHeight + 'px';
+					artworkAreaImgElement.style.width = (artworkAreaInnerWidth - paddingV * 2) + 'px';
+					artworkAreaImgElement.style.top = (paddingV * 2) + 'px';
+					artworkAreaImgElement.style.left = (artworkAreaMarginH +paddingV) + 'px';
+				} else {
+					artworkAreaImgElement.style.width = artworkAreaImgHeight + 'px';
+					artworkAreaImgElement.style.height = (artworkAreaInnerWidth - paddingV * 2) + 'px';
+					artworkAreaImgElement.style.top = ((artworkAreaInnerHeight-artworkAreaInnerWidth) / 2 + paddingV * 2)+'px';
+					artworkAreaImgElement.style.left = (artworkAreaMarginH + (artworkAreaInnerWidth - artworkAreaInnerHeight) / 2 + paddingV) + 'px';
+				}
+				artworkAreaImgElement.style.transformOrigin = '50% 50%';
+				artworkAreaImgElement.style.transform = 'rotate(' + imgRotate + 'deg)';
+				artworkAreaImgElement.style.webkitTransform = 'rotate(' + imgRotate + 'deg)';
+				artworkAreaImgElement.style.MozTransform = 'rotate(' + imgRotate + 'deg)';
+				artworkAreaImgElement.style.msTransform = 'rotate(' + imgRotate + 'deg)';
+				artworkAreaImgElement.style.OTransform = 'rotate(' + imgRotate + 'deg)';
+				document.getElementById("artwork-name").style.width = artworkAreaInnerWidth + 'px';
+				document.getElementById("handle-name").style.width = artworkAreaInnerWidth + 'px';
+                var uploadButtonElement = document.getElementById("upload-btn-input");
+				uploadButtonElement.style.width = artworkAreaInnerWidth + 'px';
+				uploadButtonElement.style.marginLeft = artworkAreaMarginH + 'px';
+				uploadButtonElement.style.marginRight = artworkAreaMarginH + 'px';
+			}
+			// サイズ変更イベント処理
+			window.onresize = function () {
+				adjustLayout();
+			}
+			// 画面回転イベント処理
+			window.onorientstionchange = function () {
+				adjustLayout();
+			}
+			// ページ読み込みイベント処理
+			window.onload = function() {
+				adjustLayout();
+				if (isSelectUploadUserPage) { // アップロードユーザ選択画面のとき
+					document.getElementById("btn-area").style.display="block";
+				} else { // STORAGEアップロード画面のとき
+					uploadFileStorage();
+				}
+			}
+			// アップロードユーザ選択画面で「アップロード」ボタンがタップされたとき
+			function uploadFileStorage() {
+				document.getElementById("btn-area").style.display = "none";
+				if (!isExecuteUpload) {	// アップロードを実行しないとき
+					return;
+				}
+				window.location = uploadFileStorageSchema;
+			}
+		</script>
+	</head>
+	<body>
+		<div id="wrapper">
+				<div id="artwork-area-inner">
+					<p id="artwork-area-inner-p"></p>
+				</div>
+				<!-- 8.作品名 -->
+				<p id="artwork-name">@@ART_NAME@@</p>
+				<!-- 9.ハンドル名 -->
+				<p id="handle-name"><span id="handle-name-span">&nbsp;@@HANDLE_NAME@@</span></p>
+				<div id="btn-area">
+					<!-- 10.アップロードボタン表示名 -->
+					<p id="upload-btn"><input id="upload-btn-input" type='button' name='upload' value='@@UPLOAD@@' onclick='uploadFileStorage()'></p>
+					<!-- 11.認証リダイレクトIFへのURL -->
+					<!-- 12.「別のアカウントでログイン」リンク表示名 -->
+					<p id="change-other-account"><a href="@@CHANGE_USER_URL@@">@@CHANGE_USER@@</a></p>
+				</div>
+		</div>
+	</body>
+</html>

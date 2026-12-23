@@ -1,0 +1,74 @@
+/* =========================================================================================
+  TIPS(UNDO & REDO) STYLE
+  LATEST UPDATE : 2024/01/22
+  AUTHER : TAE YAMAGISHI
+========================================================================================= */
+section.splide{
+	width: auto;
+	height: auto;
+  }
+
+.splide__track{
+	background-image: url(slide_background.png);
+	background-size: cover;
+	background-color: var(--add-on-base-color);
+  }
+.splide__slide{
+	width: 100%;
+}
+.slide-001{
+	width: 100%;
+	text-align: center;
+}
+
+/* スライドの中身 */
+.slide-box{
+	position: relative;
+	width: 100%;
+}
+/* box-shadow:inset X Y ブラー スプレット 影色 */
+
+.slide-txt img{
+	width: 100%;
+	height: auto;
+	border-radius: 10px;
+}
+
+.slide-intxt{
+	width: 90%;
+	height: 6rem;
+	margin:auto;
+	padding: 15px 0;
+}
+
+.slide-intxt.ru{
+	margin: 7px auto;
+	padding-bottom: 8px;
+}
+
+.slide-intxt h3{
+	line-height: 1.3rem;
+}
+
+.slide-intxt.ru h3{
+	line-height: 1rem;
+}
+
+.slide-intxt p{
+	font-size: 0.8rem;
+	font-weight: 400;
+	opacity: 0.6;
+	margin: 5px auto ;
+}
+
+.slide-intxt.ru p{
+	font-size: 10px;
+	line-height: 10px;
+	font-weight: 400;
+	opacity: 0.6;
+	margin: 0.2rem auto 0;
+}
+
+.splide__pagination{
+	display: none;
+}

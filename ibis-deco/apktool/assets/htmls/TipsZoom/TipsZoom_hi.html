@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>कैनवास पैन करें</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>कैनवास पैन करें</h1>
+				<p id="pan">स्पेस की को दबाए रखते हुए अपना पेन खींचें. यदि आप माउस का उपयोग कर रहे हैं, तो बाएँ माउस बटन को दबाए रखते हुए अपने माउस को खींचें.</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>कैनवास पर ज़ूम इन / आउट करें</h1>
+				<p id="zoom">ऑल्ट की और स्पेस की को दबाए रखते हुए अपने पेन को ड्रैग करें. यदि आप माउस का उपयोग कर रहे हैं, तो माउस व्हील को ऊपर या नीचे स्क्रॉल करें.</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>कैनवास रोटेट करें</h1>
+				<p id="rotate">शिफ्ट की और स्पेस की को दबाए रखते हुए अपना पेन खींचें. यदि आप माउस का उपयोग कर रहे हैं, तो शिफ्ट की दबाए रखते हुए माउस व्हील को ऊपर या नीचे स्क्रॉल करें.</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

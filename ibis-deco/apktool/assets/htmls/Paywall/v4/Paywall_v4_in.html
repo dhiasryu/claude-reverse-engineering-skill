@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>ibisPaint</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=280, initial-scale=1, user-scalable=no">
+		<meta name="format-detection" content="telephone=no">
+		<style>
+			/* html5-doctor-reset-stylesheet */
+			html,body,div,span,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,abbr,address,cite,code,del,dfn,em,img,ins,kbd,q,samp,small,strong,sub,sup,var,b,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,figcaption,figure,footer,header,hgroup,menu,nav,section,summary,time,mark,audio,video{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}
+			body{line-height:1}
+			article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}
+			nav ul{list-style:none}
+			blockquote,q{quotes:none}
+			blockquote:before,blockquote:after,q:before,q:after{content:none}
+			a{margin:0;padding:0;font-size:100%;vertical-align:baseline;background:transparent}
+			ins{background-color:#ff9;color:#000;text-decoration:none}
+			mark{background-color:#ff9;color:#000;font-style:italic;font-weight:bold}
+			del{text-decoration:line-through}
+			abbr[title],dfn[title]{border-bottom:1px dotted;cursor:help}
+			table{border-collapse:collapse;border-spacing:0}
+			hr{display:block;height:1px;border:0;border-top:1px solid #ccc;margin:1em 0;padding:0}
+			input,select{vertical-align:middle}
+
+			/* CLEARFIX */
+			.clearfix:after {
+			content: "";
+			clear: both;
+			display: block;
+			}
+			/* 共通css */
+			body, div, p, nav, ul, li, a, span,
+			header, section, footer, h1, h2, h3, textarea,
+			input, label, dl, dt, dd {
+				-webkit-box-sizing: border-box;
+				-moz-box-sizing: border-box;
+					-ms-box-sizing: border-box;
+					-o-box-sizing: border-box;
+						box-sizing: border-box;
+			}
+	
+			html {
+				font-family:'Lucida Grande', 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN', Meiryo, メイリオ, sans-serif, Arial, Calibri;
+				font-size: clamp(10px,10px,13px);/* clamp(最小値, 推奨値, 最大値); */
+				font-weight: normal;
+				width: 100%;
+				height: auto;
+				margin: auto;
+			}
+
+	
+			body {
+				-webkit-text-size-adjust: 100%;
+				display: block;
+				width: 100%;
+				margin: 0;
+				padding: 0;
+				text-align: center;
+				overflow-wrap: anywhere; /* 文字列が要素からはみ出てしまう場合に改行をさせる */
+				overflow: scroll;
+			}
+
+			header {
+				width: 100%;
+				height: 80px;
+				background-color: #10598C;
+				background-size:  cover;
+				position: fixed;
+				z-index: 100;
+				overflow: hidden;
+			}
+	
+			main {
+				overflow: hidden;
+				width: 100%;
+				margin: 0;
+				padding: 80px 0 0 0;
+			}
+	
+			a {
+				color: #9E9E9E;
+				text-decoration: none;
+			}
+
+			.no-wrap {
+				display: inline-block;
+			}
+	
+			.orange {
+				color:#F9AC17;
+			}
+	
+			h1 {
+				font-size: 1.2rem;
+				font-weight: 800;
+				line-height: 1.5rem;
+			}
+	
+			h2 {
+				font-size: 1rem;
+				font-weight: 600;
+				line-height: 1.5rem;
+			}
+			h3 {
+				font-size: 1rem;
+				font-weight: 600;
+				line-height: 1.3rem;
+			}
+	
+			h4 {
+				font-size: 1rem;
+				font-weight: 400;
+			}
+	
+			strong {
+				display: inline;
+				font-size: 1.2rem;
+				font-weight:600;
+			}
+	
+			
+			ul li {
+				list-style : none;
+			}
+
+			/* header */
+			header p {
+				line-height: 1rem;
+				opacity: 0.8;
+				color: #FFFFFF
+			}
+
+			header h1#premium-member {
+				overflow: hidden;
+				color: #FFFFFF;
+				font-size: 1.5em;
+				font-weight: bold;
+				line-height: 1.6rem;
+				white-space: normal;
+				vertical-align: middle;
+			}
+
+			header #prime_icon {
+				width: 22px;
+				vertical-align: middle;
+			}
+
+			/* バツボタン */
+			#back-button {
+				display: block;
+				position: absolute;
+				left: 0px;
+				top: 0px;
+				padding: 10px;/* ボタンが押しやすいようにpadding */
+			}
+
+			#back-button .round_btn {
+				display: block;
+				position: relative;
+				width: 30px;
+				height: 30px;
+				border: 2px solid #10598C; /* 枠の調整 */
+				border-radius: 50%;  /* 丸みの度合い */
+				background: #fff; /* ボタンの背景色 */
+			}
+			
+			#back-button .round_btn::before, #back-button .round_btn::after {
+				content: "";
+				position: absolute;
+				top: 50%;
+				left: 50%;
+				width: 3px; /* 棒の幅（太さ） */
+				height: 18px; /* 棒の高さ */
+				background: #10598C; /* バツ印の色 */
+				border-radius: 10px;
+			}
+			
+			#back-button .round_btn::before {
+				transform: translate(-50%,-50%) rotate(45deg);
+			}
+			
+			#back-button .round_btn::after {
+				transform: translate(-50%,-50%) rotate(-45deg);
+			}
+
+			/* スライド */
+			.splide__list {
+				display: flex;
+			}
+
+			.slide-box {
+				width: 300px;
+			}
+
+			.slide-txt img {
+				width: 100%;
+			}
+
+			.splide__pagination {
+				display: flex;
+				justify-content: center;
+			}
+
+			.splide__pagination__page {
+				display:inline-block;
+				position:relative;
+				width: 0.7rem;
+				height: 0.7rem;
+				border: solid 0;
+				border-radius: 50%;
+				margin: 0 0.4rem;
+				padding: 0;
+			}
+
+			.splide__pagination__page.is-active {
+				background: #10598C;
+			}
+
+			/* 課金ボタン */
+			#plan-section #NENGAKU, #plan-section #GETSUGAKU {
+				position: relative;
+				width: fit-content;
+				margin: auto;
+			}
+
+			#plan-section #GETSUGAKU {
+				margin: 0.5rem auto 0;
+			}
+
+			#plan-section .GAKU_txt_box {
+				position: relative;
+				width: 240px;
+				height: auto;
+				border:2px solid #F9AC17;
+				border-radius: 10px;
+				text-align: center;
+			}
+
+			#plan-section .GAKU_flex_box {
+				display: flex;
+				flex-wrap: nowrap;
+				justify-content:center;
+				width: 100%;
+				height: auto;
+				align-items: center;
+			}
+
+			#plan-section #NENGAKU_txt_box {
+				margin: auto;
+				background: #F9AC17;
+				color: #FFFFFF;
+			}
+
+			#plan-section #GETSUGAKU_txt_box {
+				margin: 0;
+				border:2px solid #F9AC17;
+				background: #FFFFFF;
+				color: #F9AC17;
+				text-align: center;
+			}
+		</style>
+		<!-- Splide-css -->
+		<link rel="stylesheet" href="splide.min.css">
+		<!-- CSS -->
+		<link href="paywall_v4.css" rel="stylesheet">
+		<link href="paywall_slide.css" rel="stylesheet">
+	</head>
+<body>
+<header>
+	<!-- 閉じるボタン -->
+	<a href="ibispaintui://close" id="ibispaintui-has-close">
+		<div id="back-button">
+			<span class="round_btn"></span>
+		</div>
+	</a>
+	<!-- /閉じるボタン -->
+	<div id="header-txt_box">
+		<h1 id="premium-member"><img src="prime_icon.png" id="prime_icon" width="30px" alt="ibisPaint_Prime-icon"><span>Keanggotaan Premium</span></h1>
+		<div id="sub-tittle">
+			<p>
+				<span>Buatlah Pengalaman Menggambar Anda </span><br>
+				<span>Lebih Nyaman dengan ibisPaint!</span>
+			</p>
+		</div>
+	</div>
+</header>
+<main>
+<!-- title -->
+<div id="main-topic">
+	<div id="premium-topic">
+		<h2>Fitur Premium</h2>
+	</div>
+		<!------------ slide ------------>
+		<!---- Splide ---->
+		<section class="splide" aria-label="Splideの基本的なHTML">
+			<div class="splide__track">
+				<ul class="splide__list">
+					<!---- /Splide ---->
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_01">
+									<img src="Paywall_Slide_Cloud.jpg" alt="20GB Cloud Storage">
+										<div class="slide-intxt">
+											<h3>Peningkatan kapasitas Penyimpanan Awan</h3>
+											<p>Kapasitas besar dengan cadangan otomatis <wbr>untuk ketenangan pikiran</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_17">
+									<img src="Paywall_Slide_3Dmaterials.jpg" alt="3D Materials">
+										<div class="slide-intxt">
+											<h3>Material 3D</h3>
+											<p>Gunakan model 3D karakter dan properti untuk membuat ilustrasi berkualitas tinggi secara efisien!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_18">
+									<img src="Paywall_Slide_AnimationAudio.jpg" alt="Adding Audio to Animation Artworks">
+										<div class="slide-intxt">
+											<h3>Menambahkan Audio ke Karya Animasi</h3>
+											<p>Tambahkan musik latar, suara, dan efek suara untuk menyempurnakan karya animasi Anda!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_02">
+									<img src="Paywall_Slide_OriginalBrushPattern.jpg" alt="PatternBrush">
+										<div class="slide-intxt">
+											<h3>Impor Tanpa Batas Pola Kuas Orisinal​</h3>
+											<p>
+											<span class="no-wrap">Gunakan semua Pola Kuas Orisinal dari berbagai pengguna!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_11">
+									<img src="Paywall_Slide_Surrounding.jpg" alt="PatternBrush">
+										<div class="slide-intxt">
+											<h3>Isi Pilihan / Hapus Pilihan​</h3>
+											<p>
+											<span class="no-wrap">Isilah bagian dalam garis cukup dengan mengelilinginya! Hilangkan cat berlebih cukup dengan mengelilingi area yang akan dicat!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_13">
+									<img src="Paywall_Slide_ColorPalettes.jpg" alt="Creating multiple Color Palettes">
+										<div class="slide-intxt">
+											<h3>Membuat beberapa palet warna​</h3>
+											<p>
+											<span class="no-wrap">Bisa membuat dan menyimpan beberapa palet warna!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_14">
+									<img src="Paywall_Slide_CMYK.jpg" alt="CMYK output">
+										<div class="slide-intxt">
+											<h3>Ekspor CMYK​</h3>
+											<p>
+											<span class="no-wrap">Ekspor gambar dalam format CMYK—praktis untuk dikirim ke percetakan!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_03">
+									<img src="Paywall_Slide_VectorTool_en.jpg" alt="No restrictions on the use of the Vector tool">
+										<div class="slide-intxt">
+											<h3>Tanpa batasan penggunaan Alat Vektor</h3>
+											<p>Tak ada lagi batasan 1 jam per hari<wbr>gunakan alat Vektor kapan saja!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_12">
+									<img src="Paywall_Slide_AdvancedVectorFeatures.jpg" alt="Advanced Vector Features">
+										<div class="slide-intxt">
+											<h3>Fitur Vektor Lanjutan​</h3>
+											<p>
+											<span class="no-wrap">Atur line art sesuka Anda dengan Penghapus vektor serta fitur edit/penyederhanaan handle shape!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_04">
+									<img src="Paywall_Slide_PrimeFilter.jpg" alt="Prime filters">
+										<div class="slide-intxt">
+											<h3>Filter Premium</h3>
+											<p>Penggunaan filter populer <wbr>seperti Gradation Map dan Tone Curve<wbr>tanpa batas!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_05-01">
+									<img src="Paywall_Slide_PrimeMaterials.jpg" alt="Prime materials & Prime fonts & Prime Canvas papers" width="320px">
+										<div class="slide-intxt">
+											<h3>Material Premium & Fon Premium & Kertas Kanvas Premium</h3>
+											<p>Penggunaan alat tanpa batas<wbr>untuk meningkatkan kualitas ilustrasi</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_06">
+									<img src="Paywall_Slide_MyGallery.jpg" alt="Reordering artworks & Creating artwork folders ">
+										<div class="slide-intxt">
+											<h3>Menata ulang karya seni di Galeri Saya &<wbr>Fungsi Folder Karya Seni</h3>
+											<p>Atur galeri Anda!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_20">
+									<img src="Paywall_Slide_TrashBox.jpg" alt="Temporary Storage for Deleted Artworks">
+										<div class="slide-intxt">
+											<h3>Penyimpanan Sementara untuk Karya yang Dihapus</h3>
+											<p>Tidak sengaja menghapus karya? Anda dapat memulihkannya dari folder "Karya yang Baru Dihapus" dalam waktu 30 hari!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_07">
+									<img src="Paywall_Slide_NoAds.jpg" alt="No Ads & Unlimited us all brushes">
+										<div class="slide-intxt">
+											<h3>Tanpa Iklan & Penggunaan Tanpa Batas Semua Kuas</h3>
+											<p>Tidak ada lagi iklan yang mengganggu  <wbr>dan tidak perlu lagi melihat iklan<wbr>saat menggunakan alat Kuas!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_19">
+									<img src="Paywall_Slide_SmartFeature.jpg" alt="Smart Features">
+										<div class="slide-intxt">
+											<h3>Fitur Pintar</h3>
+											<p>Gunakan Smart Credit — yang otomatis diisi ulang hingga jumlah poin tertentu setiap bulan — untuk mengakses fitur canggih seperti filter Cat Air!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_08">
+									<img src="Paywall_Slide_AIDisturbance.jpg" alt="AI Disturbance">
+										<div class="slide-intxt">
+											<h3>Pengganggu AI​</h3>
+											<p>Mungkin saja menerapkan pemrosesan <wbr>yang mengganggu pembelajaran AI.</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_09">
+									<img src="Paywall_Slide_AnimationSize.jpg" alt="Creating Animation artworks of any size">
+										<div class="slide-intxt">
+											<h3>Membuat karya Animasi dalam berbagai ukuran</h3>
+											<p>Buat animasi rasio 16:9<wbr>atau ukuran apa pun<wbr>yang Anda suka!</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_15">
+									<img src="Paywall_Slide_ShapeTool.jpg" alt="Post-creation shape adjustments">
+										<div class="slide-intxt">
+											<h3>Penyesuaian ulang bentuk setelah dibuat​</h3>
+											<p>
+											<span class="no-wrap">Ubah posisi, ukuran, sudut, warna, dan lainnya dengan leluasa—bahkan setelah menggambar bentuk!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_16">
+									<img src="Paywall_Slide_KeyboardShortcuts.jpg" alt="Customizing Keyboard Shortcuts">
+										<div class="slide-intxt">
+											<h3>Menyesuaikan pintasan keyboard​</h3>
+											<p>
+											<span class="no-wrap">Tetapkan tombol favorit untuk alat dan opsi agar kerja makin efisien!</span>
+											</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box-->
+						</div><!-- /.slide-001 -->
+					</li>
+					<li class="splide__slide">
+						<div class="slide-001">
+							<div class="slide-box">
+								<div class="slide-txt" id="slide_10">
+									<img src="Paywall_Slide_OtherFeatures_en.jpg" alt="Daily Ranking Selection & Customizing background color of Canvas screen & Hiding Watermarks on videos">
+										<div class="slide-intxt">
+											<h3>Fitur lain yang membuat ibisPaint makin praktis</h3>
+											<p>Fungsi Seleksi Peringkat Harian & Menyesuaikan warna latar belakang layar Kanvas &<wbr>Menyembunyikan Tanda Air pada Video</p>
+										</div>
+								</div><!--/.slide-txt -->
+							</div><!--/.slide-box -->
+						</div><!-- /.slide-001 -->
+					</li>
+				</ul>
+			</div><!-- /.splide__track -->
+		</section><!-- /.splide -->
+		<!------------ /slide ------------>
+	<section id="plan-section">
+		<span class="need-format-list" style="display: none;">
+			<span id="platform_type">$$platform-type$$</span>
+			<span id="prime_member_state">$$prime-member-state$$</span>
+			<span id="getting">Mengambil harga...</span>
+			<span id="discount_format">Hemat hingga %%PRICE%% Bulan</span>
+			<!-- 年額の一括支払い表示 -->
+			<span id="yearly_format_1">Setelah Masa Uji Coba Berakhir %%PRICE%%per Tahun</span>
+			<span id="yearly_format_2">(%%PRICE%%per bulan)</span><!-- 年額の月割り金額 -->
+			<span id="need_format_0"></span>
+			<span id="monthly_format">Setelah Masa Uji Coba Berakhir %%PRICE%%per bulan</span>
+			<span id="free_trial_day">Coba 1 Hari Gratis!</span>
+			<span id="free_trial_days">Coba %%PERIOD%% Hari Gratis!</span>
+			<span id="free_trial_month">Coba Satu Bulan Gratis!</span>
+			<span id="free_trial_months">Coba %%PERIOD%% Bulan Gratis!</span>
+			<span id="change_plan_txt">Ubah ke Paket Tahunan</span>
+			<!-- 月額加入時 -->
+			<span id="change_plan_price_format">%%PRICE%%per Tahun</span>
+			<span id="subscribed_monthly">Anda berlangganan Paket Bulanan</span>
+			<span id="subscribed_yearly">Anda berlangganan Paket Tahunan</span>
+		</span>
+		<div id="agree_checkbox" class="hms">
+			<!-- 同意のチェックボックス -->
+			<input type="checkbox" id="agree">
+			<label for="agree">
+			<span>Setujui Ketentuan Layanan</span><a id="terms" href="https://ibispaint.com/agreement.jsp?external">Ketentuan Layanan</a>
+			</label>
+			<!-- /同意のチェックボックス -->
+		</div>
+		<div id="NENGAKU">
+			<!-- 年額ボタン -->
+			<div class="thin Discount_txt01">
+				<p id="discount_txt"></p>
+			</div>
+			<a id="install_link_1" href="ibispaintpurchase://prime.yearly" class="disabled">
+				<div class="GAKU_txt_box" id="NENGAKU_txt_box">
+					<div class="GAKU_flex_box">
+						<div class="flex-item01">
+							<p id="NENGAKU_txt" class="GAKU_txt">Paket Tahunan</p>
+						</div>
+						<div class="flex-item02">
+							<p class="value-txt" id="NENGAKU_value-txt">
+							<span id="NENGAKU_free_trial_txt" class="number-default">Tersedia Uji Coba Gratis!</span>
+							</p>
+						</div>
+					</div>
+					<!-- /.GAKU_flex_box -->
+					<div class="per">
+						<div id="yearly_price" class="per_txt">
+							<span id="yearly_txt1_price"></span><span id="yearly_txt2_price"></span></div>
+					</div>
+					<!-- エラーメッセージ -->
+					<div id="error_message_1" class="flex-item03"></div>
+				</div>
+			</a>
+			<!-- /年額ボタン -->
+		</div>
+		<p id="subscribed"></p>
+		<div id="GETSUGAKU">
+			<!-- 月額ボタン -->
+			<div class="not_allowed_box disabled">
+			<a id="install_link_2" href="ibispaintpurchase://prime.monthly" class="disabled">
+				<div class="GAKU_txt_box" id="GETSUGAKU_txt_box">
+					<div class="GAKU_flex_box">
+						<div class="flex-item01">
+							<p class="GAKU_txt">Paket Bulanan</p>
+						</div>
+						<div class="flex-item02">
+							<p class="value-txt">
+							<span id="GETSUGAKU_free_trial_txt" class="number-default">Tersedia Uji Coba Gratis!</span>
+							</p>
+						</div>
+					</div>
+					<!-- /.GAKU_flex_box -->
+					<div class="per">
+						<p id="monthly_price" class="per_txt orange">
+						Setelah Masa Uji Coba Berakhir Mengambil harga...per bulan
+						</p>
+					</div>
+					<!-- エラーメッセージ -->
+					<div id="error_message_2" class="flex-item03"></div>
+				</div>
+			</a>
+			</div>
+			<!-- /月額ボタン -->
+		</div>
+		<div class="Plan_txt_box">
+			<ul class="Plan_notes">
+				<li class="Plan_txt01">Anda dapat membatalkan Keanggotaan Premium kapan saja.</li>
+				<li class="Plan_txt02">Uji coba gratis hanya diberikan pada pembelian pertamamu. Silakan periksa layar setelah memilih paket untuk memastikan apakah uji coba gratis benar-benar akan diterapkan.</li>
+				<li class="Plan_txt04 non-gms">Keanggotaan Premium Anda akan diperpanjang secara otomatis 24 jam sebelum akhir uji coba gratis atau periode berlangganan, dan Anda akan dikenakan biaya sebesar harga yang ditampilkan di atas.</li>
+				<li class="Plan_txt05 gms">Kecuali Anda membatalkan Keanggotaan Premium minimal 24 jam sebelum masa uji coba gratis berakhir, keanggotaan Anda akan otomatis berubah menjadi langganan berbayar, dan Anda akan dikenakan biaya yang tertera di atas. Untuk membatalkan langganan, buka "Pembayaran &amp; langganan" di Play Store.</li>
+			</ul>
+		</div>
+	</section>
+	<!------------ /plan-section ------------>
+	<!-- 補足のリンク -->
+	<div class="supplementary-links">
+		<!-- 購入済み権利の復元 -->
+		<div id="restore-purchased">
+			<a href="ibispaintpurchase://restore">
+				Kembalikan Hak Pembelian
+			</a>
+		</div>
+		<!-- /購入済み権利の復元 -->
+		<!-- 解約方法 -->
+		<div id="how-to-cancel">
+			<a id="cancel-link" href="https://ibispaint.com/lecture/index.jsp?external&no=26">
+				Proses Pembatalan
+			</a>
+		</div>
+		<!-- /解約方法 -->
+	</div>
+	<!-- /補足のリンク -->
+	<!-- 法的表示のリンク -->
+	<div class="legal-links">
+		<!-- 利用規約 -->
+		<div id="terms-of-service">
+			<a id="rule-link" href="https://ibispaint.com/agreement.jsp?external">
+				Ketentuan Layanan
+			</a>
+		</div>
+		<!-- /利用規約 -->
+		<!-- プライバシーポリシー -->
+		<div id="privacy-policy">
+			<a id="privacy-link" href="https://ibispaint.com/privacy.jsp?external">
+				Kebijakan Privasi
+			</a>
+		</div>
+		<!-- /プライバシーポリシー -->
+	</div>
+	<!-- /法的表示のリンク -->
+	
+</div><!-- /main-topic -->
+</main>
+<script src="paywall_v4.js"></script>
+
+
+<!-- Slide-Script -->
+<script src="splide.min.js"></script>
+<!-- https://ja.splidejs.com/ -->
+<script>
+	new Splide( '.splide', {
+	start  : 0,
+	type : 'loop',
+	autoplay: true,/*自動再生 true or false*/
+	interval: number = 4000,/*自動再生の間隔をミリ秒*/
+	pauseOnHover: true,/*マウスオーバー時に止まるか*/
+	speed: 900, /*移動時間をミリ秒単位で指定*/
+	resetProgress: true,
+	perPage: 1,/*1ページの表示スライド数*/
+	rewind: true,/*ドラッグまたはスワイプ操作*/
+	snap   : true,
+	focus : 'center',
+	gap: '1',
+	arrows: boolean = false,/*矢印ボタンの有無*/
+	}).mount();
+</script>
+<!-- /SCRIPT -->
+</body>
+</html>

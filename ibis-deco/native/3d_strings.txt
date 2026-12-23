@@ -1,0 +1,1345 @@
+3D-related strings extracted from libibispaint.so (14.1.8)
+ASCII entries: 614; UTF-32 (glape/i18n keys) entries: 328
+
+===== ASCII STRINGS (code, errors, JSON keys, paths, GLSL) =====
+	float shadowCoef = computeShadowCoefficient(u_NdotL, u_shadowBiasScale, v_shadowTexCoord, u_shadowMap);
+	v_shadowTexCoord = u_shadowTexMatrix * u_lightMatrix	* vec4(a_position, 1.0);
+	vec3 projCoord = v_shadowTexCoord.xyz / v_shadowTexCoord.w;
+
+		baseColor.rgb = srgbToLinear3(baseColor.rgb);
+		vec2 roughMetal = texture2D(u_roughnessMetallicMap, v_texCoord).rg;
+		float roughness = roughMetal.r * u_materialParams.x;
+		float metalness = roughMetal.g * u_materialParams.y;
+
+		float alpha = mix(1.0, baseColor.a, u_sceneParams.w);
+		gl_FragColor = vec4(linearToSrgb3(toneMapped) * alpha, alpha);
+	}
+	
+
+		if (baseColor.a < u_materialParams.w) {
+			discard;
+		}
+
+		mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+        gl_Position = u_perspective * boneTransform * vec4(a_position, 1.0);
+		
+
+		v_tangent = (boneTransform * vec4(a_tangent.xyz, 0.0)).xyz;
+		v_bitangent = cross(v_normal, v_tangent) * a_tangent.w;
+
+		vec3 V = normalize(u_cameraPosition - v_position);
+		vec3 L = normalize(-u_lightVector);
+		vec3 H = normalize(V + L);
+		float NdotL = dot(N, L);
+		float LdotH = dot(L, H);
+
+		vec3 f = specularReflection(baseColor.rgb, metalness, u_materialParams.z, LdotH);
+
+		vec3 fd = diffuse(baseColor.rgb, metalness);
+		vec3 fr = specular(N, V, H, NdotL, f, roughness);
+
+		float shadowCoef = computeShadowCoefficient(NdotL, u_sceneParams.z, v_shadowTexCoord, u_shadowMap);
+		vec3 lightContribution = lightColorLinear * u_sceneParams.x * PI;
+		vec3 brdf = fd * (vec3(1.0, 1.0, 1.0) - f) + fr;
+		vec3 directLight = max(NdotL, 0.0) * lightContribution * brdf * shadowCoef;
+
+		vec3 diffuseColor = baseColor.rgb * (1.0 - metalness);
+		vec3 irradiance = max(evaluateIrradianceSH(N), vec3(0.0));
+		vec3 iblDiffuse = irradiance * diffuseColor / PI;
+
+		vec3 R = reflect(-V, N);
+		float NoV = max(dot(N, V), 0.0001);
+		vec3 f0 = fresnel0(baseColor.rgb, metalness, u_materialParams.z);
+		vec2 dfg = prefilteredDFG(roughness, NoV);
+		vec3 specularColor = f0 * dfg.x + vec3(dfg.y);
+		vec3 iblSpecular = evaluateSpecularLD(R, roughness) * specularColor;
+
+		vec3 ibl = (iblDiffuse + iblSpecular) * u_sceneParams.y;
+
+		vec3 hdrLinear = directLight + ibl;
+		vec3 toneMapped = pbrNeutralToneMapping(hdrLinear);
+
+	attribute vec3 a_position;
+	attribute vec2 a_texCoord;
+	attribute vec3 a_normal;
+	attribute vec4 a_boneIds;
+	attribute vec4 a_weights;
+
+	attribute vec3 a_position;
+	attribute vec4 a_boneIds;
+	attribute vec4 a_weights;
+
+	varying vec3 v_position;
+
+	uniform mat4 u_perspective;
+	uniform vec2 u_screenOffset;
+
+	attribute vec4 a_boneIds;
+	attribute vec4 a_weights;
+	
+
+	precision highp float;
+
+	varying vec3 v_position;
+	varying vec2 v_texCoord;
+	varying vec3 v_normal;
+	varying vec4 v_shadowTexCoord;
+
+	precision highp float;
+ 	varying vec3 v_position;
+	uniform vec4 u_color;
+ 	uniform float u_alphaUnderGround;
+ 	uniform vec3 u_cameraPos;
+	void main(void) {
+		float alpha = 1.0;
+		if (v_position.y < 0.0 && u_cameraPos.y > 0.0) {
+ 			alpha = u_alphaUnderGround;
+ 		}
+		gl_FragColor = u_color * vec4(1.0, 1.0, 1.0, alpha);
+	}
+	
+
+	uniform mat4 u_perspective;
+	uniform mat4 u_lightMatrix;
+	uniform mat4 u_shadowTexMatrix;
+
+	uniform sampler2D u_roughnessMetallicMap;
+	uniform vec3 u_cameraPosition;
+	uniform vec3 u_lightVector;
+	uniform vec4 u_lightColor;
+
+	uniform sampler2D u_texture;
+	uniform sampler2D u_shadowMap;
+
+	uniform vec4 u_materialParams;
+	uniform vec4 u_sceneParams;
+	uniform vec4 u_baseColorFactor;
+	uniform vec3 u_sh0;
+	uniform vec3 u_sh1;
+	uniform vec3 u_sh2;
+	uniform vec3 u_skyZenith;
+	uniform vec3 u_skyHorizon;
+	uniform vec3 u_skyBelow;
+	
+
+	varying vec3 v_position;
+	varying vec2 v_texCoord;
+	varying vec3 v_normal;
+	varying vec4 v_shadowTexCoord;
+
+	vec2 prefilteredDFG(float roughness, float NoV) {
+		vec4 c0 = vec4(-1.0, -0.0275, -0.572, 0.022);
+		vec4 c1 = vec4(1.0, 0.0425, 1.04, -0.04);
+		vec4 r = c0 * roughness + c1;
+		float a004 = min(r.x * r.x, exp2(-9.28 * NoV)) * r.x + r.y;
+		return vec2(-1.04, 1.04) * a004 + r.zw;
+	}
+	
+
+	vec3 evaluateSpecularLD(vec3 R, float roughness) {
+		float biasedY = R.y * (1.0 - roughness);
+		float elevNorm = clamp(biasedY, -1.0, 1.0);
+		vec3 aboveColor = mix(u_skyHorizon, u_skyZenith, max(elevNorm, 0.0));
+		vec3 belowColor = mix(u_skyHorizon, u_skyBelow, max(-elevNorm, 0.0));
+		return mix(belowColor, aboveColor, step(0.0, elevNorm));
+	}
+	
+
+	vec3 pbrNeutralToneMapping(vec3 color) {
+		const float startCompression = 0.8 - 0.04;
+		const float desaturation = 0.15;
+		float x = min(color.r, min(color.g, color.b));
+		float offset = (x < 0.08) ? (x - 6.25 * x * x) : 0.04;
+		color -= offset;
+		float peak = max(color.r, max(color.g, color.b));
+		if (peak < startCompression) {
+			return color;
+		}
+		const float d = 1.0 - startCompression;
+		float newPeak = 1.0 - d * d / (peak + d - startCompression);
+		color *= newPeak / peak;
+		float g = 1.0 - 1.0 / (desaturation * (peak - newPeak) + 1.0);
+		return mix(color, newPeak * vec3(1.0), g);
+	}
+	
+
+	vec3 specular(vec3 N, vec3 V, vec3 H, float NdotL, vec3 f, float roughness) {
+		float NdotH = dot(N, H);
+		float NdotV = dot(N, V);
+		float alpha = roughness * roughness + 1e-5;
+
+		float d = microfacetDistribution(alpha, NdotH);
+		float g = geometricOcclusion(alpha, NdotV, NdotL);
+		return (d * g) * f;
+	}
+
+	void main(void) {
+		mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+		vec4 worldPos = boneTransform * vec4(a_position, 1.0);
+		gl_Position = u_perspective * worldPos;
+		gl_Position.xy += u_screenOffset * gl_Position.w;
+ 		v_position = worldPos.xyz;
+	}
+	
+
+	void main(void) {
+		mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+		vec4 worldPos = boneTransform * vec4(a_position, 1.0);
+		gl_Position = u_perspective * worldPos;
+
+		v_position = worldPos.xyz;
+		v_texCoord = a_texCoord;
+		v_normal = (boneTransform * vec4(a_normal, 0.0)).xyz;
+		v_shadowTexCoord = u_shadowTexMatrix * u_lightMatrix * worldPos;
+
+        float selectedWeight = 0.0;
+        for (int i = 0; i < 4; i++) {
+            if (abs(a_boneIds[i] - u_selectedBoneId) < 0.5) {
+                selectedWeight += a_weights[i];
+            }
+        }
+
+    attribute vec3 a_position;
+    attribute vec4 a_boneIds;
+    attribute vec4 a_weights;
+
+    varying vec4 v_color;
+
+    uniform mat4 u_perspective;
+	
+
+    attribute vec3 a_position;
+    attribute vec4 a_boneIds;
+    attribute vec4 a_weights;
+
+    varying vec4 v_color;
+    
+    uniform mat4 u_perspective;
+	
+
+    uniform vec4 u_boneColorEven;
+    uniform vec4 u_boneColorOdd;
+    
+
+    uniform vec4 u_normalColor;
+    uniform vec4 u_highlightColor;
+    uniform float u_selectedBoneId;
+    
+
+    void main(void) {
+        mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+        gl_Position = u_perspective * boneTransform * vec4(a_position, 1.0);
+
+
+    void main(void) {
+        mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+        gl_Position = u_perspective * boneTransform * vec4(a_position, 1.0);
+
+		float maxWeightBoneId = a_boneIds[0];
+	
+
+ik-X
+
+precision highp float;
+varying vec2 v_texCoordNormal;
+uniform sampler2D u_textureNormal;
+varying vec2 v_texCoordHeight;
+uniform sampler2D u_textureHeight;
+uniform mat4 u_lightMatrix;
+uniform mat4 u_shadowTexMatrix;
+varying vec2 v_texCoordLower;
+uniform sampler2D u_textureLower;
+uniform vec4 u_lightColor;
+uniform float u_height;
+uniform vec4 u_envCol;
+uniform float u_envIntensity;
+uniform float u_metalness;
+uniform float u_roughness;
+uniform float u_reflectance;
+uniform vec3 u_lightVector;
+uniform float u_lightIntensity;
+uniform float u_isSelection;
+uniform vec3 u_cameraPosition;
+uniform vec2 u_unit;
+uniform sampler2D u_shadowMap;
+uniform float u_shadowBiasScale;
+
+
+vec3 srgbToLinear(vec3 c) {
+	c = clamp(c, 0.0, 1.0);
+	vec3 low  = c / 12.92;
+	vec3 high = pow((c + 0.055) / 1.055, vec3(2.4));
+	return mix(low, high, step(0.04045, c));
+}
+vec4 srgbToLinear(vec4 c) {
+	return vec4(srgbToLinear(c.rgb), c.a);
+}
+vec3 linearToSrgb(vec3 c) {
+	c = max(c, vec3(0.0));
+	vec3 low  = c * 12.92;
+	vec3 high = 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055;
+	return mix(low, high, step(0.0031308, c));
+}
+float decodeHeight(vec4 rgba) {
+	vec4 rounded = rgba * 255.0 + vec4(0.5);
+	rounded = vec4(floor(rounded.r), floor(rounded.g), floor(rounded.b), floor(rounded.a)) / 255.0;
+	return 255.0 * (rounded.r / (256.0 * 256.0) + rounded.g / (256.0) + rounded.b + rounded.a * 256.0);
+}
+void main(void) {
+	vec4 lowerSample = texture2D(u_textureLower, v_texCoordLower);
+	vec3 baseColor = srgbToLinear(lowerSample.rgb);
+	float baseAlpha = lowerSample.a;
+	if (u_isSelection > 0.5) {
+		baseColor = vec3(1.0);
+	}
+
+	vec3 N = normalize(texture2D(u_textureNormal, v_texCoordNormal).rgb * 2.0 - 1.0);
+	N.x *= u_height;
+	N.y *= u_height;
+	N = normalize(N);
+
+	float centerH = decodeHeight(texture2D(u_textureHeight, v_texCoordHeight));
+	float height = centerH * u_height;
+	vec3 position = vec3(v_texCoordNormal.x / u_unit.x, v_texCoordNormal.y / u_unit.y, height);
+
+	vec3 V = normalize(u_cameraPosition - position);
+	vec3 L = normalize(-u_lightVector);
+	vec3 H = normalize(V + L);
+	float LdotH = clamp(dot(L, H), 0.0, 1.0);
+	vec4 worldPos = vec4(v_texCoordLower.x / u_unit.x, v_texCoordLower.y / u_unit.y, height, 1.0);
+	vec4 shadowTexCoord = u_shadowTexMatrix * u_lightMatrix * worldPos;
+
+	vec3 lightColor = srgbToLinear(u_lightColor.rgb);
+	vec3 envColor = srgbToLinear(u_envCol.rgb);
+	vec3 f = specularReflection(baseColor, u_metalness, u_reflectance, LdotH);
+	vec3 fd = diffuse(baseColor, u_metalness);
+	vec3 ambient = baseColor * envColor * u_envIntensity;
+	float NdotL = clamp(dot(N, L), 0.0, 1.0);
+	vec3 fr = specular(N, V, H, NdotL, f, u_roughness);
+
+	vec3 lightContribution = lightColor * u_lightIntensity * PI;
+	vec3 brdf = fd * (vec3(1.0, 1.0, 1.0) - f) + fr;
+	float shadowCoef = computeShadowCoefficient(NdotL, u_shadowBiasScale,
+												shadowTexCoord, u_shadowMap);
+
+	vec3 shadedColor = NdotL * lightContribution * brdf * shadowCoef + ambient;
+	gl_FragColor.rgb = linearToSrgb(shadedColor);
+	gl_FragColor.a = 1.0;
+
+                               sampler2D shadowMap) {
+                               vec4 shadowTexCoord,
+                shadowCount++;
+            vec4 smVal = texture2DProj(shadowMap, coord);
+        %3d %3d %3d %3d %3d %3d %3d %3d
+        boneTransform += u_boneMat[int(boneIds[i])] * weights[i];
+        vec4 coord = shadowTexCoord + vec4(o.x, o.y, 0.0, 0.0);
+        || (shadowTexCoord.z / shadowTexCoord.w) < 0.0
+        || (shadowTexCoord.z / shadowTexCoord.w) > 1.0) {
+        || shadowTexCoord.w <= 0.0
+        || shadowTexCoord.y < 0.0 || shadowTexCoord.y > 1.0
+    float shadowCoef = 1.0 - float(shadowCount) / sampleCount;
+    if (shadowTexCoord.x < 0.0 || shadowTexCoord.x > 1.0
+    int shadowCount = 0;
+    mat4 boneTransform = mat4(0.0);
+    return boneTransform;
+    return shadowCoef;
+    v_color = u_boneColorEven;
+    v_color = u_boneColorOdd;
+ appears at different positions in meshes, results will be wrong
+ bones.
+ cameras.
+ in a mesh using this material
+ meshes (
+ meshes into 
+ meshes to WCS (number of output meshes: 
+ submeshes.
+ unused materials.
+ weights. Input bones: 
+$mat.gltf.alphaCutoff
+$mat.gltf.alphaMode
+$mat.metallicFactor
+$mat.roughnessFactor
+$mat.useMetallicMap
+$mat.useRoughnessMap
+$raw.3dsMax|main|useGlossiness
+%.14s.%03dZ
+%f is not a valid value for aiCamera::mHorizontalFOV
+%}33d
+&materialIDList=
+&materialType=
+(Deleting previous scene)
+) of the FBX format. (
+, Output meshes: 
+. Output bones: 
+: Normals are facing inwards (or the mesh is planar)
+<N6Assimp9BVHLoaderE
+?N5glape17SkinnedMeshShaderE
+A 3dsMax Pbr Material must have a useGlossiness value to correctly interpret roughness and glossiness textures.
+A node of the scene-graph is nullptr
+AI_CONFIG_FBX_CONVERT_TO_M
+AI_CONFIG_FBX_USE_SKELETON_BONE_CONTAINER
+AI_CONFIG_IMPORT_FBX_EMBEDDED_TEXTURES_LEGACY_NAMING
+AI_CONFIG_IMPORT_REMOVE_EMPTY_BONES
+AN9ibispaint23DrawerColorSelectWindowE
+After optimizing the scene graph, no data remains
+Android (12470979, +pgo, -bolt, +lto, -mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+AnimationCurveNode.FbxAnimCurveNode
+AnimationLayer.FbxAnimLayer
+AnimationStack.FbxAnimStack
+Any Purpose
+Assimp 
+Autodesk FBX Importer
+BASIC authentication proposed but not enabled.
+Bone %u has too many weights: %u, but the limit is %u
+Bone stack size: 
+Bones with equal names but different offset matrices can't be joined at the moment
+Brush3dShader
+Camera
+CameraIndexName
+CameraName
+CameraSwitcher
+Caught exception in FBXMaterial (likely because content was already loaded): 
+ComposePatternShader(
+ComposeShader(
+CopyComposeShader
+Creating FBX Document
+DES3-WRAP:id-smime-alg-CMS3DESwrap:1.2.840.113549.1.9.16.3.6
+DeboneProcess begin
+DeboneProcess end
+DefaultMaterial
+Deformer.Fbx
+Deleting mesh: Unable to continue without vertex positions
+DiffuseRoughness
+Dummy_MaterialsRemoved
+EffectChromeShader
+EffectDropShadowShader
+EffectRetroGameShader
+Empty mesh morph animation channel
+Encountered double entry in bone weights
+ExpandRgbComposeShader
+Expected beginning of motion data "MOTION".
+FBX FOV unspecified. Computing from FilmWidth (
+FBX Version: 
+FBX version: 
+FBX-DOM
+FBX-DOM 
+FBX-DOM: 
+FBX-Parser
+FBX-Parser 
+FBX-Tokenize
+FBX: 
+FBXHeaderExtension
+FBXVersion
+FT_Outline_Decompose
+FiN5glape8Vector2iENS_13DirectionTypeEiPvE
+FindDegeneratesProcess removed a mesh full of degenerated primitives
+FindInstancesProcess finished. No instanced meshes found
+FindInvalidDataProcess fails on mesh 
+FixInfacingNormalsProcess finished. No changes to the scene.
+GetArmatureRoot() Found valid armature: 
+GetArmatureRoot() can't find armature!
+GradationComposeShader
+IBPOSE
+IK)$n
+IMPORT_FBX_OPTIMIZE_EMPTY_ANIMATION_CURVES
+IMPORT_FBX_PRESERVE_PIVOTS
+IMPORT_FBX_READ_ALL_GEOMETRY_LAYERS
+IMPORT_FBX_READ_ALL_MATERIALS
+IMPORT_FBX_READ_ANIMATIONS
+IMPORT_FBX_READ_CAMERAS
+IMPORT_FBX_READ_LIGHTS
+IMPORT_FBX_READ_MATERIALS
+IMPORT_FBX_READ_TEXTURES
+IMPORT_FBX_READ_WEIGHTS
+IMPORT_FBX_STRICT_MODE
+IMPORT_NO_SKELETON_MESHES
+Ignoring Content-Length in CONNECT %03d response
+Ignoring Content-Length in CONNECT-UDP %03d response
+Ignoring Transfer-Encoding in CONNECT %03d response
+Ignoring Transfer-Encoding in CONNECT-UDP %03d response
+ImproveCacheLocalityProcess skipped; there are no meshes
+Insufficient memory for pCAL purpose
+Invalid UV index: %i (key %s). Mesh %i has only %i UV channels
+Invalid bone pose file: bad magic number
+Invalid bone pose file: header extra size too large
+Invalid bone pose file: record extra size too large
+Invalid bone pose file: too many poses
+Invalid mesh ref
+JoinMeshes: Normals expected but input mesh contains no normals
+JoinMeshes: Positions expected but input mesh contains no positions
+JoinMeshes: Tangents expected but input mesh contains no tangents
+JoinMeshes: UVs expected but input mesh contains no UVs
+JoinMeshes: VCs expected but input mesh contains no VCs
+JoinedMaterial_#%u
+Kaydara FBX Binary
+LimitBoneWeightsProcess begin
+LimitBoneWeightsProcess end
+LiquifyComposeShader
+Material
+Material pointer in nullptr, skipping.
+Material property
+Material property %s is expected to be a string
+Material property %s%i is expected to be 5 floats large (size is %i)
+Material property %s%i is expected to be an integer (size is %i)
+Material.FbxSurfaceLambert
+Material.FbxSurfacePhong
+Materials
+Maya|TEX_metallic_map
+Maya|TEX_roughness_map
+Maya|diffuseRoughness
+Maya|metallic
+Maya|normalCamera
+Maya|roughness
+Maya|specularRoughness
+Maya|use_metallic_map
+Maya|use_roughness_map
+Mesh 
+Mesh %s contains no faces
+Mesh %u, channel %u: t(%.3f,%.3f), s(%.3f,%.3f), r(%.3f), %s%s
+Mesh %u: Not suitable for vcache optimization
+Mesh exceeds the triangle limit. It will be split ...
+Mesh has too many faces: %u, but the limit is %u
+Mesh has too many vertices: %u, but the limit is %u
+Mesh with invalid primitive type: 
+MeshThumbVertex
+Missing null-terminator in string material property
+Model.FbxNode
+MonoColorMeshShader
+NSt6__ndk110__function6__baseIFN5glape12Vector3InnerIfNS2_6VectorEEEPK6aiMeshiiEEE
+NSt6__ndk110__function6__baseIFN5glape6VectorEPK6aiMeshiiEEE
+NSt6__ndk110__function6__baseIFiN5glape8Vector2iENS2_13DirectionTypeEEEE
+NSt6__ndk110__function6__baseIFiN5glape8Vector2iENS2_13DirectionTypeEiPvEEE
+NSt6__ndk110__function6__baseIFvPN9ibispaint8Object3dEEEE
+NSt6__ndk110__function6__baseIFviNS_10shared_ptrIN9ibispaint12MaterialInfoEEEEEE
+NSt6__ndk110__function6__funcIPFiN5glape8Vector2iENS2_13DirectionTypeEiPvENS_9allocatorIS7_EES6_EE
+NSt6__ndk110__function6__funcIZN5glape16NinePatchControl13drawWithColorENS2_5ColorEE3$_0NS_9allocatorIS5_EEFvvEEE
+NSt6__ndk110__function6__funcIZN5glape19MeshAnimationDrawer26setTemporaryClipSpaceScaleEfE3$_0NS_9allocatorIS4_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint10CanvasTool29startSaveAllLayersToUndoCacheEdNS2_17UndoCacheFlagTypeENS2_13UndoImageTypeENS2_13UndoShapeTypeENS2_16UndoObject3dTypeERKNS_6vectorIfNS_9allocatorIfEEEEE3$_0NS9_ISE_EEFbPNS2_5LayerEEEE
+NSt6__ndk110__function6__funcIZN9ibispaint11Layer3dTool10selectBoneEPNS2_8Object3dEN5glape6VectorEE3$_0NS_9allocatorIS8_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint11Layer3dTool22getObjectAtTapPositionEPNS2_7Layer3dEN5glape6VectorEE3$_0NS_9allocatorIS8_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint11Layer3dTool27onLightDirectionEditStartedEN5glape4WeakINS2_25EnvironmentGestureControlEEEE3$_0NS_9allocatorIS8_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint12LayerManager22composeVectorLayerBaseEPNS2_15VectorLayerBaseES5_bE3$_0NS_9allocatorIS6_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint12LayerManager30composeCanvasWithAllParametersEbN5glape16ComposeBlendTypeENS2_22ClippingsInComposeTypeEE3$_0NS_9allocatorIS7_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint12MaterialTool18onHttpBodyReceivedEPN5glape11HttpRequestElRNS4_21ByteArrayOutputStreamERNS4_12OutputStreamEE3$_0NS_9allocatorISB_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint13FillUnpainted13drawLineDebugEN5glape8Vector2iES5_E3$_0NS_9allocatorIS6_EEFiiiEEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel10moveObjectEPNS2_7Layer3dEPNS2_8Object3dEN5glape12Vector3InnerIfNS8_6VectorEEEbdNS2_25ManageObject3dCommandTypeEE3$_0NS_9allocatorISD_EEFvS7_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel11moveObjectsEPNS2_7Layer3dERKNS_6vectorIPNS2_8Object3dENS_9allocatorIS8_EEEEN5glape12Vector3InnerIfNSE_6VectorEEEbdNS2_25ManageObject3dCommandTypeEE3$_0NS9_ISJ_EEFvS8_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel11scaleObjectEPNS2_7Layer3dEPNS2_8Object3dEfbdE3$_0NS_9allocatorIS8_EEFvS7_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel12rotateObjectEPNS2_7Layer3dEPNS2_8Object3dEN5glape10QuaternionEbdE3$_0NS_9allocatorISA_EEFvS7_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel12scaleObjectsEPNS2_7Layer3dERKNS_6vectorIPNS2_8Object3dENS_9allocatorIS8_EEEEfbdE3$_0NS9_ISE_EEFvS8_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel13rotateObjectsEPNS2_7Layer3dERKNS_6vectorIPNS2_8Object3dENS_9allocatorIS8_EEEEN5glape10QuaternionEbdE3$_0NS9_ISG_EEFvS8_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint13Object3dModel21flipObjectsHorizontalEPNS2_7Layer3dERKNS_6vectorIPNS2_8Object3dENS_9allocatorIS8_EEEEbdE3$_0NS9_ISE_EEFvS8_EEE
+NSt6__ndk110__function6__funcIZN9ibispaint16LayerToolCommand28saveLayer3dToClipboardCommonENS_10shared_ptrINS2_26SaveLayerToClipboardParamsEEEPNS2_7Layer3dEbE3$_0NS_9allocatorIS9_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint17RotateManipulator30drawHitTestCircleToFramebufferEPKN5glape6CameraERKNS4_6VectorESA_ffPNS4_11FramebufferEPNS2_8Object3dEE3$_0NS_9allocatorISF_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint17RotateManipulator30drawHitTestCircleToFramebufferEPKN5glape6CameraERKNS4_6VectorESA_ffPNS4_11FramebufferEPNS2_8Object3dEE3$_1NS_9allocatorISF_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint17RotateManipulator31drawRotationCircleToFramebufferEPKNS2_7Layer3dERKN5glape6VectorEfRKNS7_5ColorESD_SD_PNS7_11FramebufferEPNS2_8Object3dEE3$_0NS_9allocatorISI_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint17RotateManipulator31drawRotationCircleToFramebufferEPKNS2_7Layer3dERKN5glape6VectorEfRKNS7_5ColorESD_SD_PNS7_11FramebufferEPNS2_8Object3dEE3$_1NS_9allocatorISI_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint19ConfigurationWindow33displayFailRestoringPurchaseAlertEN5glape6StringEE3$_0NS_9allocatorIS6_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint19Layer3dToolModalBar27requestPoseBodyMaterialInfoEPNS2_12MaterialToolEiE3$_0NS_9allocatorIS6_EEFviNS_10shared_ptrINS2_12MaterialInfoEEEEEE
+NSt6__ndk110__function6__funcIZN9ibispaint19Layer3dToolModalBar27requestPoseBodyMaterialInfoEPNS2_12MaterialToolEiE3$_1NS_9allocatorIS6_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint20TranslateManipulator21drawAxisToFramebufferEPKNS2_7Layer3dERKN5glape6VectorEfRKNS7_5ColorESD_SD_SD_PNS7_11FramebufferEPNS2_8Object3dEE3$_0NS_9allocatorISI_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint20TranslateManipulator21drawAxisToFramebufferEPKNS2_7Layer3dERKN5glape6VectorEfRKNS7_5ColorESD_SD_SD_PNS7_11FramebufferEPNS2_8Object3dEE3$_1NS_9allocatorISI_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint20TranslateManipulator28drawAxesToHitTestFramebufferEPKNS2_7Layer3dERKN5glape6VectorESA_ffPNS7_11FramebufferEPNS2_8Object3dEE3$_0NS_9allocatorISF_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint20TranslateManipulator28drawAxesToHitTestFramebufferEPKNS2_7Layer3dERKN5glape6VectorESA_ffPNS7_11FramebufferEPNS2_8Object3dEE3$_1NS_9allocatorISF_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint22MaterialToolWindowItem17refreshSearchViewEN5glape6StringEE3$_0NS_9allocatorIS6_EEFNS_6vectorIiNS7_IiEEEEvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint22MaterialToolWindowItem17refreshSearchViewEN5glape6StringEE3$_1NS_9allocatorIS6_EEFNS_6vectorIiNS7_IiEEEEvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint24TransformCommandMeshForm17getProcedureToEndEvE3$_0NS_9allocatorIS4_EEFviEEE
+NSt6__ndk110__function6__funcIZN9ibispaint24TransformCommandMeshForm19getProcedureToBeginEvE3$_0NS_9allocatorIS4_EEFviEEE
+NSt6__ndk110__function6__funcIZN9ibispaint24TransformCommandMeshForm19getProcedureToBeginEvE3$_1NS_9allocatorIS4_EEFviEEE
+NSt6__ndk110__function6__funcIZN9ibispaint24TransformCommandMeshForm22getProcedureToContinueEvE3$_0NS_9allocatorIS4_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint24TransformCommandMeshForm30getProcedureToDrawDivisionallyEvE3$_0NS_9allocatorIS4_EEFviiEEE
+NSt6__ndk110__function6__funcIZN9ibispaint7FillGap19makeBridgePointMainEN5glape8Vector2iERNS_6vectorINS2_10FillBridgeENS_9allocatorIS7_EEEEE3$_0NS8_ISC_EEFiS5_NS4_13DirectionTypeEEEE
+NSt6__ndk110__function6__funcIZN9ibispaint7Layer3d13updateTextureEbE3$_0NS_9allocatorIS4_EEFvvEEE
+NSt6__ndk110__function6__funcIZN9ibispaint8EditTool34saveAllVectorLayerBasesToUndoCacheEdNS2_13UndoImageTypeENS2_13UndoShapeTypeENS2_16UndoObject3dTypeENS2_17UndoCacheFlagTypeEE3$_0NS_9allocatorIS8_EEFbPNS2_5LayerEEEE
+NSt6__ndk110__function6__funcIZN9ibispaint8EditTool40saveLayerToUndoCacheBoundingBoxParameterEPNS2_5LayerERKN5glape9RectangleENS2_13UndoImageTypeENS2_13UndoShapeTypeENS2_16UndoObject3dTypeEdNS2_17UndoCacheFlagTypeERKNS_6vectorIfNS_9allocatorIfEEEEE3$_1NSF_ISK_EEFvPNS6_15PlainImageInnerILi1EEEEEE
+NSt6__ndk110__function6__funcIZNK5glape13SceneDocument11readNormalsEvE3$_0NS_9allocatorIS4_EEFNS2_12Vector3InnerIfNS2_6VectorEEEPK6aiMeshiiEEE
+NSt6__ndk110__function6__funcIZNK5glape13SceneDocument13readPositionsEvE3$_0NS_9allocatorIS4_EEFNS2_12Vector3InnerIfNS2_6VectorEEEPK6aiMeshiiEEE
+NSt6__ndk110__function6__funcIZNK5glape13SceneDocument17readTextureCoordsEvE3$_0NS_9allocatorIS4_EEFNS2_6VectorEPK6aiMeshiiEEE
+NSt6__ndk110__function6__funcIZNK9ibispaint10BrushShape23disableRulerTemporarilyEvE3$_0NS_9allocatorIS4_EEFvvEEE
+NSt6__ndk110__function6__funcIZNK9ibispaint12LayerManager25getClippingReferenceLayerEPKNS2_5LayerENS2_22ClippingsInComposeTypeEE3$_0NS_9allocatorIS8_EEFbS6_EEE
+NSt6__ndk110__function6__funcIZNK9ibispaint12LayerManager25getClippingReferenceLayerEPKNS2_5LayerENS2_22ClippingsInComposeTypeEE3$_1NS_9allocatorIS8_EEFbS6_EEE
+NSt6__ndk110__function6__funcIZNK9ibispaint12LayerManager25getClippingReferenceLayerEPKNS2_5LayerENS2_22ClippingsInComposeTypeEE3$_2NS_9allocatorIS8_EEFbS6_EEE
+NSt6__ndk110__function6__funcIZNK9ibispaint9TextShape23disableRulerTemporarilyEvE3$_0NS_9allocatorIS4_EEFvvEEE
+NSt6__ndk110shared_ptrIKN6Assimp3FBX13PropertyTableEE27__shared_ptr_default_deleteIS4_S4_EE
+NSt6__ndk110shared_ptrIN6Assimp3FBX8PropertyEE27__shared_ptr_default_deleteIS3_S3_EE
+NSt6__ndk114default_deleteIN9ibispaint12MaterialInfoEEE
+NSt6__ndk120__shared_ptr_emplaceIKN6Assimp3FBX13PropertyTableENS_9allocatorIS4_EEEE
+NSt6__ndk120__shared_ptr_emplaceIN9ibispaint12MaterialInfoENS_9allocatorIS2_EEEE
+NSt6__ndk120__shared_ptr_emplaceIN9ibispaint15MaterialTagInfoENS_9allocatorIS2_EEEE
+NSt6__ndk120__shared_ptr_emplaceIN9ibispaint23Layer3dClipboardPayloadENS_9allocatorIS2_EEEE
+NSt6__ndk120__shared_ptr_emplaceINS_6vectorINS_10unique_ptrIN9ibispaint23DrawingClipInfoSubChunkENS_14default_deleteIS4_EEEENS_9allocatorIS7_EEEENS8_ISA_EEEE
+NSt6__ndk120__shared_ptr_pointerIPKN6Assimp3FBX13PropertyTableENS_10shared_ptrIS4_E27__shared_ptr_default_deleteIS4_S4_EENS_9allocatorIS4_EEEE
+NSt6__ndk120__shared_ptr_pointerIPN6Assimp3FBX8PropertyENS_10shared_ptrIS3_E27__shared_ptr_default_deleteIS3_S3_EENS_9allocatorIS3_EEEE
+NSt6__ndk120__shared_ptr_pointerIPN9ibispaint12MaterialInfoENS_14default_deleteIS2_EENS_9allocatorIS2_EEEE
+No meshes remaining
+No output meshes: all meshes are orphaned and are not referenced by any nodes
+NodeAttribute.Fbx
+Normal vectors are undefined for line and point meshes
+NormalCamera
+Nullptr to aiMaterial found.
+Nullptr to mesh found.
+Open Asset Import Library (Assimp).
+A free C/C++ library to import various 3D file formats into applications
+
+(c) 2006-2024, Assimp team
+License under the terms and conditions of the 3-clause BSD license
+https://www.assimp.org
+
+OptimizeMeshes: No meshes remaining; there's definitely something wrong
+OptimizeMeshesProcess begin
+OptimizeMeshesProcess finished
+OptimizeMeshesProcess finished. Input meshes: 
+PBE-SHA1-3DES
+PFiN5glape8Vector2iENS_13DirectionTypeEiPvE
+PKN5glape12FinallyScopeIZN9ibispaint11LayerFolder27composeWithTextureCoordCoreENS_16ComposeBlendTypeENS1_22ClippingsInComposeTypeEE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint11LayerFolder27composeWithTextureCoordCoreENS_16ComposeBlendTypeENS1_22ClippingsInComposeTypeEE3$_1EE
+PKN5glape12FinallyScopeIZN9ibispaint11LayerFolder27composeWithTextureCoordCoreENS_16ComposeBlendTypeENS1_22ClippingsInComposeTypeEE3$_2EE
+PKN5glape12FinallyScopeIZN9ibispaint12LayerManager25drawLayerForComposeCanvasEPNS1_5LayerES4_NS_9RectangleERKNSt6__ndk16vectorIS4_NS6_9allocatorIS4_EEEERKNS7_IS5_NS8_IS5_EEEES4_bNS_16ComposeBlendTypeENS1_22ClippingsInComposeTypeEE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint13TransformTool24composeCanvasTransparentEvE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint16TransformCommand27composeVisibleWithRectangleEbRKNS_9RectangleEbE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint16TransformCommand33composeCanvasWithLocalLayerStatusEvE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint21EffectCommand3DMotion18onHttpBodyReceivedEPNS_11HttpRequestElRNS_21ByteArrayOutputStreamERNS_12OutputStreamEE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint24PromotionalRewardManager24loadPromotionStatusArrayEvE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint24TransformCommandMeshForm14onLayerComposeEPNS1_5LayerEE3$_0EE
+PKN5glape12FinallyScopeIZN9ibispaint8EditTool40saveLayerToUndoCacheBoundingBoxParameterEPNS1_5LayerERKNS_9RectangleENS1_13UndoImageTypeENS1_13UndoShapeTypeENS1_16UndoObject3dTypeEdNS1_17UndoCacheFlagTypeERKNSt6__ndk16vectorIfNSC_9allocatorIfEEEEE3$_0EE
+PP_SBBC_MAX_BONES
+Parsing FBX tokens
+Points: %u%s, Lines: %u%s, Triangles: %u%s, Polygons: %u%s (Meshes, X = removed)
+PretransformVertices: Copying mesh due to mismatching transforms
+Reading FBX file
+Removed %u bones. Input bones:
+Resetting bone stack: nullptr element 
+SDL not built with camera support
+SDL_EVENT_CAMERA_DEVICE_ADDED
+SDL_EVENT_CAMERA_DEVICE_APPROVED
+SDL_EVENT_CAMERA_DEVICE_DENIED
+SDL_EVENT_CAMERA_DEVICE_REMOVED
+SDL_EVENT_FINGER_MOTION
+SDL_EVENT_GAMEPAD_AXIS_MOTION
+SDL_EVENT_GAMEPAD_TOUCHPAD_MOTION
+SDL_EVENT_JOYSTICK_AXIS_MOTION
+SDL_EVENT_JOYSTICK_BALL_MOTION
+SDL_EVENT_JOYSTICK_HAT_MOTION
+SDL_EVENT_MOUSE_MOTION
+SDL_EVENT_PEN_MOTION
+SDL_EVENT_WINDOW_EXPOSED
+SDL_strpbrk
+SSL_CTX_set_purpose
+SSL_export_keying_material
+SSL_export_keying_material_early
+SSL_set_purpose
+SceneCombiner: Failed to resolve attachment 
+ScenePreprocessor: Adding default material 'DefaultMaterial'
+ScenePreprocessor: Dummy position track has been generated
+ScenePreprocessor: Dummy rotation track has been generated
+ScenePreprocessor: Dummy scaling track has been generated
+ScenePreprocessor: Setting animation duration
+ScenePreprocessor: UVs are declared to be 3D but they're obviously not. Reverting to 2D.
+Setting AI_SCENE_FLAGS_INCOMPLETE flag
+SkeletonMaterial
+SkinnedMeshBoneColoringShader
+SkinnedMeshBoneHighlightShader
+SkinnedMeshShader
+SkinnedMeshShadowMappingShader
+Skipping OptimizeMeshesProcess
+SortByPTypeProcess skipped, there are no meshes
+SplitByBoneCountProcess begin
+SplitByBoneCountProcess early-out: no meshes with more than 
+SplitByBoneCountProcess end: split 
+SplitByBoneCountProcess: Single face requires more bones than specified max bone count!
+SplitLargeMeshesProcess_Triangle begin
+SplitLargeMeshesProcess_Triangle finished. Meshes have been split
+SplitLargeMeshesProcess_Triangle finished. There was nothing to do
+SplitLargeMeshesProcess_Vertex begin
+SplitLargeMeshesProcess_Vertex finished. Meshes have been split
+SplitLargeMeshesProcess_Vertex finished. There was nothing to do
+Successfully added bone[
+Tangents are undefined for line and point meshes
+Texture.FbxFileTexture
+The FBX file is invalid. This may be because the content is too big for this older version (
+The mesh %s contains no vertices
+This algorithm works on triangle meshes only
+This is a 3D layer.
+
+Tokenizing ASCII FBX file
+Tokenizing binary FBX file
+Trusted Computing Group Key Purposes
+UDP3DSMAX
+UV index mismatch. Not all meshes assigned to this material have equal numbers of UV channels. The UV index stored in  the material structure does therefore not apply for all meshes. 
+UV transformations on 3D mapping channels are not supported
+Unsupported bone pose file version
+Vector3D
+Vertex3dPCShader
+Vertex3dPCTShader
+Video.FbxVideo
+WindingComposeShader
+X-Export: aiBone shall contain weights, but pointer to them is nullptr.
+X509_PURPOSE_add
+X509_PURPOSE_cleanup
+X509_PURPOSE_get0
+X509_PURPOSE_get0_name
+X509_PURPOSE_get0_sname
+X509_PURPOSE_get_by_id
+X509_PURPOSE_get_by_sname
+X509_PURPOSE_get_count
+X509_PURPOSE_get_id
+X509_PURPOSE_get_trust
+X509_PURPOSE_get_unused_id
+X509_PURPOSE_set
+X509_STORE_CTX_purpose_inherit
+X509_STORE_CTX_set_purpose
+X509_STORE_set_purpose
+X509_VERIFY_PARAM_get_purpose
+X509_VERIFY_PARAM_set_purpose
+X509_check_purpose
+Z)@IK?AJk
+Z?@Ik
+ZN5glape16NinePatchControl13drawWithColorENS_5ColorEE3$_0
+ZN5glape19MeshAnimationDrawer26setTemporaryClipSpaceScaleEfE3$_0
+ZN9ibispaint10CanvasTool29startSaveAllLayersToUndoCacheEdNS_17UndoCacheFlagTypeENS_13UndoImageTypeENS_13UndoShapeTypeENS_16UndoObject3dTypeERKNSt6__ndk16vectorIfNS5_9allocatorIfEEEEE3$_0
+ZN9ibispaint11Layer3dTool10selectBoneEPNS_8Object3dEN5glape6VectorEE3$_0
+ZN9ibispaint11Layer3dTool22getObjectAtTapPositionEPNS_7Layer3dEN5glape6VectorEE3$_0
+ZN9ibispaint11Layer3dTool27onLightDirectionEditStartedEN5glape4WeakINS_25EnvironmentGestureControlEEEE3$_0
+ZN9ibispaint12LayerManager22composeVectorLayerBaseEPNS_15VectorLayerBaseES2_bE3$_0
+ZN9ibispaint12LayerManager30composeCanvasWithAllParametersEbN5glape16ComposeBlendTypeENS_22ClippingsInComposeTypeEE3$_0
+ZN9ibispaint12MaterialTool18onHttpBodyReceivedEPN5glape11HttpRequestElRNS1_21ByteArrayOutputStreamERNS1_12OutputStreamEE3$_0
+ZN9ibispaint13FillUnpainted13drawLineDebugEN5glape8Vector2iES2_E3$_0
+ZN9ibispaint13Object3dModel10moveObjectEPNS_7Layer3dEPNS_8Object3dEN5glape12Vector3InnerIfNS5_6VectorEEEbdNS_25ManageObject3dCommandTypeEE3$_0
+ZN9ibispaint13Object3dModel11moveObjectsEPNS_7Layer3dERKNSt6__ndk16vectorIPNS_8Object3dENS3_9allocatorIS6_EEEEN5glape12Vector3InnerIfNSC_6VectorEEEbdNS_25ManageObject3dCommandTypeEE3$_0
+ZN9ibispaint13Object3dModel11scaleObjectEPNS_7Layer3dEPNS_8Object3dEfbdE3$_0
+ZN9ibispaint13Object3dModel12rotateObjectEPNS_7Layer3dEPNS_8Object3dEN5glape10QuaternionEbdE3$_0
+ZN9ibispaint13Object3dModel12scaleObjectsEPNS_7Layer3dERKNSt6__ndk16vectorIPNS_8Object3dENS3_9allocatorIS6_EEEEfbdE3$_0
+ZN9ibispaint13Object3dModel13rotateObjectsEPNS_7Layer3dERKNSt6__ndk16vectorIPNS_8Object3dENS3_9allocatorIS6_EEEEN5glape10QuaternionEbdE3$_0
+ZN9ibispaint13Object3dModel21flipObjectsHorizontalEPNS_7Layer3dERKNSt6__ndk16vectorIPNS_8Object3dENS3_9allocatorIS6_EEEEbdE3$_0
+ZN9ibispaint16LayerToolCommand28saveLayer3dToClipboardCommonENSt6__ndk110shared_ptrINS_26SaveLayerToClipboardParamsEEEPNS_7Layer3dEbE3$_0
+ZN9ibispaint17RotateManipulator30drawHitTestCircleToFramebufferEPKN5glape6CameraERKNS1_6VectorES7_ffPNS1_11FramebufferEPNS_8Object3dEE3$_0
+ZN9ibispaint17RotateManipulator30drawHitTestCircleToFramebufferEPKN5glape6CameraERKNS1_6VectorES7_ffPNS1_11FramebufferEPNS_8Object3dEE3$_1
+ZN9ibispaint17RotateManipulator31drawRotationCircleToFramebufferEPKNS_7Layer3dERKN5glape6VectorEfRKNS4_5ColorESA_SA_PNS4_11FramebufferEPNS_8Object3dEE3$_0
+ZN9ibispaint17RotateManipulator31drawRotationCircleToFramebufferEPKNS_7Layer3dERKN5glape6VectorEfRKNS4_5ColorESA_SA_PNS4_11FramebufferEPNS_8Object3dEE3$_1
+ZN9ibispaint19ConfigurationWindow33displayFailRestoringPurchaseAlertEN5glape6StringEE3$_0
+ZN9ibispaint19Layer3dToolModalBar27requestPoseBodyMaterialInfoEPNS_12MaterialToolEiE3$_0
+ZN9ibispaint19Layer3dToolModalBar27requestPoseBodyMaterialInfoEPNS_12MaterialToolEiE3$_1
+ZN9ibispaint20TranslateManipulator21drawAxisToFramebufferEPKNS_7Layer3dERKN5glape6VectorEfRKNS4_5ColorESA_SA_SA_PNS4_11FramebufferEPNS_8Object3dEE3$_0
+ZN9ibispaint20TranslateManipulator21drawAxisToFramebufferEPKNS_7Layer3dERKN5glape6VectorEfRKNS4_5ColorESA_SA_SA_PNS4_11FramebufferEPNS_8Object3dEE3$_1
+ZN9ibispaint20TranslateManipulator28drawAxesToHitTestFramebufferEPKNS_7Layer3dERKN5glape6VectorES7_ffPNS4_11FramebufferEPNS_8Object3dEE3$_0
+ZN9ibispaint20TranslateManipulator28drawAxesToHitTestFramebufferEPKNS_7Layer3dERKN5glape6VectorES7_ffPNS4_11FramebufferEPNS_8Object3dEE3$_1
+ZN9ibispaint22MaterialToolWindowItem17refreshSearchViewEN5glape6StringEE3$_0
+ZN9ibispaint22MaterialToolWindowItem17refreshSearchViewEN5glape6StringEE3$_1
+ZN9ibispaint24TransformCommandMeshForm17getProcedureToEndEvE3$_0
+ZN9ibispaint24TransformCommandMeshForm19getProcedureToBeginEvE3$_0
+ZN9ibispaint24TransformCommandMeshForm19getProcedureToBeginEvE3$_1
+ZN9ibispaint24TransformCommandMeshForm22getProcedureToContinueEvE3$_0
+ZN9ibispaint24TransformCommandMeshForm30getProcedureToDrawDivisionallyEvE3$_0
+ZN9ibispaint7Layer3d13updateTextureEbE3$_0
+ZN9ibispaint8EditTool34saveAllVectorLayerBasesToUndoCacheEdNS_13UndoImageTypeENS_13UndoShapeTypeENS_16UndoObject3dTypeENS_17UndoCacheFlagTypeEE3$_0
+ZN9ibispaint8EditTool40saveLayerToUndoCacheBoundingBoxParameterEPNS_5LayerERKN5glape9RectangleENS_13UndoImageTypeENS_13UndoShapeTypeENS_16UndoObject3dTypeEdNS_17UndoCacheFlagTypeERKNSt6__ndk16vectorIfNSB_9allocatorIfEEEEE3$_1
+ZNK5glape13SceneDocument11readNormalsEvE3$_0
+ZNK5glape13SceneDocument13readPositionsEvE3$_0
+ZNK5glape13SceneDocument17readTextureCoordsEvE3$_0
+ZNK9ibispaint10BrushShape23disableRulerTemporarilyEvE3$_0
+ZNK9ibispaint12LayerManager25getClippingReferenceLayerEPKNS_5LayerENS_22ClippingsInComposeTypeEE3$_0
+ZNK9ibispaint12LayerManager25getClippingReferenceLayerEPKNS_5LayerENS_22ClippingsInComposeTypeEE3$_1
+ZNK9ibispaint12LayerManager25getClippingReferenceLayerEPKNS_5LayerENS_22ClippingsInComposeTypeEE3$_2
+ZNK9ibispaint9TextShape23disableRulerTemporarilyEvE3$_0
+\N*^3D
+] to stack and bone node is: 
+_$AssimpFbx$
+_MULE_RELATIVE_COMPOSE
+_cmsVEC3distance
+_cmsVEC3dot
+a_boneIds
+aiAnimation::mMorphMeshChannels is nullptr (aiAnimation::mNumMorphMeshChannels is %i)
+aiAnimation::mMorphMeshChannels[%i] is nullptr (aiAnimation::mNumMorphMeshChannels is %i)
+aiBone::mNumWeights is zero
+aiBone::mWeights[%i].mVertexId is out of range
+aiBone::mWeights[%i].mWeight has an invalid value
+aiCamera::mClipPlaneFar must be >= aiCamera::mClipPlaneNear
+aiGetMaterialColor
+aiGetMaterialFloatArray
+aiGetMaterialIntegerArray
+aiGetMaterialProperty
+aiGetMaterialString
+aiGetMaterialTexture
+aiGetMaterialTextureCount
+aiGetMaterialUVTransform
+aiMaterial::mProperties[%i] is nullptr (aiMaterial::mNumProperties is %i)
+aiMaterial::mProperties[%i].mDataLength is too small to contain a float (%i, needed: %i)
+aiMaterial::mProperties[%i].mDataLength is too small to contain a string (%i, needed: %i)
+aiMaterial::mProperties[%i].mDataLength is too small to contain an integer (%i, needed: %i)
+aiMaterial::mProperties[%i].mDataLength or aiMaterial::mProperties[%i].mData is 0
+aiMesh::mBones is non-null although there are no bones
+aiMesh::mBones is nullptr (aiMesh::mNumBones is %i)
+aiMesh::mBones[%i], name = "%s" has the same name as aiMesh::mBones[%i]
+aiMesh::mFaces[%i] is a LINE but aiMesh::mPrimitiveTypes does not report the LINE flag
+aiMesh::mFaces[%i] is a POINT but aiMesh::mPrimitiveTypes does not report the POINT flag
+aiMesh::mFaces[%i] is a POLYGON but aiMesh::mPrimitiveTypes does not report the POLYGON flag
+aiMesh::mFaces[%i] is a TRIANGLE but aiMesh::mPrimitiveTypes does not report the TRIANGLE flag
+aiMesh::mFaces[%i].mIndices is nullptr
+aiMesh::mFaces[%i].mNumIndices is 0
+aiMesh::mFaces[%i]::mIndices[%i] is out of range
+aiMesh::mMaterialIndex is invalid (value: %i maximum: %i)
+aiMesh::mVertices[%i]: bone weight sum != 1.0 (sum is %f)
+aiMeshMorphAnim::mKeys is nullptr (aiMeshMorphAnim::mNumKeys is %i)
+aiMeshMorphAnim::mKeys[%i].mTime (%.5f) is larger than aiAnimation::mDuration (which is %.5f)
+aiMeshMorphAnim::mKeys[%i].mTime (%.5f) is smaller than aiMeshMorphAnim::mKeys[%i] (which is %.5f)
+aiNode::mMeshes is nullptr for node %s (aiNode::mNumMeshes is %i)
+aiNode::mMeshes[%i] is already referenced by this node %s (value: %i)
+aiNode::mMeshes[%i] is out of range for node %s (maximum is %i)
+aiScene::%s is nullptr (aiScene::%s is %i)
+aiScene::%s[%i] has no corresponding node in the scene graph (%s)
+aiScene::%s[%i] is nullptr (aiScene::%s is %i)
+aiScene::%s[%i]: there are more than one nodes with %s as name
+aiScene::%s[%u] has the same name as aiScene::%s[%u]
+aiScene::%s[%u] is nullptr (aiScene::%s is %u)
+aiScene::mAnimations is non-null although there are no animations
+aiScene::mCameras is non-null although there are no cameras
+aiScene::mLights is non-null although there are no lights
+aiScene::mMaterials is non-null although there are no materials
+aiScene::mMeshes is non-null although there are no meshes
+aiScene::mNumMeshes is 0. At least one mesh must be there
+aiScene::mTextures is non-null although there are no textures
+applyTargetMaterialID
+applyUndoCacheToLayer3d
+bone research: Indices size: 
+certificate exposes no signing digest algorithm, nothing to add to channel binding
+composeCurve
+composeCurveToLayer
+composeLayersFromFixedLayerImageFile
+created new bone 
+duplication of partial key material not supported
+eglBindAPI
+encountered mesh with no faces
+encountered mesh with no vertices
+error setting purpose
+expected material index, ignoring
+expected only a single material index, ignoring all except the first one
+failed to read Geometry object (class: Mesh), no data scope found
+fixComposeAndSaveLastImage
+fixComposeAndSaveLastImageVersion1
+float computeShadowCoefficient(float NdotL,
+glBindAttribLocation
+glBindBuffer
+glBindFramebuffer
+glBindRenderbuffer
+glBindTexture
+glBlendEquation
+glBlendEquationSeparate
+glBlendFuncSeparate
+glBufferData
+id-Gost28147-89-CryptoPro-KeyMeshing
+id-Gost28147-89-None-KeyMeshing
+id-smime-alg-3DESwrap
+id-smime-alg-CMS3DESwrap
+id-smime-alg-ESDHwith3DES
+if (int(mod(maxWeightBoneId, 2.0)) == 0) {
+ignoring additional material layer
+ignoring dummy material layer (all entries -1)
+ignoring empty AnimationStack (using IK?): 
+ignoring material assignments, access type not implemented: 
+invalid purpose
+invalid signer certificate purpose
+isSupportMaterialTree
+mCameras
+mMaterials
+mMeshes
+mNumCameras
+mNumMaterials
+mNumMeshes
+mat4 computeBoneTransform(vec4 boneIds, vec4 weights) {
+material index out of bounds, setting default material
+material/getMaterialsByIDList.jsp?materialIDList=
+material/getMaterialsByTagID.jsp?tagID=
+material/searchMaterialsByName.jsp?q=
+materialCountMap
+materialFileCount
+materialID
+materialList
+materialNameEn
+materialNameJa
+materialType
+mesh_thumb_
+no %s key material available
+no FBXHeaderExtension dictionary found
+no material assigned to mesh, setting default material
+ossl_der_oid_id_alg_CMS3DESwrap
+ossl_ml_dsa_key_compress_decompose
+poseCount
+precision highp float;
+varying vec2		v_texCoordSrc;
+uniform sampler2D	u_textureSrc;
+varying vec2		v_texCoordSel;
+uniform sampler2D	u_textureSel;
+varying vec2		v_texCoordReference;
+uniform sampler2D	u_textureReference;
+varying vec2		v_texCoordHeight;
+uniform sampler2D	u_textureHeight;
+uniform vec2		u_size;
+uniform float		u_flatness;
+uniform float		u_reflaction;
+uniform float		u_distance;
+uniform float		u_highlightCol;
+uniform float		u_highlightSize;
+uniform vec3		u_rayVec;
+uniform float		u_bottomReflect;
+uniform float		u_shadow;
+vec3 getNormalVec(vec2 coordinate) {
+	vec4 src = texture2D(u_textureSrc, coordinate);
+   vec3 normalVec = vec3(src.x - 0.5, src.y - 0.5, src.z / u_flatness);
+	normalVec = normalize(normalVec);
+	return normalVec;
+}vec3 getBottomReflectVec() {
+	vec3 normalVec = getNormalVec(v_texCoordSrc);
+	float nx = normalVec.x;
+	float ny = normalVec.y;
+	float nz = normalVec.z;
+	float selA = texture2D(u_textureSel, v_texCoordSel).a;
+	float reflaction = 1.0 + (u_reflaction - 1.0) * selA;
+	vec4 heightVec = texture2D(u_textureHeight, v_texCoordHeight);
+	float height = 255.0 * (256.0 * heightVec.a + heightVec.b);
+	height = 255.0 * 255.0 * height + 255.0 * (256.0 * heightVec.g + heightVec.r);
+	float sinA = sqrt(nx*nx + ny*ny);
+	float cosA = nz;
+	float sinB = sinA / reflaction;
+	float cosB = sqrt(1.0 - sinB * sinB);
+	float sinC = sinA * cosB - cosA * sinB;
+	float cosC = cosA * cosB + sinA * sinB;
+   float nReflectionX = sinC * (- nx / sqrt(nx*nx + ny*ny));
+   float nReflectionY = sinC * (- ny / sqrt(nx*nx + ny*ny));
+   vec3 nReflectionVec = vec3(nReflectionX, nReflectionY, cosC);
+	return nReflectionVec;
+}vec4 getReferenceCol(vec2 coordinate) {
+	float selA = texture2D(u_textureSel, v_texCoordSel + coordinate).a;
+	float reflaction = 1.0 + (u_reflaction - 1.0) * selA;
+	vec3 normalVec = getNormalVec(v_texCoordSrc + coordinate);
+	float nx = normalVec.x;
+	float ny = normalVec.y;
+	float nz = normalVec.z;
+	vec4 heightVec = texture2D(u_textureHeight, v_texCoordHeight + coordinate);
+	float height = 255.0 * (256.0 * heightVec.a + heightVec.b);
+	height = 255.0 * 255.0 * height + 255.0 * (256.0 * heightVec.g + heightVec.r);
+	float sinA = sqrt(nx*nx + ny*ny);
+	float cosA = nz;
+	float sinB = sinA / reflaction;
+	float cosB = sqrt(1.0 - sinB * sinB);
+	float cosAminusB = cosA * cosB + sinA * sinB;
+	float tanAminusB = sqrt(max(1.0 / (cosAminusB * cosAminusB) - 1.0, 0.0));
+	float xRatio = tanAminusB * (- nx / sqrt(nx*nx + ny*ny));
+	float yRatio = tanAminusB * (- ny / sqrt(nx*nx + ny*ny));
+	vec2 diff = vec2(xRatio, yRatio) * height;
+	float dheight = u_distance;
+	float sinC = cosAminusB * tanAminusB;
+	float cosC = cosAminusB;
+	float sinD = sinC * reflaction;
+	float cosD = sqrt(1.0 - sinD * sinD);
+	float tanD = sqrt(max(1.0 / (cosD * cosD) - 1.0, 0.0));
+	float dxRatio = tanD * (- nx / sqrt(nx*nx + ny*ny));
+	float dyRatio = tanD * (- ny / sqrt(nx*nx + ny*ny));
+	vec2 ddiff = vec2(dxRatio, dyRatio) * dheight;
+	vec2 referencePoint = v_texCoordReference + (diff + ddiff) / u_size;
+   vec4 transparent = texture2D(u_textureReference, fract(referencePoint));
+	return transparent;
+}void main() {
+   vec2 pSize = vec2(0.25, 0.25) / u_size;
+   vec4 transparent1 = getReferenceCol(vec2( 1.0,  1.0) * pSize);
+   vec4 transparent2 = getReferenceCol(vec2( 1.0, -1.0) * pSize);
+   vec4 transparent3 = getReferenceCol(vec2(-1.0,  1.0) * pSize);
+   vec4 transparent4 = getReferenceCol(vec2(-1.0, -1.0) * pSize);
+	transparent1.rgb *= transparent1.a;
+	transparent2.rgb *= transparent2.a;
+	transparent3.rgb *= transparent3.a;
+   transparent4.rgb *= transparent4.a;
+   vec4 transparent = (transparent1 + transparent2 + transparent3 + transparent4) / 4.0;
+	vec3 normalVec = getNormalVec(v_texCoordSrc);
+   vec3 nReflectionVec = getBottomReflectVec();
+   float rdot = dot(nReflectionVec, u_rayVec);
+   float refRatio = max(dot(nReflectionVec.xy, u_rayVec.xy), 0.0);
+   vec4 reflectionLight = refRatio * u_bottomReflect * vec4(vec3(max(rdot, 0.0)), 1.0);
+	vec3 reflectVec = reflect(u_rayVec, normalVec);
+	vec3 eyeVec = vec3(0.0, 0.0, -1.0);
+   float sdot = dot(reflectVec, eyeVec);
+	vec4 specular = u_highlightCol * vec4(pow(max(0.0, sdot), 20.0 * u_highlightSize));
+	float selA = texture2D(u_textureSel, v_texCoordSel).a;
+   vec4 outCol = transparent + selA * (specular + reflectionLight);
+   vec4 shadow = vec4(0.0, 0.0, 0.0, selA * pow((1.0 - pow(normalVec.z, 5.0)), 10.0) * u_shadow );
+   outCol.rgb = (1.0 - shadow.a) * outCol.rgb + shadow.a * shadow.rgb;
+   gl_FragColor = outCol * outCol.a + (1.0 - outCol.a) * vec4(0.0, 0.0, 0.0, 0.0);
+	vec4 src = texture2D(u_textureSrc, v_texCoordSrc);
+   gl_FragColor.a = src.a;
+}
+promotion
+promotionalRewardRight.jsp
+promotional_rewards
+publishPromotionalRewardNonce.jsp
+purpose not unique
+quotesinglbase
+restoreLayer3dInfoPlayingUndoCache
+retrieved bone from lookup 
+saveLayer3dInfoChunk
+serious import issue node for bone was not detected
+source object for model link is neither Material, NodeAttribute nor Geometry, ignoring
+strpbrk
+symbolMaterialID
+symbolMaterialIDMap
+symbolMaterialThumbnailHashMap
+tls13_export_keying_material
+tls13_export_keying_material_early
+tls1_export_keying_material
+u_boneColorEven
+u_boneColorOdd
+u_boneMat[
+u_cameraPos
+u_cameraPosition
+u_materialParams
+u_roughness
+u_roughnessMetallicMap
+u_sceneParams
+u_selectedBoneId
+u_shadow
+u_shadowBiasScale
+u_shadowMap
+u_shadowTexMatrix
+unexpected compose
+uniform float u_shadowBiasScale;
+uniform mat4 u_boneMat[
+uniform mat4 u_shadowTexMatrix;
+uniform sampler2D u_shadowMap;
+unknown purpose id
+unsuitable certificate purpose
+unsupported, newer format version, supported are only FBX 2011, FBX 2012 and FBX 2013 (turn off strict mode to try anyhow) 
+unsupported, newer format version, supported are only FBX 2011, FBX 2012 and FBX 2013, trying to read it nevertheless
+unsupported, old format version, supported are only FBX 2011, FBX 2012 and FBX 2013
+v?V*iK
+varying vec4 v_shadowTexCoord;
+vec3 directLight = baseColorLinear * max(u_NdotL, 0.0) * lightColorLinear * u_lightIntensity * shadowCoef;
+vec3 toneMapped = pbrNeutralToneMapping(hdrLinear);
+~RRM.UniqueMaterial
+
+===== UTF-32 STRINGS (resource keys, UI keys, format tags) =====
+  HistoricalMaterial3dIds:
+  Layer3dSettings:
+  MaterialID:
+  MaterialId:
+  MaterialName:
+  Object3d:
+  Object3dChunks.size:
+  Object3dInfoType:
+  Object3dStates.size:
+  Object3dStates:
+  PoseName:
+  PoseSubChunk:
+  PoseSubChunk: 
+  PoseSubChunk: null
+  PromotionalRewardStatusArray: num:
+  ShadowBlurRadius:
+  ShadowColor:
+  ShadowX:
+  ShadowY:
+  cameraElevation:
+  cameraRotation:
+  cameraSettingsCount:
+  cameraTargetPosition:
+  cameraZoom:
+  currentCameraSettingIndex:
+  favoriteMaterialList:
+  isLayer3d:
+  materialHistoryList:
+  promotionCodePrimeExpireDate:
+ Layer3dSettings:
+ MaterialID:
+ Object3d.size:
+ Object3dChunks.size:
+ Object3dStates.size:
+ promotionCodeProAddOnExpireDate:
+ promotionCodeRemoveAdsAddOnExpireDate:
+!Create Layer3d Info chunk of layer: 
+!Layer3d Info chunk does not exist: 
+%1$04d/%2$02d/%3$02d %4$02d:%5$02d:%6$02d.%7$03d
+%1$lspromotionCodeActivate.jsp
+, size3d=
+.i3d
+/materials/3d/builtin
+3D Layer
+3d_motion
+Add Layer3d Info chunk of layer: 
+Add material
+Apply Pose
+ApplyTextureFrameShadow
+Bone IK
+Bone Rotate
+BrushGroupBrush
+BrushGroupMaterial
+Camera
+CameraFollow
+CameraFollowDirectionOnly
+CameraFollowPositionAndDirection
+Can't get a 3D layer for adding object.
+Can't import scene.
+CanvasAddLayer3d
+CanvasBrushDotMesh1
+CanvasBrushDotMesh2
+CanvasBrushDotMesh3
+CanvasBrushDotMesh4
+CanvasBrushDotMesh5
+CanvasBrushTiltMesh1
+CanvasBrushTiltMesh2
+CanvasBrushTiltMesh3
+CanvasBrushTiltMesh4
+CanvasBrushTiltMesh5
+CanvasBrushVintageDotMesh1
+CanvasBrushVintageDotMesh2
+CanvasBrushVintageDotMesh3
+CanvasBrushVintageDotMeshBlend1
+CanvasBrushVintageDotMeshBlend2
+CanvasBrushVintageDotMeshBlend3
+CanvasBrushVintageTiltMesh1
+CanvasBrushVintageTiltMesh2
+CanvasBrushVintageTiltMesh3
+CanvasBrushVintageTiltMeshBlend1
+CanvasBrushVintageTiltMeshBlend2
+CanvasBrushVintageTiltMeshBlend3
+CanvasCommandFailAlphaLock3d
+CanvasCommandFailClearWhite3d
+CanvasCommandFailInvertColor3d
+CanvasToolLayer3dNeedRasterize
+Canvas_Brush_ApplyTextureFrameShadow
+Canvas_Brush_Color_Bone
+Canvas_Brush_ComposeAtTouchUp
+Canvas_Brush_Diagonal_Shadow_Pen
+Canvas_Brush_FrameShadowAlpha
+Canvas_Brush_FrameShadowAngle
+Canvas_Brush_FrameShadowColor
+Canvas_Brush_FrameShadowDistance
+Canvas_Brush_FrameShadowSize
+Canvas_Brush_SelectFrameShadowColor
+Canvas_Brush_Shadow_Text
+Canvas_Configuration_AddOn_Promotion_Activated
+Canvas_Configuration_AddOn_Promotion_Code
+Canvas_Configuration_AddOn_Promotion_Device_Limit_Reached
+Canvas_Configuration_AddOn_Promotion_Manage_Codes
+Canvas_Configuration_AddOn_Promotion_Request_Failed
+Canvas_Configuration_AddOn_Promotion_Require_Ibis_Account
+Canvas_Configuration_AddOn_Promotion_Use_Code
+Canvas_Configuration_Stylus_3D_Touch_Disabled_Message
+Canvas_Configuration_Stylus_Name_3d_Touch
+Canvas_Effect_Drop_Shadow
+Canvas_Effect_Slider_Shadow
+Canvas_Effect_Switch_Compose
+Canvas_ImportMaterial
+Canvas_MaterialTool_Connecting
+Canvas_MaterialTool_DeleteFavorite
+Canvas_MaterialTool_DeleteFavorite_Message
+Canvas_MaterialTool_DeleteFile_Message
+Canvas_MaterialTool_Favorite
+Canvas_MaterialTool_Invalid_Material
+Canvas_MaterialTool_Invalid_Material_Message
+Canvas_MaterialTool_Invalid_Material_Message_Detail
+Canvas_MaterialTool_NoFavorite
+Canvas_MaterialTool_NoHistory
+Canvas_MaterialTool_NoItems
+Canvas_MaterialTool_NoSearch
+Canvas_MaterialTool_Reading
+Canvas_MaterialTool_ReadingFailed
+Canvas_MaterialTool_ResponseError
+Canvas_MaterialTool_ResponseError_Message
+Canvas_MaterialTool_Timeout
+Canvas_MaterialTool_Timeout_Message
+Canvas_Material_MaxLayer
+Canvas_Material_MaxLayerAlert
+Canvas_TipsFlag_MaterialWindow
+ChunkManageObject3dAdd
+ChunkManageObject3dApplyPose
+ChunkManageObject3dBoneIk
+ChunkManageObject3dBoneRotate
+ChunkManageObject3dChangeLayerSettings
+ChunkManageObject3dDelete
+ChunkManageObject3dDrop
+ChunkManageObject3dDuplicateCamera
+ChunkManageObject3dEditLight
+ChunkManageObject3dFlipHorizontal
+ChunkManageObject3dFocus
+ChunkManageObject3dMoveCamera
+ChunkManageObject3dPaste
+ChunkManageObject3dRemoveCamera
+ChunkManageObject3dRenameCamera
+ChunkManageObject3dRenameObject
+ChunkManageObject3dRotate
+ChunkManageObject3dScale
+ChunkManageObject3dSwitchCamera
+ChunkManageObject3dTranslate
+CombineLayer3dRasterMessage
+CombineLayer3dVectorMessage
+CommandAddLayer3d
+CommandMaterialTool
+Compose layer image to last image with Clipping: 
+Compose layer image to last image with clipping: 
+Compose layer image to last image: 
+Compose to last image: 
+ComposeAtTouchUp
+ComposeDrawing
+ComposeLiquify
+EA3D71
+EditLayer3d
+End saving 3D layer information for layer 
+Failed to get the data of a material.
+Failed to load an image of a material.
+Failed to resize an image of a material.
+Failed to save layer3d info chunks.
+Favorite Material parse error.
+FavoriteMaterial Sub chunk(
+FavoriteMaterialSub chunk(
+Former Layer3d Settings:
+Found Layer3D Info chunk at 
+FrameShadowAngle
+FrameShadowDistance
+FrameShadowSize
+ImplicitlyAddedLayer3d
+KeyboardShortcut_Open_MaterialTool
+Layer3d
+Layer3d Settings:
+Layer3dAddObjectFromMaterialTool
+Layer3dBoneEdit
+Layer3dBoneIk
+Layer3dBoneRotate
+Layer3dCameraDirection
+Layer3dCameraElevation
+Layer3dCameraRotation
+Layer3dCameraZoom
+Layer3dCameraZoomIn
+Layer3dCameraZoomOut
+Layer3dDoubleTapToFocusObject
+Layer3dDropObject
+Layer3dEditCamera
+Layer3dEditLight
+Layer3dEditObject
+Layer3dEditPremiumConfirm
+Layer3dFocusObject
+Layer3dInfoChunk(
+Layer3dInvertHorizontal
+Layer3dObjectGeneric
+Layer3dObjectListAddObject
+Layer3dObjectListDuplicateCamera
+Layer3dObjectListEmpty
+Layer3dObjectListFilter
+Layer3dObjectListFilterFigure
+Layer3dObjectListFilterProp
+Layer3dObjectListFilterType
+Layer3dObjectListRename
+Layer3dObjectListSectionObjects
+Layer3dObjectListSort
+Layer3dObjectListSortAddition
+Layer3dObjectListSortName
+Layer3dObjectListTab
+Layer3dObjectTab
+Layer3dPoseSelect
+Layer3dRotate
+Layer3dScale
+Layer3dScaleRatio
+Layer3dSettingBackground
+Layer3dSettingLightDirection
+Layer3dSettingLightElevation
+Layer3dSettingResetBackground
+Layer3dSettingResetBackgroundConfirm
+Layer3dSettingResetCamera
+Layer3dSettingResetLight
+Layer3dSettingResetLightConfirm
+Layer3dSettingShowGrid
+Layer3dSettingShowGround
+Layer3dSettingShowShadow
+Layer3dSettingShowSky
+Layer3dSettings
+Layer3dSettingsSubChunk(
+Layer3dTapToSelectObject
+Layer3dTranslate
+ManageObject3dChunk
+Material History parse error.
+Material Tags parse error. length: %1$d message: %2$s
+Material3dDownloadMessage
+MaterialHistorySub Sub chunk(
+MaterialHistorySub chunk(
+Materials
+Materials by Tag parse error.
+Mesh Form
+MeshDeform
+Metallic
+Motion
+Move Camera
+Object3d State sub chunk(
+Object3dSubChunk chunk(
+Paywall_Slide_3Dmaterials.jpg
+Paywall_Slide_PrimeMaterials.jpg
+PoseSubChunk
+PoseSubChunk(dataSize=%d)
+PromotionalRewardDeclinePromotionMessage
+PromotionalRewardStatusArray chunk(
+PromotionalRewardStatusSubChunk(
+Quality3d
+Quality3dShapeFocused
+Quality3dTextureFocused
+RasterizeLayer3dInvertVertical
+RasterizeLayer3dRotated
+Roughness
+Search Material parse error.
+SelectFrameShadowColor
+Start applyUndoCacheToLayer3d.
+Start restoreLayer3dInfoPlayingUndoCache.
+Start saving 3D layer information for layer 
+The 3D layer information is invalid.
+TransformToolCalledByMaterialTool
+Ucc object3dInfoType = 
+Undo Layer3d Settings chunk(
+UndoObject3dSubChunk(
+[UCF::compactMain] compose loop (0)
+_compose
+absolute_shadow_size_switch
+add_layer3d_item
+apply_texture_shadow_switch
+bone_edit_button
+bone_edit_mode_segment
+bone_ik_button
+bone_ik_x_slider
+bone_ik_y_slider
+bone_ik_z_slider
+bone_rotate_button
+bone_rotate_x_slider
+bone_rotate_y_slider
+bone_rotate_z_slider
+brush_color_bone.dat
+camera_elevation_slider
+camera_follow_segment
+camera_rotation_slider
+camera_tab_button
+chrome_promotion_conversion
+compose_switch
+drop_shadow_item
+layer_3d
+layer_3d_settings_item
+manipulator_segment
+material
+material/getMaterialTags.jsp
+material_%d
+material_3d
+material_button
+material_window
+materials
+materials_button
+mesh_form_tab
+metallic_slider
+motion_dropdown
+object3d/
+prime_material
+promotional_reward.dat
+promotional_reward.dat.tmp
+reset_camera_button
+roughness_slider
+select_pose_item
+select_shadow_color_switch
+shadow_angle_slider
+shadow_distance_slider
+shadow_size_slider
+shadow_slider
+show_shadow_switch
+thumbnail_3d_motion
+tp_material
+transform_mesh_frame
+transform_mesh_move_handle
+}, elements3d={

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Di chuyển canvas</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>Di chuyển canvas</h1>
+				<p id="pan">Kéo bút của bạn trong khi giữ phím Space. Nếu bạn đang sử dụng chuột, hãy kéo chuột trong khi giữ nút chuột trái</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Phóng to/ thu nhỏ trên canvas</h1>
+				<p id="zoom">Kéo bút của bạn trong khi giữ phím Alt và phím Space. Nếu bạn đang sử dụng chuột, hãy cuộn con lăn chuột lên hoặc xuống.</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Xoay canvas</h1>
+				<p id="rotate">Kéo bút của bạn trong khi giữ phím Shift và phím Space. Nếu bạn đang sử dụng chuột, hãy cuộn con lăn chuột lên hoặc xuống trong khi giữ phím Shift.</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

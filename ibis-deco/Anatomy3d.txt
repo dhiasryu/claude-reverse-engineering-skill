@@ -1,0 +1,919 @@
+================================================================================
+ANALISIS PENUH: FITUR "ANATOMY 3D" / 3D LAYER PADA ibisPaint X 14.1.8
+Studi reverse-engineering statis atas APK + split arm64 + native libibispaint.so
+Folder hasil: ibis-deco/
+Tanggal analisis: 2026-12-23
+================================================================================
+
+0. RINGKASAN EKSEKUTIF
+--------------------------------------------------------------------------------
+- Di dalam APK, tidak ada string literal "anatomy" atau "anatomi". Fitur yang
+  dimaksud pengguna ("mengotak-atik anatomy 3D di kanvas") diimplementasikan
+  oleh subsistem bernama:
+
+      3D Layer / Layer3d  +  3D Material / Object3d / Object3dModel
+      +  Pose / Bone FK  +  Bone IK  +  PBR Skinned-Mesh Renderer
+
+  Di UI, objeknya dibedakan menjadi "Figure" dan "Prop" (Layer3dObjectListFilterFigure
+  / Layer3dObjectListFilterProp), pose diedit lewat "Edit Pose" (Layer3dBoneEdit),
+  rotasi tulang "Rotate"/"Bone Rotate", tarik tulang "Drag"/"Bone IK", dan pose
+  siap pakai lewat "Apply Pose"/"Select Pose". Model "anatomy"/figure tersebut
+  TIDAK dibundel di APK; materi 3D diunduh saat runtime lalu didekripsi dan
+  di-inflate oleh native engine sebelum dimuat ke Assimp/SceneDocument.
+
+- Mesin 3D seluruhnya berada di native C++ dalam split arm64:
+      lib/arm64-v8a/libibispaint.so   (57.423.728 byte, ELF64 AArch64, stripped)
+  APK rilis "ibisPaint.X.apk" dari GitHub ternyata hanya base split (tanpa lib/).
+  Split resmi yang cocok (base SHA-256 identik) diambil dari bundel APKS resmi:
+      config.arm64_v8a.apk, config.en.apk, config.xxhdpi.apk
+  Semua sudah didekode dengan apktool ke apktool-split-*.
+
+- Fitur 3D memakai:
+    * Framework UI/render internal glape (glape::Camera, SceneDrawer,
+      MeshAnimationDrawer, Shader, Framebuffer, dsb.).
+    * Assimp (Open Asset Import Library, (c) 2006-2024) yang di-embed di
+      libibispaint.so untuk membaca scene FBX/glTF/format lain.
+    * OpenGL ES 2/3 (shader GLSL disimpan sebagai string di .so): skinning
+      bone 4-influence, PBR, shadow map, IBL/SH, skybox, ground, outline.
+    * Chunk/format undo ibisPaint: Layer3dInfoChunk, Object3dSubChunk,
+      PoseSubChunk, ManageObject3dChunk, UndoObject3dSubChunk, dll.
+    * File pose biner bermagic "IBPOSE" (version 1); file pose juga di-XOR
+      dengan kunci turunan ID lalu di-zlib-inflate sebelum dibaca
+      BonePoseFile::load.
+    * File material 3D yang di-XOR dengan kunci turunan material ID lalu
+      di-zlib-inflate (XorInputStream + InflaterInputStream) sebelum masuk
+      SceneDocument(Buffer, format=0).
+
+- Semua file terenkripsi yang dibundel di APK sudah didekripsi:
+      res/raw/anime_day.dat, anime_evening.dat, anime_night.dat
+  menjadi PNG valid 8x64 RGBA di decrypted/res/raw/. Tidak ada file terenkripsi
+  lain yang dibundel (lihat DECRYPTED_FILES.txt).
+
+- Hasil dekompilasi:
+    * apktool base + 3 split (smali, res, assets, manifest).
+    * jadx 19.495 file Java; 57 kelas gagal dan berhasil ditambal lewat
+      jadx fallback (0 error) di jadx-fallback/.
+    * Native: simbol lengkap (84.366 baris; 75.809 fungsi), ekstraksi 3D
+      (4.688 baris simbol; 2.465 baris metode per kelas), 1.394 fungsi
+      C pseudo-code hasil Ghidra (1.395 cocok, 1 gagal/timeout; lihat
+      native/decompiled dan native/README.md).
+      Alamat Ghidra = alamat ELF + 0x100000; panggilan PLT di-resolve ke nama
+      simbol di native/plt_thunk_map.tsv.
+
+1. CAKUPAN & ASAL FILE
+--------------------------------------------------------------------------------
+1.1 APK utama
+  Nama        : ibisPaint.X.apk
+  Sumber      : release GitHub .../releases/download/editing/ibisPaint.X.apk
+  Ukuran      : 64.965.274 byte
+  SHA-256     : 1a2c6c44ea21f58546013b656474ce2766aabccde1fff783a0b07db38d19f65f
+  Package     : jp.ne.ibis.ibispaintx.app
+  versionName : 14.1.8
+  versionCode : 1401080089
+  minSdk      : 32
+  targetSdk   : 36
+  Sifat       : base split Play/App Bundle (tanpa lib/, punya
+                com.android.vending.splits.required=true)
+
+1.2 Split resmi pendamping (wajib untuk kode native)
+  Sumber      : bundel APKS resmi 14.1.8 (apkbog), base SHA-256 sama persis
+  config.arm64_v8a.apk : SHA-256 a7c17230606e668cacb13e25da1b725fa2b2e2c610882c7ad1d733a7c6448543
+  config.en.apk        : SHA-256 a13b326f31c1f0de1be987ec0c03c16d63ad5d9d36f2d3b585d1f2a78354d2a2
+  config.xxhdpi.apk    : SHA-256 1c62c62046b7ba565f91603611d8a6ac8e32f954f4b422465ff2cefb5805f7cd
+  Isi lib split arm64 : 16 file .so (termasuk libibispaint.so, tensorflowlite,
+                        crashlytics/applovin/appminsight, buffer_pgl, dll.)
+
+1.3 libibispaint.so
+  Ukuran      : 57.423.728 byte
+  SHA-256     : aa8fe8fb95d337737da7c12e9b8dd5a1edead1bec3941b10790f91f05ba0b660
+  Build ID    : 0aee6e2381f111370cc230e14c7413cd316b3da7
+  ELF         : DYN, AArch64, stripped, soname libibispaint.so
+  NEEDED      : libtensorflowlite_jni.so, libtensorflowlite_gpu_jni.so,
+                liblog.so, libandroid.so, libEGL.so, libGLESv2.so,
+                libOpenSLES.so, libdl.so, libc.so, libm.so
+
+1.4 Java / JNI
+  - Java app ter-obfuscate; package aplikasi muncul sebagai
+    jp/p149ne/ibis/ibispaintx/app/ (106 file Java di jadx) dan ribuan kelas
+    p000/... (5.684+).
+  - Native library dimuat dari smali_classes3/va1.smali:
+        const-string v0, "ibispaint"
+        invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+  - ApplicationUtil (Java) mengembalikan host layanan resmi:
+        getServiceHostName() = "ibispaint.com"
+        getServiceUrl()      = "https://ibispaint.com/"
+    dan URL akun: https://account.ibis.ne.jp
+  - Sebagian besar logika 3D, UI, renderer, jaringan material, dan serialisasi
+    berada di native libibispaint.so (kelas C++ glape::*, ibispaint::*),
+    bukan di bytecode Java. Java menyediakan wrapper aplikasi, resource bahasa
+    (assets/lang/en.txt, dll.), dan beberapa kelas Util/UI.
+
+2. PEMETAAN ISTILAH "ANATOMY 3D" KE KODE
+--------------------------------------------------------------------------------
+Pencarian string "anatomy"/"anatomi" di dex, resources, assets, dan .so: nihil.
+Fitur yang cocok dengan deskripsi "pengguna bisa mengotak-atik anatomy 3D di
+kanvas" adalah sistem 3D Layer yang memuat objek figure/prop ber-skeleton:
+
+  Konsep pengguna        | Implementasi di kode
+  -----------------------+-----------------------------------------------------
+  Layer 3D di kanvas     | ibispaint::Layer3d (turunan Layer, disimpan sebagai
+                         | layer_3d; ada CanvasAddLayer3d / CommandAddLayer3d)
+  Objek anatomy/figure   | ibispaint::Object3d + glape::SceneDocument (mesh,
+                         | skeleton, material). Filter daftar objek:
+                         | Layer3dObjectListFilterFigure = "Figure",
+                         | Layer3dObjectListFilterProp   = "Prop"
+  Model/material 3D      | MaterialInfo + file material (XOR+zlib) + textures;
+                         | diunduh lewat Material3dDownloadCoordinator /
+                         | MaterialDownloader; bukan aset statis APK
+  Pose / postur          | glape::BonePoseFile + BonePoseData (magic IBPOSE),
+                         | PoseSubChunk, applyPose, resetToDefaultPose
+  Memutar tulang (FK)    | Layer3dTool mode Bone + BoneRotateManipulator;
+                         | Object3d::setBoneRotation / getBoneAxisX/Y/Z;
+                         | Object3dModel::setBoneRotation / saveBoneRotation
+  Menarik/menggeser tulang| Layer3dTool mode Bone IK + BoneIkManipulator;
+  (IK)                   | BoneIkEditor (findIkChain, getIkMovableBoneIds,
+                         | setBonePositionByIk); glape::TwoBoneIkSolver::solve
+  Transform objek        | TranslateManipulator, RotateManipulator,
+                         | ScaleManipulator; Object3dModel move/rotate/scale/flip
+  Kamera & cahaya        | Layer3dTool startCameraMode/startLightDirectionMode;
+                         | Camera, EnvironmentGestureControl,
+                         | LightDirectionManipulator
+  Background/grid/shadow | Layer3dSettingsWindow; Layer3dSettingShowGrid/Ground/
+                         | Sky/Shadow/Background; skybox + shadow map shader
+  UI material & pose     | Layer3dToolModalBar::displayMaterialWindow /
+                         | displayPoseMaterialWindow / displayObjectListWindow /
+                         | displayLayer3dSettingsWindow; MaterialTool
+  Premium                | Layer3dEditPremiumConfirm: "Editing a 3D layer is a
+                         | Premium Feature..."; checkProFeatureForOperation()
+  Efek 3D Motion (AI)    | EffectCommand3DMotion / EffectProcessor3DMotion
+                         | (terpisah dari editor anatomy, tetapi memakai scene 3D,
+                         | FootIkPostProcess, MotionRetargetingUtil, dan
+                         | GPU https://gpu.ibispaint.com/{get,upload}Image.py)
+
+3. ARSITEKTUR ENGINE 3D
+--------------------------------------------------------------------------------
+3.1 Lapisan aplikasi / UI native (ibispaint::*)
+  - CanvasView / LayerManager / Layer / LayerFolder: integrasi layer 3D ke
+    dokumen, compositing, undo, clipboard, rasterize.
+  - Layer3d: model layer 3D. Menyimpan daftar Object3d, Setting kamera/cahaya,
+    SceneDrawer, tekstur hasil render, state chunk, cache undo.
+    Method penting (dari simbol): getCamera, getLight, getCameraDistance,
+    setCameraZoom, resetCamera, updateEnvironment, updateSceneSettings,
+    updateObjectDrawers, updateTexture, createRasterizedLayer,
+    restoreFromUndoCacheChunk, invertHorizontal/Vertical, saveObjects,
+    removeObjectById, insertObject, getObjectById, updateSceneSettings.
+  - Object3d: satu objek 3D. Menyimpan SceneDocument, MeshAnimationDrawer,
+    BoneIkEditor, material ID, nama material/pose, posisi/rotasi/skala,
+    object ID.
+    Method penting: createSceneDocumentFromMaterialFile, createSceneDocumentFromFile,
+    applyPoseDataFromFile, applyPoseDataFromChunk, saveBonePoseToChunk,
+    beginBoneRotation, beginBoneIkDrag, setBonePositionByIk, setBoneRotation,
+    getIkMovableBoneIds, getBoneWorldAxis, getWorldPosition, getBoneAxisX/Y/Z,
+    getPostureQuaternion, getMaterialName, getPoseName, setPoseName,
+    createClone, isIkEndEffector.
+  - Object3dModel: manajemen koleksi objek dalam Layer3d:
+    addObject/addObjects/addObjectsCommon, removeObjects, duplicateObjectById,
+    moveObject(s), rotateObject(s), scaleObject(s), flipObjectsHorizontal,
+    selectObject(s)/deselectObjectsAll, focusObjectsByIds, setCurrentObject,
+    saveBoneRotation/saveBonePose/saveBoneIkPosition, setBoneRotation,
+    applyPoseFileToObject3d, applyPosePreview, begin/commit/cancelPosePreview,
+    createManageObject3dChunk/applyManageObject3dChunk, writeAddObjectsChunk,
+    undoChangeLayer3d, switchCameraSetting, applyPasteCameraView,
+    createManageObject3dChunk, assignUniqueDisplayName, resolveObjectDisplayName.
+
+3.2 Editor/interaksi (ibispaint::Layer3dTool & Layer3dToolModalBar)
+  Mode dan alur method (terlihat dari simbol + decompiled C):
+  - startCameraMode / endCameraMode
+  - startLightDirectionMode / endLightDirectionMode
+  - startBoneMode / endBoneMode
+  - switchBoneEditToFk / switchBoneEditToIk
+  - selectBone(Object3d*, Vector) / selectObject(...)
+  - createManipulatorByType(ManipulatorType): membuat Translate/Rotate/Scale/
+    BoneRotate/BoneIk/LightDirection manipulator.
+  - onBoneRotateManipulatorDrag -> Object3dModel::setBoneRotation(...) +
+    saveBoneRotation(...); onBoneRotateManipulatorDragEnd.
+  - onBoneIkManipulatorDrag -> Object3d::setBonePositionByIk(...) +
+    setBoneCenterPosition + Object3dModel::saveBoneIkPosition(...);
+    onBoneIkManipulatorDragEnd.
+  - onTranslateManipulatorDrag / onRotateManipulatorDrag / dragEnd;
+    applyModalTranslatePosition / applyModalScaleValue /
+    applyModalBoneRotationValue (slider UI di modal bar).
+  - getObjectAtTapPosition: render picking pass ke framebuffer, baca piksel
+    (readPickingPixelBuffer -> glReadPixelsToBuffer), ambil ID paling sering
+    (getMostFrequentIdFromPixelBuffer), lalu getObjectById.
+  - selectBone: picking pixel yang sama; ambil ID tulang paling sering
+    (getMostFrequentIdFromPixelBuffer) / second most frequent untuk bidang;
+    jika end-effector -> buat BoneIkManipulator; jika lain -> BoneRotateManipulator.
+  - onLayer3dTapped / onLayer3dDoubleTapped: pilih objek/tulang atau fokus
+    objek.
+  - checkProFeatureForOperation / showProFeatureConfirmAlert (premium).
+
+  Layer3dToolModalBar menyediakan:
+  - displayMaterialWindow / displayObject3dMaterialWindow /
+    displayPoseMaterialWindow / displayObjectListWindow /
+    displayLayer3dSettingsWindow / displayCommandMenu.
+  - Daftar objek: buildSortedFilteredObjects, addObjectListObjectRows,
+    addObjectListCameraRows; filter Figure/Prop; sort Date Added/Name;
+    rename (presentRenameAlert), duplicate camera, add/delete object.
+  - Slider: createTranslateSliders, createRotateSliders, createScaleSlider,
+    createBoneRotateSliders (bone_x/y/z), slider bone IK (bone_ik_x/y/z_slider).
+  - requestPoseBodyMaterialInfo / onPoseBodyMaterialInfoReceived:
+    meminta MaterialInfo "body" untuk pose/prop yang dipilih.
+  - onObject3dMaterialSelected / onObject3dPoseMaterialSelected /
+    onPoseMaterialSelected; commitPosePreviewIfNeeded.
+
+3.3 Gestur & compositing (ibispaint::Layer3dGestureControl)
+  Method: draw3dSceneOnCanvas, drawCore, drawBackground, drawBelowLayers,
+  drawAboveLayers, drawObjectUi, createFramebuffers, renderFramebufferAboveLayers,
+  renderFramebufferBelowLayers, invalidateLayerFramebuffers,
+  handleTouchPressed/Drag/Released/Pan/Pinch/PointerScroll,
+  convertToTexturePosition / convertFromTexturePosition,
+  renderObjectOutline.
+  - draw3dSceneOnCanvas memakai FramebufferScope, BlendScope, DepthTestScope,
+    Clear, SceneDrawer::drawScene, Layer3dUtil::getTextureCoords, lalu
+    menggambar tekstur/objek ke canvas.
+  - Framebuffer terpisah untuk scene 3D, layer di atas, layer di bawah, dan
+    overlay UI objek (ObjectUi), sehingga objek 3D bisa dikomposit dengan layer
+    2D di kanvas dan outline/manipulator tidak ikut ke hasil gambar.
+  - drawObjectUi memakai MeshAnimationDrawer::drawMonoColorMesh dan
+    setTemporaryClipSpaceScale untuk menampilkan objek terpilih/outline.
+  - renderObjectOutline / drawObjectOutlineToCanvas memanfaatkan shader
+    mono-color + screen offset.
+
+3.4 Model scene, impor, dan data
+  - glape::SceneDocument: dokumen scene hasil impor Assimp; anggota skeleton,
+    node, mesh, material, tekstur, animasi.
+    Method kunci: createImporter, readFileToBuffer, loadMaterials,
+    buildNodeIndex, appendNodeIndexEntries, initializeBones, getBoneId,
+    getBoneOffsetMatrix, computeMeshHeight, computeAxisAlignedBoundingBox,
+    traverseNodes, computeBoneTransforms, computeBoneTransformsWithAlignment,
+    computeBoneTransformMatrices, updateBoneTransforms, setNodeTransform,
+    resetToDefaultPose, findRootBonePosition, packRoughnessMetallic,
+    mergeOpacityIntoBaseColor, buildFbxSceneCorrections,
+    applyBindAlignmentRotation, loadEmbeddedTexture.
+  - glape::MeshAnimationDrawer: renderer per objek:
+    initialize, populateAttributesAndIndices, setMeshInformation, createTextures,
+    draw, drawShadowMap, drawMonoColorMesh, drawBoneColored, drawBoneHighlighted,
+    drawAxis, drawRotationCircle, setMotion, applyPose, resetToDefaultPose,
+    computeBoneTransformMatrices, computeAnimationTime, updateMotionBoneTransforms,
+    prepareRetargetingTarget, setMetallic/Roughness/Reflectance, getBoneBuffer,
+    getPositionBuffer, getIndexBuffer, getMeshBoundingBox, getMeshHeight.
+  - Data pendukung: VertexBoneData, BoneTransform, BonePoseData, BonePoseFile,
+    MeshPbrMaterial, PbrMaterialData, Line3D, SkinnedMeshShader,
+    SkinnedMeshBoneHighlightShader, SkinnedMeshBoneColoringShader,
+    SkinnedMeshShadowMappingShader, MonoColorMeshShader, FootIkPostProcess,
+    MotionRetargetingUtil, BindPoseBoneTransforms, FootIkConfig.
+  - Kamera: glape::Camera (buildViewMatrix, buildProjectionMatrixPerspective,
+    buildProjectionMatrixOrthographic, buildViewProjectionMatrix,
+    normalizedDeviceCoordToWorldRay, worldToNormalizedDeviceCoord,
+    computeAxis), CameraFollowController (mode CameraFollowDirectionOnly/
+    PositionAndDirection), konstanta CAMERA_POSITION_BASIS dan
+    CAMERA_TARGET_POSITION_DEFAULT.
+
+3.5 import 3D (Assimp)
+  - `SceneDocument::createImporter()` memanggil `Assimp::Importer` dan
+    `SetPropertyInteger` untuk opsi impor.
+  - String Assimp yang tertanam: "Open Asset Import Library (Assimp)",
+    "FBX FOV unspecified...", "Kaydara FBX Binary", "Autodesk FBX Importer",
+    "gltf", "$mat.gltf.alphaMode", "$mat.gltf.alphaCutoff",
+    "$mat.metallicFactor", "$mat.roughnessFactor",
+    "AI_CONFIG_FBX_USE_SKELETON_BONE_CONTAINER",
+    "LimitBoneWeightsProcess", "SplitByBoneCountProcess",
+    "ArmaturePopulate", "SkeletonMeshBuilder", dll.
+  - Importer mendukung FBX 2011/2012/2013 (strict/non-strict), glTF/GLB,
+    3DS Max PBR, dan format Assimp umum lain. Proses FBX correction
+    (`buildFbxSceneCorrections`) menangani pivot, bone container, empty bones,
+    embedded textures, orientasi sumbu.
+  - Material PBR diambil dari aiMaterial: aiGetMaterialTextureCount,
+    aiGetMaterialTexture, aiGetMaterialColor/String/FloatArray/IntegerArray,
+    GetEmbeddedTextureAndIndex/loadEmbeddedTexture; roughness+metallic
+    dipadukan ke `u_roughnessMetallicMap` (packRoughnessMetallic), opacity
+    digabung ke base color (mergeOpacityIntoBaseColor).
+
+4. FORMAT FILE & ALUR DEKRIPSI
+--------------------------------------------------------------------------------
+4.1 File material 3D (runtime, bukan di APK)
+  - Path builder: ibispaint::ApplicationUtil::ensure3dMaterialFilePath(int, int,
+    MaterialType) dan getDownloadingMaterialFilePath / getDownloadedMaterialFilePath.
+  - Marker format/path yang ditemukan di native string (UTF-32/ASCII):
+        /materials/3d/builtin     material_%d
+        .i3d                     material
+        object3d/                material_3d
+        layer_3d
+  - Bukti dekompilasi `Object3d::createSceneDocumentFromMaterialFile`
+    (ELF 0x01ADCD30, Ghidra 0x01BDCD30, file C:
+    01bdcd30___ZN9ibispaint8Object3d35createSceneDocumentFromMaterialFileEv.c):
+      1. Material ID diambil dari objek (float/uint di +0x58); harus > 0.
+      2. Path file material dibentuk lewat ApplicationUtil::
+         ensure3dMaterialFilePath(..., materialID, MaterialType(3)).
+      3. File dicek keberadaannya (FileUtil::isExists), dibuka dengan
+         FileInputStream.
+      4. Stream dibungkus:
+           glape::XorInputStream(InputStream&, long key, bool = true)
+           key = (uint64)materialID * 0x2Dbb1E15 + 0x2003A337
+         lalu:
+           glape::InflaterInputStream(InputStream&, bool = true)  // zlib
+      5. Dibaca per blok 0x2000 byte ke ByteArrayOutputStream.
+      6. Buffer hasil dekompresi dimasukkan ke:
+           glape::SceneDocument(Buffer&&, SceneFormatType = 0)
+           lalu SceneDocument::computeMeshHeight().
+      7. Jika file tidak ada / gagal, SceneDocument tidak dibuat (objek belum
+         siap; Material3dDownloadCoordinator akan menawarkan unduhan).
+  - Artinya file material 3D yang diunduh berformat biner ter-XOR lalu
+    terkompresi zlib; isinya adalah scene yang dibaca Assimp beserta
+    material/tekstur (embedded texture didukung). Kunci XOR bergantung pada
+    material ID, sehingga setiap material praktis punya kunci berbeda.
+  - Catatan: file material TIDAK ada di APK; semua model anatomy/figure/prop
+    berasal dari server material dan disimpan di cache/download setelah
+    diunduh. Karena itu tidak ada file .i3d yang bisa didekripsi lokal dari APK.
+
+4.2 File pose biner "IBPOSE"
+  - Dimuat oleh `MaterialTool::loadBonePoseFile(File const&, long id)`
+    (ELF 0x021BB710, Ghidra 0x022BB710): FileInputStream -> XorInputStream
+    (key = (long)id * 0x2DBB1E15 + 0x2003A337, argumen bool 0) ->
+    InflaterInputStream (zlib, bool 0) -> `BonePoseFile::load`.
+    Jadi file pose juga ter-XOR + terkompresi zlib, dengan pola kunci yang
+    sama seperti file material.
+  - Isi file pose dibaca oleh `glape::BonePoseFile::loadFromStream(InputStream*)`
+    (ELF 0x02C72E30, Ghidra 0x02D72E30).
+  - Urutan pembacaan dari decompiled:
+        header 6 byte  : dibaca sebagai int32 + int16; harus 0x4F504249 dan
+                         0x4553 -> little-endian "IBPOSE"
+        version (int32): harus 1 (jika bukan -> "Unsupported bone pose file
+                         version")
+        headerExtraSize (uint32): harus < 0x10001 (<= 65536); jika >0 di-skip
+                         (error "Invalid bone pose file: header extra size too
+                         large")
+        poseCount (uint32): harus < 0x401 (<= 1024; error "too many poses")
+        recordExtraSize (uint32): harus < 0x10001 (error "record extra size too
+                         large")
+        lalu tiap pose berisi nama tulang (string) + Quaternion rotasi
+        (BonePoseData), dst.
+  - String error lain: "Invalid bone pose file: bad magic number".
+  - Disimpan/dipulihkan ke chunk lewat PoseSubChunk::setFromBonePoseFile /
+    BonePoseFile::saveToStream / saveRaw.
+  - File pose dipakai oleh `MaterialTool::loadBonePoseFile(File const&, long)`,
+    `Object3dModel::applyPoseFileToObject3d`, `Object3dModel::applyPosePreview`
+    lalu `MeshAnimationDrawer::applyPose(vector<BonePoseData>)` dan
+    `Object3d::setPoseName(...)`.
+
+4.3 Enkripsi resource APK
+  - Tiga file `res/raw/anime_*.dat` terenkripsi dengan LCG Java Random 48-bit
+    (detail di DECRYPTED_FILES.txt) dan sudah didekripsi ke PNG.
+  - Enkripsi string native: `glape::StringUtil::decodeXorString /
+    encodeXorString / decodeXorCString / encodeXorCString`; `XorInputStream` /
+    `XorOutputStream` juga dipakai untuk data biner (material 3D).
+  - OpenSSL/curl ada di dalam .so (AES, TLS, HTTP) untuk kebutuhan jaringan,
+    bukan untuk resource statis di APK.
+
+5. SISTEM MATERIAL 3D (UI, JARINGAN, CACHE, UNDUHAN)
+--------------------------------------------------------------------------------
+5.1 Struktur data MaterialInfo
+  - `MaterialInfo::tryFromJson` (ELF 0x021A91B4) mem-parse JSON picojson menjadi
+    MaterialInfo. Key yang dirujuk di string/decompiled:
+        materialID / materialIDList          materialType
+        materialNameEn, materialNameJa       modelName
+        bodyTagPath, body                    poseCount
+        materialFileCount, materialList      searchTag
+        tagNameEn, tagNameJa                 isSupportMaterialTree
+        symbolMaterialID                     thumbnailHash/downloadURL/downloadUrl
+  - `MaterialInfo::getName()` memilih nama sesuai bahasa (En/Ja);
+    `parseBodyTagPath()` + `getBodyTagName()` mengurai path tag tubuh
+    (dipakai untuk mencocokkan material "body" dengan pose/prop figure).
+  - Tag material: MaterialTagInfo (addMaterial, getArtCount, getName) dan
+    TaggedMaterialManager (requestTags, getURL, isDownloaded, addFavoriteMaterial,
+    loadDownloadedMaterialThumbnail, deleteFile, tag/material maps).
+
+5.2 Endpoint jaringan (path ditemukan sebagai string di native)
+      material/getMaterialTags.jsp
+      material/getMaterialsByTagID.jsp?tagID=...
+      material/getMaterialsByIDList.jsp?materialIDList=...
+      material/searchMaterialsByName.jsp?q=...
+    Parameter tambahan yang muncul: `&materialType=`, `/api/`.
+    Host layanan di Java: ApplicationUtil::getServiceHostName() = ibispaint.com,
+    getServiceUrl() = https://ibispaint.com/; native juga menyimpan prefiks `/api/`.
+    Request tag: MaterialTagsRequest::createRequestUri / createRequestBody /
+    onSucceedParseJson / onFailParseJson / parseSuccessResponseBody; dikirim
+    via AppHttpRequest. Decompiled createRequestUri memakai
+    ApplicationUtil::getApplicationVersionNumberString(),
+    ApplicationUtil::getPlatformType(), glape::Url, dan
+    HttpRequest::createRequestParameterList (parameter versi/platform).
+    Request pencarian (MaterialTableHolder/MaterialTableItem/refreshSearchView)
+    memakai endpoint searchMaterialsByName.jsp.
+  - Efek 3D Motion memakai host terpisah:
+      https://gpu.ibispaint.com/getImage.py
+      https://gpu.ibispaint.com/uploadImage.py
+    (lihat bagian 10).
+
+5.3 Alur unduh material yang belum ada
+  - `Material3dDownloadCoordinator` (ELF/Ghidra sekitar 0x01ADB.../0x01BDB...):
+      requestBaseUrl / startDownloads / prepareDownloadCandidates / finalizeQueue
+      onRequestTagsSuccess / onRequestTagsFailed / onParseTagFailed /
+      onServerMaintenance / onDownloadMaterialCompleted / Failed / Cancelled /
+      clearPendingDuplicate / refreshLayer3dTexturesAfterDownload /
+      handleBaseUrlFailure / onAlertBoxButtonTapped.
+  - Decompiled `startDownloads` memanggil:
+      TaggedMaterialManager::isDownloaded(id, MaterialType)
+      MaterialDownloader(id, MaterialType, CanvasView*, TaggedMaterialManager*)
+      TaggedMaterialManager::requestTags(MaterialTagInfo)
+      AlertBox / StringUtil::localize untuk pesan (Material3dDownloadMessage:
+      "The required 3D materials have not been downloaded. Would you like to
+      download them?")
+  - Alur: saat layer/objek 3D membutuhkan material ID yang belum terdeteksi,
+    coordinator mengumpulkan kandidat (prepareDownloadCandidates/finalizeQueue),
+    meminta daftar tag/material, membuat MaterialDownloader untuk tiap material
+    yang belum ada. `MaterialDownloader::startDownload` (ELF 0x021A4184)
+    memanggil TaggedMaterialManager::getURL(materialID, TaggedMaterialType),
+    membuka FileOutputStream(getDownloadingMaterialFilePath), membuat
+    HttpRequest(url) + setBodyStream + addCustomRequestHeaders + start(),
+    dengan GlapeWaitIndicatorScope/progress bar. Saat HTTP 200,
+    `MaterialDownloader::save3dMaterialFromTemporaryFile` memindahkan file
+    sementara ke path final lewat ApplicationUtil::ensure3dMaterialFilePath/
+    getDownloadingMaterialFilePath/getDownloadedMaterialFilePath + FileUtil.
+    Setelah selesai, `refreshLayer3dTexturesAfterDownload`
+    memanggil Layer3d::updateTexture(true), CanvasView::updateLayer3dBar(),
+    dan menandai MetaInfo `HistoricalMaterial3dIds:` agar material yang pernah
+    dipakai tidak hilang saat membuka ulang karya.
+  - Penanganan gagal: onDownloadMaterialFailed/Cancelled, onRequestTagsFailed,
+    onParseTagFailed, onServerMaintenance (pesan maintenance),
+    handleBaseUrlFailure; UI menampilkan alert (Canvas_MaterialTool_ResponseError,
+    Timeout, ReadingFailed, Invalid_Material, dll.).
+  - Batas: `Canvas_Material_MaxLayer` / `Canvas_Material_MaxLayerAlert`
+    ("You cannot add a material due to layer count reaches maximum count...")
+    membatasi penambahan material/layer saat jumlah layer maksimum.
+    Material3dDownloadCoordinator juga punya `clearPendingDuplicate` untuk
+    duplikat antrean.
+
+5.4 Material UI
+  - MaterialTool: initialize, doOpenMaterialToolWindow, request3dMaterialInfos,
+    findCached3dMaterialInfo, disposeMaterial3dInfoRequest, on3dMaterialSelected,
+    on3dPoseMaterialSelected, applyMaterialNameToObjects,
+    resolveBaseNameFromMaterial, loadBonePoseFile.
+  - Tab/daftar: MaterialTableHolder, MaterialTableItem, MaterialHistoryTableHolder,
+    FavoriteMaterialTableHolder, MaterialSelectionListener; pencarian
+    (refreshSearchView), favorit (addFavoriteMaterial), riwayat.
+  - String UI: "3D Material", "Import Material", "Add material",
+    "Select Pose", "Apply Pose", "Favorite", "No items", "No search",
+    "No history", "No favorite", "Connecting", "Reading", "ReadingFailed",
+    "ResponseError", "Timeout", "Invalid Material".
+  - Material premium/prime: key `prime_material`, `tp_material`,
+    `symbolMaterialID`; paywall assets `Paywall_Slide_3Dmaterials.jpg`,
+    `Paywall_Slide_PrimeMaterials.jpg`.
+
+6. RENDERER 3D & SHADER (GLSL DI libibispaint.so)
+--------------------------------------------------------------------------------
+6.1 Pipeline gambar
+  - Layer3dGestureControl::draw3dSceneOnCanvas:
+      FramebufferScope -> BlendScope/DepthTestScope -> clear ->
+      glape::SceneDrawer::drawScene() -> Layer3dUtil::getTextureCoords ->
+      gambar tekstur/objek ke canvas.
+  - SceneDrawer memiliki MeshAnimationDrawer untuk tiap objek.
+  - MeshAnimationDrawer::draw(...) menggambar mesh ter-skinning:
+      vertex skinned -> fragment PBR + shadow + IBL -> framebuffer layer/UI.
+  - drawShadowMap merender depth dari sudut cahaya memakai
+    SkinnedMeshShadowMappingShader; hasilnya dipakai untuk Bayangan.
+  - drawBoneColored / drawBoneHighlighted / drawBoneColoringShader:
+      menampilkan tulang berwarna (even/odd) dan highlight tulang terpilih
+      (u_selectedBoneId).
+  - drawMonoColorMesh + SkinnedMeshShader/MonoColorMeshShader: outline/picking/
+      mono-color; `setTemporaryClipSpaceScale`, `u_screenOffset`.
+  - GlState/Framebuffer/UniformVariablesScope/VertexAttributeScope mengatur
+    state GLES; buffer posisi, normal, UV, bone ID+weight, index.
+
+6.2 Vertex skinning (dari string shader asli)
+  - Atribut: `a_position`, `a_normal`, `a_texCoord`, `a_boneIds` (vec4),
+    `a_weights` (vec4), `a_tangent`.
+  - Shader:
+        uniform mat4 u_boneMat[/* jumlah bone didukung */];
+        mat4 computeBoneTransform(vec4 boneIds, vec4 weights) {
+            mat4 boneTransform = mat4(0.0);
+            for (...) boneTransform += u_boneMat[int(boneIds[i])] * weights[i];
+            return boneTransform;
+        }
+        void main() {
+            mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+            vec4 worldPos = boneTransform * vec4(a_position, 1.0);
+            gl_Position = u_perspective * worldPos;
+            v_normal = (boneTransform * vec4(a_normal, 0.0)).xyz;
+            v_shadowTexCoord = u_shadowTexMatrix * u_lightMatrix * worldPos;
+            ...
+        }
+  - SkinnedMeshShader::getSupportedBoneCount membatasi jumlah bone per draw
+    (boneMat array diisi per batch).
+  - Highlight tulang terpilih (BoneHighlight shader):
+        for i in 0..3: if abs(a_boneIds[i] - u_selectedBoneId) < 0.5:
+            selectedWeight += a_weights[i];
+      lalu warna highlight dicampur; shader coloring memakai
+      `u_boneColorEven` / `u_boneColorOdd` dan `v_color = ...`.
+
+6.3 Fragment PBR + bayangan + IBL
+  - Tekstur/parameter:
+        u_texture (base color), u_baseColorFactor (vec4)
+        u_normalMap, TBN (v_tangent/v_bitangent/v_normal)
+        u_roughnessMetallicMap: r = roughness, g = metallic
+        roughness = roughMetal.r * u_materialParams.x
+        metalness = roughMetal.g * u_materialParams.y
+        reflectance = u_materialParams.z; alphaCutoff = u_materialParams.w
+        u_sceneParams: (lightIntensity, iblIntensity, shadowBiasScale, alphaMix)
+        u_lightVector, u_lightColor, u_cameraPosition
+        u_sh0/u_sh1/u_sh2, u_skyZenith/u_skyHorizon/u_skyBelow, u_skyboxCenter
+  - Alpha cutoff: `if (baseColor.a < u_materialParams.w) discard;`
+  - BRDF Cook-Torrance/GGX-like:
+        microfacetDistribution(alpha, NdotH) = alpha^2 / (PI * b^2)
+        geometricOcclusion(...) (Smith-like)
+        specular(N,V,H,NdotL,f,roughness) = d * g * f
+        fresnel0(baseColor, metalness, reflectance)
+        specularReflection(baseColor, metalness, reflectance, LdotH)
+        diffuse(baseColor, metalness)
+        brdf = fd * (1 - f) + fr
+  - Direct light:
+        NdotL = dot(N, L)
+        lightContribution = lightColorLinear * u_sceneParams.x * PI
+        directLight = max(NdotL,0) * lightContribution * brdf * shadowCoef
+  - IBL:
+        evaluateIrradianceSH(n) = u_sh0 + u_sh1 * n.y
+                                  + u_sh2 * (3.0 * n.y * n.y - 1.0)
+        diffuseColor = baseColor.rgb * (1 - metalness)
+        iblDiffuse = irradiance * diffuseColor / PI
+        prefilteredDFG(roughness, NoV) (kuadratik aproksimasi)
+        f0 = fresnel0(...); specularColor = f0 * dfg.x + dfg.y
+        evaluateSpecularLD(R, roughness): pilih warna langit/horizon/bawah
+        berdasarkan R.y; iblSpecular = LD * specularColor
+        ibl = (iblDiffuse + iblSpecular) * u_sceneParams.y
+        hdrLinear = directLight + ibl
+  - Tone mapping: `pbrNeutralToneMapping` (Khronos PBR Neutral) + konversi
+    linear<->sRGB; alpha akhir = mix(1, baseColor.a, u_sceneParams.w).
+  - Shadow mapping:
+        vertex: v_shadowTexCoord = u_shadowTexMatrix * u_lightMatrix * worldPos
+        fragment: computeShadowCoefficient(NdotL, u_shadowBiasScale,
+                                           v_shadowTexCoord, u_shadowMap)
+        sampling texture2DProj(shadowMap, coord), loop sampleCount (PCF),
+        shadowCoef = 1.0 - shadowCount/sampleCount;
+        cek batas x/y/z dan w <= 0.
+        Konstanta: SkinnedMeshShader::SHADOW_MAP_SIZE, SHADOW_MAP_MATRIX.
+  - Shader lingkungan:
+        Skybox: `u_skyboxCenter`, `u_skyZenithColorP`, `u_skyHorizonColorP`,
+                `u_skyBelowHorizonColorP`, elevationNorm, `h = v_position.y -
+                u_skyboxCenter.y`, distance; interpolasi horizon-zenith.
+        Ground: `u_alphaUnderGround`, `u_cameraPos`; membuat permukaan tanah
+                transparan/tersembunyi saat kamera di bawah tanah.
+        Grid/axis/manipulator: `drawAxis`, `Line3D`, shader mono-color.
+        Outline/UI: `u_screenOffset`, `setTemporaryClipSpaceScale`.
+  - File bukti shader lengkap: native/shaders_3d.txt (kode GLSL diekstrak
+    dengan offset file di libibispaint.so).
+
+7. CARA KERJA FITUR: DARI TAMBAH LAYER SAMPAI EDIT ANATOMY/POSE
+--------------------------------------------------------------------------------
+Langkah end-to-end berdasarkan simbol, string UI, dan dekompilasi:
+
+1) Tambah 3D Layer
+   - Perintah `CommandAddLayer3d` / `CanvasAddLayer3d` ("Add 3D Layer",
+     "Added a 3D layer.") membuat ibispaint::Layer3d, informasi layer lewat
+     Layer3dInfoChunk, dan menambahkan gestur/renderer Layer3dGestureControl.
+   - Jika belum ada objek, layer kosong; prompt "You can add objects from the
+     Material tool" (Layer3dAddObjectFromMaterialTool).
+
+2) Buka Material tool dan pilih Figure/Prop
+   - Layer3dToolModalBar / MaterialTool meminta daftar material ke server
+     (tag/search/by-ID) dan menampilkan kategori Figure/Prop.
+   - MaterialInfo memberi `materialID`, nama, `modelName`, `bodyTagPath`,
+     `poseCount`, `materialList`, dll.
+   - Jika material belum terunduh:
+       Material3dDownloadCoordinator::requestBaseUrl/startDownloads ->
+       MaterialDownloader -> simpan file .i3d-like (XOR+zlib) ->
+       refreshLayer3dTexturesAfterDownload -> Layer3d::updateTexture.
+   - `MaterialTool::on3dMaterialSelected` / `on3dPoseMaterialSelected` /
+     `Object3dModel::addObjectsCommon` membuat Object3d dengan material ID,
+     memanggil `Object3d::createSceneDocumentFromMaterialFile`, lalu
+     `MeshAnimationDrawer` dan `SceneDrawer::addMeshDrawer`.
+   - Material dengan `bodyTagPath` dipakai oleh
+     `Layer3dToolModalBar::requestPoseBodyMaterialInfo` untuk memuat material
+     tubuh pasangan pose (biasanya Figure).
+   - Objek masuk daftar Object3dModel; nama dibuat unik lewat
+     assignUniqueDisplayName; `MetaInfoChunk::addHistoricalMaterial3dIds`.
+
+3) Pilih objek / tulang di kanvas
+   - Sentuhan ditangani Layer3dGestureControl (konversi posisi ke koordinat
+     tekstur 3D) -> Layer3dTool::onLayer3dTapped.
+   - getObjectAtTapPosition merender pass picking (ID objek sebagai warna) ke
+     framebuffer, membaca piksel, memilih ID terbanyak, lalu
+     Object3dModel::selectObject + createTranslate/Rotate/Scale manipulator.
+   - Bila mode Bone aktif, selectBone merender picking tulang, mengambil ID
+     tulang, lalu:
+        * end-effector -> BoneIkManipulator
+        * tulang lain -> BoneRotateManipulator
+   - Tap dua kali: focusObjectAtTapPosition / focusCurrentObject (kamera
+     menyorot objek), sesuai string "Double-tap to focus an object".
+
+4) Transform objek (di luar pose)
+   - Translate/Rotate/Scale manipulator menggambar sumbu/lingkaran ke
+     framebuffer hit-test (`drawAxesToHitTestFramebuffer`,
+     `drawHitTestCircleToFramebuffer`), menentukan sumbu terpilih
+     (`determineSelectedAxis`, `computeAxisPlaneNormal`), lalu drag memanggil
+     Object3dModel::moveObject(s)/rotateObject(s)/scaleObject(s) dan menyimpan
+     ManageObject3dChunk untuk undo.
+   - Flip horizontal (`flipCurrentObjectHorizontally` /
+     flipObjectsHorizontal), drop ke ground (`dropSelectedObject`), delete
+     (`deleteCurrentObject`), focus, duplicate, rename tersedia di Object List.
+   - Slider modal: Translate X/Y/Z, Rotate, Scale, Bone Rotate X/Y/Z, Bone IK
+     X/Y/Z; perubahan dikonversi ke method applyModal*.
+
+5) Edit pose / anatomy (FK)
+   - `Layer3dTool::startBoneMode` membersihkan manipulator lain lalu menyiapkan
+     BoneRotate/BoneIkManipulator dan modal bar; `switchBoneEditToFk` vs
+     `switchBoneEditToIk` memilih mode.
+   - Pilih tulang -> rotasi sumbu lokal (getBoneAxisX/Y/Z,
+     getPostureQuaternion) -> onBoneRotateManipulatorDrag:
+        * Object3dModel::setBoneRotation(Object3d*, boneId, axisVector, angle)
+        * di dalamnya: BoneIkEditor::computeIkLocalTransform,
+          SceneDocument::setNodeTransform(namaNode, Matrix4),
+          SceneDocument::computeBoneTransforms(...), Quaternion rotasi,
+          Bentuk PoseSubChunk (BonePoseData: nama tulang + Quaternion)
+        * Object3dModel::saveBoneRotation -> Layer3d::updateTexture(true)
+   - Slider X/Y/Z memanggil applyModalBoneRotationValue -> Quaternion(axis,angle)
+     -> Object3dModel::setBoneRotation.
+   - Mode Bone memakai `BoneTransform`/`BonePoseData` per tulang; mesh
+     di-update lewat MeshAnimationDrawer::applyPose / computeBoneTransformMatrices
+     dan di-render ulang ke tekstur layer.
+
+6) Edit pose dengan IK (drag end-effector)
+   - `Layer3dTool::onBoneIkManipulatorDrag`:
+        Object3d::setBonePositionByIk(targetVector)
+        BoneIkManipulator::setBoneCenterPosition(...)
+        Object3dModel::saveBoneIkPosition(...)
+   - Di `BoneIkEditor::setBonePositionByIk`:
+        * MeshAnimationDrawer::getBoneTransform / BoneTransform chain
+        * BoneIkEditor::findIkChain(boneTransforms, endBoneId) (dan
+          findIkChainForBone) mencari rantai dua tulang (root -> mid -> end)
+        * getIkMovableBoneIds / isIkEndEffector menentukan tulang yang boleh
+          digerakkan
+        * glape::TwoBoneIkSolver::solve(posRoot, posMid, posEnd, target,
+          ... , TwoBoneIkResult*):
+              - hitung panjang L1=root-mid, L2=mid-end; validasi > 1e-6
+              - clamp jarak target ke [|L1-L2|+1e-4, L1+L2-1e-4]
+              - law of cosines untuk sudut siku
+              - computeMiddleRotation, computeRootRotation,
+                applyPoleVectorTwist, computeFallbackBendAxis
+              - hasil: dua Quaternion (root dan middle)
+        * BoneIkEditor::computeIkLocalTransform mengubah hasil solver menjadi
+          transform lokal; SceneDocument::setNodeTransform +
+          computeBoneTransforms; Object3d::setBonePositionByIk mengembalikan
+          gerakan ke mesh.
+   - Setelah drag selesai: Object3dModel::saveBoneIkPosition -> PoseSubChunk +
+     Layer3d::updateTexture + undo chunk (UndoObject3dSubChunk).
+
+7) Terapkan pose siap pakai ("Apply Pose")
+   - `MaterialTool::loadBonePoseFile(File, long)` memuat file .ibpose/pose
+     biner bermagic IBPOSE lewat BonePoseFile::loadFromStream.
+   - `Object3dModel::applyPoseFileToObject3d` / applyPosePreview:
+        * loadBonePoseFile -> vector<BonePoseData>
+        * MeshAnimationDrawer::applyPose(vector<BonePoseData>)
+        * Object3d::setPoseName(namaPose)
+        * savePoseAndUpdateTexture; preview dibatalkan/di-commit lewat
+          begin/commit/cancelPosePreview dan commitPosePreviewIfNeeded.
+   - Pose disimpan di PoseSubChunk (setFromBonePoseFile / saveBonePoseToChunk)
+     dan ikut dalam Layer3dInfoChunk/undo.
+   - String UI: "Apply Pose" (ChunkManageObject3dApplyPose), "Select Pose"
+     (Layer3dPoseSelect), "Edit Pose" (Layer3dBoneEdit).
+
+8) Kamera, cahaya, background, lantai, bayangan
+   - startCameraMode: EnvironmentGestureControl menangani gesture kamera:
+     onCameraDollyTransform (zoom), onCameraRotationElevationTransform
+     (horizontal/vertikal), onCameraTrackCraneTransform (geser target);
+     CameraFollowController mendukung CameraFollowDirectionOnly dan
+     CameraFollowPositionAndDirection.
+   - startLightDirectionMode: LightDirectionManipulator +
+     onLightDirectionChanged(azimuth, elevation) mengubah arah cahaya;
+     slider camera_rotation_slider, camera_elevation_slider,
+     camera_follow_segment.
+   - Layer3dToolModalBar::displayLayer3dSettingsWindow mengatur Background,
+     Show Grid, Show Ground, Show Shadow, Show Sky, Azimuth, Elevation Angle,
+     Reset Camera/Light/Background (dengan konfirmasi).
+   - String/slider: shadow_size_slider, shadow_distance_slider,
+     shadow_angle_slider, shadow_slider, show_shadow_switch,
+     apply_texture_shadow_switch, select_shadow_color_switch,
+     absolute_shadow_size_switch, reset_camera_button.
+
+9) Render akhir ke kanvas & penyimpanan
+   - Layer3dGestureControl menggambar scene 3D ke framebuffer terpisah,
+     mengomposit dengan layer di atas/bawah, menggambar UI/outline hanya di
+     layer tampilan.
+   - Layer3d::updateTexture(true) memperbarui tekstur/thumbnail layer;
+     CanvasView::updateLayer3dBar() memperbarui toolbar.
+   - Saat layer 3D digabung ke raster/vector: CombineLayer3dRasterMessage /
+     CombineLayer3dVectorMessage meminta konfirmasi, hasilnya layer raster;
+     rotasi 90° / flip vertikal memicu CanvasToolLayer3dNeedRasterize /
+     RasterizeLayer3dInvertVertical / RasterizeLayer3dRotated.
+   - 3D Layer tidak bisa di-alpha-lock, invert color, atau clear-white
+     (CanvasCommandFail*3d).
+   - Serialisasi dokumen/undo: Layer3dInfoChunk, Layer3dSettingsSubChunk,
+     Object3dSubChunk, Object3dStateSubChunk, PoseSubChunk,
+     ManageObject3dChunk, UndoObject3dSubChunk, UndoLayer3dSettingsSubChunk,
+     FavoriteMaterialSubChunk / MaterialHistorySub chunk (format .ibisPaint).
+     String debug format: "Layer3dSettings:", "Object3d:", "Object3dStates:",
+     "Object3dChunks.size:", "PoseSubChunk(dataSize=%d)".
+   - Copy/paste layer 3D: Layer3dClipboardPayload,
+     LayerToolCommand::saveLayer3dToClipboardCommon; Object3d::createClone;
+     chunk Add/Paste/DuplicateCamera.
+
+8. EFEK "3D MOTION" (TERKAIT TETAPI TERPISAH)
+--------------------------------------------------------------------------------
+- EffectCommand3DMotion + EffectProcessor3DMotion adalah effect/fitur AI
+  ibisPaint yang memakai model 3D sebagai target gerakan:
+    * requestMaterialInfo(int) memilih material/motion;
+    * onMotionMaterialSelected(SceneDocument, MaterialInfo);
+    * loadMotionData / saveGeneratedData / setScene / setMotion;
+    * createFramebuffer3d / readColorBufferPng untuk render frame;
+    * createFootIkPostProcess memakai glape::FootIkPostProcess
+      (applyLegIk, computeIkWeight, findKneeBoneName, buildChildrenMap,
+      applyDeltaToSubtree) agar kaki mendarat di lantai;
+    * MotionRetargetingUtil: createMotionTransferPlan, buildBonePairIndices,
+      computeLocalAnimationDeltaPlan, computeRetargetedLocalAnimationDelta,
+      computeRetargetedGlobalAnimations untuk memindahkan animasi ke bone
+      model target.
+    * Endpoint: https://gpu.ibispaint.com/getImage.py dan /uploadImage.py
+      (onHttpBodyReceived / upload).
+    * Key UI: `3d_motion`, `thumbnail_3d_motion`, `motion_dropdown`,
+      `Motion`.
+- Ini bukan editor anatomy interaktif, tetapi memakai engine scene/bone yang
+  sama (SceneDocument, MeshAnimationDrawer, FootIkPostProcess,
+  MotionRetargetingUtil) dan material 3D yang sama.
+
+9. KELAS & METHOD KUNCI (DAFTAR RINGKAS UNTUK RUJUKAN CEPAT)
+--------------------------------------------------------------------------------
+Native ibispaint:: (3D):
+  Layer3d, Layer3dTool, Layer3dGestureControl, Layer3dToolModalBar,
+  Layer3dSettingsWindow, Layer3dSettingsSubChunk, Layer3dInfoChunk,
+  Layer3dStateInfo, Layer3dUtil, Layer3dClipboardPayload,
+  Object3d, Object3dModel, Object3dSubChunk, Object3dStateSubChunk,
+  PoseSubChunk, ManageObject3dChunk, UndoObject3dSubChunk,
+  UndoLayer3dSettingsSubChunk, MaterialInfo, MaterialTagInfo,
+  TaggedMaterialManager, Material3dDownloadCoordinator, MaterialDownloader,
+  MaterialTagsRequest, MaterialTool, MaterialTableHolder,
+  MaterialTableItem, MaterialHistoryTableHolder, FavoriteMaterialTableHolder,
+  MaterialSelectionListener, Layer3dToolModalBar, Layer3dSettingsWindow,
+  Manipulator, TranslateManipulator, RotateManipulator, ScaleManipulator,
+  BoneRotateManipulator, BoneIkManipulator, LightDirectionManipulator,
+  BoneIkEditor, EnvironmentGestureControl, EffectCommand3DMotion,
+  EffectProcessor3DMotion, TransformCommandMeshForm.
+
+Native glape:: (engine):
+  SceneDocument, MeshAnimationDrawer, SkinnedMeshShader,
+  SkinnedMeshBoneHighlightShader, SkinnedMeshBoneColoringShader,
+  SkinnedMeshShadowMappingShader, MonoColorMeshShader, MeshPbrMaterial,
+  PbrMaterialData, MeshThumb, MeshDrawer, Line3D, Camera, CameraFollowController,
+  SceneDrawer, BonePoseFile, BonePoseData, BoneTransform, VertexBoneData,
+  TwoBoneIkSolver, TwoBoneIkResult, FootIkPostProcess, MotionRetargetingUtil,
+  XorInputStream, XorOutputStream, InflaterInputStream, StringUtil (decodeXor*),
+  DataInputStream, Framebuffer, TextureLoader, ImageIO.
+
+Daftar metode per kelas lengkap: native/3d_methods_by_class.txt (2.465 baris).
+Daftar simbol 3D: native/3d_symbols.txt (4.688 baris).
+
+10. STRING & UI PENTING (BUKTI PERILAKU)
+--------------------------------------------------------------------------------
+- "Add 3D Layer" / "3D Layer" / "Edit 3D Layer" / "3D Layer Settings"
+- "This tool cannot be used for a 3D layer."
+- "The required 3D materials have not been downloaded. Would you like to
+  download them?"
+- "You can add objects from the Material tool"
+- "Tap to select an object" / "Double-tap to focus an object"
+- "Select Pose" / "Apply Pose" / "Edit Pose" / "Rotate" / "Drag"
+- "Bone IK" / "Bone Rotate" / "Rotate Bone" / "Drag Bone"
+- "Object", "List", "Objects", "Add Object", "Rename", "Filter", "Sort",
+  "Object Type", "Figure", "Prop", "Date Added", "Name"
+- "Duplicate Camera", "Delete Camera", "Switch Camera", "Move Camera"
+- "Background", "Show Grid", "Show Ground", "Show Shadow", "Show Sky",
+  "Azimuth", "Elevation Angle", "Reset Camera", "Reset Background",
+  "Reset Light Source", "Orientation", "Vertical", "Horizontal", "Zoom",
+  "Scale", "Quality3d", "Quality3dShapeFocused", "Quality3dTextureFocused"
+- "Editing a 3D layer is a Premium Feature. It becomes available with a
+  Premium membership..."
+- "Maximum Layer Count" / "Cannot add material due to layer count reaches
+  maximum count..."
+- "3D Layer's color cannot be inverted." / "3D Layer cannot be alpha locked." /
+  "Cannot make white transparent on 3D Layer."
+- "Merging a 3D layer with a raster layer will result in a raster layer..." /
+  "...with a vector layer..."
+- "This layer needs to be rasterized before flipping it vertically..."
+- "The 3D layer information is invalid."
+- "Failed to load an image of a material." / "Failed to resize an image of a
+  material." / "Failed to get the data of a material."
+- "Material3dDownloadMessage" / "Canvas_MaterialTool_*" (Connecting, Reading,
+  ReadingFailed, ResponseError, Timeout, Invalid_Material, NoItems, NoSearch,
+  NoHistory, NoFavorite, Favorite, DeleteFavorite)
+- "Material Tags parse error." / "Materials by Tag parse error." /
+  "Search Material parse error." / "Material History parse error." /
+  "Favorite Material parse error."
+
+Daftar key resource 3D di assets/lang/en.txt (baris ~2628, 3739-3758,
+4391-4449 dan sekitarnya) dapat dilihat langsung di:
+  apktool/assets/lang/en.txt
+Ringkasan ekstraksi string native: native/3d_strings.txt (614 string ASCII +
+328 string UTF-32 glape/UI); shader: native/shaders_3d.txt.
+
+11. CARA MEMBACA HASIL DEKOMPILASI NATIVE
+--------------------------------------------------------------------------------
+- Folder native/decompiled/ berisi output Ghidra (C pseudo-code) untuk
+  1.394 fungsi yang cocok dengan pola 3D/material/pose/bone/IK/dll.
+- Indeks: native/decompiled/_index.tsv (kolom: address, name, size, status,
+  file). Status `ok` = decompile selesai; `fail` = tidak selesai. Dari 1.395
+  fungsi yang cocok, 1.394 berhasil dan 1 gagal/timeout
+  (`TextureLoader::loadTextures(bool,bool)`, texture loader umum aplikasi,
+  bukan inti 3D; sudah dicoba ulang dengan timeout 600 detik).
+- Penamaan file: <alamat_Ghidra>__<nama_mangled>[_hash].c.
+- Alamat Ghidra = alamat ELF + 0x100000. Contoh:
+    Object3d::createSceneDocumentFromMaterialFile  ELF 0x01ADCD30  Ghidra 0x01BDCD30
+    Material3dDownloadCoordinator::requestBaseUrl  ELF 0x01ADB7D4  Ghidra 0x01BDB7D4
+    Material3dDownloadCoordinator::startDownloads  ELF 0x01ADB3DC  Ghidra 0x01BDB3DC
+    Material3dDownloadCoordinator::refresh...      ELF 0x01ADBFD4  Ghidra 0x01BDBFD4
+    MaterialInfo::tryFromJson                      ELF 0x021A91B4  Ghidra 0x022A91B4
+    MaterialInfo::parseBodyTagPath                 ELF 0x021A8AF4  Ghidra 0x022A8AF4
+    MaterialTool::loadBonePoseFile                 ELF 0x021BB710  Ghidra 0x022BB710
+    MaterialDownloader::startDownload              ELF 0x021A4184  Ghidra 0x022A4184
+    MaterialDownloader::save3dMaterialFromTemporaryFile
+                                                   ELF 0x021A483C  Ghidra 0x022A483C
+    MaterialTagsRequest::createRequestUri           ELF 0x021B6B30  Ghidra 0x022B6B30
+    Object3dModel::addObjectsCommon                ELF 0x01AE2910  Ghidra 0x01BE2910
+    Object3dModel::applyPoseFileToObject3d         ELF 0x01AE8F3C  Ghidra 0x01BE8F3C
+    Object3d::saveBonePoseToChunk                  ELF 0x01ADE6A4  Ghidra 0x01BDE6A4
+    Layer3dTool::startBoneMode                     ELF 0x023E5354  Ghidra 0x024E5354
+    Layer3dTool::switchBoneEditToIk                ELF 0x023EE380  Ghidra 0x024EE380
+    Layer3dTool::onBoneIkManipulatorDrag           ELF 0x023EF4E4  Ghidra 0x024EF4E4
+    Layer3dTool::onBoneRotateManipulatorDrag       ELF 0x023EF2C0  Ghidra 0x024EF2C0
+    Layer3dTool::selectBone                        ELF 0x023EE42C  Ghidra 0x024EE42C
+    Layer3dTool::getObjectAtTapPosition            ELF 0x023EB7C4  Ghidra 0x024EB7C4
+    Layer3dTool::readPickingPixelBuffer            ELF 0x023EB560  Ghidra 0x024EB560
+    Layer3dGestureControl::draw3dSceneOnCanvas     ELF 0x01AD2710  Ghidra 0x01BD2710
+    Layer3dGestureControl::drawCore                ELF 0x01AD37FC  Ghidra 0x01BD37FC
+    glape::SceneDocument::createImporter           ELF 0x02C94CA0  Ghidra 0x02D94CA0
+    glape::SceneDocument::initializeBones          ELF 0x02C96AD8  Ghidra 0x02D96AD8
+    glape::SceneDocument::loadMaterials            ELF 0x02C96EB4  Ghidra 0x02D96EB4
+    glape::TwoBoneIkSolver::solve                  ELF 0x02C21494  Ghidra 0x02D21494
+    glape::BonePoseFile::loadFromStream            ELF 0x02C72E30  Ghidra 0x02D72E30
+    glape::BonePoseFile::saveRaw                   ELF 0x02C733A8  Ghidra 0x02D733A8
+    glape::XorInputStream::read                    ELF 0x02CA1188  Ghidra 0x02DA1188
+    glape::StringUtil::decodeXorString             ELF 0x02DBAF50  Ghidra 0x02EBAF50
+- Panggilan `func_0x034xxxxxx` dalam pseudo-code adalah stub PLT yang belum
+  di-resolve oleh Ghidra tanpa auto-analysis; mapping alamat thunk -> simbol
+  ada di native/plt_thunk_map.tsv. Contoh yang sangat penting:
+    func_0x034cd410 = glape::XorInputStream::XorInputStream(InputStream&, long, bool)
+    func_0x034cd420 = glape::InflaterInputStream::InflaterInputStream(InputStream&, bool)
+    func_0x034cd430 = glape::InflaterInputStream::read(unsigned char*, int, int)
+    func_0x034cd460 = glape::ByteArrayOutputStream::moveOutBuffer()
+    func_0x034cd470 = glape::SceneDocument::SceneDocument(Buffer, SceneFormatType)
+    func_0x034cd480 = glape::SceneDocument::computeMeshHeight()
+    func_0x034cd400 = ibispaint::CanvasView::getArtTool()
+    func_0x034c9590 = ibispaint::ApplicationUtil::ensure3dMaterialFilePath(int,int,MaterialType)
+    func_0x034bdce0 = glape::FileInputStream::FileInputStream(String const&)
+    func_0x034b8e60 = glape::StringUtil::format(String, ...)
+- Catatan keterbatasan pseudo-code: Ghidra dijalankan dengan `-noanalysis`
+  agar cepat pada .so 57 MB; akibatnya tipe data, nama variabel/lokal, dan
+  pemetaan string global sering belum terbaca sempurna (mis. `_UNK_...`).
+  Alur kontrol, konstanta, ukuran struct, nama method, dan pemanggilan fungsi
+  internal/PLT tetap dapat diverifikasi; kesimpulan di laporan ini tidak
+  bergantung pada nama variabel pseudo-code, melainkan pada simbol, string,
+  shader, dan pasangan call-site yang di-resolve.
+
+12. BATASAN & HAL YANG TIDAK DAPAT DIPASTIKAN DARI ANALISIS STATIS
+--------------------------------------------------------------------------------
+1. Tidak ada nama "Anatomy 3D" di binary. Istilah ini dipetakan ke 3D Layer /
+   3D Material / Figure / Pose / Bone IK berdasarkan deskripsi pengguna dan
+   bukti UI.
+2. APK base tidak berisi lib/ maupun material 3D; model anatomy diunduh dari
+   server saat runtime. Karena itu tidak ada file model/pose di APK untuk
+   didekripsi. Yang bisa dibuktikan skema enkripsi/dekompresinya dari native
+   code (XorInputStream + InflaterInputStream) dan dari file anime_*.dat.
+3. Server tidak dihubungi untuk mengunduh material; bentuk final JSON respons
+   dan URL lengkap (prefix `/api/` + host) disimpulkan dari string endpoint,
+   nama method, dan ApplicationUtil getServiceUrl; tidak diverifikasi dengan
+   request langsung.
+4. Ghidra pseudo-code adalah dekompilasi tanpa analisis penuh; string yang
+   dirujuk lewat pointer global `UNK_...` tidak selalu menampilkan teks.
+5. Fitur premium (Layer3dEditPremiumConfirm) dan batas jumlah layer/material
+   terlihat di string dan method checkProFeatureForOperation/createLayerCountAlert,
+   tetapi nilai batas angka dan aturan server tidak diuji runtime.
+6. Tidak ada uji runtime/emulator; semua temuan adalah analisis statis atas
+   file yang didekode/didekompilasi.
+
+13. FILE BUKTI UTAMA DI FOLDER INI
+--------------------------------------------------------------------------------
+- Anatomy3d.txt                       : laporan ini
+- README.md                           : panduan isi folder & ringkasan
+- APK_INFO.txt                        : hash, ukuran, versi APK/split/.so
+- DECRYPTED_FILES.txt                 : detail dekripsi anime_*.dat + skema XOR
+- EVIDENCE.txt                        : perintah, jumlah file, verifikasi
+- MODULES.txt                         : inventaris modul/folder
+- jadx/ + jadx-fallback/              : dekompilasi Java penuh (57 fallback)
+- apktool/ + apktool-split-*/         : decode resource/smali/manifest
+- decrypted/res/raw/anime_*.png       : hasil dekripsi resource
+- native/libibispaint.so              : native engine 3D
+- native/libibispaint_symbols*.txt    : simbol ELF + demangled
+- native/3d_symbols.txt               : simbol terkait 3D
+- native/3d_methods_by_class.txt      : metode 3D per kelas
+- native/3d_strings.txt               : string 3D (ASCII + UTF-32)
+- native/shaders_3d.txt               : kode GLSL shader 3D
+- native/decompiled/                  : C pseudo-code Ghidra + _index.tsv
+- native/plt_thunk_map.tsv            : peta thunk PLT -> simbol
+- native/README.md                    : panduan khusus folder native
+================================================================================

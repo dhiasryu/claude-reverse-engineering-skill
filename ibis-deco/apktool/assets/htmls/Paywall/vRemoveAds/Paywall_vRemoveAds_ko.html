@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+	<head>
+		<title>ibisPaint</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+		<meta name="format-detection" content="telephone=1">
+	<!-- CSS -->
+		<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="paywall_vRemoveAds_splide.min.css">
+		<link href="paywall_vRemoveAds_slide.css" rel="stylesheet">
+		<link href="paywall_vRemoveAds.css" rel="stylesheet">
+	</head>
+	<body>
+		<header lang="ko">
+			<div id="header-container">
+				<!-- 閉じるボタン -->
+				<a href="ibispaintui://close" id="ibispaintui-has-close">
+					<div id="back-button">
+						<span class="round-btn"></span>
+					</div>
+				</a>
+				<!-- /閉じるボタン -->
+				<div id="header-txtbox">
+					<h1>제로애드<span class="font-small"> 와 함께 더 편하게 그려보세요!</span></h1>
+					<ul id="sub-tittle">
+						<li>
+							<img src="removeAds_icon_banner.png" width="70px">
+							<p>배너 광고 제거</p>
+						</li>
+						<li>
+							<img src="removeAds_icon_movie.png" width="70px">
+							<p>동영상 광고 제거</p>
+						</li>
+						<li>
+							<img src="removeAds_icon_wide_screen.png" width="70px">
+							<p>더 넓어진 화면</p>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</header>
+		<main lang="ko">
+			<!------------ slide ------------>
+			<!---- Splide ---->
+			<section class="splide" aria-label="Splideの基本的なHTML">
+				<div class="splide__track">
+					<ul class="splide__list">
+						<li class="splide__slide">
+							<div class="slide-001"><!--  01 -->
+								<div class="slide-box">
+									<div class="slide-txt" id="slide_01">
+										<img src="removeAds_space_img_en.png" alt="slide01-img 20GB Cloud Storage">
+									</div><!--/.slide-txt -->
+								</div><!--/.slide-box-->
+							</div><!-- /.slide-001 -->
+						</li>
+						<li class="splide__slide">
+							<div class="slide-001"><!--  02 -->
+								<div class="slide-box">
+									<div class="slide-txt" id="slide_02">
+										<img src="removeAds_ads_img_en.png" alt="slide02-img High-Performance-Filters">
+									</div><!--/.slide-txt -->
+								</div><!--/.slide-box-->
+							</div><!-- /.slide-001 -->
+						</li>
+						<li class="splide__slide">
+							<div class="slide-001"><!--  03 -->
+								<div class="slide-box">
+									<div class="slide-txt" id="slide_03">
+										<img src="removeAds_brushes_img_en.png" alt="slide03-img Prime-Materials">
+									</div><!--/.slide-txt -->
+								</div><!--/.slide-box-->
+							</div><!-- /.slide-001 -->
+						</li>
+					</ul>
+				</div><!-- /.splide__track -->
+			</section><!-- /.splide -->
+			<!------------ /slide ------------>
+			<section id="no-ads-desc">
+				<span style="display: none;">
+					<span id="no-ads-desc-plan-format">1회 구매&nbsp;%%PRICE%%</span>
+				</span>
+				<div id="no-ads-desc-container">
+					<div class="no-ads-desc-content">
+					<ul>
+						<li><img src="check_icon.png" alt="check_icon" width="22px"><p>산만한 영상 광고 제거!</p></li>
+						<li><img src="check_icon.png" alt="check_icon" width="22px"><p>배너 광고 공간이 없어져 더 넓어진 화면을 사용할 수 있습니다!</p></li>
+						<li><img src="check_icon.png" alt="check_icon" width="22px"><p>영상을 보지 않아도 브러시를 무제한 사용할 수 있습니다!</p></li>
+					</ul>
+
+					</div>
+					<div id="no-ads-desc-plan">
+						<div class="no-ads-desc-plan-content">
+							<a href="ibispaintpurchase://remove.advertisements" id="no-ads-btn-link">
+								<div id="no-ads-btn">
+									<div class="no-ads-btntxt">
+										<p>구매</p><h2 class="no-wrap">광고 제거 업그레이드</h2>
+									</div>
+								</div>
+							</a>
+							<div id="install_link_1" href="ibispaintpurchase://remove.advertisements">
+								<!-- 買い切り -->
+								<p id="no-ads-desc-plan-value">1회 구매&nbsp;가격 불러오는 중...</p>
+							</div>
+							<div id="no-ads-desc-plan-error"></div>
+						</div>
+					</div>
+					<div id="no-ads-desc-prime">
+						<p>모든 기존 기능을 사용할 수 있는 <span class="prime-color">프리미엄 멤버십</span>도 추천합니다</p>
+						<a href="ibispainttransit://purchase/premium"><p>다음에 대해 확인하기<br><span style="font-weight: bold;">프리미엄 멤버십</span></p></a>
+					</div>
+					<!-- 補足のリンク -->
+					<div id="no-ads-desc-supplementary-links">
+						<!-- 購入済み権利の復元 -->
+						<div id="restore-purchased">
+							<a href="ibispaintpurchase://restore">
+								구매된 권리 복구
+							</a>
+						</div>
+						<!-- /購入済み権利の復元 -->
+					</div>
+					<!-- /補足のリンク -->
+					<!-- 法的表示のリンク -->
+					<div class="legal-links">
+						<!-- 利用規約 -->
+						<div id="terms-of-service">
+							<a id="rule-link" href="https://ibispaint.com/agreement.jsp?external">
+								서비스 약관
+							</a>
+						</div>
+						<!-- /利用規約 -->
+						<!-- プライバシーポリシー -->
+						<div id="privacy-policy">
+							<a id="privacy-link" href="https://ibispaint.com/privacy.jsp?external">
+								개인정보 보호정책
+							</a>
+						</div>
+						<!-- /プライバシーポリシー -->
+					</div>
+					<!-- /法的表示のリンク -->
+				</div>
+			</section>
+		</main>
+		<script src="paywall_vRemoveAds.js"></script>
+		<!-- Slide-Script -->
+		<script src="paywall_vRemoveAds_splide.min.js"></script>
+		<!-- https://ja.splidejs.com/ -->
+		<script>
+			new Splide( '.splide', {
+			start  : 0,
+			type : 'loop',
+			autoplay: true,/*自動再生 true or false*/
+			interval: number = 6000,/*自動再生の間隔をミリ秒*/
+			pauseOnHover: true,/*マウスオーバー時に止まるか*/
+			speed: 2000, /*移動時間をミリ秒単位で指定*/
+			resetProgress: true,
+			perPage: 1,/*1ページの表示スライド数*/
+			rewind: true,/*ドラッグまたはスワイプ操作*/
+			snap   : true,
+			focus : 'center',
+			gap: '1',
+			arrows: boolean = false,/*矢印ボタンの有無*/
+		}).mount();
+		</script>
+		<!-- /SCRIPT -->
+	</body>
+</html>

@@ -1,0 +1,370 @@
+html {
+	font-size: 10px;
+}
+
+::-webkit-scrollbar {
+	height: 0px;
+	width: 5px;
+}
+
+::-webkit-scrollbar-track {
+	background: #f3f3f3;
+	
+}
+
+::-webkit-scrollbar-thumb {
+	background: gray;
+	border-radius: 10px;
+	width: 3px;
+}
+
+body, div, p, nav, ul, li, a, span,
+header, section, footer, h1, h2, h3, textarea,
+input, label, dl, dt, dd {
+	-webkit-box-sizing: border-box;
+	   -moz-box-sizing: border-box;
+	    -ms-box-sizing: border-box;
+	     -o-box-sizing: border-box;
+			 		box-sizing: border-box;
+}
+
+/* 言語ごとの font-family の設定 */
+main:lang(ja) {font-family: 'Hiragino Kaku Gothic Pro', 'Meiryo', 'MS PGothic', sans-serif;}
+main:lang(th) {font-family: 'Sukhumvit Set', 'Arial', sans-serif;}
+main:lang(ar) {font-family: 'Tajawal', 'Arial', sans-serif;}
+main:lang(zh-Hans) {font-family: 'PingFang SC', 'Hiragino Sans GB', 'Heiti SC', 'Microsoft YaHei', '微软雅黑', 'Arial', sans-serif;}
+main:lang(zh-Hant) {font-family: 'PingFang TC', 'Hiragino Sans TC', 'Heiti TC', 'Microsoft JhengHei', '微軟正黑體', 'Arial', sans-serif;}
+main:lang(ko) {font-family: 'Malgun Gothic', '맑은 고딕', 'Apple Gothic', sans-serif;}
+main:lang(he) {font-family: 'Arial', 'David', sans-serif;}
+main:lang(hi) {font-family: 'Arial Unicode MS', 'Noto Sans Devanagari', sans-serif;}
+main:lang(en),
+main:lang(vi),
+main:lang(ru),
+main:lang(es),
+main:lang(pt),
+main:lang(fr),
+main:lang(it),
+main:lang(nl),
+main:lang(tr),
+main:lang(in),
+main:lang(de) {font-family: 'Arial', 'Helvetica', sans-serif;}
+
+body {
+	text-align: center;
+	margin: 0;
+	padding: 0;
+	overflow-wrap: anywhere;
+	overflow: scroll;
+	background-color: #f3f3f3;
+	-webkit-text-size-adjust: 100%;
+}
+
+main {
+	direction: ltr;
+}
+
+a {
+	color: #9e9e9e;
+	text-decoration: none;
+}
+
+span.need-format-list {
+	display: none;
+}
+
+/* -- スライドセクション -- */
+li.splide__slide > div {
+	background-color: #ffffff;
+}
+
+li.splide__slide > div p:first-child {
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+	border-bottom: 1px solid #E6E6E6;
+}
+
+div#ss-01 p:first-child {
+	background-color: #D58EEF;
+}
+
+li.splide__slide > div div:nth-child(2) {
+	overflow-y: hidden;
+}
+
+li.splide__slide > div div:nth-child(2) dl dt {
+	font-weight: 600;
+}
+
+li.splide__slide > div div:nth-child(2) dl dd {
+	color: #737373;
+	height: auto;
+}
+
+/* -- プレミアム会員セクション -- */
+section.prime-section {
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: auto;
+	position: static;
+	z-index: 100;
+	background-color: #ffffff;
+	color: #333333;
+	font-weight: bold;
+}
+
+div.prime_box {
+	position: relative;
+	box-shadow: 0 0 6px rgb(159, 159, 159);
+	height: auto;
+	align-self: flex-start;
+	box-sizing: border-box;
+	border-radius: 10px;
+	background-color: #ffffff;
+}
+
+.prime_box p {
+	display: inline-block;
+	margin: 0;
+	text-align: left;
+	text-align-last: left;
+	line-height: 2.2rem;
+}
+
+.prime_icon {
+	display: inline-block;
+	margin-left: 3px;
+	width: 1.2rem;
+	height: 1.2rem;
+	background-image: url("SmartCredit_greeting_prime_icon.png");
+	background-repeat: no-repeat;
+	background-size: contain;
+	vertical-align: baseline;
+	transform: translateY(1.5px);
+}
+
+.yellow_txt {
+	display: inline;
+	margin: 0 3px;
+	word-break: normal;
+	overflow-wrap: break-word;
+	white-space: normal;
+	color: #EFAF1A;
+}
+
+.purple_txt {
+	display: inline;
+	margin: 0 3px;
+	font-size: 14px;
+	word-break: normal;
+	overflow-wrap: break-word;
+	white-space: normal;
+	color: #D58EEF;
+}
+
+.big_txt {
+	margin: 0 3px;
+	font-size: 14px;
+}
+
+/* プレミアム会員ボタン */
+.prime_btn {
+	display: block;
+	position: relative;
+	color: #333;
+	border-radius: 30px;
+	background-color: #FBD22F;
+	letter-spacing: 0.03em;
+	overflow: hidden;
+}
+.prime_btn:hover {
+	opacity: 0.8;
+	text-decoration: none;
+	transition : .5s;
+}
+.prime_btn::before {
+	display: inline-block;
+	position: absolute;
+	content: '';
+	top: -100px;
+	left: -50px;
+	width: 40px;
+	height: 200px;
+	background-color: #fff9d1;
+	transition: 300ms;
+	animation: shinyshiny 5s ease-in-out infinite;
+}
+@keyframes shinyshiny {
+    0% { transform: translateX(0) rotate(45deg); opacity: 0; }
+    80% { transform: rotate(45deg); opacity: 0.5; }
+    81% { transform: rotate(45deg); opacity: 1; }
+    100% { transform:  translateX(300px) rotate(45deg); opacity: 0; }
+}
+
+
+/* -- チャージセクション -- */
+section.charge-section {
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: auto;
+	position: static;
+	z-index: 100;
+	background-color: #ffffff;
+}
+
+div#CHARGE p {
+	color: #333333;
+	font-weight: 500;
+}
+
+div#charge_line {
+	background: linear-gradient(to right, #EFDCFF, #D58EEF);
+	margin: 0 auto;
+}
+
+/* SAVE BOX */
+div.save_container {
+	position:relative;
+	background-color: #ffffff;
+	box-shadow: 0 0 6px rgb(159, 159, 159);
+	height: auto;
+	align-self: flex-start;
+}
+
+div.save_box {
+	position: relative;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+div.badge {
+	position: absolute;
+	color: #ffffff;
+	background-color: #D58EEF;
+	border-radius: 5px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	box-shadow: 0 -7px 6px -6px rgb(159, 159, 159);
+}
+
+/* CHARGE BOX */
+div.charge_box {
+	position: relative;
+	background-color: #ffffff;
+	box-shadow: 0 0 6px rgb(159, 159, 159);
+	height: auto;
+	align-self: flex-start;
+}
+
+/* price_box テキストの設定 */
+p.point {
+	font-weight: 600;
+	color: #3F3F3F;
+	margin-right: auto;
+	letter-spacing: 0.03em;
+}
+
+div.price_box span {
+	display: block;
+	background-color: #D9D9D9;
+	height: 1px;
+}
+
+div.price_flex_box {
+	display: flex;
+	justify-content: space-between;
+}
+
+div.price_flex_box p {
+	color: #9e9e9e;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+}
+
+p.price_txt {
+	width: 30%;
+	text-align: start;
+}
+
+p.price {
+	text-align: start;
+	line-height: 1.3;
+	max-width: 70%;
+	margin-left: auto;
+}
+
+/* 購入ボタン */
+a.purchase_btn {
+	display: block;
+	color: #D58EEF;
+	font-weight: 600;
+	border-radius: 30px;
+	border: 1px solid #D58EEF;
+	letter-spacing: 0.03em;
+}
+a.purchase_btn:hover {
+	background-color: #D58EEF;
+	color: #ffffff;
+	text-decoration: none;
+	transition : .5s;
+}
+
+
+/* -- 利用規約、プライバシーポリシー -- */
+ul.legal-links {
+	list-style: none;
+	/* 狭い幅でもリンクが画面の端に接しないようにする */
+	padding: 0 16px;
+}
+
+ul.legal-links li a {
+	font-size: 1.2em;
+	line-height: 1.5;
+	text-decoration: underline;
+}
+
+/* -- 資金決済法に基づく表示 -- */
+ul.payment-services-links {
+	list-style: none;
+	/* 狭い幅でもリンクが画面の端に接しないようにする */
+	padding: 0 16px;
+}
+
+ul.payment-services-links li a {
+	font-size: 1.2em;
+	line-height: 1.5;
+	text-decoration: underline;
+}
+
+/* -- ar, he言語の設定 -- */
+/*プレミアム会員*/
+:lang(ar) div.prime_box,
+:lang(he) div.prime_box {
+	direction: rtl;
+}
+:lang(ar) .prime_icon,
+:lang(he) .prime_icon {
+	margin-left: 0;
+	margin-right: 3px;
+}
+
+:lang(ar) .prime_box p,
+:lang(he) .prime_box p {
+	text-align: right;
+	text-align-last: right;
+}
+
+/*price_flex_box テキスト*/
+:lang(ar) p.price_txt,
+:lang(he) p.price_txt {
+	direction: rtl;
+}
+
+:lang(ar) p.price,
+:lang(he) p.price {
+	margin-left: 0;
+	direction: rtl;
+}

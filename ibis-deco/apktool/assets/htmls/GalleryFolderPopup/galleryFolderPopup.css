@@ -1,0 +1,210 @@
+/* =========================================================================================
+    CREATED DATE  : 2025/04/03
+    AUTHOR        : YAMAGISHI
+    LATEST UPDATE : 2025/04/03
+========================================================================================= */
+/* html5-doctor-reset-stylesheet */
+html,body,div,span,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,abbr,address,cite,code,del,dfn,em,img,ins,kbd,q,samp,small,strong,sub,sup,var,b,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,figcaption,figure,footer,header,hgroup,menu,nav,section,summary,time,mark,audio,video{
+    margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent
+}
+body{line-height:1}
+article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}
+nav ul{list-style:none}
+blockquote,q{quotes:none}
+blockquote:before,blockquote:after,q:before,q:after{content:none}
+a{margin:0;padding:0;font-size:100%;vertical-align:baseline;background:transparent}
+ins{background-color:#ff9;color:#000;text-decoration:none}
+mark{background-color:#ff9;color:#000;font-style:italic;font-weight:bold}
+del{text-decoration:line-through}
+abbr[title],dfn[title]{border-bottom:1px dotted;cursor:help}
+table{border-collapse:collapse;border-spacing:0}
+hr{display:block;height:1px;border:0;border-top:1px solid #ccc;margin:1em 0;padding:0}
+input,select{vertical-align:middle}
+
+html {
+    height: 100%;
+}
+
+body {
+    width: auto;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    font-weight: normal;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    line-height: 1.5;
+    word-wrap: break-word;
+    box-sizing: border-box;
+}
+
+:root {
+    --darkBg: #424241;
+    --darkText: #FFFFFF;
+    --lightBg: #F8F8F8;
+    --lightText: #262626;
+    --blue: #80B7FF;
+}
+
+@media screen and (min-width: 0px) {
+
+/* ポップアップ */
+.popup {
+    min-width: 200px;
+    max-width: 600px;
+    height: 100%;
+    margin: 0;
+    /*padding: 8px;*/
+    /*border-radius: 16px;*/
+}
+
+/* コンテンツ */
+.contents {
+    width: auto;
+    margin: 0;
+    /*padding: 8px;*/
+}
+
+.contents .imgArea {
+    width: auto;
+    margin: 0;
+    /*padding: 8px 8px 0 8px;*/
+}
+
+.contents .mainImg {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+/* テキストエリア */
+.contents .txtArea {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 8px 16px 16px;
+    padding: 0;
+}
+
+.contents .txtArea h2 {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 15px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.contents .txtArea h2 svg {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    padding-bottom: 1px;
+}
+
+.contents .txtArea h2 span {
+    max-width: 90%;
+}
+
+.contents .txtArea .txt01 {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: start;
+}
+
+/* ボタン */
+.popup .button01 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 8px auto auto;
+    padding: 3.5px 8px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--blue);
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.popup .button01 p {
+    width: auto;
+    max-width: 90%;
+    line-height: 24px;
+    word-wrap: break-word; 
+}
+
+/* 補助テキストエリア */
+.contents .txtArea .txt02 {
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    width: 100%;
+    margin: 8px 0 0;
+    padding: 16px 0 0;
+}
+
+.contents .txtArea .txt02 p {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.contents .txtArea .txt02 p:nth-child(1) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    margin: 0;
+    padding: 0;
+    line-height: 30px;
+    text-align: center;
+}
+
+.contents .txtArea .txt02 p:nth-child(1) span {
+    display: inline-block;
+    position: relative;
+}
+
+.contents .txtArea .txt02 p:nth-child(2) {
+    text-align: start;
+    margin-top: 4px;
+}
+
+/* 「$$POPUP_BUTTON02$$」ボタン */
+.contents .button02 {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-height: 30px;
+    margin: 8px 0 0;
+    padding: 0;
+}
+
+.button02 .later {
+    width: 100%;
+    margin: 13px 0;
+    padding: 0;
+    font-size: 13px;
+    text-align: center;
+    text-decoration: underline;
+}
+}
+
+@media screen and (max-width: 300px) {
+    .contents .txtArea {
+        margin: auto;
+    }
+}

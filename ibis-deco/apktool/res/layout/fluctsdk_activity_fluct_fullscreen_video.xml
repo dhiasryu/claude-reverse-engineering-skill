@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewFlipper android:id="@id/flipper" android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="false">
+        <FrameLayout android:id="@id/video_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include layout="@layout/fluctsdk_layout_player" />
+            <ImageButton android:layout_gravity="right|bottom" android:id="@id/sound_toggle_button" android:background="@null" android:layout_width="@dimen/fluctsdk_rewarded_video_button_size" android:layout_height="@dimen/fluctsdk_rewarded_video_button_size" android:layout_marginRight="@dimen/fluctsdk_rewarded_video_button_margin" android:layout_marginBottom="@dimen/fluctsdk_rewarded_video_button_margin" android:src="@drawable/fluctsdk_button_fullscreenads_sound_on" />
+            <FrameLayout android:layout_gravity="left|bottom" android:id="@id/remaining_time_container" android:background="@drawable/fluctsdk_flexible_button_background" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="@dimen/fluctsdk_rewarded_video_button_size" android:layout_marginLeft="@dimen/fluctsdk_rewarded_video_button_margin" android:layout_marginBottom="@dimen/fluctsdk_rewarded_video_button_margin" android:minWidth="@dimen/fluctsdk_rewarded_video_button_size">
+                <TextView android:textSize="20.0sp" android:textColor="#ffffff" android:layout_gravity="center" android:id="@id/remaining_time_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.7" />
+            </FrameLayout>
+        </FrameLayout>
+        <WebView android:id="@id/endcard_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ViewFlipper>
+    <ImageButton android:layout_gravity="right|top" android:id="@id/close_button" android:background="@null" android:layout_width="@dimen/fluctsdk_rewarded_video_button_size" android:layout_height="@dimen/fluctsdk_rewarded_video_button_size" android:layout_marginTop="@dimen/fluctsdk_rewarded_video_button_margin" android:layout_marginRight="@dimen/fluctsdk_rewarded_video_button_margin" android:src="@drawable/fluctsdk_button_fullscreenads_close" />
+    <ImageButton android:layout_gravity="left|top" android:id="@id/information_button" android:background="@null" android:padding="@dimen/fluctsdk_rewarded_video_information_button_inset" android:layout_width="@dimen/fluctsdk_rewarded_video_information_button_size" android:layout_height="@dimen/fluctsdk_rewarded_video_information_button_size" android:layout_marginLeft="@dimen/fluctsdk_rewarded_video_information_button_margin" android:layout_marginTop="@dimen/fluctsdk_rewarded_video_information_button_margin" android:src="@null" android:scaleType="centerInside" />
+</FrameLayout>

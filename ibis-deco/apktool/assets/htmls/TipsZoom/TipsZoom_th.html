@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>แพนผืนผ้าใบ</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>แพนผืนผ้าใบ</h1>
+				<p id="pan">ลากปากกาของคุณในขณะที่กดแป้นเว้นวรรคค้างไว้ ถ้าคุณกําลังใช้เมาส์ ให้ลากเมาส์ของคุณในขณะที่กดปุ่มซ้ายของเมาส์ค้างไว้</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>ซูม เข้า/ออก บนผืนผ้าใบ</h1>
+				<p id="zoom">ลากปากกาของคุณในขณะที่กดปุ่ม Alt และแป้นเว้นวรรคค้างไว้ หากคุณกําลังใช้เมาส์ ให้เลื่อนล้อเลื่อนของเมาส์ขึ้นหรือลง</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>หมุนผืนผ้าใบ</h1>
+				<p id="rotate">ลากปากกาของคุณในขณะที่กดปุ่ม Shift และแป้นเว้นวรรคค้างไว้ หากคุณกําลังใช้เมาส์ ให้เลื่อนล้อเลื่อนของเมาส์ขึ้นหรือลงในขณะที่กดแป้น Shift ค้างไว้</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

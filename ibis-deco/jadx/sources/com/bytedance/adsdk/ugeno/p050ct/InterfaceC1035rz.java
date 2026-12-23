@@ -1,0 +1,9 @@
+package com.bytedance.adsdk.ugeno.p050ct;
+
+import java.util.List;
+
+/* JADX INFO: renamed from: com.bytedance.adsdk.ugeno.ct.rz */
+/* JADX INFO: loaded from: classes.dex */
+public interface InterfaceC1035rz {
+    List<ahm> kgy();
+}

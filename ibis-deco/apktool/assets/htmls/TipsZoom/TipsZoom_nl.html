@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Verplaats het werkblad</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>Verplaats het werkblad</h1>
+				<p id="pan">Versleep je pen terwijl je de spatiebalk ingedrukt houdt. Als je een muis gebruikt, sleep dan met je muis terwijl je de linkerknop ingedrukt houdt.</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Zoom in/uit op het werkblad</h1>
+				<p id="zoom">Versleep je pen terwijl je de Alt-toets en de spatiebalk ingedrukt houdt. Als je een muis gebruikt, scroll dan met het muiswiel omloog of omlaag.</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Draai het werkblad</h1>
+				<p id="rotate">Versleep je pen terwijl je de Shift-toets en de spatiebalk ingedrukt houdt. Als je een muis gebruikt, scroll dan met je muiswiel omhoog of omlaag terwijl je de Shift-toets ingedrukt houdt.</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

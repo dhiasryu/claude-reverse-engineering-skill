@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Fai scorrere la tela</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>Fai scorrere la tela</h1>
+				<p id="pan">Trascina la penna tenendo premuto il tasto Spazio. Se stai usando un mouse, trascinalo tenendo premuto il pulsante sinistro del mouse.</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Fai Zoom avanti/indietro sulla tela</h1>
+				<p id="zoom">Trascina la penna tenendo premuti il tasto Alt e il tasto Spazio. Se stai usando un mouse, fai scorrere la rotellina del mouse verso l'alto o verso il basso.</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>Ruota la tela</h1>
+				<p id="rotate">Trascina la penna tenendo premuti il tasto Maiuscolo e il tasto Spazio. Se stai usando un mouse, fai scorrere la rotellina del mouse verso l'alto o verso il basso tenendo premuto il tasto Maiuscolo.</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

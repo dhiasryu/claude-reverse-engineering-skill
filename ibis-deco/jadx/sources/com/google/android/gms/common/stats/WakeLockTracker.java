@@ -1,0 +1,6 @@
+package com.google.android.gms.common.stats;
+
+/* JADX INFO: loaded from: classes3.dex */
+@Deprecated
+public class WakeLockTracker {
+}

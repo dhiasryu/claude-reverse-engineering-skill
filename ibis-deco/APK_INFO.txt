@@ -1,0 +1,60 @@
+APK / SPLIT / NATIVE LIBRARY INFORMATION
+================================================================================
+Package          : jp.ne.ibis.ibispaintx.app
+versionName      : 14.1.8
+versionCode      : 1401080089
+minSdkVersion    : 32
+targetSdkVersion : 36
+Signer           : ibis inc. (Play App Signing certificate / stamp terverifikasi)
+
+File utama (dari release GitHub):
+  ibisPaint.X.apk
+  size   : 64,965,274 bytes
+  sha256 : 1a2c6c44ea21f58546013b656474ce2766aabccde1fff783a0b07db38d19f65f
+  catatan: hanya base split; AndroidManifest memuat
+           com.android.vending.splits.required=true dan tidak ada lib/.
+
+Split resmi pendamping (base sha256 identik dengan file di atas):
+  config.arm64_v8a.apk
+  size   : 23,266,729 bytes
+  sha256 : a7c17230606e668cacb13e25da1b725fa2b2e2c610882c7ad1d733a7c6448543
+  isi    : 16 file .so di lib/arm64-v8a/
+
+  config.en.apk
+  size   : 57,554 bytes
+  sha256 : a13b326f31c1f0de1be987ec0c03c16d63ad5d9d36f2d3b585d1f2a78354d2a2
+
+  config.xxhdpi.apk
+  size   : 185,384 bytes
+  sha256 : 1c62c62046b7ba565f91603611d8a6ac8e32f954f4b422465ff2cefb5805f7cd
+
+Bundel sumber split:
+  splits_ibis/arm64.zip
+  size   : 88,475,499 bytes
+  sha256 : 72d446c304fdd9a1ad597edbec1b3337d2a05ee2cc027eb77830e45437c90060
+
+
+Native utama:
+  ibis-deco/native/libibispaint.so (juga di apktool-split-arm64/lib/arm64-v8a/)
+  size   : 57,423,728 bytes
+  sha256 : aa8fe8fb95d337737da7c12e9b8dd5a1edead1bec3941b10790f91f05ba0b660
+  buildid: 0aee6e2381f111370cc230e14c7413cd316b3da7
+  ELF    : ELF64 AArch64 DYN, stripped, soname libibispaint.so
+
+Daftar lengkap .so di split arm64 (16 file):
+  4da62be9b09106a077481a376365b861f1ffdc10b03e25362c24bc7c5efafb0c  libapminsighta.so
+  229c907fc65dffbf7742ed9a4b83418ac984267da3d81af3c5a5509ef1f3a5c2  libapminsightb.so
+  24f7f4250f7c6a7f19634633ba2c2f5d40a6ddfea13d454e2018a113979ba911  libapplovin-native-crash-reporter.so
+  d416381c202993e4a03fd6ae0c5b407f1531f61fc45f518ad5b7f4620d5a2133  libbuffer_pgl.so
+  fb4a3190e4669455b66e40af74a6a246e957969a9a9c1db1e209da024314a912  libcrashlytics-common.so
+  f8d77113b80d7017b05e8f12e594f64be3e593fa5c39d13f956f61cdac362e53  libcrashlytics-handler.so
+  cda75d75e16763de7eeda2240cef0f0465a81437c9d14c456b6907f22091f8b2  libcrashlytics-trampoline.so
+  e081f8e49f3093e41767f51d7d82ef8ce05d101b83dc658de27d270ad611a0b0  libcrashlytics.so
+  d3e48717c9aa147e0ab21063ba0e8e0211cabf8bf40b222640829519edbf58e1  libdatastore_shared_counter.so
+  d14096b150b4b2f21263fdb4f1c61eea3fcd76804c776de2395b13dfbe1d8ca0  libfile_lock_pgl.so
+  aa8fe8fb95d337737da7c12e9b8dd5a1edead1bec3941b10790f91f05ba0b660  libibispaint.so
+  6f980556f17ed029c4c6918027dab07069ebcfb3f0e70b14c4be4e5f1c170b9b  libnms.so
+  69218eb7accd450feb707bfe9fa6533c390a2c0bf63b5c685c5548c18a0fe716  libpglarmor.so
+  828dbf1a5c97b4ce6c00da227bbe84aa5afe98612ffc69feefc2d15de96d575a  libtensorflowlite_gpu_jni.so
+  70b6d8f09cfa72158b142a54c84d978670523e420267273a9948a0f40fb535c9  libtensorflowlite_jni.so
+  6356784adf27dac5d18cd14a052d4ab9c161fb74eb4df3d4107d00f2549edeb2  libtt_ugen_layout.so

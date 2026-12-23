@@ -1,0 +1,41 @@
+package com.applovin.shadow.okio;
+
+import java.io.IOException;
+import java.net.Socket;
+import java.net.SocketTimeoutException;
+import java.util.logging.Level;
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m29557d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005J\u0019\u0010\b\u001a\u00020\u00062\b\u0010\u0007\u001a\u0004\u0018\u00010\u0006H\u0014¢\u0006\u0004\b\b\u0010\tJ\u000f\u0010\u000b\u001a\u00020\nH\u0014¢\u0006\u0004\b\u000b\u0010\fR\u0014\u0010\u0003\u001a\u00020\u00028\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0003\u0010\r¨\u0006\u000e"}, m29558d2 = {"Lcom/applovin/shadow/okio/SocketAsyncTimeout;", "Lcom/applovin/shadow/okio/AsyncTimeout;", "Ljava/net/Socket;", "socket", "<init>", "(Ljava/net/Socket;)V", "Ljava/io/IOException;", "cause", "newTimeoutException", "(Ljava/io/IOException;)Ljava/io/IOException;", "Li63;", "timedOut", "()V", "Ljava/net/Socket;", "com.applovin.shadow.okio"}, m29559k = 1, m29560mv = {1, 9, 0}, m29562xi = 48)
+final class SocketAsyncTimeout extends AsyncTimeout {
+    private final Socket socket;
+
+    public SocketAsyncTimeout(Socket socket) {
+        socket.getClass();
+        this.socket = socket;
+    }
+
+    @Override // com.applovin.shadow.okio.AsyncTimeout
+    public IOException newTimeoutException(IOException cause) {
+        SocketTimeoutException socketTimeoutException = new SocketTimeoutException("timeout");
+        if (cause != null) {
+            socketTimeoutException.initCause(cause);
+        }
+        return socketTimeoutException;
+    }
+
+    @Override // com.applovin.shadow.okio.AsyncTimeout
+    public void timedOut() {
+        try {
+            this.socket.close();
+        } catch (AssertionError e) {
+            if (!Okio.isAndroidGetsocknameError(e)) {
+                throw e;
+            }
+            Okio__JvmOkioKt.logger.log(Level.WARNING, "Failed to close timed out socket " + this.socket, (Throwable) e);
+        } catch (Exception e2) {
+            Okio__JvmOkioKt.logger.log(Level.WARNING, "Failed to close timed out socket " + this.socket, (Throwable) e2);
+        }
+    }
+}

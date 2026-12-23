@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>עבור לתצוגה פנורמית של בד הציור</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="win-tutorial-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<h1>עבור לתצוגה פנורמית של בד הציור</h1>
+				<p id="pan">גרור את העט שלך תוך החזקה של מקש הרווח. אם אתה משתמש בעכבר, גרור את העכבר שלך תוך החזקה של לחצן העכבר השמאלי.</p>
+				<p><img src="tutorial_01.png" width="300" height="300" alt="Pan"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>הגדל/הקטן את תצוגת בד הציור</h1>
+				<p id="zoom">גרור את העט שלך תוך החזקה של מקש ה-"Alt" ומקש הרווח. אם אתה משתמש בעכבר, גלול את גלגלת העכבר למעלה או למטה.</p>
+				<p><img src="tutorial_02.png" width="300" height="300" alt="Zoom"></p>
+			</div>
+			<div class="swiper-slide">
+				<h1>סובב את בד הציור</h1>
+				<p id="rotate">גרור את העט שלך תוך החזקה של מקש ה-"Shift" ומקש הרווח. אם אתה משתמש בעכבר, גלול את גלגלת העכבר למעלה או למטה תוך כדי החזקה של מקש ה-"Shift".</p>
+				<p><img src="tutorial_03.png" width="300" height="300" alt="Rotate"></p>
+			</div>
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			pagination: {
+				el: ".swiper-pagination"
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

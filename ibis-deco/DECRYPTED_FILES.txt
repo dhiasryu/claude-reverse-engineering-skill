@@ -1,0 +1,91 @@
+LAPORAN DEKRIPSI FILE TERENKRIPSI
+================================================================================
+
+1. FILE YANG TERENKRIPSI DI DALAM APK (RESOURCE)
+--------------------------------------------------------------------------------
+Hasil pemindaian seluruh file APK/base dan split resource menemukan 3 file
+resource terenkripsi, semuanya di res/raw/:
+
+  File ciphertext (di apktool/res/raw/):
+    anime_day.dat      size 1806  sha256 81dc69ebb5ced9f6920f5b53d268662923312ec1eeb0ad68c44517a14c09b00e
+    anime_evening.dat  size 1706  sha256 662c27d862127d809648086289832c57dff616018e9b1bf4ea4ef04b76e84425
+    anime_night.dat    size 1465  sha256 6f86585621e8d04d250e2f68c432deb3e379d0833bcb4b94227c0c4b567ef9eb
+
+  Hasil dekripsi (di decrypted/res/raw/):
+    anime_day.png      size 1806  PNG 8x64 RGBA 8-bit
+                       sha256 5d90a928e677d34c581f349fcda6d8cdb0e38816e24dfe5d1993495298d731fa
+    anime_evening.png  size 1706  PNG 8x64 RGBA 8-bit
+                       sha256 85a53de30f23c593968e416b8898e8b7df89afcc329ad4252b1bb445f62619d8
+    anime_night.png    size 1465  PNG 8x64 RGBA 8-bit
+                       sha256 7406958562fe366ca1f86498b175ca29db86fe8360694343f1a90bda4e178325
+
+  Validasi: ketiga hasil diawali signature PNG 89 50 4E 47 0D 0A 1A 0A,
+  IHDR 8x64, bit depth 8, color type 6 (RGBA), ukuran hasil sama dengan
+  ciphertext (cipher bersifat stream, tanpa padding).
+
+2. ALGORITMA ENKRIPSI RESOURCE ANIME
+--------------------------------------------------------------------------------
+  Algoritma : XOR stream dengan Java java.util.Random 48-bit LCG
+  Parameter : seed/state = (key & 0xFFFFFFFFFFFF) ^ 0x5DEECE66D
+  Per byte  : state = (state * 0x5DEECE66D + 0xB) & 0xFFFFFFFFFFFF
+              plain_byte = cipher_byte ^ ((state >> 16) & 0xFF)
+
+  Kunci per file (48-bit):
+    anime_day.dat     0x06869C9F7A17
+    anime_evening.dat 0x4BA07DC0B53B
+    anime_night.dat   0x9B6EDB7FDD09
+  (Kunci ini adalah 48-bit rendah dari kunci penuh versi lama; ciphertext
+  anime_*.dat pada 14.1.8 identik dengan 9.2.3.)
+
+  Cara reproduksi (Python):
+    def decrypt(data, key):
+        state = (key & 0xFFFFFFFFFFFF) ^ 0x5DEECE66D
+        out = bytearray()
+        for b in data:
+            state = (state * 0x5DEECE66D + 0xB) & 0xFFFFFFFFFFFF
+            out.append(b ^ ((state >> 16) & 0xFF))
+        return bytes(out)
+
+3. FILE LAIN YANG TINGGI ENTROPI (BUKAN TERENKRIPSI)
+--------------------------------------------------------------------------------
+- baseline.prof, baseline.profm : profil ART, format biner normal.
+- voronoi_vector*.dat / voronoi_vector_for_thumbnail.dat : data gambar/vektor
+  internal, bukan ciphertext (dipindai dan tidak cocok dengan skema enkripsi).
+- Tidak ada file .dat lain di res/raw atau split resource yang terenkripsi.
+
+4. ENKRIPSI/OBSFUSKASI PADA NATIVE libibispaint.so
+--------------------------------------------------------------------------------
+4.1 File material 3D yang diunduh runtime (bukan file di APK)
+  `Object3d::createSceneDocumentFromMaterialFile` (ELF 0x01ADCD30) membaca file
+  material lewat dua lapis:
+    1) glape::XorInputStream(InputStream&, long key, bool=true)
+       key = ((uint64)materialID * 0x2DBB1E15 + 0x2003A337)
+    2) glape::InflaterInputStream(InputStream&, bool=true)  // zlib inflate
+  Hasil dekompresi (buffer) dimasukkan ke
+  glape::SceneDocument(Buffer&&, SceneFormatType=0), lalu computeMeshHeight().
+  Detail call-site dan simbol ada di:
+    native/decompiled/01bdcd30___ZN9ibispaint8Object3d35createSceneDocumentFromMaterialFileEv.c
+    native/plt_thunk_map.tsv (thunk 0x034cd410, 0x034cd420, 0x034cd470, ...)
+
+4.2 File pose biner (IBPOSE)
+  `MaterialTool::loadBonePoseFile(File const&, long id)` (ELF 0x021BB710)
+  memuat file pose melalui:
+    1) FileInputStream(file)
+    2) glape::XorInputStream(InputStream&, long key, bool=false)
+       key = ((long)id * 0x2DBB1E15 + 0x2003A337)
+    3) glape::InflaterInputStream(InputStream&, bool=false)  // zlib inflate
+    4) glape::BonePoseFile::load(InputStream*)
+  Isi setelah inflate berformat biner: magic "IBPOSE", version 1,
+  headerExtraSize, poseCount (<=1024), recordExtraSize, lalu BonePoseData
+  (nama tulang + Quaternion). File pose ini juga tidak dibundel di APK;
+  berasal dari material/pose yang diunduh runtime.
+
+4.3 Obfuskasi string native
+  glape::StringUtil::decodeXorString / encodeXorString /
+  decodeXorCString / encodeXorCString (ELF 0x02DBAF50 dkk.);
+  digunakan untuk sebagian string native, bukan untuk file resource.
+
+4.4 Resource statis
+  Tidak ada file resource lain yang dienkripsi; tiga file anime_*.dat di atas
+  adalah satu-satunya yang terenkripsi dan sudah didekripsi ke folder
+  decrypted/res/raw/.

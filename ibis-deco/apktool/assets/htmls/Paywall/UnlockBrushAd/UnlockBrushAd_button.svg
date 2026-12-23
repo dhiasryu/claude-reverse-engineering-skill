@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.57 24.57">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: rgba(209, 207, 207, .48);
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #fff;
+        stroke-width: 1.9px;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="_スマホ" data-name="スマホ">
+    <g>
+      <circle class="cls-1" cx="12.29" cy="12.29" r="11.34"/>
+      <g>
+        <line class="cls-2" x1="7.97" y1="7.97" x2="16.6" y2="16.6"/>
+        <line class="cls-2" x1="16.6" y1="7.97" x2="7.97" y2="16.6"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzato {
+
+    /* JADX INFO: renamed from: a */
+    public int f16550a;
+
+    /* JADX INFO: renamed from: b */
+    public int f16551b;
+}

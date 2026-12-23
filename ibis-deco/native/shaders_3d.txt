@@ -1,0 +1,458 @@
+3D GLSL shader code extracted from libibispaint.so 14.1.8 (full strings, max 12000 chars)
+
+===== file offset 0x3636f3 (100 bytes) =====
+_ZN5glape13SceneDocument21computeBoneTransformsEfRKNS_12Vector3InnerIfNS_6VectorEEERKNS_7Matrix4ES5_
+
+===== file offset 0x6b99d1 (280 bytes) =====
+_ZN5glape13SceneDocument34computeBoneTransformsWithAlignmentEfRKNSt6__ndk113unordered_mapINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS_10QuaternionENS1_4hashIS8_EENS1_8equal_toIS8_EENS6_INS1_4pairIKS8_S9_EEEEEERKNS_12Vector3InnerIfNS_6VectorEEERKNS_7Matrix4ESP_
+
+===== file offset 0x6b9c32 (62 bytes) =====
+_ZN5glape19MeshAnimationDrawer28computeBoneTransformMatricesEf
+
+===== file offset 0x6b9d92 (107 bytes) =====
+_ZN5glape13SceneDocument28computeBoneTransformMatricesEfRKNS_12Vector3InnerIfNS_6VectorEEERKNS_7Matrix4ES5_
+
+===== file offset 0xf51f7a (215 bytes) =====
+
+    void main(void) {
+        mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+        gl_Position = u_perspective * boneTransform * vec4(a_position, 1.0);
+
+		float maxWeightBoneId = a_boneIds[0];
+	
+
+===== file offset 0xf52052 (108 bytes) =====
+
+    uniform vec4 u_normalColor;
+    uniform vec4 u_highlightColor;
+    uniform float u_selectedBoneId;
+    
+
+===== file offset 0xf56fd2 (169 bytes) =====
+
+	attribute vec3 a_position;
+	attribute vec4 a_boneIds;
+	attribute vec4 a_weights;
+
+	varying vec3 v_position;
+
+	uniform mat4 u_perspective;
+	uniform vec2 u_screenOffset;
+
+===== file offset 0xf5cddd (54 bytes) =====
+	float distance = length(v_position - u_skyboxCenter);
+
+===== file offset 0xf60128 (600 bytes) =====
+
+	vec3 pbrNeutralToneMapping(vec3 color) {
+		const float startCompression = 0.8 - 0.04;
+		const float desaturation = 0.15;
+		float x = min(color.r, min(color.g, color.b));
+		float offset = (x < 0.08) ? (x - 6.25 * x * x) : 0.04;
+		color -= offset;
+		float peak = max(color.r, max(color.g, color.b));
+		if (peak < startCompression) {
+			return color;
+		}
+		const float d = 1.0 - startCompression;
+		float newPeak = 1.0 - d * d / (peak + d - startCompression);
+		color *= newPeak / peak;
+		float g = 1.0 - 1.0 / (desaturation * (peak - newPeak) + 1.0);
+		return mix(color, newPeak * vec3(1.0), g);
+	}
+	
+
+===== file offset 0xf63742 (72 bytes) =====
+
+    uniform vec4 u_boneColorEven;
+    uniform vec4 u_boneColorOdd;
+    
+
+===== file offset 0xf6378b (173 bytes) =====
+
+    void main(void) {
+        mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+        gl_Position = u_perspective * boneTransform * vec4(a_position, 1.0);
+
+
+===== file offset 0xf63892 (213 bytes) =====
+
+	float microfacetDistribution(float alpha, float NdotH) {
+		NdotH = clamp(NdotH, 0.0, 1.0);
+		float alpha2 = alpha * alpha;
+		float b = (NdotH * NdotH) * (alpha2 - 1.0) + 1.0;
+		return alpha2 / (PI * b * b);
+	}
+	
+
+===== file offset 0xf68fe9 (365 bytes) =====
+
+	void main(void) {
+		mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+		vec4 worldPos = boneTransform * vec4(a_position, 1.0);
+		gl_Position = u_perspective * worldPos;
+
+		v_position = worldPos.xyz;
+		v_texCoord = a_texCoord;
+		v_normal = (boneTransform * vec4(a_normal, 0.0)).xyz;
+		v_shadowTexCoord = u_shadowTexMatrix * u_lightMatrix * worldPos;
+
+===== file offset 0xf691ac (32 bytes) =====
+uniform vec4 u_skyHorizonColorP;
+
+===== file offset 0xf6dd75 (153 bytes) =====
+
+    attribute vec3 a_position;
+    attribute vec4 a_boneIds;
+    attribute vec4 a_weights;
+
+    varying vec4 v_color;
+
+    uniform mat4 u_perspective;
+	
+
+===== file offset 0xf6de4e (308 bytes) =====
+
+	vec3 specular(vec3 N, vec3 V, vec3 H, float NdotL, vec3 f, float roughness) {
+		float NdotH = dot(N, H);
+		float NdotV = dot(N, V);
+		float alpha = roughness * roughness + 1e-5;
+
+		float d = microfacetDistribution(alpha, NdotH);
+		float g = geometricOcclusion(alpha, NdotV, NdotL);
+		return (d * g) * f;
+	}
+
+===== file offset 0xf728e2 (132 bytes) =====
+
+	uniform sampler2D u_roughnessMetallicMap;
+	uniform vec3 u_cameraPosition;
+	uniform vec3 u_lightVector;
+	uniform vec4 u_lightColor;
+
+===== file offset 0xf7cc56 (30 bytes) =====
+    v_color = u_boneColorEven;
+
+===== file offset 0xf7cf2e (72 bytes) =====
+vec4 mixedP = mix(u_skyHorizonColorP, u_skyZenithColorP, elevationNorm);
+
+===== file offset 0xf7cf77 (166 bytes) =====
+attribute vec3 a_position;uniform mat4 u_perspective;uniform mat4 u_modelMatrix;void main(void){	gl_Position = u_perspective * u_modelMatrix * vec4(a_position, 1.0);}
+
+===== file offset 0xf8198e (104 bytes) =====
+	float shadowCoef = computeShadowCoefficient(u_NdotL, u_shadowBiasScale, v_shadowTexCoord, u_shadowMap);
+
+===== file offset 0xf81cae (157 bytes) =====
+
+    attribute vec3 a_position;
+    attribute vec4 a_boneIds;
+    attribute vec4 a_weights;
+
+    varying vec4 v_color;
+    
+    uniform mat4 u_perspective;
+	
+
+===== file offset 0xf85eb9 (272 bytes) =====
+
+	void main(void) {
+		mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+		vec4 worldPos = boneTransform * vec4(a_position, 1.0);
+		gl_Position = u_perspective * worldPos;
+		gl_Position.xy += u_screenOffset * gl_Position.w;
+ 		v_position = worldPos.xyz;
+	}
+	
+
+===== file offset 0xf8a5c2 (2325 bytes) =====
+
+vec3 srgbToLinear(vec3 c) {
+	c = clamp(c, 0.0, 1.0);
+	vec3 low  = c / 12.92;
+	vec3 high = pow((c + 0.055) / 1.055, vec3(2.4));
+	return mix(low, high, step(0.04045, c));
+}
+vec4 srgbToLinear(vec4 c) {
+	return vec4(srgbToLinear(c.rgb), c.a);
+}
+vec3 linearToSrgb(vec3 c) {
+	c = max(c, vec3(0.0));
+	vec3 low  = c * 12.92;
+	vec3 high = 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055;
+	return mix(low, high, step(0.0031308, c));
+}
+float decodeHeight(vec4 rgba) {
+	vec4 rounded = rgba * 255.0 + vec4(0.5);
+	rounded = vec4(floor(rounded.r), floor(rounded.g), floor(rounded.b), floor(rounded.a)) / 255.0;
+	return 255.0 * (rounded.r / (256.0 * 256.0) + rounded.g / (256.0) + rounded.b + rounded.a * 256.0);
+}
+void main(void) {
+	vec4 lowerSample = texture2D(u_textureLower, v_texCoordLower);
+	vec3 baseColor = srgbToLinear(lowerSample.rgb);
+	float baseAlpha = lowerSample.a;
+	if (u_isSelection > 0.5) {
+		baseColor = vec3(1.0);
+	}
+
+	vec3 N = normalize(texture2D(u_textureNormal, v_texCoordNormal).rgb * 2.0 - 1.0);
+	N.x *= u_height;
+	N.y *= u_height;
+	N = normalize(N);
+
+	float centerH = decodeHeight(texture2D(u_textureHeight, v_texCoordHeight));
+	float height = centerH * u_height;
+	vec3 position = vec3(v_texCoordNormal.x / u_unit.x, v_texCoordNormal.y / u_unit.y, height);
+
+	vec3 V = normalize(u_cameraPosition - position);
+	vec3 L = normalize(-u_lightVector);
+	vec3 H = normalize(V + L);
+	float LdotH = clamp(dot(L, H), 0.0, 1.0);
+	vec4 worldPos = vec4(v_texCoordLower.x / u_unit.x, v_texCoordLower.y / u_unit.y, height, 1.0);
+	vec4 shadowTexCoord = u_shadowTexMatrix * u_lightMatrix * worldPos;
+
+	vec3 lightColor = srgbToLinear(u_lightColor.rgb);
+	vec3 envColor = srgbToLinear(u_envCol.rgb);
+	vec3 f = specularReflection(baseColor, u_metalness, u_reflectance, LdotH);
+	vec3 fd = diffuse(baseColor, u_metalness);
+	vec3 ambient = baseColor * envColor * u_envIntensity;
+	float NdotL = clamp(dot(N, L), 0.0, 1.0);
+	vec3 fr = specular(N, V, H, NdotL, f, u_roughness);
+
+	vec3 lightContribution = lightColor * u_lightIntensity * PI;
+	vec3 brdf = fd * (vec3(1.0, 1.0, 1.0) - f) + fr;
+	float shadowCoef = computeShadowCoefficient(NdotL, u_shadowBiasScale,
+												shadowTexCoord, u_shadowMap);
+
+	vec3 shadedColor = NdotL * lightContribution * brdf * shadowCoef + ambient;
+	gl_FragColor.rgb = linearToSrgb(shadedColor);
+	gl_FragColor.a = 1.0;
+
+
+===== file offset 0xf8b7e8 (30 bytes) =====
+uniform sampler2D u_shadowMap;
+
+===== file offset 0xf8bd3e (208 bytes) =====
+
+        float selectedWeight = 0.0;
+        for (int i = 0; i < 4; i++) {
+            if (abs(a_boneIds[i] - u_selectedBoneId) < 0.5) {
+                selectedWeight += a_weights[i];
+            }
+        }
+
+===== file offset 0xf8be43 (62 bytes) =====
+
+	uniform sampler2D u_texture;
+	uniform sampler2D u_shadowMap;
+
+===== file offset 0xf8be82 (32 bytes) =====
+
+	uniform sampler2D u_normalMap;
+
+===== file offset 0xf8bee1 (205 bytes) =====
+
+		vec3 tNormal = texture2D(u_normalMap, v_texCoord).rgb * 2.0 - 1.0;
+		mat3 TBN = mat3(
+			normalize(v_tangent),
+			normalize(v_bitangent),
+			normalize(v_normal));
+		vec3 N = normalize(TBN * tNormal);
+		
+
+===== file offset 0xf95f2c (92 bytes) =====
+
+	void main(void) {
+		vec4 baseColor = texture2D(u_texture, v_texCoord) * u_baseColorFactor;
+
+===== file offset 0xf95feb (459 bytes) =====
+attribute vec3 a_position;uniform mat4 u_perspective;uniform mat4 u_modelMatrix;uniform float u_radius;uniform float u_thickness;uniform float u_sweepAngle;void main(void){	vec3 pos = a_position;	if (u_sweepAngle > 0.0) {		float theta = u_sweepAngle * a_position.z;		float r = u_radius + a_position.x * u_thickness;		pos = vec3(cos(theta) * r, sin(theta) * r,				   a_position.y * u_thickness);	}	gl_Position = u_perspective * u_modelMatrix * vec4(pos, 1.0);}
+
+===== file offset 0xf9b722 (41 bytes) =====
+		gl_FragColor = u_skyBelowHorizonColorP;
+
+===== file offset 0xf9fe07 (136 bytes) =====
+
+	attribute vec3 a_position;
+	attribute vec2 a_texCoord;
+	attribute vec3 a_normal;
+	attribute vec4 a_boneIds;
+	attribute vec4 a_weights;
+
+===== file offset 0xf9ff8b (1282 bytes) =====
+
+		vec3 V = normalize(u_cameraPosition - v_position);
+		vec3 L = normalize(-u_lightVector);
+		vec3 H = normalize(V + L);
+		float NdotL = dot(N, L);
+		float LdotH = dot(L, H);
+
+		vec3 f = specularReflection(baseColor.rgb, metalness, u_materialParams.z, LdotH);
+
+		vec3 fd = diffuse(baseColor.rgb, metalness);
+		vec3 fr = specular(N, V, H, NdotL, f, roughness);
+
+		float shadowCoef = computeShadowCoefficient(NdotL, u_sceneParams.z, v_shadowTexCoord, u_shadowMap);
+		vec3 lightContribution = lightColorLinear * u_sceneParams.x * PI;
+		vec3 brdf = fd * (vec3(1.0, 1.0, 1.0) - f) + fr;
+		vec3 directLight = max(NdotL, 0.0) * lightContribution * brdf * shadowCoef;
+
+		vec3 diffuseColor = baseColor.rgb * (1.0 - metalness);
+		vec3 irradiance = max(evaluateIrradianceSH(N), vec3(0.0));
+		vec3 iblDiffuse = irradiance * diffuseColor / PI;
+
+		vec3 R = reflect(-V, N);
+		float NoV = max(dot(N, V), 0.0001);
+		vec3 f0 = fresnel0(baseColor.rgb, metalness, u_materialParams.z);
+		vec2 dfg = prefilteredDFG(roughness, NoV);
+		vec3 specularColor = f0 * dfg.x + vec3(dfg.y);
+		vec3 iblSpecular = evaluateSpecularLD(R, roughness) * specularColor;
+
+		vec3 ibl = (iblDiffuse + iblSpecular) * u_sceneParams.y;
+
+		vec3 hdrLinear = directLight + ibl;
+		vec3 toneMapped = pbrNeutralToneMapping(hdrLinear);
+
+===== file offset 0xfa5352 (147 bytes) =====
+
+		mat4 boneTransform = computeBoneTransform(a_boneIds, a_weights);
+        gl_Position = u_perspective * boneTransform * vec4(a_position, 1.0);
+		
+
+===== file offset 0xfa53e6 (31 bytes) =====
+uniform vec4 u_skyZenithColorP;
+
+===== file offset 0xfb93fc (65 bytes) =====
+        boneTransform += u_boneMat[int(boneIds[i])] * weights[i];
+
+===== file offset 0xfb9448 (58 bytes) =====
+
+		if (baseColor.a < u_materialParams.w) {
+			discard;
+		}
+
+===== file offset 0xfb94e8 (43 bytes) =====
+	float h = v_position.y - u_skyboxCenter.y;
+
+===== file offset 0xfbfce4 (228 bytes) =====
+
+		baseColor.rgb = srgbToLinear3(baseColor.rgb);
+		vec2 roughMetal = texture2D(u_roughnessMetallicMap, v_texCoord).rg;
+		float roughness = roughMetal.r * u_materialParams.x;
+		float metalness = roughMetal.g * u_materialParams.y;
+
+===== file offset 0xfc4f07 (192 bytes) =====
+
+		attribute vec3 a_position;
+		
+		uniform mat4 u_perspective;
+		uniform mat4 u_modelMatrix;
+		
+		void main(void){
+			gl_Position = u_perspective * u_modelMatrix * vec4(a_position, 1.0);
+		}
+	
+
+===== file offset 0xfc5ac3 (53 bytes) =====
+                               sampler2D shadowMap) {
+
+===== file offset 0xfc5b01 (240 bytes) =====
+
+	uniform vec4 u_materialParams;
+	uniform vec4 u_sceneParams;
+	uniform vec4 u_baseColorFactor;
+	uniform vec3 u_sh0;
+	uniform vec3 u_sh1;
+	uniform vec3 u_sh2;
+	uniform vec3 u_skyZenith;
+	uniform vec3 u_skyHorizon;
+	uniform vec3 u_skyBelow;
+	
+
+===== file offset 0xfd0b88 (310 bytes) =====
+
+	attribute vec3 a_position;
+
+	varying vec3 v_position;
+
+	uniform mat4 u_perspective;
+	uniform mat4 u_modelMatrix;
+
+	void main(void){
+		vec4 worldPos = u_modelMatrix * vec4(a_position, 1.0);
+		v_position = worldPos.xyz;
+		vec4 pos = u_perspective * worldPos;
+		pos.z = pos.w * 0.9999;
+		gl_Position = pos;
+	}
+	
+
+===== file offset 0xfd0cbf (37 bytes) =====
+uniform vec4 u_skyBelowHorizonColorP;
+
+===== file offset 0xfd5dc2 (51 bytes) =====
+vec3 toneMapped = pbrNeutralToneMapping(hdrLinear);
+
+===== file offset 0xfd610f (57 bytes) =====
+            vec4 smVal = texture2DProj(shadowMap, coord);
+
+===== file offset 0xfd6149 (349 bytes) =====
+
+	vec3 evaluateSpecularLD(vec3 R, float roughness) {
+		float biasedY = R.y * (1.0 - roughness);
+		float elevNorm = clamp(biasedY, -1.0, 1.0);
+		vec3 aboveColor = mix(u_skyHorizon, u_skyZenith, max(elevNorm, 0.0));
+		vec3 belowColor = mix(u_skyHorizon, u_skyBelow, max(-elevNorm, 0.0));
+		return mix(belowColor, aboveColor, step(0.0, elevNorm));
+	}
+	
+
+===== file offset 0xfd62a7 (56 bytes) =====
+
+	attribute vec4 a_boneIds;
+	attribute vec4 a_weights;
+	
+
+===== file offset 0xfe1404 (106 bytes) =====
+
+	vec3 evaluateIrradianceSH(vec3 n) {
+		return u_sh0 + u_sh1 * n.y + u_sh2 * (3.0 * n.y * n.y - 1.0);
+	}
+	
+
+===== file offset 0xfe5df1 (55 bytes) =====
+mat4 computeBoneTransform(vec4 boneIds, vec4 weights) {
+
+===== file offset 0xfe5e7f (126 bytes) =====
+
+		float alpha = mix(1.0, baseColor.a, u_sceneParams.w);
+		gl_FragColor = vec4(linearToSrgb3(toneMapped) * alpha, alpha);
+	}
+	
+
+===== file offset 0xfeac79 (672 bytes) =====
+
+precision highp float;
+varying vec2 v_texCoordNormal;
+uniform sampler2D u_textureNormal;
+varying vec2 v_texCoordHeight;
+uniform sampler2D u_textureHeight;
+uniform mat4 u_lightMatrix;
+uniform mat4 u_shadowTexMatrix;
+varying vec2 v_texCoordLower;
+uniform sampler2D u_textureLower;
+uniform vec4 u_lightColor;
+uniform float u_height;
+uniform vec4 u_envCol;
+uniform float u_envIntensity;
+uniform float u_metalness;
+uniform float u_roughness;
+uniform float u_reflectance;
+uniform vec3 u_lightVector;
+uniform float u_lightIntensity;
+uniform float u_isSelection;
+uniform vec3 u_cameraPosition;
+uniform vec2 u_unit;
+uniform sampler2D u_shadowMap;
+uniform float u_shadowBiasScale;
+
+

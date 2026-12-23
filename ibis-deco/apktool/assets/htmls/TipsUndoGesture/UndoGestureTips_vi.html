@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=300, initial-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Cử chỉ: Hoàn tác</title>
+<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+<link href="swiper.min.css" rel="stylesheet">
+<link href="tips-style.css" rel="stylesheet">
+</head>
+
+<body>
+	<div class="title">
+		<h1>Cử chỉ: Hoàn tác</h1>
+		<p>Bạn có thể hoàn tác bằng cách chạm hai ngón tay và làm lại bằng cách chạm ba ngón tay. (Bạn có thể tắt chức năng này trong cửa sổ Cài đặt.)</p>
+	</div>
+
+	<!-- CAROUSEL PANEL -->
+	<section class="swiper-container">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide"><img src="undo.png" width="300" height="300" alt="Undo"></div>
+			<div class="swiper-slide"><img src="redo.png" width="300" height="300" alt="Redo"></div>
+		</div>
+		<div class="swiper-button-next swiper-button-original"></div>
+		<div class="swiper-button-prev swiper-button-original"></div>
+	</section>
+
+	<!-- SCRIPT -->
+	<script src="swiper.min.js"></script>
+	<script>
+		var swiper = new Swiper('.swiper-container', {
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+	</script>
+</body>
+</html>

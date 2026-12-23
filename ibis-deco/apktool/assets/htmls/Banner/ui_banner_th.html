@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="color-scheme" content="light only">
+		<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+		<link href="ui_banner.css" rel="stylesheet">
+		<style>
+			#ui_banner_txt01b {
+				font-size: clamp(20px, 5vw, 33px);
+			}
+
+			@media screen and (min-width: 1051px) {
+				#ui_banner_txt01a {
+					font-size: 27.5px;
+				}
+			}
+		
+			#ui_banner_illust-box01 {
+				background-position: center 47%;
+			}
+
+			/* レイアウト調整：共通 */
+			@media screen and (max-width: 479px) {
+				#ui_banner_txt01a {
+					font-size: 1rem;
+					width: 100%;
+					margin-bottom: 0.5rem;
+				}
+			}
+		
+			@media screen and (min-width: 480px) and (max-width: 599px) {
+				#ui_banner_txt01a {
+					font-size: 1rem;
+					width: 100%;
+					margin-bottom: 0.6rem;
+				}
+			}
+		
+			@media screen and (min-width: 600px) and (max-width: 799px) {
+				#ui_banner_txt01a {
+					font-size: 1.2rem;
+					width: 100%;
+					margin-bottom: 0.6rem;
+				}
+			}
+		
+			@media screen and (min-width: 800px) and (max-width: 1023px) {
+				#ui_banner_txt01a {
+					font-size: 1.4rem;
+					width: 100%;
+					margin-bottom: 0.6rem;
+				}
+			}
+		
+			@media screen and (min-width: 1024px) and (max-width: 1279px) {
+				#ui_banner_txt01a {
+					font-size: 1.7rem;
+					width: max-content;
+				}
+			}
+		
+			@media screen and (min-width: 1280px) {
+				#ui_banner_txt01a {
+					font-size: 2.1rem;
+					width: max-content;
+					margin-top: 0.2rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div id="ui_banner_area">
+			<div id="ui_banner_box01">
+				<div id="ui_banner_icon-box01" class="ui_banner_inbox01">
+					<img id="ui_banner_img01a" src="ibisPaintXIcon.png" height="100%">
+				</div>
+				<div id="ui_banner_txt-box01" class="ui_banner_inbox01">
+					<p id="ui_banner_txt01a">
+						<span class="nowrap" style="color: #f32203;">วาดภาพประกอบ</span>
+						<span class="nowrap" style="color: #7ac510;">แบบภาพรวม</span>
+						<span class="nowrap" style="color: #17a9f4;">ให้เข้าใจง่ายๆ</span>！
+						<span class="nowrap" style="color: #a92fb5;">เน้นการใช้งานที่เป็นเลิศ</span>！
+					</p>
+					<p id="ui_banner_txt01b">
+						<span class="nowrap" style="color: #eb3612;">การใช้งาน</span>
+						<span class="nowrap" style="color: #12a012;">ตรงใจ</span>
+						<span class="nowrap" style="color: #1a80e5;">ทุกอย่าง</span>！
+					</p>
+				</div>
+				<div id="ui_banner_illust-box01" class="ui_banner_inbox01">
+					<img id="ui_banner_img01b" src="ui_banner_illust_en.png" height="100%">
+				</div>
+			</div>
+			<div id="ui_banner_box02">
+				<div class="ui_banner_boxs _left02">
+					<div id="ui_banner_icon-box02" class="ui_banner_inbox02">
+						<img src="ibisPaint_logo_white.png" height="100%" alt="ibis Paint logo" />
+					</div>
+					<div id="ui_banner_txt-box02" class="ui_banner_inbox02">
+						<p id="ui_banner_txt02"><span>for Windows/Mac</span></p>
+					</div>
+				</div>
+				<div id="ui_banner_illust-box02" class="ui_banner_inbox02">
+					<img src="ui_banner_mac.png" height="100%" alt="Windows/Mac application image" />
+				</div>
+			</div>
+		</div>
+		<script src="ui_banner.js">
+		</script>
+	</body>
+</html>

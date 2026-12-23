@@ -1,0 +1,148 @@
+/* =========================================================================================
+  LATEST UPDATE : 2025/06/18
+  App内デザインルールに寄せる。
+========================================================================================= */
+/* =========================================================================================
+スマホ用 0px-350px
+/* =========================================================================================*/
+
+.splide__track {
+	padding-bottom: 16px;
+}
+
+.splide__slide {
+	align-items: stretch;
+}
+
+.slide-001 {
+	width: auto;
+	height: 100%;
+	text-align: center;
+	margin: 0 8px;/* スライドの間の幅感 */
+}
+
+/* スライドの中身 */
+.slide-box {
+	position: relative;
+	overflow: hidden;
+	width: 220px;
+	height: 100%;
+	margin: 4px auto;
+	border-radius: 8px;
+	box-shadow: 0px 0px 3px 2px rgba(16, 89, 140, 0.2);
+}
+
+.slide-txt {
+	height: 100%;
+}
+
+.slide-txt img {
+	width: 100%;
+	height: auto;
+	border-radius: 0;
+}
+
+.slide-intxt {
+	width: 90%;
+	min-height: 2rem;
+	height: auto;
+	margin:auto;
+	padding: 4px 0 8px 0;
+}
+
+.slide-intxt.ru {
+	margin: 7px auto;
+	padding-bottom: 8px;
+}
+
+.slide-intxt h3{
+	line-height: 1.3rem;
+}
+
+.slide-intxt.ru h3 {
+	line-height: 1rem;
+}
+
+.slide-intxt p {
+	font-size: 0.8rem;
+	font-weight: 400;
+	text-align: start;
+	opacity: 0.6;
+	margin: 4px auto ;
+}
+
+
+
+
+/* =========================================================================================
+スマホ用 351px-480px
+/* =========================================================================================*/
+@media screen and (min-width: 351px) {
+.slide-001 {
+	width: auto;
+	text-align: center;
+	margin: 0 8px;/* スライドの間の幅感 */
+}
+
+/* スライドの中身 */
+.slide-box {
+	position: relative;
+	overflow: hidden;
+	width: 300px;
+	height: 100%;
+	margin: 4px auto;
+	border-radius: 8px;
+	box-shadow: 0px 0px 3px 2px rgba(16, 89, 140, 0.2);
+}
+/* box-shadow:inset X Y ブラー スプレット 影色 */
+.slide-txt img {
+	width: 100%;
+	height: auto;
+	border-radius: 0;
+}
+
+.slide-intxt {
+	width: 90%;
+	height: auto;
+	margin: 0px auto;
+	padding: 4px 0 8px 0;
+}
+
+.slide-intxt h3 {
+	font-weight: bold;
+	line-height: 1.3rem;
+}
+
+.slide-intxt p {
+	font-size: 0.8rem;
+	font-weight: 400;
+	opacity: 0.6;
+	margin: 0.2rem auto 0;
+}
+
+
+}
+/* =========================================================================================
+width:481px以上,height:801px以上に適用されるCSS
+（タブレット・PC用） 
+=========================================================================================*/
+@media screen and (min-width: 481px) {
+	.slide-001 {
+		width: auto;
+		text-align: center;
+		margin: 0 8px;/* スライドの間の幅感 */
+	}
+	
+	/* スライドの中身 */
+	.slide-box {
+		position: relative;
+		overflow: hidden;
+		width: 400px;
+		height: 100%;
+		margin: 4px auto;
+		border-radius: 8px;
+		box-shadow: 0px 0px 3px 2px rgba(16, 89, 140, 0.2);
+	}
+	/* box-shadow:inset X Y ブラー スプレット 影色 */
+}
+

@@ -1,0 +1,31 @@
+package com.google.android.gms.internal.ads;
+
+import p000.qy4;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzfsf extends zzihc implements zziij {
+    private static final zzfsf zzb;
+    private String zza = "";
+
+    static {
+        zzfsf zzfsfVar = new zzfsf();
+        zzb = zzfsfVar;
+        zzihc.m17005A(zzfsf.class, zzfsfVar);
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzihc
+    /* JADX INFO: renamed from: B */
+    public final Object mo13818B(zzihb zzihbVar, zzihc zzihcVar) {
+        int iOrdinal = zzihbVar.ordinal();
+        if (iOrdinal == 2) {
+            return new qy4(zzb, "\u0004\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0000\u0000\u0001Ȉ", new Object[]{"zza"});
+        }
+        if (iOrdinal == 3) {
+            return new zzfsf();
+        }
+        if (iOrdinal != 4) {
+            return null;
+        }
+        return new zzfse(zzb);
+    }
+}

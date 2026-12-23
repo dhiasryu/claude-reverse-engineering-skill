@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+	<head>
+		<title>ibisPaint</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+		<meta name="format-detection" content="telephone=1">
+	<!-- CSS -->
+		<link href="html5-doctor-reset-stylesheet.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="paywall_vRemoveAds_splide.min.css">
+		<link href="paywall_vRemoveAds_slide.css" rel="stylesheet">
+		<link href="paywall_vRemoveAds.css" rel="stylesheet">
+	</head>
+	<body>
+		<header lang="th">
+			<div id="header-container">
+				<!-- 閉じるボタン -->
+				<a href="ibispaintui://close" id="ibispaintui-has-close">
+					<div id="back-button">
+						<span class="round-btn"></span>
+					</div>
+				</a>
+				<!-- /閉じるボタン -->
+				<div id="header-txtbox">
+					<h1><span class="font-small">วาดได้สะดวกสบายยิ่งขึ้นเพราะ</span><br>ไม่มีโฆษณา! </h1>
+					<ul id="sub-tittle">
+						<li>
+							<img src="removeAds_icon_banner.png" width="70px">
+							<p>ไม่มีแบนเนอร์โฆษณา</p>
+						</li>
+						<li>
+							<img src="removeAds_icon_movie.png" width="70px">
+							<p>ไม่มีวิดีโอโฆษณา</p>
+						</li>
+						<li>
+							<img src="removeAds_icon_wide_screen.png" width="70px">
+							<p>จอกว้าง</p>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</header>
+		<main lang="th">
+			<!------------ slide ------------>
+			<!---- Splide ---->
+			<section class="splide" aria-label="Splideの基本的なHTML">
+				<div class="splide__track">
+					<ul class="splide__list">
+						<li class="splide__slide">
+							<div class="slide-001"><!--  01 -->
+								<div class="slide-box">
+									<div class="slide-txt" id="slide_01">
+										<img src="removeAds_space_img_en.png" alt="slide01-img 20GB Cloud Storage">
+									</div><!--/.slide-txt -->
+								</div><!--/.slide-box-->
+							</div><!-- /.slide-001 -->
+						</li>
+						<li class="splide__slide">
+							<div class="slide-001"><!--  02 -->
+								<div class="slide-box">
+									<div class="slide-txt" id="slide_02">
+										<img src="removeAds_ads_img_en.png" alt="slide02-img High-Performance-Filters">
+									</div><!--/.slide-txt -->
+								</div><!--/.slide-box-->
+							</div><!-- /.slide-001 -->
+						</li>
+						<li class="splide__slide">
+							<div class="slide-001"><!--  03 -->
+								<div class="slide-box">
+									<div class="slide-txt" id="slide_03">
+										<img src="removeAds_brushes_img_en.png" alt="slide03-img Prime-Materials">
+									</div><!--/.slide-txt -->
+								</div><!--/.slide-box-->
+							</div><!-- /.slide-001 -->
+						</li>
+					</ul>
+				</div><!-- /.splide__track -->
+			</section><!-- /.splide -->
+			<!------------ /slide ------------>
+			<section id="no-ads-desc">
+				<span style="display: none;">
+					<span id="no-ads-desc-plan-format">ซื้อเพียงครั้งเดียว &nbsp;%%PRICE%%</span>
+				</span>
+				<div id="no-ads-desc-container">
+					<div class="no-ads-desc-content">
+					<ul>
+						<li><img src="check_icon.png" alt="check_icon" width="22px"><p>ไม่มีวิดีโอโฆษณาที่ทําให้เสียสมาธิ!</p></li>
+						<li><img src="check_icon.png" alt="check_icon" width="22px"><p>ไม่มีพื้นที่แบนเนอร์โฆษณา เพื่อให้คุณสามารถใช้หน้าจอได้กว้างขึ้น!</p></li>
+						<li><img src="check_icon.png" alt="check_icon" width="22px"><p>ใช้แปรงได้ไม่จํากัด โดยไม่ต้องดูวิดีโอ!</p></li>
+					</ul>
+
+					</div>
+					<div id="no-ads-desc-plan">
+						<div class="no-ads-desc-plan-content">
+							<a href="ibispaintpurchase://remove.advertisements" id="no-ads-btn-link">
+								<div id="no-ads-btn">
+									<div class="no-ads-btntxt">
+										<p>ซื้อ</p><h2 class="no-wrap">อัปเกรดลบโฆษณา</h2>
+									</div>
+								</div>
+							</a>
+							<div id="install_link_1" href="ibispaintpurchase://remove.advertisements">
+								<!-- 買い切り -->
+								<p id="no-ads-desc-plan-value">ซื้อเพียงครั้งเดียว &nbsp;รับราคา...</p>
+							</div>
+							<div id="no-ads-desc-plan-error"></div>
+						</div>
+					</div>
+					<div id="no-ads-desc-prime">
+						<p>เรายังขอแนะนำ <span class="prime-color">สมาชิกพรีเมียม</span> ที่ให้คุณใช้ฟังก์ชันทั้งหมดที่มีอยู่ได้</p>
+						<a href="ibispainttransit://purchase/premium"><p>ดูข้อมูลเพิ่มเติมเกี่ยวกับ<br><span style="font-weight: bold;">สมาชิกพรีเมียม</span></p></a>
+					</div>
+					<!-- 補足のリンク -->
+					<div id="no-ads-desc-supplementary-links">
+						<!-- 購入済み権利の復元 -->
+						<div id="restore-purchased">
+							<a href="ibispaintpurchase://restore">
+								สิทธิในการนำสิ่งที่ซื้อไว้แล้วกลับมาใช้งาน
+							</a>
+						</div>
+						<!-- /購入済み権利の復元 -->
+					</div>
+					<!-- /補足のリンク -->
+					<!-- 法的表示のリンク -->
+					<div class="legal-links">
+						<!-- 利用規約 -->
+						<div id="terms-of-service">
+							<a id="rule-link" href="https://ibispaint.com/agreement.jsp?external">
+								เงื่อนไขการให้บริการ
+							</a>
+						</div>
+						<!-- /利用規約 -->
+						<!-- プライバシーポリシー -->
+						<div id="privacy-policy">
+							<a id="privacy-link" href="https://ibispaint.com/privacy.jsp?external">
+								นโยบายความเป็นส่วนตัว
+							</a>
+						</div>
+						<!-- /プライバシーポリシー -->
+					</div>
+					<!-- /法的表示のリンク -->
+				</div>
+			</section>
+		</main>
+		<script src="paywall_vRemoveAds.js"></script>
+		<!-- Slide-Script -->
+		<script src="paywall_vRemoveAds_splide.min.js"></script>
+		<!-- https://ja.splidejs.com/ -->
+		<script>
+			new Splide( '.splide', {
+			start  : 0,
+			type : 'loop',
+			autoplay: true,/*自動再生 true or false*/
+			interval: number = 6000,/*自動再生の間隔をミリ秒*/
+			pauseOnHover: true,/*マウスオーバー時に止まるか*/
+			speed: 2000, /*移動時間をミリ秒単位で指定*/
+			resetProgress: true,
+			perPage: 1,/*1ページの表示スライド数*/
+			rewind: true,/*ドラッグまたはスワイプ操作*/
+			snap   : true,
+			focus : 'center',
+			gap: '1',
+			arrows: boolean = false,/*矢印ボタンの有無*/
+		}).mount();
+		</script>
+		<!-- /SCRIPT -->
+	</body>
+</html>

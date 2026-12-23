@@ -1,0 +1,1185 @@
+/* 全言語共通：ウィンドウ幅 734px 以上 */
+@media screen and (min-width: 734px) {
+	html{
+		width: 734px;
+		height: max-content;
+		background-color: white;
+	}
+
+	/* バツボタン */
+	#back-button{
+		display: block;
+		position: absolute;
+		right: 10px;
+		top: 10px;
+		padding: 0;
+		z-index: 10;
+	}
+
+	.round_btn {
+		display: block;
+		position: relative;
+		width: 40px;
+		height: 40px;
+		border: 3px solid #D58EEF; /* 枠の調整 */
+		border-radius: 50%;  /* 丸みの度合い */
+		background: #fff; /* ボタンの背景色 */
+	}
+	
+	.round_btn::before, .round_btn::after {
+		content: "";
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		width: 4px; /* 棒の幅（太さ） */
+		height: 22px; /* 棒の高さ */
+		background: #D58EEF; /* バツ印の色 */
+		border-radius: 10px;
+	}
+	
+	.round_btn::before {
+		transform: translate(-50%,-50%) rotate(45deg);
+	}
+	
+	.round_btn::after {
+		transform: translate(-50%,-50%) rotate(-45deg);
+	}
+
+
+	/* スライドセクション */
+	li.splide__slide {
+		display: flex;
+        justify-content: center;
+		padding: 16px 0 9px;
+	}
+
+	li.splide__slide > div:first-child {
+		width: 560px;
+		height: auto;
+		min-height: 390px;
+		margin: 0 12px;
+		border-radius: 36px;
+		box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+	}
+
+	li.splide__slide > div p:first-child {
+		width: 560px;
+		height: 277px;
+		background-size: 560px 277px;
+		border-top-left-radius: 36px;
+		border-top-right-radius: 36px;
+	}
+
+	li.splide__slide > div div:nth-child(2) {
+		width: 512px;
+		height: 77px;
+		margin: 16px 24px 20px;
+	}
+
+	div#ss-01 p {
+		width: 560px;
+		height: 390px;
+		background-size: 560px 390px;
+		border-radius: 36px;
+	}
+
+	/* プレミアム会員セクション */
+	section.prime-section {
+		margin: 0;
+		padding: 35px 0 10px;
+	}
+	
+	div.prime_box {
+		margin: 0 auto;
+		padding: 25px 20px;
+		width: 560px;
+		font-size: 11px;
+		box-sizing: border-box;
+		border-radius: 10px;
+    }
+
+	.prime_box p {
+		margin: 8px 0;
+    }
+
+	/* プレミアム会員ボタン */
+	.prime_btn {
+		margin: 15px auto;
+		padding: 18px 0;
+		width: 220px;
+	}
+
+
+	/* 購入セクション */
+	section.charge-section {
+		/* 最下部のリンクが下端に接しないよう余白を取る */
+		padding: 16px 0 24px;
+	}
+
+	div#CHARGE p {
+		font-size: 2.2rem;
+		line-height: 3rem;
+		margin: 0;
+		padding: 15px 0 8px;
+    }
+
+    div#charge_line {
+		margin-bottom: 15px;
+		width: 80px;
+		height: 3px;
+		border-radius: 10px;
+    }
+
+    div.grid_box {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 20px;
+		width: 580px;
+		height: auto;
+		margin: 0 auto 30px;
+}
+
+    /* SAVE BOX */
+    div.save_container {
+		display: flex;
+		width: 100%;
+		margin: 0;
+		height: auto;
+		border: #D58EEF 10px solid;
+		box-sizing: border-box;
+		border-radius: 20px;
+    }
+
+	/* ボックス数が奇数個の時の設定 */
+	.save_container:last-child:nth-child(odd) {
+		display: block;
+        grid-column: span 2;
+		padding: 10px 0;
+		width: 100% !important;
+	}
+
+	.grid_box > .save_container:last-child:nth-child(odd) div > span {
+		width: 55% !important;
+		margin: 12px auto 16px 0 !important;
+	}
+
+	.grid_box > .save_container:last-child:nth-child(odd) div > div.price_flex_box {
+		width: 55%;
+	}
+
+	.grid_box > .save_container:last-child:nth-child(odd) div > p.point {
+		font-size: 2rem;
+	}
+
+	.grid_box > .save_container:last-child:nth-child(odd) div > div.price_flex_box p.price_txt {
+		font-size: 1.2rem;
+	}
+	.grid_box > .save_container:last-child:nth-child(odd) div > div.price_flex_box p.price {
+		font-size: 1.6rem;
+	}
+
+	.grid_box > .save_container:last-child:nth-child(odd) div > a {
+		padding: 13px 0;
+	    margin: -30px 0 0 auto;
+	    width: 110px;
+	}
+
+	/* Badge */
+	div.badge {
+		top: -20px;
+	    right: 10px;
+	}
+
+    /* CHARGE BOX */
+    div.charge_box {
+		width: calc(100% - 20px);
+		margin: 10px;
+		box-sizing: border-box;
+		border-radius: 10px;
+    }
+
+	/* price_box の設定 */
+	div.save_price_box {
+		margin: 20px 15px 8px !important;
+	}
+
+	div.price_box {
+		margin: 20px 20px 10px !important;
+	}
+
+	p.point {
+		font-size: 1.8rem;
+		text-align: left;
+	}
+
+	div.price_box span {
+		width: 100%;
+		margin: 8px auto;
+	}
+
+	.price_txt {
+    	font-size: 1.15rem;
+    }
+
+	.price {
+    	font-size: 1.5rem;
+    }
+
+	/* 購入ボタン */
+	a.purchase_btn {
+		padding: 12px 0;
+	    margin: 15px auto 0;
+	}
+	a.save_purchase_btn {
+		margin: 18px auto 0;
+	}
+
+
+	/* -- 利用規約、プライバシーポリシー -- */
+	ul.legal-links {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		/* リンクどうしの間隔 */
+		gap: 8px 16px;
+		/* 文章とリンクの羅列を分ける */
+		margin: 8px 0 0;
+	}
+
+	ul.legal-links li {
+		white-space: nowrap;
+	}
+
+	ul.payment-services-links {
+		/* 資金決済法の段を利用規約などの段と分ける */
+		margin: 12px 0 0;
+	}
+
+	ul.payment-services-links li {
+		display: inline;
+	}
+
+
+	/* -- スライド：表示する画像の URL -- */
+	/* 全言語共通 */
+	div#ss-02 p {
+		background-image: url("SmartCredit_slide_01.png") !important;
+	}
+	div#ss-03 p {
+		background-image: url("SmartCredit_slide_02.png") !important;
+	}
+
+	
+	/* -- テキスト表示方向 (左から右) -- */
+	/* アラビア語、ヘブライ語以外 */
+	li.splide__slide > div div:nth-child(2) dl dt,
+	li.splide__slide > div div:nth-child(2) dl dd {
+		direction: ltr;
+	}
+	
+}
+
+/* -----------------------------------
+	日本語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_ja > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_ja > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_ja p {
+		background-image: url("SmartCredit_pc_ja.png");
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(ja) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+	}
+
+	:lang(ja) .save_container > div div a.purchase_btn,
+	:lang(ja) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	英語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_en > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_en > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+		letter-spacing: 0.03em;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_en p {
+		background-image: url("SmartCredit_pc_en.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(en) div.prime_box {
+		font-size: 1.25rem;
+	}
+	:lang(en) .purple_txt, :lang(en) .big_txt {
+		margin: 0 5px;
+		font-size: 1.75rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(en) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+	}
+
+	:lang(en) .save_container > div div a.purchase_btn,
+	:lang(en) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	ドイツ語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_de > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_de > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+		letter-spacing: 0.03em;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_de p {
+		background-image: url("SmartCredit_pc_de.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(de) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.02em;
+	}
+	:lang(de) .purple_txt, :lang(de) .big_txt {
+		margin: 0 5px;
+		font-size: 1.7rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(de) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+	}
+
+	:lang(de) .save_container > div div a.purchase_btn,
+	:lang(de) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	スペイン語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_es > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_es > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+		letter-spacing: 0.03em;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_es p {
+		background-image: url("SmartCredit_pc_es.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(es) div.prime_box {
+		font-size: 1.18rem;
+		letter-spacing: 0.02em;
+	}
+
+	:lang(es) .purple_txt, :lang(es) .big_txt {
+		margin: 0 5px;
+		font-size: 1.55rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(es) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.1rem;
+	}
+
+	:lang(es) .save_container > div div a.purchase_btn,
+	:lang(es) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	フランス語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_fr > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_fr > div div:nth-child(2) dl dt br {
+		display: none;
+	}
+
+	li.splide__slide_fr > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.6rem !important;
+		margin-top: 5px;
+		letter-spacing: 0.03em;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_fr p {
+		background-image: url("SmartCredit_pc_fr.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(fr) div.prime_box {
+		font-size: 1.22rem;
+		letter-spacing: 0.02em;
+	}
+	:lang(fr) .purple_txt, :lang(fr) .big_txt {
+		margin: 0 5px;
+		font-size: 1.55rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(fr) .save_container > div.badge {
+	    padding: 12px 12px;
+		font-size: 1.1rem;
+	}
+
+	:lang(fr) .save_container > div div a.purchase_btn,
+	:lang(fr) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	ヒンディー語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_hi > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_hi > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_hi p {
+		background-image: url("SmartCredit_pc_hi.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(hi) div.prime_box {
+		font-size: 1.2rem;
+	}
+	:lang(hi) .purple_txt, :lang(hi) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	:lang(hi) .prime_box p {
+		margin: 5px 0;
+    }
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(hi) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.2rem;
+	}
+
+	:lang(hi) .save_container > div div a.purchase_btn,
+	:lang(hi) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	インドネシア語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_id > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_id > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+		letter-spacing: 0.02em;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_id p {
+		background-image: url("SmartCredit_pc_id.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(in) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.02em;
+	}
+	:lang(in) .purple_txt, :lang(in) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	:lang(in) .prime_box p {
+		margin: 5px 0;
+    }
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(in) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.2rem;
+	}
+	:lang(in) .save_container > div div a.purchase_btn,
+	:lang(in) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	イタリア語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_it > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_it > div div:nth-child(2) dl dd {
+		margin-top: 5px;
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		letter-spacing: 0.05rem;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_it p {
+		background-image: url("SmartCredit_pc_it.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(it) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.03rem;
+	}
+	:lang(it) .purple_txt, :lang(it) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	:lang(it) .prime_btn {
+		padding: 8px;
+		line-height: 1.7rem;
+    }
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(it) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.1rem;
+	}
+	:lang(it) .save_container > div div a.purchase_btn,
+	:lang(it) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	韓国語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_ko > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_ko > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_ko p {
+		background-image: url("SmartCredit_pc_ko.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(ko) div.prime_box {
+		font-size: 1.2rem;
+	}
+	:lang(ko) .purple_txt, :lang(ko) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(ko) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+	}
+
+	:lang(ko) .save_container > div div a.purchase_btn,
+	:lang(ko) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	オランダ語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_nl > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_nl > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		letter-spacing: 0.03em;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_nl p {
+		background-image: url("SmartCredit_pc_nl.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(nl) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.02rem;
+	}
+	:lang(nl) .purple_txt, :lang(nl) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(nl) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.1rem;
+	}
+
+	:lang(nl) .save_container > div div a.purchase_btn,
+	:lang(nl) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	ポルトガル語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_pt > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_pt > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		letter-spacing: 0.03em;
+		margin-top: 5px;
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(pt) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.02rem;
+	}
+	:lang(pt) .purple_txt, :lang(pt) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_pt p {
+		background-image: url("SmartCredit_pc_pt.png");
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(pt) .save_container > div.badge {
+	    padding: 12px 12px;
+		font-size: 1.07rem;
+	}
+
+	:lang(pt) .save_container > div div a.purchase_btn,
+	:lang(pt) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	ロシア語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_ru > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_ru > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		letter-spacing: 0.03em;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_ru p {
+		background-image: url("SmartCredit_pc_ru.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(ru) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.02rem;
+	}
+	:lang(ru) .purple_txt, :lang(ru) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	:lang(ru) .prime_btn {
+		padding: 8px;
+		line-height: 1.7rem;
+    }
+
+	/* -- price_flex_box：テキストの幅 -- */
+	:lang(ru) p.price_txt {
+	    width: 35%;
+    }
+
+    :lang(ru) p.price {
+	    max-width: 65%;
+    }
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(ru) .save_container > div.badge {
+	    padding: 12px 12px;
+		font-size: 1.05rem;
+	}
+
+	:lang(ru) .save_container > div div a.purchase_btn,
+	:lang(ru) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	タイ語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_th > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_th > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.9rem !important;
+		letter-spacing: 0.03em;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_th p {
+		background-image: url("SmartCredit_pc_th.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(th) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.01rem;
+	}
+
+	:lang(th) .prime_box p {
+		margin: 5px 0;
+		line-height: 2.4rem;
+    }
+	
+	:lang(th) .purple_txt, :lang(th) .big_txt {
+		margin: 0 7px;
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(th) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.2rem;
+	}
+
+	:lang(th) .save_container > div div a.purchase_btn,
+	:lang(th) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	トルコ語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_tr > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_tr > div div:nth-child(2) dl dd {
+		font-size: 1.15rem;
+		line-height: 1.9rem !important;
+		letter-spacing: 0.03em;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_tr p {
+		background-image: url("SmartCredit_pc_tr.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(tr) div.prime_box {
+		font-size: 1.2rem;
+		letter-spacing: 0.02rem;
+	}
+	
+	:lang(tr) .purple_txt, :lang(tr) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(tr) .save_container > div.badge {
+	    padding: 12px 12px;
+		font-size: 1rem;
+	}
+
+	:lang(tr) .save_container > div div a.purchase_btn,
+	:lang(tr) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	ベトナム語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_vi > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_vi > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		letter-spacing: 0.025em;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_vi p {
+		background-image: url("SmartCredit_pc_vi.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(vi) div.prime_box {
+		font-size: 1.18rem;
+		letter-spacing: 0.02rem;
+	}
+	
+	:lang(vi) .purple_txt, :lang(vi) .big_txt {
+		margin: 0 5px;
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(vi) .save_container > div.badge {
+	    padding: 12px 15px;
+		font-size: 1.1rem;
+	}
+
+	:lang(vi) .save_container > div div a.purchase_btn,
+	:lang(vi) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	中国語 (簡体字)：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_zh-Hans > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_zh-Hans > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_zh-Hans p {
+		background-image: url("SmartCredit_pc_zh-Hans.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(zh-Hans) div.prime_box {
+		font-size: 1.15rem;
+	}
+	
+	:lang(zh-Hans) .purple_txt, :lang(zh-Hans) .big_txt {
+		font-size: 1.5rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(zh-Hans) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+	}
+
+	:lang(zh-Hans) .save_container > div div a.purchase_btn,
+	:lang(zh-Hans) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	中国語 (繁体字)：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_zh-Hant > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_zh-Hant > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_zh-Hant p {
+		background-image: url("SmartCredit_pc_zh-Hant.png");
+	}
+
+	/* -- プレミアム会員：フォントサイズ -- */
+	:lang(zh-Hant) div.prime_box {
+		font-size: 1.15rem;
+	}
+	
+	:lang(zh-Hant) .purple_txt, :lang(zh-Hant) .big_txt {
+		font-size: 1.5rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(zh-Hant) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+	}
+
+	:lang(zh-Hant) .save_container > div div a.purchase_btn,
+	:lang(zh-Hant) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+	}
+}
+
+/* -----------------------------------
+	アラビア語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- テキスト表示方向 (右から左) -- */
+	li.splide__slide_ar > div div:nth-child(2) dl dt,
+	li.splide__slide_ar > div div:nth-child(2) dl dd {
+		direction: rtl;
+	}
+
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_ar > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_ar > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		letter-spacing: 0.03em;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_ar p {
+		background-image: url("SmartCredit_pc_ar.png");
+	}
+
+	/* -- プレミアム会員セクション -- */
+	:lang(ar) div.prime_box {
+		font-size: 1.3rem;
+	}
+
+	:lang(ar) .prime_box p {
+		margin: 5px 0;
+    }
+
+	:lang(ar) .purple_txt, :lang(ar) .big_txt {
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(ar) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+		direction: rtl;
+	}
+
+	:lang(ar) div.price_flex_box {
+		flex-direction: row-reverse;
+	}
+
+	:lang(ar) .save_container > div div a.purchase_btn,
+	:lang(ar) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+		direction: rtl;
+	}
+	
+}
+
+/* -----------------------------------
+	ヘブライ語：ウィンドウ幅 734px 以上
+----------------------------------- */
+@media screen and (min-width: 734px) {
+	/* -- テキスト表示方向 (右から左) -- */
+	li.splide__slide_he > div div:nth-child(2) dl dt,
+	li.splide__slide_he > div div:nth-child(2) dl dd {
+		direction: rtl;
+	}
+
+	/* -- スライド：フォントサイズ -- */
+	li.splide__slide_he > div div:nth-child(2) dl dt {
+		font-size: 1.5rem;
+		line-height: 2rem;
+	}
+
+	li.splide__slide_he > div div:nth-child(2) dl dd {
+		font-size: 1.1rem;
+		line-height: 1.8rem !important;
+		margin-top: 5px;
+	}
+
+	/* -- スライド：表示する画像の URL -- */
+	div.ss-01_he p {
+		background-image: url("SmartCredit_pc_he.png");
+	}
+
+	/* -- プレミアム会員セクション -- */
+	:lang(he) div.prime_box {
+		font-size: 1.2rem;
+	}
+
+	:lang(he) .prime_box p {
+		margin: 5px 0;
+    }
+
+	:lang(he) .purple_txt, :lang(he) .big_txt {
+		font-size: 1.6rem;
+	}
+
+	/* -- 購入ボタン：フォントサイズ -- */
+	:lang(he) .save_container > div.badge {
+	    padding: 12px 20px;
+		font-size: 1.2rem;
+		direction: rtl;
+	}
+
+	:lang(he) div.price_flex_box {
+		flex-direction: row-reverse;
+	}
+	
+	:lang(he) .save_container > div div a.purchase_btn,
+	:lang(he) .charge_box > div a.purchase_btn {
+		font-size: 1.1rem;
+	    width: 100px;
+		direction: rtl;
+	}
+
+	
+}

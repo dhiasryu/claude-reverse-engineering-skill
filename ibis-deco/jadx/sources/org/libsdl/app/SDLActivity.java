@@ -1,0 +1,1432 @@
+package org.libsdl.app;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.app.UiModeManager;
+import android.content.ActivityNotFoundException;
+import android.content.ClipData;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.content.Intent;
+import android.content.res.Configuration;
+import android.graphics.Bitmap;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.LocaleList;
+import android.os.Message;
+import android.os.ParcelFileDescriptor;
+import android.util.DisplayMetrics;
+import android.util.SparseArray;
+import android.view.Display;
+import android.view.InputDevice;
+import android.view.KeyEvent;
+import android.view.PointerIcon;
+import android.view.Surface;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
+import android.view.WindowManager;
+import android.view.inputmethod.InputConnection;
+import android.view.inputmethod.InputMethodManager;
+import android.webkit.MimeTypeMap;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.RelativeLayout;
+import android.widget.TextView;
+import android.widget.Toast;
+import com.pubmatic.sdk.common.POBCommonConstants;
+import com.pubmatic.sdk.common.POBError;
+import java.io.FileNotFoundException;
+import java.util.ArrayList;
+import java.util.Hashtable;
+import java.util.Locale;
+import p000.fe1;
+import p000.ml0;
+
+/* JADX INFO: loaded from: classes4.dex */
+public class SDLActivity extends Activity implements View.OnSystemUiVisibilityChangeListener {
+    static final /* synthetic */ boolean $assertionsDisabled = false;
+    protected static final int COMMAND_CHANGE_TITLE = 1;
+    protected static final int COMMAND_CHANGE_WINDOW_STYLE = 2;
+    protected static final int COMMAND_SET_KEEP_SCREEN_ON = 5;
+    protected static final int COMMAND_TEXTEDIT_HIDE = 3;
+    protected static final int COMMAND_USER = 32768;
+    private static final int SDL_MAJOR_VERSION = 3;
+    private static final int SDL_MICRO_VERSION = 0;
+    private static final int SDL_MINOR_VERSION = 3;
+    protected static final int SDL_ORIENTATION_LANDSCAPE = 1;
+    protected static final int SDL_ORIENTATION_LANDSCAPE_FLIPPED = 2;
+    protected static final int SDL_ORIENTATION_PORTRAIT = 3;
+    protected static final int SDL_ORIENTATION_PORTRAIT_FLIPPED = 4;
+    protected static final int SDL_ORIENTATION_UNKNOWN = 0;
+    private static final int SDL_SYSTEM_CURSOR_ARROW = 0;
+    private static final int SDL_SYSTEM_CURSOR_CROSSHAIR = 3;
+    private static final int SDL_SYSTEM_CURSOR_HAND = 11;
+    private static final int SDL_SYSTEM_CURSOR_IBEAM = 1;
+    private static final int SDL_SYSTEM_CURSOR_NO = 10;
+    private static final int SDL_SYSTEM_CURSOR_SIZEALL = 9;
+    private static final int SDL_SYSTEM_CURSOR_SIZENESW = 6;
+    private static final int SDL_SYSTEM_CURSOR_SIZENS = 8;
+    private static final int SDL_SYSTEM_CURSOR_SIZENWSE = 5;
+    private static final int SDL_SYSTEM_CURSOR_SIZEWE = 7;
+    private static final int SDL_SYSTEM_CURSOR_WAIT = 2;
+    private static final int SDL_SYSTEM_CURSOR_WAITARROW = 4;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_BOTTOM = 17;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_BOTTOMLEFT = 18;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_BOTTOMRIGHT = 16;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_LEFT = 19;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_RIGHT = 15;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_TOP = 13;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_TOPLEFT = 12;
+    private static final int SDL_SYSTEM_CURSOR_WINDOW_TOPRIGHT = 14;
+    private static final String TAG = "SDL";
+    protected static boolean mActivityCreated = false;
+    public static boolean mBrokenLibraries = true;
+    protected static SDLClipboardHandler mClipboardHandler = null;
+    protected static Locale mCurrentLocale = null;
+    public static NativeState mCurrentNativeState = null;
+    protected static int mCurrentRotation = 0;
+    protected static Hashtable<Integer, PointerIcon> mCursors = null;
+    protected static boolean mDispatchingKeyEvent = false;
+    private static SDLFileDialogState mFileDialogState = null;
+    protected static boolean mFullscreenModeActive = false;
+    protected static HIDDeviceManager mHIDDeviceManager = null;
+    public static boolean mHasFocus = false;
+    public static final boolean mHasMultiWindow = true;
+    public static boolean mIsResumedCalled = false;
+    protected static int mLastCursorID = 0;
+    protected static ViewGroup mLayout = null;
+    protected static SDLGenericMotionListener_API14 mMotionListener = null;
+    public static NativeState mNextNativeState = null;
+    protected static boolean mSDLMainFinished = false;
+    protected static Thread mSDLThread;
+    protected static boolean mScreenKeyboardShown;
+    protected static SDLActivity mSingleton;
+    protected static SDLSurface mSurface;
+    protected static SDLDummyEdit mTextEdit;
+    Handler commandHandler = new SDLCommandHandler();
+    protected final int[] messageboxSelection = new int[1];
+    private final Runnable rehideSystemUi = new Runnable() { // from class: org.libsdl.app.SDLActivity.7
+        @Override // java.lang.Runnable
+        public void run() {
+            SDLActivity.this.getWindow().getDecorView().setSystemUiVisibility(5894);
+        }
+    };
+
+    public enum NativeState {
+        INIT,
+        RESUMED,
+        PAUSED
+    }
+
+    public static class SDLCommandHandler extends Handler {
+        @Override // android.os.Handler
+        public void handleMessage(Message message) {
+            Window window;
+            Window window2;
+            Context context = SDL.getContext();
+            if (context == null) {
+                return;
+            }
+            int i = message.arg1;
+            if (i == 1) {
+                if (context instanceof Activity) {
+                    ((Activity) context).setTitle((String) message.obj);
+                    return;
+                }
+                return;
+            }
+            if (i == 2) {
+                if (!(context instanceof Activity) || (window = ((Activity) context).getWindow()) == null) {
+                    return;
+                }
+                Object obj = message.obj;
+                if (!(obj instanceof Integer) || ((Integer) obj).intValue() == 0) {
+                    window.getDecorView().setSystemUiVisibility(256);
+                    window.addFlags(2048);
+                    window.clearFlags(1024);
+                    SDLActivity.mFullscreenModeActive = false;
+                } else {
+                    window.getDecorView().setSystemUiVisibility(5894);
+                    window.addFlags(1024);
+                    window.clearFlags(2048);
+                    SDLActivity.mFullscreenModeActive = true;
+                }
+                int i2 = Build.VERSION.SDK_INT;
+                if (i2 >= 28) {
+                    window.getAttributes().layoutInDisplayCutoutMode = 3;
+                }
+                if (i2 < 30 || i2 >= 35) {
+                    return;
+                }
+                SDLActivity.onNativeInsetsChanged(0, 0, 0, 0);
+                return;
+            }
+            if (i == 3) {
+                SDLDummyEdit sDLDummyEdit = SDLActivity.mTextEdit;
+                if (sDLDummyEdit != null) {
+                    sDLDummyEdit.setLayoutParams(new RelativeLayout.LayoutParams(0, 0));
+                    ((InputMethodManager) context.getSystemService("input_method")).hideSoftInputFromWindow(SDLActivity.mTextEdit.getWindowToken(), 0);
+                    SDLActivity.mScreenKeyboardShown = false;
+                    SDLActivity.mSurface.requestFocus();
+                    return;
+                }
+                return;
+            }
+            if (i != 5) {
+                if (context instanceof SDLActivity) {
+                    ((SDLActivity) context).onUnhandledMessage(i, message.obj);
+                }
+            } else {
+                if (!(context instanceof Activity) || (window2 = ((Activity) context).getWindow()) == null) {
+                    return;
+                }
+                Object obj2 = message.obj;
+                if (!(obj2 instanceof Integer) || ((Integer) obj2).intValue() == 0) {
+                    window2.clearFlags(128);
+                } else {
+                    window2.addFlags(128);
+                }
+            }
+        }
+    }
+
+    public static class SDLFileDialogState {
+        boolean multipleChoice;
+        int requestCode;
+    }
+
+    public static class ShowTextInputTask implements Runnable {
+        static final int HEIGHT_PADDING = 15;
+
+        /* JADX INFO: renamed from: h */
+        public int f49443h;
+        public int input_type;
+
+        /* JADX INFO: renamed from: w */
+        public int f49444w;
+
+        /* JADX INFO: renamed from: x */
+        public int f49445x;
+
+        /* JADX INFO: renamed from: y */
+        public int f49446y;
+
+        public ShowTextInputTask(int i, int i2, int i3, int i4, int i5) {
+            this.input_type = i;
+            this.f49445x = i2;
+            this.f49446y = i3;
+            this.f49444w = i4;
+            this.f49443h = i5;
+            if (i4 <= 0) {
+                this.f49444w = 1;
+            }
+            if (i5 + 15 <= 0) {
+                this.f49443h = -14;
+            }
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(this.f49444w, this.f49443h + 15);
+            layoutParams.leftMargin = this.f49445x;
+            layoutParams.topMargin = this.f49446y;
+            SDLDummyEdit sDLDummyEdit = SDLActivity.mTextEdit;
+            if (sDLDummyEdit == null) {
+                SDLActivity.mTextEdit = new SDLDummyEdit(SDL.getContext());
+                SDLActivity.mLayout.addView(SDLActivity.mTextEdit, layoutParams);
+            } else {
+                sDLDummyEdit.setLayoutParams(layoutParams);
+            }
+            SDLActivity.mTextEdit.setInputType(this.input_type);
+            SDLActivity.mTextEdit.setVisibility(0);
+            SDLActivity.mTextEdit.requestFocus();
+            ((InputMethodManager) SDL.getContext().getSystemService("input_method")).showSoftInput(SDLActivity.mTextEdit, 0);
+            SDLActivity.mScreenKeyboardShown = true;
+        }
+    }
+
+    public static String clipboardGetText() {
+        return mClipboardHandler.clipboardGetText();
+    }
+
+    public static boolean clipboardHasText() {
+        return mClipboardHandler.clipboardHasText();
+    }
+
+    public static void clipboardSetText(String str) {
+        mClipboardHandler.clipboardSetText(str);
+    }
+
+    public static int createCustomCursor(int[] iArr, int i, int i2, int i3, int i4) {
+        Bitmap bitmapCreateBitmap = Bitmap.createBitmap(iArr, i, i2, Bitmap.Config.ARGB_8888);
+        int i5 = mLastCursorID + 1;
+        mLastCursorID = i5;
+        try {
+            mCursors.put(Integer.valueOf(i5), PointerIcon.create(bitmapCreateBitmap, i3, i4));
+            return mLastCursorID;
+        } catch (Exception unused) {
+            return 0;
+        }
+    }
+
+    public SDLSurface createSDLSurface(Context context) {
+        return new SDLSurface(context);
+    }
+
+    public static void destroyCustomCursor(int i) {
+        try {
+            mCursors.remove(Integer.valueOf(i));
+        } catch (Exception unused) {
+        }
+    }
+
+    @Override // android.app.Activity, android.view.Window.Callback
+    public boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        int keyCode;
+        if (mBrokenLibraries || (keyCode = keyEvent.getKeyCode()) == 25 || keyCode == 24 || keyCode == 27 || keyCode == 168 || keyCode == 169) {
+            return false;
+        }
+        mDispatchingKeyEvent = true;
+        boolean zDispatchKeyEvent = super.dispatchKeyEvent(keyEvent);
+        mDispatchingKeyEvent = false;
+        return zDispatchKeyEvent;
+    }
+
+    public static boolean dispatchingKeyEvent() {
+        return mDispatchingKeyEvent;
+    }
+
+    public static String formatLocale(Locale locale) {
+        String language;
+        if (locale.getLanguage() == "in") {
+            language = "id";
+        } else {
+            language = locale.getLanguage() == "" ? "und" : locale.getLanguage();
+        }
+        if (locale.getCountry() == "") {
+            return language;
+        }
+        StringBuilder sbM26157s = fe1.m26157s(language, "_");
+        sbM26157s.append(locale.getCountry());
+        return sbM26157s.toString();
+    }
+
+    public String[] getArguments() {
+        return new String[0];
+    }
+
+    public static View getContentView() {
+        return mLayout;
+    }
+
+    public static Context getContext() {
+        return SDL.getContext();
+    }
+
+    public static int getCurrentRotation() {
+        int rotation;
+        Activity activity = (Activity) getContext();
+        if (activity != null && (rotation = activity.getWindowManager().getDefaultDisplay().getRotation()) != 0) {
+            if (rotation == 1) {
+                return 90;
+            }
+            if (rotation == 2) {
+                return 180;
+            }
+            if (rotation == 3) {
+                return 270;
+            }
+        }
+        return 0;
+    }
+
+    public static double getDiagonal() {
+        DisplayMetrics displayMetrics = new DisplayMetrics();
+        Activity activity = (Activity) getContext();
+        if (activity == null) {
+            return 0.0d;
+        }
+        activity.getWindowManager().getDefaultDisplay().getMetrics(displayMetrics);
+        double d = ((double) displayMetrics.widthPixels) / ((double) displayMetrics.xdpi);
+        double d2 = ((double) displayMetrics.heightPixels) / ((double) displayMetrics.ydpi);
+        return Math.sqrt((d2 * d2) + (d * d));
+    }
+
+    public String[] getLibraries() {
+        return new String[]{"SDL3", "main"};
+    }
+
+    public String getMainFunction() {
+        return "SDL_main";
+    }
+
+    public String getMainSharedObject() {
+        String[] libraries = mSingleton.getLibraries();
+        return fe1.m26155q(new StringBuilder(), getContext().getApplicationInfo().nativeLibraryDir, "/", libraries.length > 0 ? ml0.m30048o(new StringBuilder("lib"), libraries[libraries.length - 1], ".so") : "libmain.so");
+    }
+
+    public static boolean getManifestEnvironmentVariables() {
+        Bundle bundle;
+        try {
+            if (getContext() == null || (bundle = getContext().getPackageManager().getApplicationInfo(getContext().getPackageName(), 128).metaData) == null) {
+                return false;
+            }
+            for (String str : bundle.keySet()) {
+                if (str.startsWith("SDL_ENV.")) {
+                    nativeSetenv(str.substring(8), bundle.get(str).toString());
+                }
+            }
+            return true;
+        } catch (Exception e) {
+            e.toString();
+            return false;
+        }
+    }
+
+    public static SDLGenericMotionListener_API14 getMotionListener() {
+        if (mMotionListener == null) {
+            if (Build.VERSION.SDK_INT >= 26) {
+                mMotionListener = new SDLGenericMotionListener_API26();
+            } else {
+                mMotionListener = new SDLGenericMotionListener_API24();
+            }
+        }
+        return mMotionListener;
+    }
+
+    public static Surface getNativeSurface() {
+        SDLSurface sDLSurface = mSurface;
+        if (sDLSurface == null) {
+            return null;
+        }
+        return sDLSurface.getNativeSurface();
+    }
+
+    public static int getNaturalOrientation() {
+        Activity activity = (Activity) getContext();
+        if (activity == null) {
+            return 0;
+        }
+        Configuration configuration = activity.getResources().getConfiguration();
+        int rotation = activity.getWindowManager().getDefaultDisplay().getRotation();
+        return (((rotation == 0 || rotation == 2) && configuration.orientation == 2) || ((rotation == 1 || rotation == 3) && configuration.orientation == 1)) ? 1 : 3;
+    }
+
+    public static String getPreferredLocales() {
+        LocaleList adjustedDefault = LocaleList.getAdjustedDefault();
+        String string = "";
+        for (int i = 0; i < adjustedDefault.size(); i++) {
+            if (i != 0) {
+                string = string.concat(",");
+            }
+            StringBuilder sbM30051r = ml0.m30051r(string);
+            sbM30051r.append(formatLocale(adjustedDefault.get(i)));
+            string = sbM30051r.toString();
+        }
+        return string;
+    }
+
+    public static boolean handleKeyEvent(View view, int i, KeyEvent keyEvent, InputConnection inputConnection) {
+        int action;
+        InputDevice device;
+        int deviceId = keyEvent.getDeviceId();
+        int source = keyEvent.getSource();
+        if (source == 0 && (device = InputDevice.getDevice(deviceId)) != null) {
+            source = device.getSources();
+        }
+        if (SDLControllerManager.isDeviceSDLJoystick(deviceId)) {
+            if (keyEvent.getAction() == 0) {
+                if (SDLControllerManager.onNativePadDown(deviceId, i)) {
+                    return true;
+                }
+            } else if (keyEvent.getAction() == 1 && SDLControllerManager.onNativePadUp(deviceId, i)) {
+                return true;
+            }
+        }
+        if ((source & 8194) == 8194 && !isVRHeadset() && ((i == 4 || i == 125) && ((action = keyEvent.getAction()) == 0 || action == 1))) {
+            return true;
+        }
+        if (keyEvent.getAction() != 0) {
+            if (keyEvent.getAction() != 1) {
+                return false;
+            }
+            onNativeKeyUp(i);
+            return true;
+        }
+        onNativeKeyDown(i);
+        if (isTextInputEvent(keyEvent)) {
+            if (inputConnection != null) {
+                inputConnection.commitText(String.valueOf((char) keyEvent.getUnicodeChar()), 1);
+            } else {
+                SDLInputConnection.nativeCommitText(String.valueOf((char) keyEvent.getUnicodeChar()), 1);
+            }
+        }
+        return true;
+    }
+
+    public static void handleNativeState() {
+        NativeState nativeState = mNextNativeState;
+        if (nativeState == mCurrentNativeState) {
+            return;
+        }
+        if (nativeState == NativeState.INIT) {
+            mCurrentNativeState = mNextNativeState;
+            return;
+        }
+        if (mNextNativeState == NativeState.PAUSED) {
+            if (mSDLThread != null) {
+                nativePause();
+            }
+            SDLSurface sDLSurface = mSurface;
+            if (sDLSurface != null) {
+                sDLSurface.handlePause();
+            }
+            mCurrentNativeState = mNextNativeState;
+            return;
+        }
+        if (mNextNativeState == NativeState.RESUMED && mSurface.mIsSurfaceReady) {
+            if ((mHasFocus || mHasMultiWindow) && mIsResumedCalled) {
+                if (mSDLThread == null) {
+                    mSDLThread = new Thread(new SDLMain(), "SDLThread");
+                    mSurface.enableSensor(1, true);
+                    mSDLThread.start();
+                } else {
+                    nativeResume();
+                }
+                mSurface.handleResume();
+                mCurrentNativeState = mNextNativeState;
+            }
+        }
+    }
+
+    public static void initTouch() {
+        for (int i : InputDevice.getDeviceIds()) {
+            InputDevice device = InputDevice.getDevice(i);
+            if (device != null && ((device.getSources() & 4098) == 4098 || device.isVirtual())) {
+                nativeAddTouch(device.getId(), device.getName());
+            }
+        }
+    }
+
+    public static void initialize() {
+        mSingleton = null;
+        mSurface = null;
+        mTextEdit = null;
+        mLayout = null;
+        mClipboardHandler = null;
+        mCursors = new Hashtable<>();
+        mLastCursorID = 0;
+        mSDLThread = null;
+        mIsResumedCalled = false;
+        mHasFocus = true;
+        NativeState nativeState = NativeState.INIT;
+        mNextNativeState = nativeState;
+        mCurrentNativeState = nativeState;
+    }
+
+    public static boolean isAndroidTV() {
+        if (((UiModeManager) getContext().getSystemService("uimode")).getCurrentModeType() == 4) {
+            return true;
+        }
+        String str = Build.MANUFACTURER;
+        if (str.equals("MINIX") && Build.MODEL.equals("NEO-U1")) {
+            return true;
+        }
+        if (str.equals("Amlogic") && Build.MODEL.equals("X96-W")) {
+            return true;
+        }
+        return str.equals("Amlogic") && Build.MODEL.startsWith("TV");
+    }
+
+    public static boolean isChromebook() {
+        if (getContext() == null) {
+            return false;
+        }
+        return getContext().getPackageManager().hasSystemFeature("org.chromium.arc.device_management");
+    }
+
+    public static boolean isDeXMode() {
+        try {
+            Configuration configuration = getContext().getResources().getConfiguration();
+            Class<?> cls = configuration.getClass();
+            return cls.getField("SEM_DESKTOP_MODE_ENABLED").getInt(cls) == cls.getField("semDesktopModeEnabled").getInt(configuration);
+        } catch (Exception unused) {
+            return false;
+        }
+    }
+
+    public static boolean isScreenKeyboardShown() {
+        if (mTextEdit != null && mScreenKeyboardShown) {
+            return ((InputMethodManager) SDL.getContext().getSystemService("input_method")).isAcceptingText();
+        }
+        return false;
+    }
+
+    public static boolean isTablet() {
+        return getDiagonal() >= 7.0d;
+    }
+
+    public static boolean isTextInputEvent(KeyEvent keyEvent) {
+        if (keyEvent.isCtrlPressed()) {
+            return false;
+        }
+        return keyEvent.isPrintingKey() || keyEvent.getKeyCode() == 62;
+    }
+
+    public static boolean isVRHeadset() {
+        String str = Build.MANUFACTURER;
+        return (str.equals("Oculus") && Build.MODEL.startsWith("Quest")) || str.equals("Pico");
+    }
+
+    public void loadLibraries() {
+        for (String str : getLibraries()) {
+            SDL.loadLibrary(str, this);
+        }
+    }
+
+    public void main() {
+        nativeRunMain(mSingleton.getMainSharedObject(), mSingleton.getMainFunction(), mSingleton.getArguments());
+    }
+
+    public static void manualBackButton() {
+        mSingleton.pressBackButton();
+    }
+
+    public void messageboxCreateAndShow(Bundle bundle) {
+        int i;
+        int i2;
+        int i3;
+        int[] intArray = bundle.getIntArray("colors");
+        char c = 2;
+        int i4 = 0;
+        if (intArray != null) {
+            i = intArray[0];
+            i2 = intArray[1];
+            int i5 = intArray[2];
+            i3 = intArray[3];
+            int i6 = intArray[4];
+        } else {
+            i = 0;
+            i2 = 0;
+            i3 = 0;
+        }
+        final AlertDialog alertDialogCreate = new AlertDialog.Builder(this).create();
+        alertDialogCreate.setTitle(bundle.getString("title"));
+        alertDialogCreate.setCancelable(false);
+        alertDialogCreate.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: org.libsdl.app.SDLActivity.4
+            @Override // android.content.DialogInterface.OnDismissListener
+            public void onDismiss(DialogInterface dialogInterface) {
+                synchronized (SDLActivity.this.messageboxSelection) {
+                    SDLActivity.this.messageboxSelection.notify();
+                }
+            }
+        });
+        TextView textView = new TextView(this);
+        textView.setGravity(17);
+        textView.setText(bundle.getString("message"));
+        if (i2 != 0) {
+            textView.setTextColor(i2);
+        }
+        int[] intArray2 = bundle.getIntArray("buttonFlags");
+        int[] intArray3 = bundle.getIntArray("buttonIds");
+        String[] stringArray = bundle.getStringArray("buttonTexts");
+        final SparseArray sparseArray = new SparseArray();
+        LinearLayout linearLayout = new LinearLayout(this);
+        linearLayout.setOrientation(0);
+        linearLayout.setGravity(17);
+        while (i4 < stringArray.length) {
+            Button button = new Button(this);
+            final int i7 = intArray3[i4];
+            char c2 = c;
+            button.setOnClickListener(new View.OnClickListener() { // from class: org.libsdl.app.SDLActivity.5
+                @Override // android.view.View.OnClickListener
+                public void onClick(View view) {
+                    SDLActivity.this.messageboxSelection[0] = i7;
+                    alertDialogCreate.dismiss();
+                }
+            });
+            int i8 = intArray2[i4];
+            if (i8 != 0) {
+                if ((i8 & 1) != 0) {
+                    sparseArray.put(66, button);
+                }
+                if ((intArray2[i4] & 2) != 0) {
+                    sparseArray.put(111, button);
+                }
+            }
+            button.setText(stringArray[i4]);
+            if (i2 != 0) {
+                button.setTextColor(i2);
+            }
+            if (i3 != 0) {
+                Drawable background = button.getBackground();
+                if (background == null) {
+                    button.setBackgroundColor(i3);
+                } else {
+                    background.setColorFilter(i3, PorterDuff.Mode.MULTIPLY);
+                }
+            }
+            linearLayout.addView(button);
+            i4++;
+            c = c2;
+        }
+        LinearLayout linearLayout2 = new LinearLayout(this);
+        linearLayout2.setOrientation(1);
+        linearLayout2.addView(textView);
+        linearLayout2.addView(linearLayout);
+        if (i != 0) {
+            linearLayout2.setBackgroundColor(i);
+        }
+        alertDialogCreate.setView(linearLayout2);
+        alertDialogCreate.setOnKeyListener(new DialogInterface.OnKeyListener() { // from class: org.libsdl.app.SDLActivity.6
+            @Override // android.content.DialogInterface.OnKeyListener
+            public boolean onKey(DialogInterface dialogInterface, int i9, KeyEvent keyEvent) {
+                Button button2 = (Button) sparseArray.get(i9);
+                if (button2 == null) {
+                    return false;
+                }
+                if (keyEvent.getAction() == 1) {
+                    button2.performClick();
+                }
+                return true;
+            }
+        });
+        alertDialogCreate.show();
+    }
+
+    public int messageboxShowMessageBox(int i, String str, String str2, int[] iArr, int[] iArr2, String[] strArr, int[] iArr3) {
+        this.messageboxSelection[0] = -1;
+        if (iArr.length != iArr2.length && iArr2.length != strArr.length) {
+            return -1;
+        }
+        final Bundle bundle = new Bundle();
+        bundle.putInt("flags", i);
+        bundle.putString("title", str);
+        bundle.putString("message", str2);
+        bundle.putIntArray("buttonFlags", iArr);
+        bundle.putIntArray("buttonIds", iArr2);
+        bundle.putStringArray("buttonTexts", strArr);
+        bundle.putIntArray("colors", iArr3);
+        runOnUiThread(new Runnable() { // from class: org.libsdl.app.SDLActivity.3
+            @Override // java.lang.Runnable
+            public void run() {
+                SDLActivity.this.messageboxCreateAndShow(bundle);
+            }
+        });
+        synchronized (this.messageboxSelection) {
+            try {
+                this.messageboxSelection.wait();
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+                return -1;
+            }
+        }
+        return this.messageboxSelection[0];
+    }
+
+    public static void minimizeWindow() {
+        if (mSingleton == null) {
+            return;
+        }
+        Intent intent = new Intent("android.intent.action.MAIN");
+        intent.addCategory("android.intent.category.HOME");
+        intent.setFlags(268435456);
+        mSingleton.startActivity(intent);
+    }
+
+    public static native void nativeAddTouch(int i, String str);
+
+    public static native boolean nativeAllowRecreateActivity();
+
+    public static native int nativeCheckSDLThreadCounter();
+
+    public static native void nativeCleanupMainThread();
+
+    public static native void nativeFocusChanged(boolean z);
+
+    public static native String nativeGetHint(String str);
+
+    public static native boolean nativeGetHintBoolean(String str, boolean z);
+
+    public static native String nativeGetVersion();
+
+    public static native void nativeInitMainThread();
+
+    public static native void nativeLowMemory();
+
+    public static native void nativePause();
+
+    public static native void nativePermissionResult(int i, boolean z);
+
+    public static native void nativeQuit();
+
+    public static native void nativeResume();
+
+    public static native int nativeRunMain(String str, String str2, Object obj);
+
+    public static native void nativeSendQuit();
+
+    public static native void nativeSetNaturalOrientation(int i);
+
+    public static native void nativeSetScreenResolution(int i, int i2, int i3, int i4, float f, float f2);
+
+    public static native void nativeSetenv(String str, String str2);
+
+    public static native int nativeSetupJNI();
+
+    @Override // android.app.Activity
+    public void onActivityResult(int i, int i2, Intent intent) {
+        String[] strArr;
+        super.onActivityResult(i, i2, intent);
+        SDLFileDialogState sDLFileDialogState = mFileDialogState;
+        if (sDLFileDialogState == null || sDLFileDialogState.requestCode != i) {
+            return;
+        }
+        if (intent != null) {
+            Uri data = intent.getData();
+            if (data == null) {
+                ClipData clipData = intent.getClipData();
+                int itemCount = clipData.getItemCount();
+                strArr = new String[itemCount];
+                for (int i3 = 0; i3 < itemCount; i3++) {
+                    strArr[i3] = clipData.getItemAt(i3).getUri().toString();
+                }
+            } else {
+                strArr = new String[]{data.toString()};
+            }
+        } else {
+            strArr = new String[0];
+        }
+        onNativeFileDialog(i, strArr, -1);
+        mFileDialogState = null;
+    }
+
+    @Override // android.app.Activity
+    public void onBackPressed() {
+        if (nativeGetHintBoolean("SDL_ANDROID_TRAP_BACK_BUTTON", false) || isFinishing()) {
+            return;
+        }
+        super.onBackPressed();
+    }
+
+    @Override // android.app.Activity, android.content.ComponentCallbacks
+    public void onConfigurationChanged(Configuration configuration) {
+        super.onConfigurationChanged(configuration);
+        if (mBrokenLibraries) {
+            return;
+        }
+        Locale locale = mCurrentLocale;
+        if (locale == null || !locale.equals(configuration.locale)) {
+            mCurrentLocale = configuration.locale;
+            onNativeLocaleChanged();
+        }
+        int i = configuration.uiMode & 48;
+        if (i == 16) {
+            onNativeDarkModeChanged(false);
+        } else {
+            if (i != 32) {
+                return;
+            }
+            onNativeDarkModeChanged(true);
+        }
+    }
+
+    @Override // android.app.Activity
+    public void onCreate(Bundle bundle) {
+        String message;
+        String path;
+        String str = Build.MANUFACTURER;
+        String str2 = Build.DEVICE;
+        String str3 = Build.MODEL;
+        super.onCreate(bundle);
+        if ((mSDLMainFinished || mActivityCreated) && !nativeAllowRecreateActivity()) {
+            System.exit(0);
+            return;
+        }
+        mActivityCreated = true;
+        try {
+            Thread.currentThread().setName("SDLActivity");
+        } catch (Exception e) {
+            e.toString();
+        }
+        try {
+            loadLibraries();
+            mBrokenLibraries = false;
+            message = "";
+        } catch (Exception e2) {
+            System.err.println(e2.getMessage());
+            mBrokenLibraries = true;
+            message = e2.getMessage();
+        } catch (UnsatisfiedLinkError e3) {
+            System.err.println(e3.getMessage());
+            mBrokenLibraries = true;
+            message = e3.getMessage();
+        }
+        if (!mBrokenLibraries) {
+            String str4 = String.valueOf(3) + "." + String.valueOf(3) + "." + String.valueOf(0);
+            String strNativeGetVersion = nativeGetVersion();
+            if (!strNativeGetVersion.equals(str4)) {
+                mBrokenLibraries = true;
+                message = fe1.m26153o("SDL C/Java version mismatch (expected ", str4, ", got ", strNativeGetVersion, ")");
+            }
+        }
+        if (mBrokenLibraries) {
+            mSingleton = this;
+            AlertDialog.Builder builder = new AlertDialog.Builder(this);
+            builder.setMessage("An error occurred while trying to start the application. Please try again and/or reinstall." + System.getProperty("line.separator") + System.getProperty("line.separator") + "Error: " + message);
+            builder.setTitle("SDL Error");
+            builder.setPositiveButton("Exit", new DialogInterface.OnClickListener() { // from class: org.libsdl.app.SDLActivity.1
+                @Override // android.content.DialogInterface.OnClickListener
+                public void onClick(DialogInterface dialogInterface, int i) {
+                    SDLActivity.mSingleton.finish();
+                }
+            });
+            builder.setCancelable(false);
+            builder.create().show();
+            return;
+        }
+        if (nativeCheckSDLThreadCounter() != 0 && !nativeAllowRecreateActivity()) {
+            System.exit(0);
+            return;
+        }
+        SDL.setupJNI();
+        SDL.initialize();
+        mSingleton = this;
+        SDL.setContext(this);
+        mClipboardHandler = new SDLClipboardHandler();
+        mHIDDeviceManager = HIDDeviceManager.acquire(this);
+        mSurface = createSDLSurface(this);
+        RelativeLayout relativeLayout = new RelativeLayout(this);
+        mLayout = relativeLayout;
+        relativeLayout.addView(mSurface);
+        nativeSetNaturalOrientation(getNaturalOrientation());
+        int currentRotation = getCurrentRotation();
+        mCurrentRotation = currentRotation;
+        onNativeRotationChanged(currentRotation);
+        try {
+            mCurrentLocale = getContext().getResources().getConfiguration().getLocales().get(0);
+        } catch (Exception unused) {
+        }
+        int i = getContext().getResources().getConfiguration().uiMode & 48;
+        if (i == 16) {
+            onNativeDarkModeChanged(false);
+        } else if (i == 32) {
+            onNativeDarkModeChanged(true);
+        }
+        setContentView(mLayout);
+        setWindowStyle(false);
+        getWindow().getDecorView().setOnSystemUiVisibilityChangeListener(this);
+        Intent intent = getIntent();
+        if (intent == null || intent.getData() == null || (path = intent.getData().getPath()) == null) {
+            return;
+        }
+        onNativeDropFile(path);
+    }
+
+    @Override // android.app.Activity
+    public void onDestroy() {
+        HIDDeviceManager hIDDeviceManager = mHIDDeviceManager;
+        if (hIDDeviceManager != null) {
+            HIDDeviceManager.release(hIDDeviceManager);
+            mHIDDeviceManager = null;
+        }
+        SDLAudioManager.release(this);
+        if (mBrokenLibraries) {
+            super.onDestroy();
+            return;
+        }
+        if (mSDLThread != null) {
+            nativeSendQuit();
+            try {
+                mSDLThread.join(1000L);
+            } catch (Exception e) {
+                e.toString();
+            }
+        }
+        nativeQuit();
+        super.onDestroy();
+    }
+
+    public static native void onNativeAccel(float f, float f2, float f3);
+
+    public static native void onNativeClipboardChanged();
+
+    public static native void onNativeDarkModeChanged(boolean z);
+
+    public static native void onNativeDropFile(String str);
+
+    public static native void onNativeFileDialog(int i, String[] strArr, int i2);
+
+    public static native void onNativeInsetsChanged(int i, int i2, int i3, int i4);
+
+    public static native void onNativeKeyDown(int i);
+
+    public static native void onNativeKeyUp(int i);
+
+    public static native void onNativeKeyboardFocusLost();
+
+    public static native void onNativeLocaleChanged();
+
+    public static native void onNativeMouse(int i, int i2, float f, float f2, boolean z);
+
+    public static native void onNativePen(int i, int i2, int i3, float f, float f2, float f3);
+
+    public static native void onNativeResize();
+
+    public static native void onNativeRotationChanged(int i);
+
+    public static native boolean onNativeSoftReturnKey();
+
+    public static native void onNativeSurfaceChanged();
+
+    public static native void onNativeSurfaceCreated();
+
+    public static native void onNativeSurfaceDestroyed();
+
+    public static native void onNativeTouch(int i, int i2, int i3, float f, float f2, float f3);
+
+    @Override // android.app.Activity
+    public void onPause() {
+        super.onPause();
+        HIDDeviceManager hIDDeviceManager = mHIDDeviceManager;
+        if (hIDDeviceManager != null) {
+            hIDDeviceManager.setFrozen(true);
+        }
+        if (mHasMultiWindow) {
+            return;
+        }
+        pauseNativeThread();
+    }
+
+    @Override // android.app.Activity
+    public void onRequestPermissionsResult(int i, String[] strArr, int[] iArr) {
+        boolean z = false;
+        if (iArr.length > 0 && iArr[0] == 0) {
+            z = true;
+        }
+        nativePermissionResult(i, z);
+    }
+
+    @Override // android.app.Activity
+    public void onResume() {
+        super.onResume();
+        HIDDeviceManager hIDDeviceManager = mHIDDeviceManager;
+        if (hIDDeviceManager != null) {
+            hIDDeviceManager.setFrozen(false);
+        }
+        if (mHasMultiWindow) {
+            return;
+        }
+        resumeNativeThread();
+    }
+
+    @Override // android.app.Activity
+    public void onStart() {
+        super.onStart();
+        if (mHasMultiWindow) {
+            resumeNativeThread();
+        }
+    }
+
+    @Override // android.app.Activity
+    public void onStop() {
+        super.onStop();
+        if (mHasMultiWindow) {
+            pauseNativeThread();
+        }
+    }
+
+    @Override // android.view.View.OnSystemUiVisibilityChangeListener
+    public void onSystemUiVisibilityChange(int i) {
+        Handler handler;
+        if (mFullscreenModeActive) {
+            if (((i & 4) == 0 || (i & 2) == 0) && (handler = getWindow().getDecorView().getHandler()) != null) {
+                handler.removeCallbacks(this.rehideSystemUi);
+                handler.postDelayed(this.rehideSystemUi, POBCommonConstants.CUSTOM_CLOSE_CHECK_DELAY);
+            }
+        }
+    }
+
+    @Override // android.app.Activity, android.content.ComponentCallbacks2
+    public void onTrimMemory(int i) {
+        super.onTrimMemory(i);
+        if (mBrokenLibraries) {
+            return;
+        }
+        nativeLowMemory();
+    }
+
+    public boolean onUnhandledMessage(int i, Object obj) {
+        return false;
+    }
+
+    @Override // android.app.Activity, android.view.Window.Callback
+    public void onWindowFocusChanged(boolean z) {
+        super.onWindowFocusChanged(z);
+        if (mBrokenLibraries) {
+            return;
+        }
+        mHasFocus = z;
+        if (z) {
+            mNextNativeState = NativeState.RESUMED;
+            getMotionListener().reclaimRelativeMouseModeIfNeeded();
+            handleNativeState();
+            nativeFocusChanged(true);
+            return;
+        }
+        nativeFocusChanged(false);
+        if (mHasMultiWindow) {
+            return;
+        }
+        mNextNativeState = NativeState.PAUSED;
+        handleNativeState();
+    }
+
+    public static int openFileDescriptor(String str, String str2) throws Exception {
+        SDLActivity sDLActivity = mSingleton;
+        if (sDLActivity == null) {
+            return -1;
+        }
+        try {
+            ParcelFileDescriptor parcelFileDescriptorOpenFileDescriptor = sDLActivity.getContentResolver().openFileDescriptor(Uri.parse(str), str2);
+            if (parcelFileDescriptorOpenFileDescriptor != null) {
+                return parcelFileDescriptorOpenFileDescriptor.detachFd();
+            }
+            return -1;
+        } catch (FileNotFoundException e) {
+            e.printStackTrace();
+            return -1;
+        }
+    }
+
+    public static boolean openURL(String str) {
+        try {
+            Intent intent = new Intent("android.intent.action.VIEW");
+            intent.setData(Uri.parse(str));
+            intent.addFlags(1208483840);
+            mSingleton.startActivity(intent);
+            return true;
+        } catch (Exception unused) {
+            return false;
+        }
+    }
+
+    public void pauseNativeThread() {
+        mNextNativeState = NativeState.PAUSED;
+        mIsResumedCalled = false;
+        if (mBrokenLibraries) {
+            return;
+        }
+        handleNativeState();
+    }
+
+    public void pressBackButton() {
+        runOnUiThread(new Runnable() { // from class: org.libsdl.app.SDLActivity.2
+            @Override // java.lang.Runnable
+            public void run() {
+                if (SDLActivity.this.isFinishing()) {
+                    return;
+                }
+                SDLActivity.this.superOnBackPressed();
+            }
+        });
+    }
+
+    public static void requestPermission(String str, int i) {
+        Activity activity = (Activity) getContext();
+        if (activity.checkSelfPermission(str) != 0) {
+            activity.requestPermissions(new String[]{str}, i);
+        } else {
+            nativePermissionResult(i, true);
+        }
+    }
+
+    public void resumeNativeThread() {
+        mNextNativeState = NativeState.RESUMED;
+        mIsResumedCalled = true;
+        if (mBrokenLibraries) {
+            return;
+        }
+        handleNativeState();
+    }
+
+    public boolean sendCommand(int i, Object obj) {
+        Message messageObtainMessage = this.commandHandler.obtainMessage();
+        messageObtainMessage.arg1 = i;
+        messageObtainMessage.obj = obj;
+        boolean zSendMessage = this.commandHandler.sendMessage(messageObtainMessage);
+        if (i == 2) {
+            boolean z = false;
+            if (obj instanceof Integer) {
+                Display defaultDisplay = ((WindowManager) getSystemService("window")).getDefaultDisplay();
+                DisplayMetrics displayMetrics = new DisplayMetrics();
+                defaultDisplay.getRealMetrics(displayMetrics);
+                if (displayMetrics.widthPixels == mSurface.getWidth() && displayMetrics.heightPixels == mSurface.getHeight()) {
+                    z = true;
+                }
+                if (((Integer) obj).intValue() == 1) {
+                    z = !z;
+                }
+            }
+            if (z && getContext() != null) {
+                synchronized (getContext()) {
+                    try {
+                        getContext().wait(500L);
+                    } catch (InterruptedException e) {
+                        e.printStackTrace();
+                    }
+                }
+            }
+        }
+        return zSendMessage;
+    }
+
+    public static boolean sendMessage(int i, int i2) {
+        SDLActivity sDLActivity = mSingleton;
+        if (sDLActivity == null) {
+            return false;
+        }
+        return sDLActivity.sendCommand(i, Integer.valueOf(i2));
+    }
+
+    public static boolean setActivityTitle(String str) {
+        return mSingleton.sendCommand(1, str);
+    }
+
+    public static boolean setCustomCursor(int i) {
+        try {
+            mSurface.setPointerIcon(mCursors.get(Integer.valueOf(i)));
+            return true;
+        } catch (Exception unused) {
+            return false;
+        }
+    }
+
+    public static void setOrientation(int i, int i2, boolean z, String str) {
+        SDLActivity sDLActivity = mSingleton;
+        if (sDLActivity != null) {
+            sDLActivity.setOrientationBis(i, i2, z, str);
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:51:0x0078  */
+    public void setOrientationBis(int i, int i2, boolean z, String str) {
+        int i3;
+        int i4;
+        if (str.contains("LandscapeRight") && str.contains("LandscapeLeft")) {
+            i3 = 11;
+        } else if (str.contains("LandscapeLeft")) {
+            i3 = 0;
+        } else {
+            i3 = str.contains("LandscapeRight") ? 8 : -1;
+        }
+        boolean z2 = str.contains("Portrait ") || str.endsWith("Portrait");
+        if (z2 && str.contains("PortraitUpsideDown")) {
+            i4 = 12;
+        } else if (z2) {
+            i4 = 1;
+        } else {
+            i4 = str.contains("PortraitUpsideDown") ? 9 : -1;
+        }
+        boolean z3 = i3 != -1;
+        boolean z4 = i4 != -1;
+        int i5 = 13;
+        if (z4 || z3) {
+            if (!z) {
+                if (!z4 || !z3 ? !z3 : i <= i2) {
+                    i3 = i4;
+                }
+                i5 = i3;
+            } else if (!z4 || !z3) {
+                if (!z3) {
+                    i3 = i4;
+                }
+                i5 = i3;
+            }
+        } else if (!z) {
+            i3 = i > i2 ? 6 : 7;
+            i5 = i3;
+        }
+        mSingleton.setRequestedOrientation(i5);
+    }
+
+    public static boolean setRelativeMouseEnabled(boolean z) {
+        if (!z || supportsRelativeMouse()) {
+            return getMotionListener().setRelativeMouseEnabled(z);
+        }
+        return false;
+    }
+
+    public static boolean setSystemCursor(int i) {
+        int i2 = 1004;
+        switch (i) {
+            case 0:
+                i2 = 1000;
+                break;
+            case 1:
+                i2 = POBError.REQUEST_CANCELLED;
+                break;
+            case 2:
+            case 4:
+                break;
+            case 3:
+                i2 = POBError.INVALID_RESPONSE;
+                break;
+            case 5:
+            case 12:
+            case 16:
+                i2 = 1017;
+                break;
+            case 6:
+            case 14:
+            case 18:
+                i2 = 1016;
+                break;
+            case 7:
+            case 15:
+            case 19:
+                i2 = 1014;
+                break;
+            case 8:
+            case 13:
+            case 17:
+                i2 = 1015;
+                break;
+            case 9:
+                i2 = 1020;
+                break;
+            case 10:
+                i2 = 1012;
+                break;
+            case 11:
+                i2 = 1002;
+                break;
+            default:
+                i2 = 0;
+                break;
+        }
+        try {
+            mSurface.setPointerIcon(PointerIcon.getSystemIcon(SDL.getContext(), i2));
+            return true;
+        } catch (Exception unused) {
+            return false;
+        }
+    }
+
+    public static void setWindowStyle(boolean z) {
+        mSingleton.sendCommand(2, Integer.valueOf(z ? 1 : 0));
+    }
+
+    public static boolean shouldMinimizeOnFocusLoss() {
+        return false;
+    }
+
+    public static boolean showFileDialog(String[] strArr, boolean z, boolean z2, int i) {
+        if (mSingleton == null) {
+            return false;
+        }
+        if (z2) {
+            z = false;
+        }
+        ArrayList arrayList = new ArrayList();
+        MimeTypeMap singleton = MimeTypeMap.getSingleton();
+        if (strArr != null) {
+            for (String str : strArr) {
+                String[] strArrSplit = str.split(";");
+                if (strArrSplit.length == 1 && strArrSplit[0].equals("*")) {
+                    arrayList.add("*/*");
+                } else {
+                    for (String str2 : strArrSplit) {
+                        String mimeTypeFromExtension = singleton.getMimeTypeFromExtension(str2);
+                        if (mimeTypeFromExtension != null) {
+                            arrayList.add(mimeTypeFromExtension);
+                        }
+                    }
+                }
+            }
+        }
+        Intent intent = new Intent(z2 ? "android.intent.action.CREATE_DOCUMENT" : "android.intent.action.OPEN_DOCUMENT");
+        intent.addCategory("android.intent.category.OPENABLE");
+        intent.putExtra("android.intent.extra.ALLOW_MULTIPLE", z);
+        int size = arrayList.size();
+        if (size == 0) {
+            intent.setType("*/*");
+        } else if (size != 1) {
+            intent.setType("*/*");
+            intent.putExtra("android.intent.extra.MIME_TYPES", (String[]) arrayList.toArray(new String[0]));
+        } else {
+            intent.setType((String) arrayList.get(0));
+        }
+        try {
+            mSingleton.startActivityForResult(intent, i);
+            SDLFileDialogState sDLFileDialogState = new SDLFileDialogState();
+            mFileDialogState = sDLFileDialogState;
+            sDLFileDialogState.requestCode = i;
+            sDLFileDialogState.multipleChoice = z;
+            return true;
+        } catch (ActivityNotFoundException unused) {
+            return false;
+        }
+    }
+
+    public static boolean showTextInput(int i, int i2, int i3, int i4, int i5) {
+        return mSingleton.commandHandler.post(new ShowTextInputTask(i, i2, i3, i4, i5));
+    }
+
+    public static boolean showToast(String str, int i, int i2, int i3, int i4) {
+        SDLActivity sDLActivity = mSingleton;
+        if (sDLActivity == null) {
+            return false;
+        }
+        try {
+            sDLActivity.runOnUiThread(new Runnable(str, i, i2, i3, i4) { // from class: org.libsdl.app.SDLActivity.1OneShotTask
+                private final int mDuration;
+                private final int mGravity;
+                private final String mMessage;
+                private final int mXOffset;
+                private final int mYOffset;
+
+                {
+                    this.mMessage = str;
+                    this.mDuration = i;
+                    this.mGravity = i2;
+                    this.mXOffset = i3;
+                    this.mYOffset = i4;
+                }
+
+                @Override // java.lang.Runnable
+                public void run() {
+                    try {
+                        Toast toastMakeText = Toast.makeText(SDLActivity.mSingleton, this.mMessage, this.mDuration);
+                        int i5 = this.mGravity;
+                        if (i5 >= 0) {
+                            toastMakeText.setGravity(i5, this.mXOffset, this.mYOffset);
+                        }
+                        toastMakeText.show();
+                    } catch (Exception e) {
+                        e.getMessage();
+                    }
+                }
+            });
+            return true;
+        } catch (Exception unused) {
+            return false;
+        }
+    }
+
+    public void superOnBackPressed() {
+        super.onBackPressed();
+    }
+
+    public static boolean supportsRelativeMouse() {
+        if (Build.VERSION.SDK_INT >= 27 || !isDeXMode()) {
+            return getMotionListener().supportsRelativeMouse();
+        }
+        return false;
+    }
+}
