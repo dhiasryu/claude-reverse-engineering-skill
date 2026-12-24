@@ -5,6 +5,7 @@ Folder ini berisi seluruh hasil dekompilasi dan analisis fitur **3D Layer /
 "anatomy 3D") dari `ibisPaint.X.apk` rilis 14.1.8.
 
 Laporan utama: **[Anatomy3d.txt](Anatomy3d.txt)**
+Panduan konsep + blueprint implementasi: **[3dfitur.txt](3dfitur.txt)**
 
 ## Ringkasan Cepat
 
@@ -38,6 +39,7 @@ Laporan utama: **[Anatomy3d.txt](Anatomy3d.txt)**
 | Path | Isi |
 |---|---|
 | `Anatomy3d.txt` | Analisis penuh fitur 3D/anatomy: arsitektur, alur, engine, shader, format file, API, kriptografi, batasan |
+| `3dfitur.txt` | Dokumen konsep + cara kerja fitur model 3D + blueprint rinci membangun fitur serupa di aplikasi lain (data model, format, renderer, FK/IK, interaksi, unduhan, roadmap, pengujian) |
 | `APK_INFO.txt` | Hash/ukuran APK, split, `libibispaint.so`, daftar 16 `.so` split |
 | `DECRYPTED_FILES.txt` | Detail dekripsi 3 resource `anime_*.dat`, algoritma kunci, skema XOR material 3D |
 | `EVIDENCE.txt` | Perintah, jumlah file, hasil verifikasi, catatan kegagalan/retry |
